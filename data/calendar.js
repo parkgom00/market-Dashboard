@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-11-28 23:57",
+ "generatedAt": "2026-11-29 08:16",
  "events": [
   {
    "date": "2026-01-01",
@@ -1455,26 +1455,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-09-29",
-   "type": "econ",
-   "market": "US",
-   "title": "JOLTS 구인",
-   "time": "23:00",
-   "result": [
-    "실제 7.079M · 예상 7.230M · 이전 7.335M"
-   ]
-  },
-  {
-   "date": "2026-09-29",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 소비자신뢰",
-   "time": "23:00",
-   "result": [
-    "실제 81.9 · 예상 89.2 · 이전 88.6"
-   ]
   },
   {
    "date": "2026-09-30",

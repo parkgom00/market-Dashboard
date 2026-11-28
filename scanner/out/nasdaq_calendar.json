@@ -1,25 +1,5 @@
 [
  {
-  "date": "2026-09-29",
-  "time": "23:00",
-  "title": "JOLTS 구인",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "7.230M",
-  "actual": "7.079M",
-  "previous": "7.335M"
- },
- {
-  "date": "2026-09-29",
-  "time": "23:00",
-  "title": "미국 소비자신뢰",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "89.2",
-  "actual": "81.9",
-  "previous": "88.6"
- },
- {
   "date": "2026-09-30",
   "time": "",
   "title": "마이크론 실적 발표",
