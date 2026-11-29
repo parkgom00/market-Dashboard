@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-11-29 12:01",
+ "asOf": "2026-11-29 22:17",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황]  삼성전자·SK하이닉스, 극단적인 반도체 투매는 끝났나?... 미국도 중국도 대만 증시도 급등! 글로벌 숏커버링 시작!  | 미래에셋자산운용 최창규 이사",
+     "publishedAt": "2026-11-29 20:00",
+     "url": "https://www.youtube.com/watch?v=ujEf-SGFhgs"
+    },
+    {
+     "title": "코스닥 8% 폭등! 시장의 판이 바뀌고 있다? 주도주 대이동 시작되나? 12월 돈이 몰릴 다음 섹터는?ㅣiM증권 서울금융센터 이영훈 이사",
+     "publishedAt": "2026-11-29 18:00",
+     "url": "https://www.youtube.com/watch?v=Q-P723GWh6s"
+    },
+    {
+     "title": "[#글로벌인사이트] 화웨이가 HBM까지?  중국이 HBM에 집중할수록 삼성전자·SK하이닉스에 유리한 이유!ㅣ노근창 대표",
+     "publishedAt": "2026-11-29 16:30",
+     "url": "https://www.youtube.com/watch?v=VIPxDpbTRk8"
+    },
     {
      "title": "12월, 손실을 만회할 기회가 온다! 폭락장을 버텨온 삼성전자·SK하이닉스, 너무 일찍 팔면 안 되는 이유   | 오로라투자자문 이지환 대표",
      "publishedAt": "2026-11-29 08:30",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "[#찐시황] “외국인 선물 8조 5천억, 코스피 대반전 준비?” 삼성전자·SK하이닉스 극단적 저평가! / 코스닥 8% 폭등… 이번에는 진짜 바닥일까? | 이주연 대표",
      "publishedAt": "2026-11-28 20:00",
      "url": "https://www.youtube.com/watch?v=C6Sb4H7Yw_8"
-    },
-    {
-     "title": "개인도 기관도 박살 낸 폭락장! 코스닥 숏커버링 시작됐다! 진짜 상승장 시작? 200일선이 중요한 이유  ㅣiM증권 서울금융센터 이영훈 이사",
-     "publishedAt": "2026-11-28 18:00",
-     "url": "https://www.youtube.com/watch?v=Zx1NE38ZbOE"
-    },
-    {
-     "title": "[#글로벌인사이트]  삼성전자·SK하이닉스 주가 폭락한 진짜 이유... 우리가 모르는 악재가 있나? 정말 반도체 수요가 줄어들고 있나?ㅣ세미콘리서치랩 노근창 대표",
-     "publishedAt": "2026-11-28 16:30",
-     "url": "https://www.youtube.com/watch?v=LzjY4Nio5e8"
-    },
-    {
-     "title": "[#특집방송]  한국증시도 나스닥도 급등! 이제 진짜 바닥 친 걸까? / 외국인의 놀이터가 된 한국증시, 확 바꿔야 살아난다!  | 주식황금돼지 이건희 대표",
-     "publishedAt": "2026-11-28 13:30",
-     "url": "https://www.youtube.com/watch?v=LefPvUHCSKs"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(월간시황) 12월은 변동은 크지만 하방경직성은 있다!!!",
+     "publishedAt": "2026-11-29 20:02",
+     "url": "https://www.youtube.com/watch?v=Lp1TOJn-Kk0"
+    },
     {
      "title": "(관심종목) 좋은 종목들을 찿는 방법은?",
      "publishedAt": "2026-11-29 10:48",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시장전망) 지금의 하락세는 기관들의 수익력 보존을 위한 매도세이지 ai신뢰성이 무너져서 매도하는 것이 아니다!!!",
      "publishedAt": "2026-11-27 14:03",
      "url": "https://www.youtube.com/watch?v=2CV6-gmDvAU"
-    },
-    {
-     "title": "( 아이온큐) 지금이 매수적기인가?",
-     "publishedAt": "2026-11-26 20:49",
-     "url": "https://www.youtube.com/watch?v=l1uRysAlTQE"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[몰아보기] 반 토막 난 주가,지금 체크해야 할 AI 주식 모멘텀은?",
+     "publishedAt": "2026-11-29 14:00",
+     "url": "https://www.youtube.com/watch?v=2I2ytu2Ibh8"
+    },
     {
      "title": "[아테네] 2000년 이후 세 번의 반토막… AI 버블 붕괴 신호는?",
      "publishedAt": "2026-11-28 14:00",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[특집] 이제 AI로 수익내는 종목에 집중해야…종목 한 방에 정리!!",
      "publishedAt": "2026-11-26 19:00",
      "url": "https://www.youtube.com/watch?v=9BoJxL0siS4"
-    },
-    {
-     "title": "[아테네] 느림보 증시 대책에 코스피 바닥 뚫고 지하로...",
-     "publishedAt": "2026-11-25 19:00",
-     "url": "https://www.youtube.com/watch?v=Si3QVJsL7EE"
     }
    ]
   },
@@ -105,6 +105,21 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "2027년부터 주식 새롭게 바뀐다는 '한국장' 투자 방법",
+     "publishedAt": "2026-11-29 17:00",
+     "url": "https://www.youtube.com/watch?v=j50La-zV7R4"
+    },
+    {
+     "title": "“바닥 지났다” vs “최악엔 3000선”, 코스피 바닥 논쟁 누가 맞을까?",
+     "publishedAt": "2026-11-29 12:00",
+     "url": "https://www.youtube.com/watch?v=pmBcUVyOzZg"
+    },
+    {
+     "title": "아무리 좋은 뉴스가 나와도 코스피가 다시 계속 떨어졌던 진짜 이유",
+     "publishedAt": "2026-11-29 12:00",
+     "url": "https://www.youtube.com/watch?v=-xnzcWSfCWQ"
+    },
+    {
      "title": "7개로 쪼개진 '삼성노조', 내년에 또 주가 떨어뜨릴 수 있다는 이유",
      "publishedAt": "2026-11-29 10:00",
      "url": "https://www.youtube.com/watch?v=kC8CtHgjCUU"
@@ -113,21 +128,6 @@ window.DASH.youtube = {
      "title": "하루종일 틀어도 난방비 적게 나온다는, 절약 꿀팁 팁 7가지",
      "publishedAt": "2026-11-28 14:00",
      "url": "https://www.youtube.com/watch?v=XK4EHKS-63o"
-    },
-    {
-     "title": "미국 투자자들이 꼭 알아야 하는 다음주 '미국 투자 포인트' (11.30~12.04)",
-     "publishedAt": "2026-11-28 12:00",
-     "url": "https://www.youtube.com/watch?v=2MTI_Kf0tTI"
-    },
-    {
-     "title": "2026년 마지막, 12월 주가 어떻게 흘러갈까?!",
-     "publishedAt": "2026-11-28 12:00",
-     "url": "https://www.youtube.com/watch?v=jkJpH9adFHw"
-    },
-    {
-     "title": "한국 투자자들이 꼭 알아야 하는 다음주 '한국 투자 포인트' (11.30~12.04)",
-     "publishedAt": "2026-11-28 10:00",
-     "url": "https://www.youtube.com/watch?v=LmBMTMJFXQ4"
     }
    ]
   },
