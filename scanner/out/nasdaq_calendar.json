@@ -1,86 +1,5 @@
 [
  {
-  "date": "2026-09-30",
-  "time": "",
-  "title": "마이크론 실적 발표",
-  "level": "earnings",
-  "kind": "earnings",
-  "note": "",
-  "epsForecast": "$31.41",
-  "eps": "$33.19",
-  "surprise": "5.67"
- },
- {
-  "date": "2026-09-30",
-  "time": "08:00",
-  "title": "한국 산업생산",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.5%",
-  "actual": "-4.8%",
-  "previous": "0.5%"
- },
- {
-  "date": "2026-09-30",
-  "time": "08:00",
-  "title": "한국 소매판매",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "-1.8%",
-  "previous": "-2.6%"
- },
- {
-  "date": "2026-09-30",
-  "time": "10:45",
-  "title": "중국 제조업 PMI",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "51.7",
-  "actual": "52.1",
-  "previous": "51.5"
- },
- {
-  "date": "2026-09-30",
-  "time": "21:15",
-  "title": "ADP 민간고용",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "73K",
-  "actual": "90K",
-  "previous": "36K"
- },
- {
-  "date": "2026-09-30",
-  "time": "21:30",
-  "title": "미국 PCE",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "3.7%",
-  "actual": "3.4%",
-  "previous": "3.4%"
- },
- {
-  "date": "2026-09-30",
-  "time": "21:30",
-  "title": "미국 근원 PCE",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "3.3%",
-  "actual": "3.0%",
-  "previous": "3.0%"
- },
- {
-  "date": "2026-09-30",
-  "time": "21:30",
-  "title": "미국 무역수지",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "-116.30B",
-  "actual": "-132.60B",
-  "previous": "-118.80B"
- },
- {
   "date": "2026-10-01",
   "time": "",
   "title": "나이키 실적 발표",
@@ -2386,7 +2305,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "0.1%",
-  "actual": "",
+  "actual": "-3.6%",
   "previous": "9.0%"
  },
  {
@@ -2396,8 +2315,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "",
-  "actual": "",
-  "previous": "3.6%"
+  "actual": "-4.2%",
+  "previous": "3.5%"
  },
  {
   "date": "2026-11-30",
