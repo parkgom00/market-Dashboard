@@ -2385,7 +2385,7 @@
   "title": "한국 산업생산",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "0.1%",
   "actual": "",
   "previous": "9.0%"
  },
@@ -2405,7 +2405,7 @@
   "title": "중국 제조업 PMI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "49.5",
+  "consensus": "49.4",
   "actual": "",
   "previous": "49.7"
  },
@@ -2426,7 +2426,7 @@
   "title": "한국 무역수지",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "48.03B",
   "actual": "",
   "previous": "42.65B"
  },
@@ -2436,7 +2436,7 @@
   "title": "한국 수입",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "38.9%",
   "actual": "",
   "previous": "36.0%"
  },
@@ -2446,7 +2446,7 @@
   "title": "한국 수출",
   "level": "major",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "96.8%",
   "actual": "",
   "previous": "93.9%"
  },
@@ -2466,7 +2466,7 @@
   "title": "중국 제조업 PMI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "51.5",
   "actual": "",
   "previous": "52.0"
  },
@@ -2496,7 +2496,7 @@
   "title": "JOLTS 구인",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "7.490M",
   "actual": "",
   "previous": "7.523M"
  },
@@ -2528,7 +2528,7 @@
   "title": "한국 CPI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "-0.2%",
   "actual": "",
   "previous": "0.2%"
  },
@@ -2538,7 +2538,7 @@
   "title": "ADP 민간고용",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "80K",
   "actual": "",
   "previous": "86K"
  },
@@ -2559,7 +2559,7 @@
   "title": "미국 신규 실업수당 청구",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "188K",
   "actual": "",
   "previous": "189K"
  },
@@ -2609,7 +2609,7 @@
   "title": "미시간 소비심리",
   "level": "macro",
   "kind": "econ",
-  "consensus": "51.8",
+  "consensus": "53.1",
   "actual": "",
   "previous": "51.5"
  },
