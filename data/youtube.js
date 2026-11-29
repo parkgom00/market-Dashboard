@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-11-29 22:17",
+ "asOf": "2026-11-30 06:42",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[11월30일 #장시작전] 미 의회에 불려가는 젠슨 황! 나스닥 2.3%·필라델피아 반도체 4.7% 급등에도 증시는 왜 불안해할까?",
+     "publishedAt": "2026-11-30 06:17",
+     "url": "https://www.youtube.com/watch?v=uDvUt2x9c6k"
+    },
     {
      "title": "[#찐시황]  삼성전자·SK하이닉스, 극단적인 반도체 투매는 끝났나?... 미국도 중국도 대만 증시도 급등! 글로벌 숏커버링 시작!  | 미래에셋자산운용 최창규 이사",
      "publishedAt": "2026-11-29 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "12월, 손실을 만회할 기회가 온다! 폭락장을 버텨온 삼성전자·SK하이닉스, 너무 일찍 팔면 안 되는 이유   | 오로라투자자문 이지환 대표",
      "publishedAt": "2026-11-29 08:30",
      "url": "https://www.youtube.com/watch?v=qmFGDIWZ95s"
-    },
-    {
-     "title": "[#찐시황] “외국인 선물 8조 5천억, 코스피 대반전 준비?” 삼성전자·SK하이닉스 극단적 저평가! / 코스닥 8% 폭등… 이번에는 진짜 바닥일까? | 이주연 대표",
-     "publishedAt": "2026-11-28 20:00",
-     "url": "https://www.youtube.com/watch?v=C6Sb4H7Yw_8"
     }
    ]
   },
@@ -137,6 +137,11 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
+     "title": "내년 앤트로픽 매출 9배 늘어나는 진짜 이유 (Situational Awareness 투자자 서한 집중 분석)",
+     "publishedAt": "2026-11-30 03:50",
+     "url": "https://www.youtube.com/watch?v=7xUgw2KDggA"
+    },
+    {
      "title": "AI 천재투자자 레오폴드 \"메모리 슈퍼사이클 안끝났다!\" (Situational Awareness 3분기 투자서한 리뷰)",
      "publishedAt": "2026-11-28 18:12",
      "url": "https://www.youtube.com/watch?v=QQixhCWJ0oE"
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "끝이 안보인다. 오늘 또 터진 AI 악재들.. 그리고 반전도?",
      "publishedAt": "2026-11-26 03:24",
      "url": "https://www.youtube.com/watch?v=LZitYYewUsM"
-    },
-    {
-     "title": "젠슨황 컴백에도 망한 증시? #코스피 #젠슨황 #앤트로픽",
-     "publishedAt": "2026-11-25 14:49",
-     "url": "https://www.youtube.com/watch?v=pXaIrJBmoR4"
     }
    ]
   },
