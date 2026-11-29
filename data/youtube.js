@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-11-29 06:42",
+ "asOf": "2026-11-29 12:01",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "12월, 손실을 만회할 기회가 온다! 폭락장을 버텨온 삼성전자·SK하이닉스, 너무 일찍 팔면 안 되는 이유   | 오로라투자자문 이지환 대표",
+     "publishedAt": "2026-11-29 08:30",
+     "url": "https://www.youtube.com/watch?v=qmFGDIWZ95s"
+    },
     {
      "title": "[#찐시황] “외국인 선물 8조 5천억, 코스피 대반전 준비?” 삼성전자·SK하이닉스 극단적 저평가! / 코스닥 8% 폭등… 이번에는 진짜 바닥일까? | 이주연 대표",
      "publishedAt": "2026-11-28 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#특집방송]  한국증시도 나스닥도 급등! 이제 진짜 바닥 친 걸까? / 외국인의 놀이터가 된 한국증시, 확 바꿔야 살아난다!  | 주식황금돼지 이건희 대표",
      "publishedAt": "2026-11-28 13:30",
      "url": "https://www.youtube.com/watch?v=LefPvUHCSKs"
-    },
-    {
-     "title": "10조 7천억 증안펀드, 급락장을 막을 최후의 방어막 될까? / 무더기 급등한 로봇주, 이제 대장주만 살아남나?ㅣ기업공시연구소 변영인 대표",
-     "publishedAt": "2026-11-28 12:00",
-     "url": "https://www.youtube.com/watch?v=P4_wLfgHsT0"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(관심종목) 좋은 종목들을 찿는 방법은?",
+     "publishedAt": "2026-11-29 10:48",
+     "url": "https://www.youtube.com/watch?v=4YE_fLnhB_k"
+    },
     {
      "title": "(시장전망) S&P500지수, 언제부터  상승으로 봐야하나?",
      "publishedAt": "2026-11-28 20:01",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "( 아이온큐) 지금이 매수적기인가?",
      "publishedAt": "2026-11-26 20:49",
      "url": "https://www.youtube.com/watch?v=l1uRysAlTQE"
-    },
-    {
-     "title": "(시황분석) 와튼교수 제레미 시갈은 \"바닥확인\" 했다고 말한다!!!",
-     "publishedAt": "2026-11-26 11:07",
-     "url": "https://www.youtube.com/watch?v=ENDKIPsHWsI"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "7개로 쪼개진 '삼성노조', 내년에 또 주가 떨어뜨릴 수 있다는 이유",
+     "publishedAt": "2026-11-29 10:00",
+     "url": "https://www.youtube.com/watch?v=kC8CtHgjCUU"
+    },
+    {
      "title": "하루종일 틀어도 난방비 적게 나온다는, 절약 꿀팁 팁 7가지",
      "publishedAt": "2026-11-28 14:00",
      "url": "https://www.youtube.com/watch?v=XK4EHKS-63o"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "한국 투자자들이 꼭 알아야 하는 다음주 '한국 투자 포인트' (11.30~12.04)",
      "publishedAt": "2026-11-28 10:00",
      "url": "https://www.youtube.com/watch?v=LmBMTMJFXQ4"
-    },
-    {
-     "title": "투자자들이 꼭 알아야 하는 다음 주 투자 포인트 (11.30~12.04)",
-     "publishedAt": "2026-11-27 20:00",
-     "url": "https://www.youtube.com/watch?v=K6T7JRN3o58"
     }
    ]
   },
