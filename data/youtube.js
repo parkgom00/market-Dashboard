@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-11-30 06:42",
+ "asOf": "2026-11-30 12:23",
  "channels": [
   {
    "name": "815머니톡",
@@ -10,8 +10,13 @@ window.DASH.youtube = {
    "videos": [
     {
      "title": "[11월30일 #장시작전] 미 의회에 불려가는 젠슨 황! 나스닥 2.3%·필라델피아 반도체 4.7% 급등에도 증시는 왜 불안해할까?",
-     "publishedAt": "2026-11-30 06:17",
+     "publishedAt": "2026-11-30 12:19",
      "url": "https://www.youtube.com/watch?v=uDvUt2x9c6k"
+    },
+    {
+     "title": "증안펀드 20조 확대 논의에 자본시장 개혁까지…드디어 한국증시 판이 바뀌나? 코스피, 대반전의 시작일까?ㅣ이주연 대표",
+     "publishedAt": "2026-11-30 10:32",
+     "url": "https://www.youtube.com/watch?v=r1sxiryFga8"
     },
     {
      "title": "[#찐시황]  삼성전자·SK하이닉스, 극단적인 반도체 투매는 끝났나?... 미국도 중국도 대만 증시도 급등! 글로벌 숏커버링 시작!  | 미래에셋자산운용 최창규 이사",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#글로벌인사이트] 화웨이가 HBM까지?  중국이 HBM에 집중할수록 삼성전자·SK하이닉스에 유리한 이유!ㅣ노근창 대표",
      "publishedAt": "2026-11-29 16:30",
      "url": "https://www.youtube.com/watch?v=VIPxDpbTRk8"
-    },
-    {
-     "title": "12월, 손실을 만회할 기회가 온다! 폭락장을 버텨온 삼성전자·SK하이닉스, 너무 일찍 팔면 안 되는 이유   | 오로라투자자문 이지환 대표",
-     "publishedAt": "2026-11-29 08:30",
-     "url": "https://www.youtube.com/watch?v=qmFGDIWZ95s"
     }
    ]
   },
@@ -105,6 +105,21 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "주말 사이 역대급 호재 터진 '삼성전자' 로봇 근황",
+     "publishedAt": "2026-11-30 10:46",
+     "url": "https://www.youtube.com/watch?v=FJlkgv3pheY"
+    },
+    {
+     "title": "11월 30일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-11-30 07:33",
+     "url": "https://www.youtube.com/watch?v=BJ6WRgnz0C4"
+    },
+    {
+     "title": "11월 30일 투자자들이 꼭 알아야 하는 투자 포인트",
+     "publishedAt": "2026-11-30 06:43",
+     "url": "https://www.youtube.com/watch?v=kocHW9VVlpI"
+    },
+    {
      "title": "2027년부터 주식 새롭게 바뀐다는 '한국장' 투자 방법",
      "publishedAt": "2026-11-29 17:00",
      "url": "https://www.youtube.com/watch?v=j50La-zV7R4"
@@ -113,21 +128,6 @@ window.DASH.youtube = {
      "title": "“바닥 지났다” vs “최악엔 3000선”, 코스피 바닥 논쟁 누가 맞을까?",
      "publishedAt": "2026-11-29 12:00",
      "url": "https://www.youtube.com/watch?v=pmBcUVyOzZg"
-    },
-    {
-     "title": "아무리 좋은 뉴스가 나와도 코스피가 다시 계속 떨어졌던 진짜 이유",
-     "publishedAt": "2026-11-29 12:00",
-     "url": "https://www.youtube.com/watch?v=-xnzcWSfCWQ"
-    },
-    {
-     "title": "7개로 쪼개진 '삼성노조', 내년에 또 주가 떨어뜨릴 수 있다는 이유",
-     "publishedAt": "2026-11-29 10:00",
-     "url": "https://www.youtube.com/watch?v=kC8CtHgjCUU"
-    },
-    {
-     "title": "하루종일 틀어도 난방비 적게 나온다는, 절약 꿀팁 팁 7가지",
-     "publishedAt": "2026-11-28 14:00",
-     "url": "https://www.youtube.com/watch?v=XK4EHKS-63o"
     }
    ]
   },
