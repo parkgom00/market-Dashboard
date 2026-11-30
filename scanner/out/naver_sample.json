@@ -450,25 +450,5 @@
    "accumulatedTradingValueRaw": "71214000000",
    "marketValueRaw": "10291832321600"
   }
- ],
- "industryGroups": [
-  {
-   "no": 282,
-   "name": "전자장비와기기",
-   "totalCount": 105,
-   "changeRate": "10.33",
-   "riseCount": 89,
-   "fallCount": 12,
-   "steadyCount": 4
-  },
-  {
-   "no": 278,
-   "name": "반도체와반도체장비",
-   "totalCount": 175,
-   "changeRate": "9.22",
-   "riseCount": 169,
-   "fallCount": 3,
-   "steadyCount": 3
-  }
  ]
 }
