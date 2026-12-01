@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-01 00:17",
+ "asOf": "2026-12-01 15:47",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "[#찐시황]  공매도 세력 쫄았다! 엄청난 숏커버링 이제 시작인가? 장 막판 외인 선물 1.3조 매도가 오히려 호재인 이유! | 이권희 대표",
-     "publishedAt": "2026-11-30 20:00",
-     "url": "https://www.youtube.com/watch?v=ONs58M9kUpg"
+     "title": "[#긴급시황]  12월 10일 이후 증시가 달라진다!.. 삼성전자·SK하이닉스와 함께 달릴 새로운 3대 주도 섹터! | 오현진 팀장",
+     "publishedAt": "2026-12-01 15:30",
+     "url": "https://www.youtube.com/watch?v=TUjkwPaoCWA"
     },
     {
-     "title": "[#긴급인터뷰]  아직 팔면 안 되는 이유!  지금은 손실을 만회하는 구간... 진짜 추세 상승장을 알리는 결정적 신호는 '이것' |  황유현 팀장",
-     "publishedAt": "2026-11-30 18:30",
-     "url": "https://www.youtube.com/watch?v=PRmw5TT2PRM"
+     "title": "[#긴급시황]  주가 급등한 주식, 이제 비중을 조금 줄여야 할까? 이번 주 조정이 오히려 더 큰 상승장의 기회인 이유! ㅣ김태성 본부장",
+     "publishedAt": "2026-12-01 14:30",
+     "url": "https://www.youtube.com/watch?v=bI5C9ODo6dw"
     },
     {
-     "title": "[#긴급인터뷰]  개인이 던진 7조 원, 외국인은 왜 쓸어 담았나? 삼성전자·SK하이닉스 대반전! 12월 코스피 6,000선까지 갈까? (급등장) 유창희 대표",
-     "publishedAt": "2026-11-30 17:07",
-     "url": "https://www.youtube.com/watch?v=0RfjVcszCRs"
+     "title": "외인 35조 넘게 팔더니.. 이틀만에 4.7조 매수. 공매도 청산은 이제 시작? 삼성전자·SK하이닉스 반등 어디까지?ㅣ이권희 대표",
+     "publishedAt": "2026-12-01 13:00",
+     "url": "https://www.youtube.com/watch?v=xj9hdMzn53k"
     },
     {
-     "title": "[#긴급시황]  대만 반도체 팔고 삼성전자·SK하이닉스로 돌아오는 외인?  48% 폭락한 코스피로 글로벌 자금 대이동 시작됐다! | 박근형 부장",
-     "publishedAt": "2026-11-30 15:30",
-     "url": "https://www.youtube.com/watch?v=YVj7nBJq_Mc"
+     "title": "[12월1일 #장시작전]  앤트로픽 폭등! 알파벳·반도체주 급등하며 뉴욕증시 상승 / 외국인이 이끄는 12월 상승장 이어질까?",
+     "publishedAt": "2026-12-01 12:24",
+     "url": "https://www.youtube.com/watch?v=xezzsyIqUC0"
     },
     {
-     "title": "[#긴급시황]  급등하는 삼성전자·SK하이닉스, 지금 팔아야 하나? 이번 상승장의 끝은 어디일까?ㅣ김태성 본부장",
-     "publishedAt": "2026-11-30 14:30",
-     "url": "https://www.youtube.com/watch?v=rA96LZ6WNeY"
+     "title": "SK하이닉스, 미국 D램 공장 착공? 삼성전자 테일러팹 추가 증설 전망.. 반도체 장비주, 거대한 기회왔나?ㅣ이화진 차장",
+     "publishedAt": "2026-12-01 10:49",
+     "url": "https://www.youtube.com/watch?v=rm6-fOlosYY"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 연준의 금리와 젠슨황의 청문회를 기다린다.",
+     "publishedAt": "2026-12-01 06:25",
+     "url": "https://www.youtube.com/watch?v=tamYLvXoiwc"
+    },
     {
      "title": "(테슬라,스페이스X) 합병시의 매매전략과 포지션은?",
      "publishedAt": "2026-11-30 14:06",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시장전망) S&P500지수, 언제부터  상승으로 봐야하나?",
      "publishedAt": "2026-11-28 20:01",
      "url": "https://www.youtube.com/watch?v=liS5oY997Sw"
-    },
-    {
-     "title": "(시황분석) 단기기술적 반등일수 있지만 반도체 멀티플이 너무 저렴하다!!!",
-     "publishedAt": "2026-11-28 09:15",
-     "url": "https://www.youtube.com/watch?v=oHBz_E3GvR4"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "대한광통신, 역대급 호재에도 주가 안 오르는 진짜 이유",
-     "publishedAt": "2026-11-30 23:30",
-     "url": "https://www.youtube.com/watch?v=xXQhPJ0FhG0"
+     "title": "블룸버그가, 한국은 '투자에 미친 나라'라고 충격받은 이유",
+     "publishedAt": "2026-12-01 15:04",
+     "url": "https://www.youtube.com/watch?v=JWJcsV8Q00w"
     },
     {
-     "title": "정부가 밀어주기 시작한 '현대차', 주가 회복할 수 있을까?",
-     "publishedAt": "2026-11-30 22:15",
-     "url": "https://www.youtube.com/watch?v=basa_tXmOWI"
+     "title": "현시점 '엔비디아' 근황을 꼭 알아야 하는 이유",
+     "publishedAt": "2026-12-01 14:06",
+     "url": "https://www.youtube.com/watch?v=80x-9ExzdNI"
     },
     {
-     "title": "오늘 코스피 상승한 결정적 이유 '3가지'",
-     "publishedAt": "2026-11-30 21:00",
-     "url": "https://www.youtube.com/watch?v=dsh9mwW-Lb8"
+     "title": "코스피가 9000선을 회복하는 과정",
+     "publishedAt": "2026-12-01 12:04",
+     "url": "https://www.youtube.com/watch?v=nYLnXahqCgM"
     },
     {
-     "title": "앞으로 로봇 시장에서 가장 비싸질 것은 '이것'입니다",
-     "publishedAt": "2026-11-30 20:30",
-     "url": "https://www.youtube.com/watch?v=4nG3gsMYRUM"
+     "title": "12월 1일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-01 07:52",
+     "url": "https://www.youtube.com/watch?v=rc0N6KaGwOQ"
     },
     {
-     "title": "이번주가 코스피 '운명의 일주일' 인 이유",
-     "publishedAt": "2026-11-30 19:30",
-     "url": "https://www.youtube.com/watch?v=6FSkF_1yITs"
+     "title": "12월 1일 투자자들이 꼭 알아야 하는 투자 포인트",
+     "publishedAt": "2026-12-01 06:56",
+     "url": "https://www.youtube.com/watch?v=XurYuOuBnGk"
     }
    ]
   },
