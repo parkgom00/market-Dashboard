@@ -47,9 +47,9 @@ window.DASH.usmarket = {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 20.31,
-   "changePct": -7.51,
-   "changeText": "20.31 (-7.51%)"
+   "close": 20.7,
+   "changePct": -5.74,
+   "changeText": "20.70 (-5.74%)"
   },
   {
    "group": "주가지수",
@@ -58,6 +58,15 @@ window.DASH.usmarket = {
    "close": 144.75,
    "changePct": 6.54,
    "changeText": "144.75 (+6.54%)"
+  },
+  {
+   "group": "금리·환율",
+   "name": "미국 10년물 금리",
+   "kind": "yield",
+   "close": 4.92,
+   "changePct": -0.26,
+   "changeText": "4.92% (-1.3bp)",
+   "changeBp": -1.3
   },
   {
    "group": "금리·환율",
@@ -72,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 104.2,
-   "changePct": -0.19,
-   "changeText": "104.20 (-0.19%)"
+   "close": 104.18,
+   "changePct": -0.2,
+   "changeText": "104.18 (-0.20%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1327.61,
-   "changePct": -0.29,
-   "changeText": "1,327.61 (-0.29%)"
+   "close": 1327.26,
+   "changePct": -0.32,
+   "changeText": "1,327.26 (-0.32%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 159.82,
-   "changePct": 0.16,
-   "changeText": "159.82 (+0.16%)"
+   "close": 159.8,
+   "changePct": 0.15,
+   "changeText": "159.80 (+0.15%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 83.46,
-   "changePct": 1.29,
-   "changeText": "83.46 (+1.29%)"
+   "close": 83.74,
+   "changePct": 1.63,
+   "changeText": "83.74 (+1.63%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 89.5,
-   "changePct": -6.44,
-   "changeText": "89.50 (-6.44%)"
+   "close": 89.78,
+   "changePct": -6.15,
+   "changeText": "89.78 (-6.15%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3695.0,
-   "changePct": 0.8,
-   "changeText": "3,695.00 (+0.80%)"
+   "close": 3683.6,
+   "changePct": 0.49,
+   "changeText": "3,683.60 (+0.49%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.64,
-   "changePct": 3.23,
-   "changeText": "5.64 (+3.23%)"
+   "close": 5.62,
+   "changePct": 2.92,
+   "changeText": "5.62 (+2.92%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 61167.5,
-   "changePct": 2.74,
-   "changeText": "61,167.50 (+2.74%)"
+   "close": 61226.04,
+   "changePct": 2.84,
+   "changeText": "61,226.04 (+2.84%)"
   },
   {
    "group": "원자재·기타",
