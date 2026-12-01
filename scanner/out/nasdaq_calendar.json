@@ -2265,7 +2265,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "48.03B",
-  "actual": "",
+  "actual": "48.61B",
   "previous": "42.65B"
  },
  {
@@ -2275,7 +2275,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "38.9%",
-  "actual": "",
+  "actual": "42.4%",
   "previous": "36.0%"
  },
  {
@@ -2285,7 +2285,7 @@
   "level": "major",
   "kind": "econ",
   "consensus": "96.8%",
-  "actual": "",
+  "actual": "100.2%",
   "previous": "93.9%"
  },
  {
@@ -2295,7 +2295,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "",
-  "actual": "",
+  "actual": "52.4",
   "previous": "51.3"
  },
  {
@@ -2304,8 +2304,8 @@
   "title": "중국 제조업 PMI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "51.5",
-  "actual": "",
+  "consensus": "51.4",
+  "actual": "51.6",
   "previous": "52.0"
  },
  {
@@ -2316,7 +2316,7 @@
   "kind": "econ",
   "consensus": "54.5",
   "actual": "",
-  "previous": "54.5"
+  "previous": "54.9"
  },
  {
   "date": "2026-12-01",
@@ -2324,7 +2324,7 @@
   "title": "ISM 제조업",
   "level": "macro",
   "kind": "econ",
-  "consensus": "55.2",
+  "consensus": "55.0",
   "actual": "",
   "previous": "55.5"
  },
@@ -2334,7 +2334,7 @@
   "title": "JOLTS 구인",
   "level": "macro",
   "kind": "econ",
-  "consensus": "7.490M",
+  "consensus": "7.440M",
   "actual": "",
   "previous": "7.523M"
  },
@@ -2617,6 +2617,16 @@
   "previous": "339.90"
  },
  {
+  "date": "2026-12-10",
+  "time": "21:30",
+  "title": "미국 신규 실업수당 청구",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
+ },
+ {
   "date": "2026-12-11",
   "time": "",
   "title": "코스트코 실적 발표",
@@ -2646,7 +2656,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "42.65B"
+  "previous": "48.61B"
  },
  {
   "date": "2026-12-15",
@@ -2656,7 +2666,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "36.0%"
+  "previous": "42.4%"
  },
  {
   "date": "2026-12-15",
@@ -2666,7 +2676,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "93.9%"
+  "previous": "100.2%"
  },
  {
   "date": "2026-12-15",
@@ -2849,6 +2859,17 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
+  "epsForecast": "$5.94",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-14",
+  "time": "",
+  "title": "JP모건 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "장 시작 전",
   "epsForecast": "$5.94",
   "eps": "",
   "surprise": ""
