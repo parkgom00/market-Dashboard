@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-02 15:38",
+ "asOf": "2026-12-02 15:42",
  "window": "15:20~15:40",
  "status": "전 종목 2428개 중 후보 138개 점검 (기준 일봉 2026-11-30)",
  "types": [
@@ -32,7 +32,7 @@ window.DASH.shortterm = {
        "marcap": 5680,
        "prevClose": 19530.0,
        "changePct": 1.89,
-       "value": 992,
+       "value": 993,
        "note": "전일 +29.8% 급등 · 오늘 거래량 전일의 40% · 도지(몸통 8%) · 10일선 14,271 / 20일선 13,631 위 마감"
       },
       {
@@ -104,8 +104,8 @@ window.DASH.shortterm = {
        "marcap": 8641,
        "prevClose": 8480.0,
        "changePct": 29.95,
-       "value": 2988,
-       "note": "바닥권(250일 범위 하단 29%) · 거래대금 2,988억(20일 평균의 35.3배) · 장대양봉(+24.2%) · 240일선 9,189, 480일선 6,156 돌파"
+       "value": 2989,
+       "note": "바닥권(250일 범위 하단 29%) · 거래대금 2,989억(20일 평균의 35.3배) · 장대양봉(+24.2%) · 240일선 9,189, 480일선 6,156 돌파"
       },
       {
        "code": "024840",
@@ -453,9 +453,11 @@ window.DASH.shortterm = {
    "막판비중_최대": 0.378
   },
   "kis": {
-   "calls": 396,
+   "calls": 397,
    "ok": 396,
-   "err": {}
+   "err": {
+    "FHKST03010200:EGW00201": 1
+   }
   }
  },
  "flowConfirmed": false,
