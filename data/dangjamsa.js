@@ -45,10 +45,10 @@ window.DASH.dangjamsa = {
  "generatedAt": "2026-11-30 12:56",
  "sumTitle": "[🔴11/30 #당잠사] AI주 저가 매수 | 앤트로픽 공모가 넘겨 | 미 블랙프라이데이 소비 견조 | #엔비디아 #앤트로픽 #아마존",
  "sumUrl": "https://www.youtube.com/watch?v=gF88nUCqK-w",
- "tryDate": "2026-12-01",
- "videoId": "4z6UaaCqt6Y",
- "title": "[🔴12/01 #당잠사] 기술주 강세…뉴욕증시 상승ㅣAI 통제불능 우려…앤트로픽, 차세대 모델 개발 연기ㅣSK하이닉스, 美 오하이오주 D램 공장 착공ㅣ#앤트로픽 #애플 #엔비디아",
- "url": "https://www.youtube.com/watch?v=4z6UaaCqt6Y",
- "length": 3473,
- "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
+ "tryDate": "2026-12-03",
+ "videoId": "7Om3TgXmHUA",
+ "title": "[🔴12/03 #당잠사] 美 정재계 ‘워런 버핏’ 애도 물결…”정직” | 젠슨 황, 엔비디아 GTC 깜짝 등장 | 11월 민간 고용 예상 하회 | #엔비디아 #구글 #버크셔해서웨이",
+ "url": "https://www.youtube.com/watch?v=7Om3TgXmHUA",
+ "length": 0,
+ "status": "오늘 방송이 아직 진행 중이라 끝난 뒤 요약합니다."
 };
