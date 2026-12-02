@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-02 15:46",
+ "asOf": "2026-12-02 15:50",
  "window": "15:20~15:40",
  "status": "전 종목 2428개 중 후보 138개 점검 (기준 일봉 2026-11-30)",
  "types": [
@@ -15,7 +15,24 @@ window.DASH.shortterm = {
      "id": "A1",
      "name": "장 마감 직전 대형수급 + 당일 고가 마감",
      "desc": "마감 직전 외국인·기관 순매수(거래대금의 3% 이상)가 몰리고, 고가 대비 0.5% 이내로 마감하는 종목",
-     "kr": []
+     "kr": [
+      {
+       "code": "032640",
+       "name": "LG유플러스",
+       "close": 14530.0,
+       "market": "KOSPI",
+       "sector": "무선통신서비스",
+       "after": {
+        "price": 14530.0,
+        "pct": 2.32
+       },
+       "marcap": 61669,
+       "prevClose": 14200.0,
+       "changePct": 2.32,
+       "value": 262,
+       "note": "고가 마감권(고가 대비 0.48% 아래) · 막판 20분 거래량 비중 12% · 수급 자료 확인 전"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -28,7 +45,10 @@ window.DASH.shortterm = {
        "close": 19900.0,
        "market": "KOSDAQ",
        "sector": "소프트웨어",
-       "after": null,
+       "after": {
+        "price": 19900.0,
+        "pct": 1.89
+       },
        "marcap": 5680,
        "prevClose": 19530.0,
        "changePct": 1.89,
@@ -41,7 +61,10 @@ window.DASH.shortterm = {
        "close": 46900.0,
        "market": "KOSDAQ",
        "sector": "소프트웨어",
-       "after": null,
+       "after": {
+        "price": 46900.0,
+        "pct": -1.16
+       },
        "marcap": 4258,
        "prevClose": 47450.0,
        "changePct": -1.16,
@@ -54,7 +77,10 @@ window.DASH.shortterm = {
        "close": 17130.0,
        "market": "KOSDAQ",
        "sector": "핸드셋",
-       "after": null,
+       "after": {
+        "price": 17130.0,
+        "pct": 0.06
+       },
        "marcap": 4056,
        "prevClose": 17120.0,
        "changePct": 0.06,
@@ -67,7 +93,10 @@ window.DASH.shortterm = {
        "close": 311000.0,
        "market": "KOSPI",
        "sector": "전자장비와기기",
-       "after": null,
+       "after": {
+        "price": 311000.0,
+        "pct": 0.32
+       },
        "marcap": 73597,
        "prevClose": 310000.0,
        "changePct": 0.32,
@@ -80,7 +109,10 @@ window.DASH.shortterm = {
        "close": 62400.0,
        "market": "KOSDAQ",
        "sector": "자동차부품",
-       "after": null,
+       "after": {
+        "price": 62400.0,
+        "pct": 1.3
+       },
        "marcap": 3790,
        "prevClose": 61600.0,
        "changePct": 1.3,
@@ -100,7 +132,10 @@ window.DASH.shortterm = {
        "close": 11020.0,
        "market": "KOSPI",
        "sector": "전기장비",
-       "after": null,
+       "after": {
+        "price": 11020.0,
+        "pct": 29.95
+       },
        "marcap": 8641,
        "prevClose": 8480.0,
        "changePct": 29.95,
@@ -113,7 +148,10 @@ window.DASH.shortterm = {
        "close": 5090.0,
        "market": "KOSDAQ",
        "sector": "전기장비",
-       "after": null,
+       "after": {
+        "price": 5090.0,
+        "pct": 29.85
+       },
        "marcap": 2223,
        "prevClose": 3920.0,
        "changePct": 29.85,
@@ -439,28 +477,22 @@ window.DASH.shortterm = {
   "quotes": 2428,
   "candidates": 138,
   "bars": 138,
-  "naverBars": 0,
-  "kisBars": 138,
+  "naverBars": 138,
+  "kisBars": 0,
   "a1": {
    "후보": 120,
    "분봉지연": 0,
    "사유": {
-    "고가에서 멂": 109,
-    "막판 거래량 비중 부족": 11
+    "고가에서 멂": 108,
+    "막판 거래량 비중 부족": 11,
+    "ok(수급 자료 없음)": 1
    },
-   "수급자료": 120,
-   "막판비중_중앙값": 0.017,
-   "막판비중_최대": 0.378
-  },
-  "kis": {
-   "calls": 398,
-   "ok": 396,
-   "err": {
-    "FHKST03010200:EGW00201": 2
-   }
+   "수급자료": 0,
+   "막판비중_중앙값": 0.027,
+   "막판비중_최대": 0.445
   }
  },
  "flowConfirmed": false,
- "flowKind": "장중 추정",
- "phase": "장중 · 외국인·기관 장중 추정 가집계(한국투자) 반영 · 확정 수급은 마감 후 다시 반영"
+ "flowKind": "",
+ "phase": "장 마감 후 · 정규장 종가 기준 · 수급 자료는 아직 공개 전"
 };
