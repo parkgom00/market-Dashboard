@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-02 15:25",
+ "asOf": "2026-12-02 15:29",
  "window": "15:20~15:40",
  "status": "전 종목 2428개 중 후보 136개 점검 (기준 일봉 2026-11-30)",
  "types": [
@@ -17,17 +17,17 @@ window.DASH.shortterm = {
      "desc": "마감 직전 외국인·기관 순매수(거래대금의 3% 이상)가 몰리고, 고가 대비 0.5% 이내로 마감하는 종목",
      "kr": [
       {
-       "code": "257720",
-       "name": "실리콘투",
-       "close": 31200.0,
-       "market": "KOSDAQ",
-       "sector": "인터넷과카탈로그소매",
+       "code": "032640",
+       "name": "LG유플러스",
+       "close": 14580.0,
+       "market": "KOSPI",
+       "sector": "무선통신서비스",
        "after": null,
-       "marcap": 20460,
-       "prevClose": 29900.0,
-       "changePct": 4.35,
-       "value": 209,
-       "note": "고가 마감권(고가 대비 0.48% 아래) · 막판 20분 거래량 비중 11% · 외국인 +27억 · 기관 -8억 (합계 거래대금의 9%) · 장중 추정 가집계"
+       "marcap": 61882,
+       "prevClose": 14200.0,
+       "changePct": 2.68,
+       "value": 243,
+       "note": "고가 마감권(고가 대비 0.14% 아래) · 막판 20분 거래량 비중 12% · 외국인 +40억 · 기관 -16억 (합계 거래대금의 10%) · 장중 추정 가집계"
       }
      ]
     },
@@ -465,12 +465,14 @@ window.DASH.shortterm = {
    },
    "수급자료": 118,
    "막판비중_중앙값": 0.026,
-   "막판비중_최대": 0.616
+   "막판비중_최대": 0.445
   },
   "kis": {
-   "calls": 390,
+   "calls": 391,
    "ok": 390,
-   "err": {}
+   "err": {
+    "FHKST03010200:EGW00201": 1
+   }
   }
  },
  "flowConfirmed": false,
