@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-10-02",
-  "time": "08:00",
-  "title": "한국 CPI",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.4%",
-  "actual": "0.3%",
-  "previous": "0.2%"
- },
- {
-  "date": "2026-10-02",
-  "time": "21:30",
-  "title": "미국 비농업 고용",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "85K",
-  "actual": "46K",
-  "previous": "89K"
- },
- {
-  "date": "2026-10-02",
-  "time": "21:30",
-  "title": "미국 실업률",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "4.1%",
-  "actual": "4.2%",
-  "previous": "4.1%"
- },
- {
   "date": "2026-10-05",
   "time": "22:45",
   "title": "S&P글로벌 서비스업 PMI",
@@ -2255,8 +2225,8 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$0.79",
-  "eps": "",
-  "surprise": ""
+  "eps": "$0.85",
+  "surprise": "7.59"
  },
  {
   "date": "2026-12-01",
@@ -2307,6 +2277,16 @@
   "consensus": "51.4",
   "actual": "51.6",
   "previous": "52.0"
+ },
+ {
+  "date": "2026-12-01",
+  "time": "21:15",
+  "title": "ADP 민간고용",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "80K",
+  "actual": "76K",
+  "previous": "67K"
  },
  {
   "date": "2026-12-01",
@@ -2377,8 +2357,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "80K",
-  "actual": "",
-  "previous": "86K"
+  "actual": "76K",
+  "previous": "67K"
  },
  {
   "date": "2026-12-03",
@@ -2477,7 +2457,7 @@
   "title": "미국 생산성",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "3.6%",
   "actual": "",
   "previous": "3.6%"
  },
@@ -2519,9 +2499,9 @@
   "title": "한국 GDP",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "1.0%",
   "actual": "",
-  "previous": "3.4%"
+  "previous": "1.0%"
  },
  {
   "date": "2026-12-09",
@@ -2757,7 +2737,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "54.9"
+  "previous": "53.8"
  },
  {
   "date": "2026-12-17",
@@ -2853,6 +2833,66 @@
   "previous": "51.5"
  },
  {
+  "date": "2026-12-22",
+  "time": "05:00",
+  "title": "한국 PPI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "7.2%"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "23:00",
+  "title": "리치먼드 연은지수",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "3"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "23:00",
+  "title": "미국 소비자신뢰",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "103.3"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "21:30",
+  "title": "미국 PCE",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "3.8%"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "21:30",
+  "title": "미국 근원 PCE",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "3.3%"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "21:30",
+  "title": "미국 내구재 주문",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "2.0%"
+ },
+ {
   "date": "2027-01-12",
   "time": "",
   "title": "JP모건 실적 발표",
@@ -2904,6 +2944,28 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$15.55",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-26",
+  "time": "",
+  "title": "보잉 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "($0.47)",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-26",
+  "time": "",
+  "title": "유나이티드헬스 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$2.28",
   "eps": "",
   "surprise": ""
  },

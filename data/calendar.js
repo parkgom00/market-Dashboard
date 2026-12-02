@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-01 22:48",
+ "generatedAt": "2026-12-02 23:49",
  "events": [
   {
    "date": "2026-01-01",
@@ -458,12 +458,9 @@ window.DASH.calendar = {
    "type": "econ",
    "market": "US",
    "title": "미국 고용보고서 발표 · 9월분 (한국시간 저녁)",
-   "time": "21:30",
    "result": [
     "비농업 고용: 전월 대비 +60천 명",
-    "실업률: 4.2% (전월 4.1%, +0.1%p)",
-    "미국 비농업 고용: 실제 46K · 예상 85K · 이전 89K",
-    "미국 실업률: 실제 4.2% · 예상 4.1% · 이전 4.1%"
+    "실업률: 4.2% (전월 4.1%, +0.1%p)"
    ]
   },
   {
@@ -718,7 +715,12 @@ window.DASH.calendar = {
    "date": "2026-12-23",
    "type": "econ",
    "market": "US",
-   "title": "미국 PCE 물가지수 발표 · 11월분 (한국시간 저녁)"
+   "title": "미국 PCE 물가지수 발표 · 11월분 (한국시간 저녁)",
+   "time": "21:30",
+   "result": [
+    "미국 PCE: 이전 3.8%",
+    "미국 근원 PCE: 이전 3.3%"
+   ]
   },
   {
    "date": "2026-12-25",
@@ -763,12 +765,6 @@ window.DASH.calendar = {
    "title": "삼성전자 잠정실적 (예상일·하루이틀 차이 가능)"
   },
   {
-   "date": "2027-01-12",
-   "type": "earnings",
-   "market": "US",
-   "title": "유나이티드헬스 실적 발표 (예정)"
-  },
-  {
    "date": "2027-01-18",
    "type": "holiday",
    "market": "US",
@@ -779,12 +775,6 @@ window.DASH.calendar = {
    "type": "earnings",
    "market": "KR",
    "title": "삼성바이오로직스 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-01-26",
-   "type": "earnings",
-   "market": "US",
-   "title": "보잉 실적 발표 (예정)"
   },
   {
    "date": "2027-01-27",
@@ -1452,16 +1442,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-02",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 CPI",
-   "time": "08:00",
-   "result": [
-    "실제 0.3% · 예상 0.4% · 이전 0.2%"
-   ]
   },
   {
    "date": "2026-10-05",
@@ -3068,7 +3048,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "마벨 실적 발표",
    "result": [
-    "EPS 예상 $0.79"
+    "EPS 실제 $0.85 (예상 $0.79) · 서프라이즈 7.59%"
    ]
   },
   {
@@ -3120,6 +3100,16 @@ window.DASH.calendar = {
    "time": "09:45",
    "result": [
     "실제 51.6 · 예상 51.4 · 이전 52.0"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "type": "econ",
+   "market": "US",
+   "title": "ADP 민간고용",
+   "time": "21:15",
+   "result": [
+    "실제 76K · 예상 80K · 이전 67K"
    ]
   },
   {
@@ -3178,7 +3168,7 @@ window.DASH.calendar = {
    "title": "ADP 민간고용",
    "time": "21:15",
    "result": [
-    "예상 80K · 이전 86K"
+    "실제 76K · 예상 80K · 이전 67K"
    ]
   },
   {
@@ -3248,7 +3238,7 @@ window.DASH.calendar = {
    "title": "미국 생산성",
    "time": "21:30",
    "result": [
-    "이전 3.6%"
+    "예상 3.6% · 이전 3.6%"
    ]
   },
   {
@@ -3284,7 +3274,7 @@ window.DASH.calendar = {
    "title": "한국 GDP",
    "time": "07:00",
    "result": [
-    "이전 3.4%"
+    "예상 1.0% · 이전 1.0%"
    ]
   },
   {
@@ -3448,7 +3438,7 @@ window.DASH.calendar = {
    "title": "S&P글로벌 제조업 PMI",
    "time": "22:45",
    "result": [
-    "이전 54.9"
+    "이전 53.8"
    ]
   },
   {
@@ -3522,6 +3512,46 @@ window.DASH.calendar = {
    ]
   },
   {
+   "date": "2026-12-22",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 PPI",
+   "time": "05:00",
+   "result": [
+    "이전 7.2%"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "econ",
+   "market": "US",
+   "title": "리치먼드 연은지수",
+   "time": "23:00",
+   "result": [
+    "이전 3"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 소비자신뢰",
+   "time": "23:00",
+   "result": [
+    "이전 103.3"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 내구재 주문",
+   "time": "21:30",
+   "result": [
+    "이전 2.0%"
+   ]
+  },
+  {
    "date": "2027-01-12",
    "type": "earnings",
    "market": "US",
@@ -3555,6 +3585,24 @@ window.DASH.calendar = {
    "title": "골드만삭스 실적 발표",
    "result": [
     "EPS 예상 $15.55"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "type": "earnings",
+   "market": "US",
+   "title": "보잉 실적 발표",
+   "result": [
+    "EPS 예상 ($0.47)"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "type": "earnings",
+   "market": "US",
+   "title": "유나이티드헬스 실적 발표",
+   "result": [
+    "EPS 예상 $2.28"
    ]
   },
   {
