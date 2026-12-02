@@ -92,11 +92,11 @@
   },
   {
    "localDateTime": "20261202151900",
-   "currentPrice": 194800.0,
+   "currentPrice": 194400.0,
    "openPrice": 194700.0,
-   "highPrice": 194800.0,
-   "lowPrice": 194700.0,
-   "accumulatedTradingVolume": 637
+   "highPrice": 194900.0,
+   "lowPrice": 194400.0,
+   "accumulatedTradingVolume": 45759
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "89078",
+    "rcnt": "89082",
     "wdt": "20261104"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "93339",
+    "rcnt": "93344",
     "wdt": "20261030"
    },
    {
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,282,000",
-    "compareToPreviousClosePrice": "22,000",
+    "closePrice": "1,284,000",
+    "compareToPreviousClosePrice": "24,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.75",
+    "fluctuationsRatio": "1.90",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "906,116,437",
+    "marketValue": "907,530,035",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
