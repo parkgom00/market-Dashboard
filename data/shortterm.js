@@ -1,9 +1,9 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-02 15:34",
+ "asOf": "2026-12-02 15:38",
  "window": "15:20~15:40",
- "status": "전 종목 2426개 중 후보 138개 점검 (기준 일봉 2026-11-30)",
+ "status": "전 종목 2428개 중 후보 138개 점검 (기준 일봉 2026-11-30)",
  "types": [
   {
    "id": "A",
@@ -436,7 +436,7 @@ window.DASH.shortterm = {
   }
  ],
  "diag": {
-  "quotes": 2426,
+  "quotes": 2428,
   "candidates": 138,
   "bars": 138,
   "naverBars": 0,
@@ -453,11 +453,9 @@ window.DASH.shortterm = {
    "막판비중_최대": 0.378
   },
   "kis": {
-   "calls": 398,
+   "calls": 396,
    "ok": 396,
-   "err": {
-    "FHKST03010200:EGW00201": 2
-   }
+   "err": {}
   }
  },
  "flowConfirmed": false,
