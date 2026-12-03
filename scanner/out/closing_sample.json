@@ -67,14 +67,6 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261203151600",
-   "currentPrice": 199200.0,
-   "openPrice": 199300.0,
-   "highPrice": 199300.0,
-   "lowPrice": 199200.0,
-   "accumulatedTradingVolume": 18911
-  },
-  {
    "localDateTime": "20261203151700",
    "currentPrice": 199300.0,
    "openPrice": 199200.0,
@@ -97,6 +89,14 @@
    "highPrice": 199700.0,
    "lowPrice": 199400.0,
    "accumulatedTradingVolume": 24086
+  },
+  {
+   "localDateTime": "20261203153000",
+   "currentPrice": 201000.0,
+   "openPrice": 201000.0,
+   "highPrice": 201000.0,
+   "lowPrice": 201000.0,
+   "accumulatedTradingVolume": 1510016
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "91569",
+    "rcnt": "91577",
     "wdt": "20261104"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "95821",
+    "rcnt": "95831",
     "wdt": "20261030"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "교보증권",
     "tit": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
-    "rcnt": "47154",
+    "rcnt": "47157",
     "wdt": "20261030"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,331,000",
-    "compareToPreviousClosePrice": "40,000",
+    "closePrice": "1,337,000",
+    "compareToPreviousClosePrice": "46,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.10",
+    "fluctuationsRatio": "3.56",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "940,749,592",
+    "marketValue": "944,990,387",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -245,10 +245,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000660"
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "848,000",
-    "compareToPreviousClosePrice": "12,000",
+    "closePrice": "851,000",
+    "compareToPreviousClosePrice": "15,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.44",
+    "fluctuationsRatio": "1.79",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "111,871,550",
+    "marketValue": "112,267,322",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -283,10 +283,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/402340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/402340"
@@ -298,17 +298,17 @@
     "reutersCode": "042700",
     "stockName": "한미반도체",
     "sosok": "0",
-    "closePrice": "181,700",
-    "compareToPreviousClosePrice": "5,200",
+    "closePrice": "183,200",
+    "compareToPreviousClosePrice": "6,700",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.95",
+    "fluctuationsRatio": "3.80",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "17,318,226",
+    "marketValue": "17,461,195",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -321,10 +321,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/042700",
     "newPcUrl": "https://stock.naver.com/domestic/stock/042700"
