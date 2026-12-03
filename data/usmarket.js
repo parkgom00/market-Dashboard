@@ -81,9 +81,9 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 105.04,
-   "changePct": 0.19,
-   "changeText": "105.04 (+0.19%)"
+   "close": 105.07,
+   "changePct": 0.22,
+   "changeText": "105.07 (+0.22%)"
   },
   {
    "group": "금리·환율",
@@ -97,17 +97,17 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 160.8,
-   "changePct": 0.05,
-   "changeText": "160.80 (+0.05%)"
+   "close": 160.82,
+   "changePct": 0.07,
+   "changeText": "160.82 (+0.07%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 84.34,
-   "changePct": -3.05,
-   "changeText": "84.34 (-3.05%)"
+   "close": 84.37,
+   "changePct": -3.01,
+   "changeText": "84.37 (-3.01%)"
   },
   {
    "group": "원자재·기타",
@@ -121,9 +121,9 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3758.5,
-   "changePct": 2.15,
-   "changeText": "3,758.50 (+2.15%)"
+   "close": 3758.8,
+   "changePct": 2.16,
+   "changeText": "3,758.80 (+2.16%)"
   },
   {
    "group": "원자재·기타",
@@ -137,9 +137,9 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 53506.72,
-   "changePct": -9.11,
-   "changeText": "53,506.72 (-9.11%)"
+   "close": 53812.1,
+   "changePct": -8.59,
+   "changeText": "53,812.10 (-8.59%)"
   },
   {
    "group": "원자재·기타",
@@ -518,48 +518,6 @@ window.DASH.usmarket = {
    ]
   },
   {
-   "name": "메모리·스토리지",
-   "changePct": 5.21,
-   "why": "",
-   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
-   "usStocks": [
-    {
-     "ticker": "SNDK",
-     "name": "샌디스크",
-     "changePct": 12.27
-    },
-    {
-     "ticker": "MU",
-     "name": "마이크론",
-     "changePct": 5.78
-    },
-    {
-     "ticker": "WDC",
-     "name": "웨스턴디지털",
-     "changePct": 2.04
-    },
-    {
-     "ticker": "STX",
-     "name": "씨게이트",
-     "changePct": 0.75
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "005930",
-     "name": "삼성전자",
-     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
-     "strength": 3
-    },
-    {
-     "code": "000660",
-     "name": "SK하이닉스",
-     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
-     "strength": 3
-    }
-   ]
-  },
-  {
    "name": "네오클라우드",
    "changePct": 5.09,
    "why": "",
@@ -640,6 +598,48 @@ window.DASH.usmarket = {
      "name": "주성엔지니어링",
      "link": "반도체 증착 장비, 글로벌 장비주와 같은 투자 사이클",
      "strength": 2
+    }
+   ]
+  },
+  {
+   "name": "메모리·스토리지",
+   "changePct": 3.92,
+   "why": "",
+   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
+   "usStocks": [
+    {
+     "ticker": "SNDK",
+     "name": "샌디스크",
+     "changePct": 7.12
+    },
+    {
+     "ticker": "MU",
+     "name": "마이크론",
+     "changePct": 5.78
+    },
+    {
+     "ticker": "WDC",
+     "name": "웨스턴디지털",
+     "changePct": 2.04
+    },
+    {
+     "ticker": "STX",
+     "name": "씨게이트",
+     "changePct": 0.75
+    }
+   ],
+   "krStocks": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
+     "strength": 3
+    },
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
+     "strength": 3
     }
    ]
   },
@@ -1080,7 +1080,7 @@ window.DASH.usmarket = {
     "name": "샌디스크",
     "usd": 1104591134,
     "etf": false,
-    "changePct": 12.27
+    "changePct": 7.12
    },
    {
     "rank": 30,
@@ -1418,7 +1418,7 @@ window.DASH.usmarket = {
     "name": "샌디스크",
     "usd": 12679235,
     "etf": false,
-    "changePct": 12.27
+    "changePct": 7.12
    },
    {
     "rank": 22,
