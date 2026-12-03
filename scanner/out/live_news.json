@@ -1,135 +1,20 @@
 {
- "asOf": "2026-12-04 06:47",
+ "asOf": "2026-12-04 08:29",
  "items": [],
- "stock": {
-  "059210": {
-   "title": "지투지바이오, 메타바이오메드 적대적 인수합병 나서…최대 489억원 공...",
-   "src": "전자신문",
-   "time": "21:43",
-   "url": "https://n.news.naver.com/mnews/article/030/0003493150"
-  },
-  "203650": {
-   "title": "[AIx소프트웨이브 2026] 하정우 부위원장 “국민·기업·정부 함께 '모...",
-   "src": "전자신문",
-   "time": "17:01",
-   "url": "https://n.news.naver.com/mnews/article/030/0003493074"
-  },
-  "084650": {
-   "title": "‘1兆 실탄’ 장전한 스틱…국민성장펀드 결성 마무리",
-   "src": "헤럴드경제",
-   "time": "16:07",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732256"
-  },
-  "046120": {
-   "title": "우주항공 소부장 ‘불기둥’왜?…엔비디아 우주 진출 소식에...",
-   "src": "매경이코노미",
-   "time": "17:30",
-   "url": "https://n.news.naver.com/mnews/article/024/0000110069"
-  },
-  "052400": {
-   "title": "[특징주] 핀테크주, 지역화폐 예산 확대에 급등(종합)",
-   "src": "연합뉴스",
-   "time": "15:41",
-   "url": "https://n.news.naver.com/mnews/article/001/0016479368"
-  },
-  "356680": {
-   "title": "엑스게이트, 차세대 방화벽 기술력 입증…양자보안 적용 확대",
-   "src": "블로터",
-   "time": "16:30",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094243"
-  },
-  "060900": {
-   "title": "\"DC 가동 기간 30개월→12개월로\"…연 750MW 추가 확보 비결은? [AWS 리...",
-   "src": "디지털데일리",
-   "time": "06:34",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250934"
-  },
-  "317120": {
-   "title": "[단독] 라닉스, 경영권 매각 추진… ‘장부가 350억’ 논현동 사옥도...",
-   "src": "조선비즈",
-   "time": "16:20",
-   "url": "https://n.news.naver.com/mnews/article/366/0001209256"
-  },
-  "054920": {
-   "title": "'횡령 유죄·배임 무죄' 김상철 한컴 회장·공소청 쌍방 항소",
-   "src": "블로터",
-   "time": "18:02",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094262"
-  },
-  "000660": {
-   "title": "돌아온 20만전자·130만닉스…증권가서 포착한 '이 신호' [분석+]",
-   "src": "한국경제",
-   "time": "06:31",
-   "url": "https://n.news.naver.com/mnews/article/015/0005361820"
-  },
-  "005930": {
-   "title": "돌아온 20만전자·130만닉스…증권가서 포착한 '이 신호' [분석+]",
-   "src": "한국경제",
-   "time": "06:31",
-   "url": "https://n.news.naver.com/mnews/article/015/0005361820"
-  },
-  "114800": {
-   "title": "\"코스피 오를 만큼 올랐다?\"…인버스 1000억 사들인 '개미의 좌절'",
-   "src": "뉴스1",
-   "time": "06:00",
-   "url": "https://n.news.naver.com/mnews/article/421/0009326334"
-  },
-  "122630": {
-   "title": "외인은 반도체 레버리지, 개미는 곱버스… 코스피 반등장 속 엇갈린 ...",
-   "src": "디지털타임스",
-   "time": "18:18",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062736"
-  },
-  "009150": {
-   "title": "급락장서 담고 반등 첫날부터 팔았다…개미 6거래일간 10조 순매도",
-   "src": "뉴스1",
-   "time": "06:00",
-   "url": "https://n.news.naver.com/mnews/article/421/0009326328"
-  },
-  "252670": {
-   "title": "\"코스피 오를 만큼 올랐다?\"…인버스 1000억 사들인 '개미의 좌절'",
-   "src": "뉴스1",
-   "time": "06:00",
-   "url": "https://n.news.naver.com/mnews/article/421/0009326334"
-  },
-  "233740": {
-   "title": "외인은 반도체 레버리지, 개미는 곱버스… 코스피 반등장 속 엇갈린 ...",
-   "src": "디지털타임스",
-   "time": "18:18",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062736"
-  },
-  "402340": {
-   "title": "최태원 장녀, SK 의사협의기구 합류",
-   "src": "서울신문",
-   "time": "05:04",
-   "url": "https://n.news.naver.com/mnews/article/081/0003705949"
-  },
-  "064400": {
-   "title": "국방혁신기술보안협회, 국방 스마트 물류 고도화 3자 협력",
-   "src": "지디넷코리아",
-   "time": "23:08",
-   "url": "https://n.news.naver.com/mnews/article/092/0002448204"
-  },
-  "001440": {
-   "title": "대한전선, CDP 기후변화 평가 ‘리더십’ 등급",
-   "src": "서울신문",
-   "time": "05:04",
-   "url": "https://n.news.naver.com/mnews/article/081/0003705946"
-  },
-  "006340": {
-   "title": "한달만에… 반갑다, '5500피'",
-   "src": "머니투데이",
-   "time": "04:08",
-   "url": "https://n.news.naver.com/mnews/article/008/0005450622"
-  },
-  "494310": {
-   "title": "외인은 반도체 레버리지, 개미는 곱버스… 코스피 반등장 속 엇갈린 ...",
-   "src": "디지털타임스",
-   "time": "18:18",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062736"
-  }
- },
+ "stock": {},
  "feature": [
+  {
+   "title": "[오늘장특징주]엔비디아, 씨게이트, 애플",
+   "src": "이데일리",
+   "ts": "2026-12-04 06:43",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTXFRNWJsYTlfNlUxYXlBM1RLR2xHeEVna1gwSlloT3BwVjV4TmhmN0hlNndFYWxncVRBeW1FRTQ1aHhaYUVuY0JuTGx1azVqZm41TnNNaHdBNkw3RC10Y09aa0NTMlQtdDk0bXhDRVkzM1hSd3hOZG9kYlA3VHFoTg?oc=5"
+  },
+  {
+   "title": "AI 보안 리스크와 빅딜 속 뉴욕증시 요동…시총 상위주 엇갈린 행보 [ 미증시 특징주 ]",
+   "src": "한국경제TV",
+   "ts": "2026-12-04 06:40",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQzJDMHBCdUdmRXpMc29WNzE3Nkt4ZzhJQXdGMmh3cHNIb3BXTTk5QnByMnd3eUJpQzZ3eEg5OEQ3THdseEs4bzQ5NUl0V2JfQjlBY0ZWd0VkQTlfdG94Q1FXcGluRzE4aE9CTnFaaFpIZEFjZGRN?oc=5"
+  },
   {
    "title": "[글로벌 특징주] 엔스케일, IPO 내년으로 연기… 300억달러 자금 조달 '빨간불'",
    "src": "뉴스핌",
@@ -201,6 +86,12 @@
    "src": "프라임경제",
    "ts": "2026-12-03 14:37",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaEdwMmZXNmNKa1hlUlFRY3JoX0JpcDZvazJvLWlyNWFoc0RWdDBvNkkyODlCSmpMR3pfWE5lWlFHa1hET3hDUTFEVEVtYWRkQXpvRHVDc2pzVGdEM3ZDQ2Q4UWNuVl82NE5zYw?oc=5"
+  },
+  {
+   "title": "[특징주] 삼성전기, AI 인프라 투자 확대 기대에 7% 급등…황제주 탈환 눈앞",
+   "src": "www.ebn.co.kr",
+   "ts": "2026-12-03 14:33",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CSXVCYnJhX3pLLXZLeUVjV2xDU0dXMmJYbU4yQkxPOFVQRWZJRjRvNk1GZWZsT1hRdEhXZnVuWnVIMWktUmQtcnBuQkdiZ1R6eHl4WjVjMXNIR2N6a2J6amd4UktKV0p6?oc=5"
   },
   {
    "title": "[특징주] 김동선, 한화M&S 공개매수 완료…한화비전·한화갤러리아 '강세'",
@@ -339,123 +230,104 @@
    "src": "에너지경제신문",
    "ts": "2026-12-03 09:39",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iRGhxNVpOODVlUy1pdGpPZzJhUlNaM0hPempZZGx5ZWpfX3ZHU0ktdDA2bmp2VVd0NHZncUR3THVQSGc0di1Gblk3MU11dG04NHZwMS1JQzdpa3c?oc=5"
-  },
-  {
-   "title": "[특징주] 삼전·닉스, 강보합…1%대 오르다 탄력 둔화",
-   "src": "연합뉴스",
-   "ts": "2026-12-03 09:38",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ORGgycEx5Nkc2SlRrOG9zcGg4bUJodktTTUFOenBqb0h5R0ctSXhBU2l3R2pBZ2ZFdzBoVUoyVXZqdlBvbU9Zb056S1hzVm5sNXpvbkVoRTNOT1XSAWBBVV95cUxPQTJONWRqaUxieERSWnBWQWp4Z2JSVkxGUTY2WTAwWjA4empuNUZuTkVReEdiQ3pHOTFYR0RyVVlWZ0pCLWFOMWNzbVhyc2hVcGZxRzhZajlBNHItb3Y5M2I?oc=5"
-  },
-  {
-   "title": "[특징주] 지투지바이오, 경영권 확보 위한 공개매수에… 메타바이오메드 ‘上’",
-   "src": "Chosunbiz",
-   "ts": "2026-12-03 09:37",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkFlanpYOGdTT19xUVIwaVhGcnhpd0ZrbWpJOFBlay1zN1pyNXc5MVNtZlBKZjZySlhqWXFFQU5oMjVTN25MTlhJRUYwMG02dTQyNGFFb0R1LTktRlZ1YWhobmQxUmxCTFRGQXFTVzZWa0czOGpzRFpOM1RtNkJWNzZNS0NzNkEy0gGcAUFVX3lxTFBEOWRodnFkZ2Y0dGhsa0xENDRDOWxPNmdaNnM0SnhKS0FrTU1SOEw4Vy1vczZKd0VLdHBodGVvUFRGYS1GbFBLZ0xHem5mNVhJSnk4TTlxeTV3VUE4LXJVYUIxaXNJMWhtcWlNUV9nNXR4bDZ4dFJLZHU5alVNUm1oSzBSQjlSVkdKVzFDbDU5Zy01R1lKM2ZiTFhpZg?oc=5"
-  },
-  {
-   "title": "특징주, 우리로-양자암호/양자컴퓨팅 테마 상승세에 5.33% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-03 09:35",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXZmdraVZnWkZvS0pHRnIzajlicGN4NDgwcENsaG9rdlBXZDkwZlhURnRQU1o0TkpkazRDSkJCS29EUm1rOFhyN0VUSExiR1pPYWc?oc=5"
   }
  ],
  "market": [
   {
-   "title": "[속보] 뉴욕증시, '젠슨 황 청문회·AI發 보안 우려' 혼조 마감…나스닥 0.34%↑",
-   "src": "데일리안",
-   "ts": "2026-12-04 06:30",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXhGWnQ0VHlZdER6V3hQTlo5dlIzSHR1bzVESFNfbWZQQ0dJRHRGalZDX2staUd3Yi1PYV9XdDFENFRpOEZfaWoxSVdVVFlzci11MlF5c2g3MEdXdXNNWlVqRUpoUDY0LWFtYVhDTE5CYmh3ZUN4U3ZTZFRoM05SZ3ZIWFhlWms3dTcxLWtSZ0VJRER5TVZpckxTZHpyU1Z6M2NLWFdySEFIX3ljY2wzOTZQcjZRa1phMEl3RXFTMW9tYkE3YmZISVE0VGxFZmdCSnJUNmdaZXN6YUQ4Z3ZrbHVmalZHcFIxMWxOb0hBNGE1MHhWR3JtT0lVTmFYY2p2N1E?oc=5"
-  },
-  {
-   "title": "[속보]뉴욕증시, 혼조 마감…S&P500·나스닥 ↑",
-   "src": "아시아경제",
-   "ts": "2026-12-04 06:10",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00NXM0RnhnRjdCanVhNUhuemJUX1VYSFpDQXFyZEhWaVFScHJNQnU0WERmcXJ3TEx2S29vTEx1YlJ3US1acDJhQjg1YlR2blctNlRUWnd3M1RZa1lqRTZnTg?oc=5"
-  },
-  {
-   "title": "[서울데이터랩]미 증시 혼조 마감…반도체 강세에 나스닥·S＆P500 상승, 다우는 하락",
-   "src": "서울신문",
-   "ts": "2026-12-04 06:10",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UOFo1Yzg4V2lTb0h0QTJ0WU1Ec0VkdVV4SHdocUFoQzVDalQ0TlgzVU5aVXh2NmtLZmJ3SkszemNQdXBsaEJ6ajFLQUY1ZXRSdmFNWHhwMEk2c2hiQlVJcW9vVGFjdUhqY2Vnck50WGZZajY3Z05QclhDSENJUQ?oc=5"
-  },
-  {
-   "title": "[속보] 뉴욕증시, 혼조 마감…나스닥 0.34% 상승",
-   "src": "SBS Biz",
-   "ts": "2026-12-04 06:10",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GZDBaVS1FUjZxSFlqd1RiZk5qMlhFbUxZaFctbTZCb0RQbi15eEF3b0JTbjNEZ2xtcktFVFppMkNkNTN3VFNjVk9CeHpMWEZyR3hxWkZVcmJTYkdqVER3b0c0ZzA5RjDSAVhBVV95cUxOUHpQcFRETGJsZjlySm53RXRwMXZrUnVyMV8zNk5sZDhjcFIteC1WN0N2djlsZU9mZlp4Q3FZdV9ZN2J6YXlfLWtoLVhQSXJ6MTZLOU5ySll4?oc=5"
-  },
-  {
-   "title": "[속보]뉴욕증시, '젠슨 황 청문회·AI發 보안 우려' 혼조 마감…나스닥 0.3%↑",
-   "src": "뉴시스",
-   "ts": "2026-12-04 06:08",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YMUE3c3ROTU11UWxnNjhKWENZVzdpcmFWTmNzUzZ3Z1hIdHVublg1R3ZYRFdoSmJYaHZPZzA2WE1SYVU3cEM2LWE1QlFGS0liX2o1d3N4M1dybFdCaFNZZtIBeEFVX3lxTE1vbUx1WldtUGd2bmpHRWJLNEp3ejJRQnprdDJmZWRnYWJLaHJIN0tOalFzRG5GLXZNM0hZaXBJUm5GcVU5MXR2NWozaUZLSmcwMG40cEpRZzkwQ2EyUGlNYm1ONGRCSHo3LTkwMi01Nl9NeVBlNXpyVQ?oc=5"
-  },
-  {
-   "title": "뉴욕증시, 혼조세로 마감…나스닥 0.34%↑",
-   "src": "블루밍비트",
-   "ts": "2026-12-04 06:05",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVOEtMdzdPVkdsYmxfdUE1ZnVQNDYzNHBEcGNSQnNyMXF3dENpM3JVc3JHWFpqZUlXZklfaTZucWFmUVNqT0tSLVNmQWN0VEJk?oc=5"
-  },
-  {
-   "title": "[속보]美증시 혼조 마감…AI발 암호 해독 공포에 비트코인 급락",
+   "title": "코스피 18% 급등에도 “추세 전환 미지수…5700선이 분수령”",
    "src": "이데일리",
-   "ts": "2026-12-04 06:03",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeDNoZ1FvdFJybVo0Njlod2FZVGJsdlhHdW9tcGNMX0pDaThXNmJYLUdmU21XZFRNZFhNazZ1SXBxOF91OE5xUkhuQUZ4WUl6N01VaS03ZTlDY0xHSmdQak9JNWxqTGRTNHdiLTJQMEVkYlJRVWVaMGZNVGcxX3lvYg?oc=5"
+   "ts": "2026-12-04 08:26",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3FLZlVCYlFRSmJZVnpZOHBheTFWZ1NEWVplV1FEeE1nb3FmMmQ4TnA0bmV0T2VCT1pyVDEyTXdXa1NVeDVPd1d3TEtUdXJGSkZSc0oyN1JlN2hsMUpMY19HcC03RTQ3NkZiQk9XTmJkZ3JWMlQwU2lORlZmcmR4Vg?oc=5"
   },
   {
-   "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
-   "src": "연합뉴스 한민족센터",
-   "ts": "2026-12-04 06:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nNG9SdWp4NlZQbkZPWXpwdl9rQTJUZDZnblBMQTdseGxDS09IclZCb1FMc2c1Tk5nTUdXbGRjYUVNSWtlUnFieUktRDVTZ1BBcy10TnFITVFYdVhiaXBBWDNFSGpKX2dtM3Y4cE9yMXcxeGdh?oc=5"
+   "title": "반도체지수 3.9% 급등·비트코인 장중 14% 폭락…뉴욕증시 혼조",
+   "src": "https://www.theconnectmoney.com/",
+   "ts": "2026-12-04 08:19",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfbDAyam52bkktWkpzWWhQVGtObDU4Yi11U0p0SC1XemdBdXBDYVUxc0pmYUQ0OTZnQzFaYTVRYXQwTDZlcVpfcUZYbVVLVWd2QVkzRWRlb1hoUlpqbmJEOA?oc=5"
   },
   {
-   "title": "증시 급락·거래 위축에 증권사 실적 '타격'…3분기 순익 60% 급감",
+   "title": "[굿모닝 증시]단기 급등 피로감에…코스피 숨고르기 장세 전망",
+   "src": "아시아경제",
+   "ts": "2026-12-04 08:09",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2NEFKTVFzY1VlX2UwYld1S3BvdnlZcW5ENTYxTkxDUFQ3akF0bFFyNTlSR0x4SjFUWVdOSlFJNTZSZW5RNzFQUENVOE9lSlpPNXVvX3Ficy02N2ZOdnczNQ?oc=5"
+  },
+  {
+   "title": "[모닝 경제 브리핑] 뉴욕증시, 엔비디아 청문회 · 비트코인 급락 딛고 혼조 마감… 양자컴퓨팅 · 보안 · 반도체 ‘폭등’",
+   "src": "프리진경제",
+   "ts": "2026-12-04 08:06",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUG5GZjlVMWFaYnIzeEtGMXMxOWhyLTFWaGpYWlU4RHM0N1FqWUZISjBkV0VSQ3M1M2JQQzk1bHF0b0I5ZDZaTnc4VkJhX2dmX2pZV0ZzUi1IaW4zbXJnVzVxOWJvMjFwSEpvcA?oc=5"
+  },
+  {
+   "title": "[뉴욕증시] 엔비디아 약세 속 반도체·보안주 강세…혼조 마감",
    "src": "신아일보",
-   "ts": "2026-12-04 06:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pS2VzUVpYYkRuTi03bm5adF9jdEdZTnZpeTV4VGVIV1BkNmE5RDhPY2htWVFBRm81SEFuOE9hcDVVbFhlR05DQzJla2laZ3o3cWhITXA5MnpwSF94LW1idWlzM01YWEJWREt4ZUVneVA?oc=5"
+   "ts": "2026-12-04 08:01",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxVWdzcndMRzNDSG00b2hnZEhEcWlyWFlJbkFtSWgzV3lGTzAxQ2VxQUNZdlZFNG4wNERzbHlyTlBNQ3RFeUR2OEZfS0VCRVpJd3B2cGhGMzFWOVlHQkNsUzlqVlgtNkpNUmgxNGQxSUY?oc=5"
+  },
+  {
+   "title": "[1204개장체크] 美 증시, 메모리 반도체 훈풍에 필라델피아 반도체지수 급등",
+   "src": "인포스탁데일리",
+   "ts": "2026-12-04 07:57",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1RWhjbld3UFlobW44Q2U4eEFlMjI5WGhTZDBLMU1PUTlVaTZqaXpvRExaaWpkMmZ0YVkzaWhuX011LTBEUEc2d2RLc1pNVmFhaEtGVS1VZUkySHkwM1JpWFFCaUlpS0U1RVV2SnZTOG1IMGoxb0E?oc=5"
+  },
+  {
+   "title": "뉴욕증시, 젠슨 황 청문회 여파 속 혼조 마감",
+   "src": "MBC 뉴스",
+   "ts": "2026-12-04 07:51",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Venlva0hwOEJKakQyRTNNamIweU9kN3pPQTFoOFNsb0xNTXlhM3J1Vnc1QXlJM2pIbTFCMW1hRlotSGlicFA1QWdyampQSS1FREFEazZKYTRub2JrNXA3YW5tMEtCbXRveEtEOWRvYnVUSk1IcVF2VlR30gF6QVVfeXFMTVZQendCczgtN1ZEMHFxa3dEVHFIQ0w2UFRLQml1dDIxT1Y5elFYazZLekF5bjhOUzhNVzNMRkljdEd5UjJhLVJpeTJQTHpDS1U3dmVlZ3NFaWhuOU50SFZxc3hzTlVXNUZNZzl3UlZMajI1NVA0SWQzTWc?oc=5"
+  },
+  {
+   "title": "美 암호 보안 경고에 양자주 급등·가상자산주 급락",
+   "src": "경북매일",
+   "ts": "2026-12-04 07:49",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WSVVvSlZpZ1B6SmhPVXcweG4tVmJQOTBBTzBXT1BncG9LZ2l3Y3ZGOXlJZkxvMEtMSXZ5S2hjVkkxZ0JWMW9zdVZHbjVwdjVRMFFzaE1lVjk5UQ?oc=5"
+  },
+  {
+   "title": "[3분증시] 뉴욕증시, 반도체 강세 속 혼조 마감",
+   "src": "연합뉴스 한민족센터",
+   "ts": "2026-12-04 07:45",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4aTBnc3NPaGdwOHQ5akR3Q1hvNXBTdmdyMUc3cF8yM21uS3VUOWxXYk9mLVg3ZERvbnRxU1hyS3FlVTlxSno3Y1BvMEs3UFVCdHFja205ajduUVlPSnptMmlXZU16N2V4aUdTemkzOW4tSkpp?oc=5"
+  },
+  {
+   "title": "뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승",
+   "src": "조세일보",
+   "ts": "2026-12-04 07:45",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFbzVpWVg4WWN4cVhQaXZPOHRUWFlneXZUREZkWEIwTGxBSjRLWWV4eXF2TTNOMEVmNGJMV21SZXU1V3A0ZFluNk9MUzdhdTh2VlgwV2lGcVNueGhxOVdpSDJ2OWU0dlVkVG84QjBaMA?oc=5"
+  },
+  {
+   "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 보안 안전성 우려 속 3대지수 혼조세",
+   "src": "오피니언뉴스",
+   "ts": "2026-12-04 07:44",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VdnR5ZzlicGZMOW1zOHg4SldXVDRwVnNxb19SNWFKaGZjbG1COGF6UW5xTGt5akRGU0hqWm54d3ZabzhxODYtUDl4cEN6MERrSjBPT3VGaEVlczg0TTRTOFdWb01GLUE5SVZIU1NndFRKZw?oc=5"
   },
   {
    "title": "[뉴욕채권] 비트코인과 증시 눈치보다 보합 마감",
-   "src": "KB Think",
-   "ts": "2026-12-04 05:42",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Vd0ZMaVU4TUhvZTJQRlZCQXNqV1IzbE1PMU9QdkpjQ01mcUxROXFqMEFEMDJWNHQ2UlRXMkVCMC05NHd1aEpkTEFaN0ZPUmo0UFlYaHNKNGY3N3A2M1pkYXEtTUtjbm5abGszTXc5NUJNQQ?oc=5"
+   "src": "연합인포맥스",
+   "ts": "2026-12-04 07:43",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iTEdtVk5IMFFueXp3aDUyZFRhdExJV0JLVkZyd1U1VjhueW1Tc01PQ1paeUJ6Z2I5R1RTbGcyaHNNRVo0bmNib2UwNGhvUFNKS3VLMmdXRGNxUlhHYkNqQlhFVkF3cWdLbWdCNm5EZVk?oc=5"
   },
   {
-   "title": "뉴욕증시 3대 지수 하락 출발…세일즈포스 11% 급락",
-   "src": "경북매일",
-   "ts": "2026-12-04 04:50",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13Z1FhNWc0VDBicVdvaVh6WnY4dTdmeXc3aUQ0c01sN09fOFQyX2dQVll6V0xmN1N1VC1ESHhGaTZoTUhERkZxSWEyLTRza0pNNk0zZXlXTThpdw?oc=5"
+   "title": "뉴욕증시, AI 보안 위협에 혼조...반도체·사이버 보안주 급등",
+   "src": "M이코노미뉴스",
+   "ts": "2026-12-04 07:34",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HeVExYk9LMEpjUkVKdDdBUkR6R2hWbXZ3UjBWUEh4WkRERGRzSkdfRmlEQjU1aWdmem5ab0duRmZHN2xtR3U0aDF6YUlESFI3QUM0bGoyZGpZaDdMdkRDOXFPZGJlYVU?oc=5"
   },
   {
-   "title": "[마켓톡스]시타델 \"최근 美 증시 급락, 연말 랠리 발판…기관 매수 유입 기대\"",
-   "src": "이데일리",
-   "ts": "2026-12-04 04:34",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1R0M29sWUlDZklENlZaNkRZaVgyYVEzSTFRdEdUVEFic1B2TmVmd3MwWHlmMUVsS1RzSExfcVh3REN4TmFWdW9Nd3NxdGEzTGFZM3lpWTZIOVhSbkZ1TXdXcURQMWp4Wnc4SGs3WjlHV1dyS2pXdkYxT3lpWlk4bg?oc=5"
+   "title": "증시 급락에 국내증권사 3분기 순익 60% ‘뚝’…전분기比 3조 줄어",
+   "src": "이투데이",
+   "ts": "2026-12-04 07:33",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNzZZMkFiaDBrdWJSSzFIbDFUaU9LQ3h0aWNuTUNwMEF1TzFvdFVQQkdZc2diV0FGSmJRMk10SlpmcEswSE51RjBwSWs1WjFfU1FIRg?oc=5"
   },
   {
-   "title": "유럽증시, 방산·기술주 강세가 금융주 약세 상쇄하며 강보합 마감… 소이텍 5.3%↑",
-   "src": "뉴스핌",
-   "ts": "2026-12-04 03:21",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IajlnM2NkN3hWY2g2SGg2WllsRXNFVVBHeEdYZ3dyTGk3NnpZYlRiQ2g2MWlFZWFvNXVkc1Y3dC1rYVIxU01IM2JheENVbW5oUU4tM25yLWNaR0pJ?oc=5"
-  },
-  {
-   "title": "AI발 암호체계 위협에 미 증시 사이버 보안주 급등",
-   "src": "KBS 뉴스",
-   "ts": "2026-12-04 01:38",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tY0tjajZPdlhvLURuaHRENXNVM0Q3cGw5YWVPLVlDbFFRWXlSb2Zzb2VseGFaOGZvMEtlV1lyRDB1cWlhcVYtTnhQc1BHNmV4b0hFMnJnY2w1Nlk?oc=5"
-  },
-  {
-   "title": "美증시 공포지수 급락… ‘산타랠리’ 올까",
-   "src": "조선일보",
-   "ts": "2026-12-04 00:35",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHlHU1hmY3Atc1BYRXhIZUItX2otSGFndnA4eXhxYngxZy1Lb0FfTEMwTlhHSS1rQmFXRkhhMEp6UjIwWUVsMy1iNDNWbEFXVlVSYkEySFVEdXpTc285VnliMUtqNy1XVWRSYTRuYmV4TFlrbTZHaXNUdWFQZmxaYjYza1lwYmowWC1v?oc=5"
+   "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
+   "src": "Chosunbiz",
+   "ts": "2026-12-04 07:32",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlNXcDVzdERwVEtXbENlcmNDT0d6V0JlYk1TUkpHdlIzdHVlZlo5Rk1raS1HNk5iMThCWGUyV21SWjVZXzJFcDBwTGdNUWVwaDYyLXRRMmN2eDRSMFNhOWNmenFsTnF0MEdKZlRQNF9jM1hyRWxPTWdNQkRNSnpkNi1qTDRKeFhXN3Z3MzRLai14VlptdHBVdnoxNXFuQdIBsgFBVV95cUxPVnFfdU1VWkcwZ21zcWlCUmhZbUlsUm05QXpfWTF2bGxlR21aY1BVazZRVm9YenI0UlYxenV6N3NibUM3U0hINXB5aHBiWVM5NjlWMlg4R0FvNDJoU09oRV9iVTExYTRPQXdtbER5ek9FVEpNMUNLN1QwQnlXS2JIVEEwTlBmVFNqUlJkUVpHSU9CWkk4aWhlWkVVQ2xxT0ZhX2dCTi1tMk1tejc5SFRhT2FB?oc=5"
   }
  ],
  "diag": {
-  "stockSample": "[]",
-  "movers": "21/39",
+  "movers": "0/0",
   "rss:특징주 when:1d": 99,
-  "rss:(코스피 OR 코스닥 OR 증시) (마감 OR 속보 OR 급락 OR 급등) when:1d": 97,
+  "rss:(코스피 OR 코스닥 OR 증시) (마감 OR 속보 OR 급락 OR 급등) when:1d": 98,
   "dart": "키 없음"
  }
 }
