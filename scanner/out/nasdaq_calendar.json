@@ -2295,7 +2295,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "54.5",
-  "actual": "",
+  "actual": "53.8",
   "previous": "54.9"
  },
  {
@@ -2305,7 +2305,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "55.0",
-  "actual": "",
+  "actual": "55.4",
   "previous": "55.5"
  },
  {
@@ -2315,8 +2315,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "7.440M",
-  "actual": "",
-  "previous": "7.523M"
+  "actual": "7.739M",
+  "previous": "7.525M"
  },
  {
   "date": "2026-12-02",
@@ -2337,8 +2337,8 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$2.41",
-  "eps": "",
-  "surprise": ""
+  "eps": "$3.08",
+  "surprise": "27.8"
  },
  {
   "date": "2026-12-02",
@@ -2347,7 +2347,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "-0.2%",
-  "actual": "",
+  "actual": "-0.3%",
   "previous": "0.2%"
  },
  {
@@ -2377,9 +2377,9 @@
   "title": "미국 신규 실업수당 청구",
   "level": "macro",
   "kind": "econ",
-  "consensus": "188K",
-  "actual": "",
-  "previous": "189K"
+  "consensus": "192K",
+  "actual": "181K",
+  "previous": "191K"
  },
  {
   "date": "2026-12-03",
@@ -2388,8 +2388,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "54.7",
-  "actual": "",
-  "previous": "54.7"
+  "actual": "53.8",
+  "previous": "56.1"
  },
  {
   "date": "2026-12-03",
@@ -2397,8 +2397,8 @@
   "title": "ISM 서비스업",
   "level": "macro",
   "kind": "econ",
-  "consensus": "54.5",
-  "actual": "",
+  "consensus": "54.6",
+  "actual": "55.8",
   "previous": "54.5"
  },
  {
@@ -2407,7 +2407,7 @@
   "title": "미국 비농업 고용",
   "level": "major",
   "kind": "econ",
-  "consensus": "85K",
+  "consensus": "86K",
   "actual": "",
   "previous": "159K"
  },
@@ -2565,6 +2565,16 @@
   "consensus": "",
   "actual": "",
   "previous": "4.00%"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "03:00",
+  "title": "FOMC 점도표",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
  },
  {
   "date": "2026-12-10",
@@ -2727,7 +2737,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "56.1"
+  "previous": "53.8"
  },
  {
   "date": "2026-12-16",
@@ -2890,7 +2900,27 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "2.0%"
+  "previous": "0.2%"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "23:00",
+  "title": "미국 신규주택판매",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "14.2%"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "05:00",
+  "title": "한국 소비자심리",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "103.1"
  },
  {
   "date": "2027-01-12",
@@ -2966,6 +2996,72 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$2.28",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "",
+  "title": "ASML 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$17.08",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "",
+  "title": "램리서치 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$2.34",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "",
+  "title": "마이크로소프트 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$4.86",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "",
+  "title": "메타 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$8.14",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "",
+  "title": "서비스나우 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$0.62",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-27",
+  "time": "",
+  "title": "테슬라 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$0.24",
   "eps": "",
   "surprise": ""
  },
