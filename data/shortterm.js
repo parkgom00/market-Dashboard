@@ -1,9 +1,9 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-03 15:51",
+ "asOf": "2026-12-03 16:00",
  "window": "15:20~15:40",
- "status": "전 종목 2427개 중 후보 289개 점검 (기준 일봉 2026-11-30)",
+ "status": "전 종목 2427개 중 후보 288개 점검 (기준 일봉 2026-11-30)",
  "types": [
   {
    "id": "A",
@@ -61,7 +61,7 @@ window.DASH.shortterm = {
        "marcap": 11751020,
        "prevClose": 195500.0,
        "changePct": 2.81,
-       "value": 26381,
+       "value": 26382,
        "note": "고가 마감권(고가 대비 0.50% 아래) · 막판 20분 거래량 비중 13% · 수급 자료 확인 전"
       },
       {
@@ -93,7 +93,7 @@ window.DASH.shortterm = {
        "marcap": 87972,
        "prevClose": 75300.0,
        "changePct": 20.58,
-       "value": 3304,
+       "value": 3308,
        "note": "고가 마감권(고가 대비 0.22% 아래) · 막판 20분 거래량 비중 10% · 수급 자료 확인 전"
       }
      ]
@@ -165,14 +165,14 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "비철금속",
        "after": {
-        "price": 4835.0,
-        "pct": 16.51
+        "price": 4775.0,
+        "pct": 15.06
        },
-       "marcap": 1364,
+       "marcap": 1347,
        "prevClose": 4150.0,
        "changePct": 16.51,
-       "value": 196,
-       "note": "바닥권(250일 범위 하단 20%) · 거래대금 196억(20일 평균의 15.0배) · 장대양봉(+14.7%) · 240일선 4,520, 480일선 4,073 돌파"
+       "value": 197,
+       "note": "바닥권(250일 범위 하단 20%) · 거래대금 197억(20일 평균의 15.1배) · 장대양봉(+14.7%) · 240일선 4,520, 480일선 4,073 돌파"
       }
      ]
     }
@@ -479,7 +479,7 @@ window.DASH.shortterm = {
  ],
  "diag": {
   "quotes": 2427,
-  "candidates": 289,
+  "candidates": 288,
   "bars": 150,
   "naverBars": 150,
   "kisBars": 0,
