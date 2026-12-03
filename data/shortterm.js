@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-03 15:43",
+ "asOf": "2026-12-03 15:51",
  "window": "15:20~15:40",
  "status": "전 종목 2427개 중 후보 289개 점검 (기준 일봉 2026-11-30)",
  "types": [
@@ -15,7 +15,88 @@ window.DASH.shortterm = {
      "id": "A1",
      "name": "장 마감 직전 대형수급 + 당일 고가 마감",
      "desc": "마감 직전 외국인·기관 순매수(거래대금의 3% 이상)가 몰리고, 고가 대비 0.5% 이내로 마감하는 종목",
-     "kr": []
+     "kr": [
+      {
+       "code": "051910",
+       "name": "LG화학",
+       "close": 232000.0,
+       "market": "KOSPI",
+       "sector": "화학",
+       "after": {
+        "price": 232000.0,
+        "pct": 4.5
+       },
+       "marcap": 163774,
+       "prevClose": 222000.0,
+       "changePct": 4.5,
+       "value": 360,
+       "note": "고가 마감권(고가 대비 0.22% 아래) · 막판 20분 거래량 비중 18% · 수급 자료 확인 전"
+      },
+      {
+       "code": "015760",
+       "name": "한국전력",
+       "close": 26850.0,
+       "market": "KOSPI",
+       "sector": "전기유틸리티",
+       "after": {
+        "price": 26850.0,
+        "pct": 2.29
+       },
+       "marcap": 172367,
+       "prevClose": 26250.0,
+       "changePct": 2.29,
+       "value": 397,
+       "note": "고가 마감권(고가 대비 0.19% 아래) · 막판 20분 거래량 비중 13% · 수급 자료 확인 전"
+      },
+      {
+       "code": "005930",
+       "name": "삼성전자",
+       "close": 201000.0,
+       "market": "KOSPI",
+       "sector": "반도체와반도체장비",
+       "after": {
+        "price": 201000.0,
+        "pct": 2.81
+       },
+       "marcap": 11751020,
+       "prevClose": 195500.0,
+       "changePct": 2.81,
+       "value": 26381,
+       "note": "고가 마감권(고가 대비 0.50% 아래) · 막판 20분 거래량 비중 13% · 수급 자료 확인 전"
+      },
+      {
+       "code": "035420",
+       "name": "NAVER",
+       "close": 169600.0,
+       "market": "KOSPI",
+       "sector": "양방향미디어와서비스",
+       "after": {
+        "price": 169600.0,
+        "pct": 2.05
+       },
+       "marcap": 269130,
+       "prevClose": 166200.0,
+       "changePct": 2.05,
+       "value": 788,
+       "note": "고가 마감권(고가 대비 0.41% 아래) · 막판 20분 거래량 비중 10% · 수급 자료 확인 전"
+      },
+      {
+       "code": "064400",
+       "name": "LG씨엔에스",
+       "close": 90800.0,
+       "market": "KOSPI",
+       "sector": "IT서비스",
+       "after": {
+        "price": 90800.0,
+        "pct": 20.58
+       },
+       "marcap": 87972,
+       "prevClose": 75300.0,
+       "changePct": 20.58,
+       "value": 3304,
+       "note": "고가 마감권(고가 대비 0.22% 아래) · 막판 20분 거래량 비중 10% · 수급 자료 확인 전"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -28,11 +109,14 @@ window.DASH.shortterm = {
        "close": 20700.0,
        "market": "KOSDAQ",
        "sector": "소프트웨어",
-       "after": null,
+       "after": {
+        "price": 20700.0,
+        "pct": 5.77
+       },
        "marcap": 2299,
        "prevClose": 19570.0,
        "changePct": 5.77,
-       "value": 427,
+       "value": 428,
        "note": "전일 +14.4% 급등 · 오늘 거래량 전일의 46% · 도지(몸통 29%) · 10일선 16,029 / 20일선 15,168 위 마감"
       }
      ]
@@ -48,7 +132,10 @@ window.DASH.shortterm = {
        "close": 13880.0,
        "market": "KOSDAQ",
        "sector": "IT서비스",
-       "after": null,
+       "after": {
+        "price": 13880.0,
+        "pct": 29.96
+       },
        "marcap": 1666,
        "prevClose": 10680.0,
        "changePct": 29.96,
@@ -61,12 +148,15 @@ window.DASH.shortterm = {
        "close": 11200.0,
        "market": "KOSDAQ",
        "sector": "통신장비",
-       "after": null,
+       "after": {
+        "price": 11200.0,
+        "pct": 29.93
+       },
        "marcap": 1209,
        "prevClose": 8620.0,
        "changePct": 29.93,
-       "value": 337,
-       "note": "바닥권(250일 범위 하단 21%) · 거래대금 337억(20일 평균의 27.3배) · 장대양봉(+28.3%) · 240일선 9,140, 480일선 8,037 돌파"
+       "value": 338,
+       "note": "바닥권(250일 범위 하단 21%) · 거래대금 338억(20일 평균의 27.3배) · 장대양봉(+28.3%) · 240일선 9,140, 480일선 8,037 돌파"
       },
       {
        "code": "054920",
@@ -74,7 +164,10 @@ window.DASH.shortterm = {
        "close": 4835.0,
        "market": "KOSDAQ",
        "sector": "비철금속",
-       "after": null,
+       "after": {
+        "price": 4835.0,
+        "pct": 16.51
+       },
        "marcap": 1364,
        "prevClose": 4150.0,
        "changePct": 16.51,
@@ -388,26 +481,22 @@ window.DASH.shortterm = {
   "quotes": 2427,
   "candidates": 289,
   "bars": 150,
-  "naverBars": 0,
-  "kisBars": 150,
+  "naverBars": 150,
+  "kisBars": 0,
   "a1": {
    "후보": 147,
    "분봉지연": 0,
    "사유": {
     "고가에서 멂": 126,
-    "막판 거래량 비중 부족": 21
+    "ok(수급 자료 없음)": 5,
+    "막판 거래량 비중 부족": 16
    },
-   "수급자료": 147,
-   "막판비중_중앙값": 0.019,
-   "막판비중_최대": 0.128
-  },
-  "kis": {
-   "calls": 447,
-   "ok": 447,
-   "err": {}
+   "수급자료": 0,
+   "막판비중_중앙값": 0.041,
+   "막판비중_최대": 0.249
   }
  },
  "flowConfirmed": false,
- "flowKind": "장중 추정",
- "phase": "장중 · 외국인·기관 장중 추정 가집계(한국투자) 반영 · 확정 수급은 마감 후 다시 반영"
+ "flowKind": "",
+ "phase": "장 마감 후 · 정규장 종가 기준 · 수급 자료는 아직 공개 전"
 };
