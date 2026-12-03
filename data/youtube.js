@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-02 14:43",
+ "asOf": "2026-12-03 16:02",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "[#긴급시황]  한국증시 V자 아닌 다중 바닥 만드는 중? / D램·낸드 가격 하락에 속지 마라! 삼성전자·SK하이닉스 진짜 위험 신호는 따로 있다!   | 오현진 팀장",
-     "publishedAt": "2026-12-02 14:30",
-     "url": "https://www.youtube.com/watch?v=NvyYvZ31wtE"
+     "title": "[#긴급시황] 코스피 반등은 아직 안 끝났다! 그렇다면 언제 팔아야 할까? / 이번 반등장을 이끌 진짜 주도주는 '이것'ㅣ김태성 본부장",
+     "publishedAt": "2026-12-03 15:30",
+     "url": "https://www.youtube.com/watch?v=m3ozcmlLNQs"
     },
     {
-     "title": "반도체주 매수로 돌아선 월가! 삼성전자·SK하이닉스 얼마나 더 갈까? 오늘 반드시 확인해야 할 '이것' ㅣ이권희 대표",
-     "publishedAt": "2026-12-02 13:00",
-     "url": "https://www.youtube.com/watch?v=amtzrvq6cRQ"
+     "title": "[#긴급인터뷰]  나스닥 하락에도 한국증시 급등하는 이유! 시장의 돈이 움직이고 있다! 반도체 다음 주도주는 '여기'  | 이정호 대표",
+     "publishedAt": "2026-12-03 14:30",
+     "url": "https://www.youtube.com/watch?v=MC07T-7e3PY"
     },
     {
-     "title": "[12월2일 #장시작전]  트럼프, 엔비디아 지분 인수 검토? AI 반도체주 랠리! 필라델피아 반도체 4.7% 급등, 삼성전자·SK하이닉스 상승 이어지나?",
-     "publishedAt": "2026-12-02 12:16",
-     "url": "https://www.youtube.com/watch?v=NYPNth-bpeo"
+     "title": "HBM 가격 150% 더 오른다? 즐거운 비명 지르는 삼성전자·SK하이닉스, 주가상승 할 수 밖에 없는 이유! ㅣ이권희 대표",
+     "publishedAt": "2026-12-03 13:00",
+     "url": "https://www.youtube.com/watch?v=Z0ehFRxQd7o"
     },
     {
-     "title": "삼성전자·SK하이닉스 급등! 돈의 흐름이 달라지고 있다! 외국인·기관이 쓸어 담는 새로운 주도주 3대 섹터는?ㅣ김태성 본부장",
-     "publishedAt": "2026-12-02 11:00",
-     "url": "https://www.youtube.com/watch?v=bCkYDwW1PGw"
+     "title": "[12월3일 #장시작전] 美 반도체 2.6% 하락에 뉴욕증시 혼조! 국채금리·유가 상승… 5거래일 연속 오른 코스피, 오늘은?",
+     "publishedAt": "2026-12-03 12:13",
+     "url": "https://www.youtube.com/watch?v=cmyXZwzQP2Y"
     },
     {
-     "title": "[#긴급시황]  주가 폭락은 순식간, 반등은 거북이 걸음!  떨어질 땐 폭락하고 오를 땐 찔끔… 한국증시는 왜 유독 이럴까?  | 주식황금돼지 이건희 대표",
-     "publishedAt": "2026-12-02 05:30",
-     "url": "https://www.youtube.com/watch?v=cy85O7LWn_s"
+     "title": "구글, 두 달 만에 340억 달러 투자 발표! AI 투자 줄어든다더니? 삼성전자·SK하이닉스 반도체 수요는 끄떡없다?ㅣ이주연 대표",
+     "publishedAt": "2026-12-03 10:30",
+     "url": "https://www.youtube.com/watch?v=YzLwerW5QP8"
     }
    ]
   },
@@ -41,6 +41,21 @@ window.DASH.youtube = {
    "handle": "@orlandocampus",
    "videos": [
     {
+     "title": "(네오클라우드) 네오 3사,과연 상승의 미래를 위해서 기다려야 하는 시간은?",
+     "publishedAt": "2026-12-03 15:22",
+     "url": "https://www.youtube.com/watch?v=q0v9RqNf8dw"
+    },
+    {
+     "title": "(시황분석) 반도체는 상승후 조정,조정기간은?",
+     "publishedAt": "2026-12-03 06:36",
+     "url": "https://www.youtube.com/watch?v=S9t2NhdIpHk"
+    },
+    {
+     "title": "(마이크론) UBS컨퍼런스 콜에서 밝힌내용은?",
+     "publishedAt": "2026-12-02 15:16",
+     "url": "https://www.youtube.com/watch?v=6OMc6BcpBz4"
+    },
+    {
      "title": "(시황분석) 결국은 투매를 기관들이 먹고 장을 올린다",
      "publishedAt": "2026-12-02 06:25",
      "url": "https://www.youtube.com/watch?v=VCLhU7gPmjY"
@@ -49,21 +64,6 @@ window.DASH.youtube = {
      "title": "(아이온큐) 주가가 가기 위한 외부 조건은?",
      "publishedAt": "2026-12-01 15:55",
      "url": "https://www.youtube.com/watch?v=H-UOWEgCBV0"
-    },
-    {
-     "title": "(시황분석) 연준의 금리와 젠슨황의 청문회를 기다린다.",
-     "publishedAt": "2026-12-01 06:25",
-     "url": "https://www.youtube.com/watch?v=tamYLvXoiwc"
-    },
-    {
-     "title": "(테슬라,스페이스X) 합병시의 매매전략과 포지션은?",
-     "publishedAt": "2026-11-30 14:06",
-     "url": "https://www.youtube.com/watch?v=4WAzrg8Nmqs"
-    },
-    {
-     "title": "(월간시황) 12월은 변동은 크지만 하방경직성은 있다!!!",
-     "publishedAt": "2026-11-29 20:02",
-     "url": "https://www.youtube.com/watch?v=Lp1TOJn-Kk0"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[아테네] AI혁명의 주역, 한국과 대만 희비가 엇갈린 이유!!",
+     "publishedAt": "2026-12-02 19:00",
+     "url": "https://www.youtube.com/watch?v=RvMawurtGYI"
+    },
     {
      "title": "2027년 반도체 대반등 시나리오",
      "publishedAt": "2026-12-02 11:10",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[몰아보기] 반 토막 난 주가,지금 체크해야 할 AI 주식 모멘텀은?",
      "publishedAt": "2026-11-29 14:00",
      "url": "https://www.youtube.com/watch?v=2I2ytu2Ibh8"
-    },
-    {
-     "title": "[아테네] 2000년 이후 세 번의 반토막… AI 버블 붕괴 신호는?",
-     "publishedAt": "2026-11-28 14:00",
-     "url": "https://www.youtube.com/watch?v=H3_VneLnaK8"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "워렌버핏, 그는 과연 어떤 투자자였을까?",
-     "publishedAt": "2026-12-02 14:28",
-     "url": "https://www.youtube.com/watch?v=ZAP6gIsoeOo"
+     "title": "젠슨황 '영구 퇴출' 위기.. 삼전·닉스 주가 어떻게 될까?",
+     "publishedAt": "2026-12-03 14:47",
+     "url": "https://www.youtube.com/watch?v=MB6F4XkfFmQ"
     },
     {
-     "title": "회복 시작한 전력주, 역대급 상승장 올 수 있다는 이유",
-     "publishedAt": "2026-12-02 13:57",
-     "url": "https://www.youtube.com/watch?v=l0zctFpUaRo"
+     "title": "코스피가 '진짜 상승장'으로 바뀌는 순간",
+     "publishedAt": "2026-12-03 11:51",
+     "url": "https://www.youtube.com/watch?v=FL_JPE5t6pQ"
     },
     {
-     "title": "워런 버핏이 60년 동안 단 한 번도 바꾸지 않은 투자 습관 '3가지'",
-     "publishedAt": "2026-12-02 11:12",
-     "url": "https://www.youtube.com/watch?v=JvHsxjKKGM8"
+     "title": "12월 3일 투자자들이 꼭 알아야 하는 투자 포인트",
+     "publishedAt": "2026-12-03 08:53",
+     "url": "https://www.youtube.com/watch?v=TuWVTYyHXaw"
     },
     {
-     "title": "12월 2일 투자자들이 꼭 알아야 하는 투자 포인트",
-     "publishedAt": "2026-12-02 08:37",
-     "url": "https://www.youtube.com/watch?v=PUbPqJFSTJw"
+     "title": "대출 한도는 늘리고 이자는 줄이는 '꿀팁'",
+     "publishedAt": "2026-12-02 23:00",
+     "url": "https://www.youtube.com/watch?v=7u67mHABgGc"
     },
     {
-     "title": "케빈 워시가 2027년 금리 인하를 할 수밖에 없다는 이유",
-     "publishedAt": "2026-12-01 23:30",
-     "url": "https://www.youtube.com/watch?v=krg8wP9R1-0"
+     "title": "'상승장 오기 전' AI급등주 선매수로 200억 쓸어담은 한국인 정체",
+     "publishedAt": "2026-12-02 22:40",
+     "url": "https://www.youtube.com/watch?v=nLgi9G0SjlI"
     }
    ]
   },
@@ -136,6 +136,16 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "미국 의회가 도와주는 코스피? #코스피 #전력기기 #하이닉스",
+     "publishedAt": "2026-12-03 14:55",
+     "url": "https://www.youtube.com/watch?v=3y92X55ZhjU"
+    },
+    {
+     "title": "한 시대가 끝났습니다.",
+     "publishedAt": "2026-12-02 17:35",
+     "url": "https://www.youtube.com/watch?v=A11pWNMcgeE"
+    },
     {
      "title": "코스피 상승 3가지 이유 #코스피 #앤트로픽 #하이닉스",
      "publishedAt": "2026-11-30 13:40",
@@ -150,16 +160,6 @@ window.DASH.youtube = {
      "title": "AI 천재투자자 레오폴드 \"메모리 슈퍼사이클 안끝났다!\" (Situational Awareness 3분기 투자서한 리뷰)",
      "publishedAt": "2026-11-28 18:12",
      "url": "https://www.youtube.com/watch?v=QQixhCWJ0oE"
-    },
-    {
-     "title": "트렌드포스 \"메모리 슈퍼사이클 끝\"",
-     "publishedAt": "2026-11-28 03:24",
-     "url": "https://www.youtube.com/watch?v=NEz--_o9HWs"
-    },
-    {
-     "title": "자본시장의 대전환 시작된다? #코스피 #코스닥 #김용범",
-     "publishedAt": "2026-11-27 16:37",
-     "url": "https://www.youtube.com/watch?v=q1Hk_ihna4Y"
     }
    ]
   },
