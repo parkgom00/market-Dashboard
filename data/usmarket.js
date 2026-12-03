@@ -81,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 105.05,
-   "changePct": 0.2,
-   "changeText": "105.05 (+0.20%)"
+   "close": 105.04,
+   "changePct": 0.19,
+   "changeText": "105.04 (+0.19%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1317.72,
-   "changePct": -0.74,
-   "changeText": "1,317.72 (-0.74%)"
+   "close": 1319.28,
+   "changePct": -0.62,
+   "changeText": "1,319.28 (-0.62%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 160.88,
-   "changePct": 0.11,
-   "changeText": "160.88 (+0.11%)"
+   "close": 160.8,
+   "changePct": 0.05,
+   "changeText": "160.80 (+0.05%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 84.3,
-   "changePct": -3.09,
-   "changeText": "84.30 (-3.09%)"
+   "close": 84.34,
+   "changePct": -3.05,
+   "changeText": "84.34 (-3.05%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 90.09,
-   "changePct": -5.5,
-   "changeText": "90.09 (-5.50%)"
+   "close": 90.15,
+   "changePct": -5.43,
+   "changeText": "90.15 (-5.43%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3756.3,
-   "changePct": 2.09,
-   "changeText": "3,756.30 (+2.09%)"
+   "close": 3758.5,
+   "changePct": 2.15,
+   "changeText": "3,758.50 (+2.15%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
    "close": 5.68,
-   "changePct": 1.66,
-   "changeText": "5.68 (+1.66%)"
+   "changePct": 1.68,
+   "changeText": "5.68 (+1.68%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 53664.46,
-   "changePct": -8.84,
-   "changeText": "53,664.46 (-8.84%)"
+   "close": 53506.72,
+   "changePct": -9.11,
+   "changeText": "53,506.72 (-9.11%)"
   },
   {
    "group": "원자재·기타",
@@ -518,6 +518,48 @@ window.DASH.usmarket = {
    ]
   },
   {
+   "name": "메모리·스토리지",
+   "changePct": 5.21,
+   "why": "",
+   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
+   "usStocks": [
+    {
+     "ticker": "SNDK",
+     "name": "샌디스크",
+     "changePct": 12.27
+    },
+    {
+     "ticker": "MU",
+     "name": "마이크론",
+     "changePct": 5.78
+    },
+    {
+     "ticker": "WDC",
+     "name": "웨스턴디지털",
+     "changePct": 2.04
+    },
+    {
+     "ticker": "STX",
+     "name": "씨게이트",
+     "changePct": 0.75
+    }
+   ],
+   "krStocks": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
+     "strength": 3
+    },
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
+     "strength": 3
+    }
+   ]
+  },
+  {
    "name": "네오클라우드",
    "changePct": 5.09,
    "why": "",
@@ -598,48 +640,6 @@ window.DASH.usmarket = {
      "name": "주성엔지니어링",
      "link": "반도체 증착 장비, 글로벌 장비주와 같은 투자 사이클",
      "strength": 2
-    }
-   ]
-  },
-  {
-   "name": "메모리·스토리지",
-   "changePct": 3.92,
-   "why": "",
-   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
-   "usStocks": [
-    {
-     "ticker": "SNDK",
-     "name": "샌디스크",
-     "changePct": 7.12
-    },
-    {
-     "ticker": "MU",
-     "name": "마이크론",
-     "changePct": 5.78
-    },
-    {
-     "ticker": "WDC",
-     "name": "웨스턴디지털",
-     "changePct": 2.04
-    },
-    {
-     "ticker": "STX",
-     "name": "씨게이트",
-     "changePct": 0.75
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "005930",
-     "name": "삼성전자",
-     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
-     "strength": 3
-    },
-    {
-     "code": "000660",
-     "name": "SK하이닉스",
-     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
-     "strength": 3
     }
    ]
   },
@@ -1080,7 +1080,7 @@ window.DASH.usmarket = {
     "name": "샌디스크",
     "usd": 1104591134,
     "etf": false,
-    "changePct": 7.12
+    "changePct": 12.27
    },
    {
     "rank": 30,
@@ -1418,7 +1418,7 @@ window.DASH.usmarket = {
     "name": "샌디스크",
     "usd": 12679235,
     "etf": false,
-    "changePct": 7.12
+    "changePct": 12.27
    },
    {
     "rank": 22,
