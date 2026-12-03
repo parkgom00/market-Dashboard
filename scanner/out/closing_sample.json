@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "91556",
+    "rcnt": "91569",
     "wdt": "20261104"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "95811",
+    "rcnt": "95821",
     "wdt": "20261030"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "교보증권",
     "tit": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
-    "rcnt": "47151",
+    "rcnt": "47154",
     "wdt": "20261030"
    }
   ],
@@ -245,10 +245,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000660"
@@ -283,10 +283,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/402340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/402340"
@@ -321,10 +321,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/042700",
     "newPcUrl": "https://stock.naver.com/domestic/stock/042700"
