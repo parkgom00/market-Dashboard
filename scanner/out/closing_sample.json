@@ -67,36 +67,36 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261203150400",
-   "currentPrice": 199500.0,
-   "openPrice": 199800.0,
-   "highPrice": 200000.0,
+   "localDateTime": "20261203150900",
+   "currentPrice": 199100.0,
+   "openPrice": 199000.0,
+   "highPrice": 199200.0,
+   "lowPrice": 198900.0,
+   "accumulatedTradingVolume": 11414
+  },
+  {
+   "localDateTime": "20261203151000",
+   "currentPrice": 199100.0,
+   "openPrice": 199100.0,
+   "highPrice": 199200.0,
+   "lowPrice": 199000.0,
+   "accumulatedTradingVolume": 17052
+  },
+  {
+   "localDateTime": "20261203151100",
+   "currentPrice": 199300.0,
+   "openPrice": 199100.0,
+   "highPrice": 199300.0,
+   "lowPrice": 199000.0,
+   "accumulatedTradingVolume": 25287
+  },
+  {
+   "localDateTime": "20261203151200",
+   "currentPrice": 199300.0,
+   "openPrice": 199300.0,
+   "highPrice": 199400.0,
    "lowPrice": 199300.0,
-   "accumulatedTradingVolume": 31578
-  },
-  {
-   "localDateTime": "20261203150500",
-   "currentPrice": 199500.0,
-   "openPrice": 199500.0,
-   "highPrice": 199600.0,
-   "lowPrice": 199400.0,
-   "accumulatedTradingVolume": 23844
-  },
-  {
-   "localDateTime": "20261203150600",
-   "currentPrice": 199600.0,
-   "openPrice": 199400.0,
-   "highPrice": 199800.0,
-   "lowPrice": 199400.0,
-   "accumulatedTradingVolume": 41145
-  },
-  {
-   "localDateTime": "20261203150700",
-   "currentPrice": 199600.0,
-   "openPrice": 199600.0,
-   "highPrice": 199600.0,
-   "lowPrice": 199600.0,
-   "accumulatedTradingVolume": 49
+   "accumulatedTradingVolume": 131
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "91531",
+    "rcnt": "91536",
     "wdt": "20261104"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "95785",
+    "rcnt": "95796",
     "wdt": "20261030"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "교보증권",
     "tit": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
-    "rcnt": "47144",
+    "rcnt": "47145",
     "wdt": "20261030"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,324,000",
-    "compareToPreviousClosePrice": "33,000",
+    "closePrice": "1,331,000",
+    "compareToPreviousClosePrice": "40,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.56",
+    "fluctuationsRatio": "3.10",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "935,801,999",
+    "marketValue": "940,749,592",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "843,500",
-    "compareToPreviousClosePrice": "7,500",
+    "closePrice": "849,000",
+    "compareToPreviousClosePrice": "13,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "0.90",
+    "fluctuationsRatio": "1.56",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "111,277,892",
+    "marketValue": "112,003,474",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -298,17 +298,17 @@
     "reutersCode": "042700",
     "stockName": "한미반도체",
     "sosok": "0",
-    "closePrice": "181,300",
-    "compareToPreviousClosePrice": "4,800",
+    "closePrice": "181,800",
+    "compareToPreviousClosePrice": "5,300",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.72",
+    "fluctuationsRatio": "3.00",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "17,280,101",
+    "marketValue": "17,327,757",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
