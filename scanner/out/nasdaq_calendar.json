@@ -2427,7 +2427,7 @@
   "title": "미시간 소비심리",
   "level": "macro",
   "kind": "econ",
-  "consensus": "53.1",
+  "consensus": "53.4",
   "actual": "",
   "previous": "51.5"
  },
@@ -2462,6 +2462,16 @@
   "previous": "3.6%"
  },
  {
+  "date": "2026-12-08",
+  "time": "23:00",
+  "title": "미국 기존주택판매",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "3.75M"
+ },
+ {
   "date": "2026-12-09",
   "time": "",
   "title": "어도비 실적 발표",
@@ -2485,8 +2495,28 @@
  },
  {
   "date": "2026-12-09",
-  "time": "04:00",
+  "time": "03:00",
   "title": "FOMC 금리결정",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "4.25%",
+  "actual": "",
+  "previous": "4.00%"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "03:00",
+  "title": "FOMC 점도표",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
+ },
+ {
+  "date": "2026-12-09",
+  "time": "03:30",
+  "title": "FOMC 기자회견",
   "level": "major",
   "kind": "econ",
   "consensus": "",
@@ -2521,7 +2551,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "-5.5%"
+  "previous": "3.75M"
  },
  {
   "date": "2026-12-10",
@@ -2562,7 +2592,7 @@
   "title": "FOMC 금리결정",
   "level": "major",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "4.25%",
   "actual": "",
   "previous": "4.00%"
  },
@@ -2592,7 +2622,7 @@
   "title": "미국 CPI",
   "level": "major",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "0.0%",
   "actual": "",
   "previous": "0.17%"
  },
@@ -2602,7 +2632,7 @@
   "title": "미국 근원 CPI",
   "level": "major",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "0.2%",
   "actual": "",
   "previous": "339.90"
  },
@@ -2614,7 +2644,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": ""
+  "previous": "181K"
  },
  {
   "date": "2026-12-11",
@@ -2623,7 +2653,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
-  "epsForecast": "$4.89",
+  "epsForecast": "$4.88",
   "eps": "",
   "surprise": ""
  },
@@ -2973,7 +3003,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$15.55",
+  "epsForecast": "$15.53",
   "eps": "",
   "surprise": ""
  },
@@ -3062,6 +3092,17 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$0.24",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-01-28",
+  "time": "",
+  "title": "인텔 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$0.15",
   "eps": "",
   "surprise": ""
  },
