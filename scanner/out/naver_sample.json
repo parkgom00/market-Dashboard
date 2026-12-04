@@ -72,11 +72,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
-   "closePriceRaw": "190900",
    "accumulatedTradingVolumeRaw": "26062392",
-   "compareToPreviousClosePriceRaw": "-10100",
    "accumulatedTradingValueRaw": "5167137000000",
-   "marketValueRaw": "1116054586267200"
+   "marketValueRaw": "1116054586267200",
+   "closePriceRaw": "190900",
+   "compareToPreviousClosePriceRaw": "-10100"
   },
   {
    "stockType": "domestic",
@@ -150,11 +150,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock000660.png",
-   "closePriceRaw": "1268000",
    "accumulatedTradingVolumeRaw": "5699709",
-   "compareToPreviousClosePriceRaw": "-69000",
    "accumulatedTradingValueRaw": "7604575000000",
-   "marketValueRaw": "896221249924000"
+   "marketValueRaw": "896221249924000",
+   "closePriceRaw": "1268000",
+   "compareToPreviousClosePriceRaw": "-69000"
   },
   {
    "stockType": "domestic",
@@ -208,11 +208,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005935_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005935.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005935.png",
-   "closePriceRaw": "158500",
    "accumulatedTradingVolumeRaw": "6355645",
-   "compareToPreviousClosePriceRaw": "-6400",
    "accumulatedTradingValueRaw": "1044584000000",
-   "marketValueRaw": "127175835675500"
+   "marketValueRaw": "127175835675500",
+   "closePriceRaw": "158500",
+   "compareToPreviousClosePriceRaw": "-6400"
   }
  ],
  "KOSDAQ": [
@@ -288,11 +288,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/196170_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
-   "compareToPreviousClosePriceRaw": "-10500",
+   "closePriceRaw": "183100",
    "accumulatedTradingValueRaw": "86400000000",
    "marketValueRaw": "12756592197300",
-   "closePriceRaw": "183100",
-   "accumulatedTradingVolumeRaw": "463647"
+   "accumulatedTradingVolumeRaw": "463647",
+   "compareToPreviousClosePriceRaw": "-10500"
   },
   {
    "stockType": "domestic",
@@ -366,11 +366,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/277810_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
-   "compareToPreviousClosePriceRaw": "-83000",
+   "closePriceRaw": "513000",
    "accumulatedTradingValueRaw": "260388000000",
    "marketValueRaw": "9952127154000",
-   "closePriceRaw": "513000",
-   "accumulatedTradingVolumeRaw": "485671"
+   "accumulatedTradingVolumeRaw": "485671",
+   "compareToPreviousClosePriceRaw": "-83000"
   },
   {
    "stockType": "domestic",
@@ -444,11 +444,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/247540_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
-   "compareToPreviousClosePriceRaw": "-5400",
+   "closePriceRaw": "90000",
    "accumulatedTradingValueRaw": "37549000000",
    "marketValueRaw": "9695828160000",
-   "closePriceRaw": "90000",
-   "accumulatedTradingVolumeRaw": "407708"
+   "accumulatedTradingVolumeRaw": "407708",
+   "compareToPreviousClosePriceRaw": "-5400"
   }
  ],
  "industryGroups": [
