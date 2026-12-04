@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-04 15:49",
+ "asOf": "2026-12-05 01:56",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황]  코스피 -5%·코스닥 -6% 급락! 하루 만에 무너진 한국 증시, 하락의 시작인가 끝인가? / 다음 주 월·화요일이 중요한 이유! ㅣ하창봉 대표",
+     "publishedAt": "2026-12-04 20:00",
+     "url": "https://www.youtube.com/watch?v=5fHYkifTSVI"
+    },
+    {
+     "title": "[#긴급시황] 5거래일 연속 상승 뒤 찾아온 폭락! 예상 밖 급락장이 보내는 경고… 지금 저가 매수에 나서면 위험할까?ㅣ이주연 대표",
+     "publishedAt": "2026-12-04 18:00",
+     "url": "https://www.youtube.com/watch?v=Bq2Jrm4ofFA"
+    },
+    {
+     "title": "[#긴급시황]  오픈AI 실적 우려로 투매! 상승하던 증시 갑자기 무너졌다! / 데드캣 바운스인가? 산타랠리의 시작인가? (폭락장) 박근형 부장",
+     "publishedAt": "2026-12-04 16:00",
+     "url": "https://www.youtube.com/watch?v=vlIov_ksPQM"
+    },
     {
      "title": "[#긴급시황] 삼성전자·SK하이닉스 지금 추격 매수하지 마라! 다음 주, 12월 마지막 저가 매수 기회가 온다?ㅣ김태성 본부장",
      "publishedAt": "2026-12-04 14:30",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "한국증시 7거래일 연속 상승? 다음 주 변동성에 대비하라! 단순 조정인가, 더 큰 상승을 위한 준비인가? ㅣ이권희 대표",
      "publishedAt": "2026-12-04 13:00",
      "url": "https://www.youtube.com/watch?v=mkk6YfM166Y"
-    },
-    {
-     "title": "[12월4일 #장시작전]  AI발 암호체계 위협에 비트코인 폭락! 가상화폐주 급락·사이버 보안주, 필 반도체 3.9% 급등",
-     "publishedAt": "2026-12-04 12:24",
-     "url": "https://www.youtube.com/watch?v=qBqpJ0DwNls"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 외국인 6거래일 연속 매수! 도대체 뭘 보고 사는 걸까? AI 반도체 슈퍼사이클 다시 시작되나? ㅣ이화진 차장",
-     "publishedAt": "2026-12-04 11:22",
-     "url": "https://www.youtube.com/watch?v=XwBq-T5YMaI"
-    },
-    {
-     "title": "[#찐시황]  3~4년마다 반복되는 폭락장과 반등장!  최근 2주간의 경험을, 뼈에 사무치게 기억해야 주식으로 돈 번다!ㅣ황유현 팀장",
-     "publishedAt": "2026-12-03 20:00",
-     "url": "https://www.youtube.com/watch?v=dNaWkL3RXgI"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "고객 돈으로 신공장 짓는 이 섹터, AI 투자 중심으로 부상!!",
+     "publishedAt": "2026-12-04 19:00",
+     "url": "https://www.youtube.com/watch?v=CaaIlYb1FQw"
+    },
+    {
      "title": "[아테네] 반도체 반등의 폭? 이 변수가 결정합니다!!",
      "publishedAt": "2026-12-03 19:00",
      "url": "https://www.youtube.com/watch?v=Tw8-6BK9nSo"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "지지부진한 삼성전자, 이제 반도체에 막대한 베팅 들어갑니다!!",
      "publishedAt": "2026-12-01 19:30",
      "url": "https://www.youtube.com/watch?v=yQk0SjVP_Zw"
-    },
-    {
-     "title": "[아테네] 다들 착각하고 있어요. AI주식보다 피난 자산이 더 위험합니다!!",
-     "publishedAt": "2026-11-30 19:00",
-     "url": "https://www.youtube.com/watch?v=5CKM2CSzX1I"
     }
    ]
   },
@@ -105,6 +105,21 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.7~11)",
+     "publishedAt": "2026-12-04 19:45",
+     "url": "https://www.youtube.com/watch?v=lNawB2qu8eo"
+    },
+    {
+     "title": "폭등하기 시작한 '양자주', 얼마나 더 오를까?",
+     "publishedAt": "2026-12-04 19:00",
+     "url": "https://www.youtube.com/watch?v=zoH1ki0rvYg"
+    },
+    {
+     "title": "삼성이 하락장 속, 조용히 준비한 ‘AI 승부수' 정체",
+     "publishedAt": "2026-12-04 17:30",
+     "url": "https://www.youtube.com/watch?v=xRmw7LN7oPE"
+    },
+    {
      "title": "양자컴퓨터 시대가 오기 전 먼저 성장할 수 있는 '미래 산업' 정체",
      "publishedAt": "2026-12-04 15:22",
      "url": "https://www.youtube.com/watch?v=tZwImH4vJvw"
@@ -113,21 +128,6 @@ window.DASH.youtube = {
      "title": "7일째 오르던 '코스피'가 갑자기 폭락한 진짜 이유",
      "publishedAt": "2026-12-04 15:01",
      "url": "https://www.youtube.com/watch?v=NJUqwT2r9IA"
-    },
-    {
-     "title": "'테슬라·스페이스X' 합병 D-21, 앞으로 돈이 몰릴 곳은?",
-     "publishedAt": "2026-12-04 12:00",
-     "url": "https://www.youtube.com/watch?v=o_KuWJI3jCE"
-    },
-    {
-     "title": "다음주 월요일부터 새롭게 바뀐다는 '미국장' 23시간 투자 방법",
-     "publishedAt": "2026-12-04 10:28",
-     "url": "https://www.youtube.com/watch?v=amaNIMt14Yg"
-    },
-    {
-     "title": "세금 202조 날렸는데, 몰래 성과급 ‘3배' 올린 국민연금",
-     "publishedAt": "2026-12-03 22:30",
-     "url": "https://www.youtube.com/watch?v=5ujA5Wm8UW0"
     }
    ]
   },
@@ -169,6 +169,11 @@ window.DASH.youtube = {
    "handle": "@sosumonkey",
    "videos": [
     {
+     "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
+     "publishedAt": "2026-12-04 17:31",
+     "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ"
+    },
+    {
      "title": "AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
      "publishedAt": "2026-12-01 20:58",
      "url": "https://www.youtube.com/watch?v=QA44lGfgc1s"
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "미국주식 적립식 투자 이걸로 고민 끝? 미국 주요 지수 한번에 투자하는 법",
      "publishedAt": "2026-11-27 19:06",
      "url": "https://www.youtube.com/watch?v=8WXUg04sqKg"
-    },
-    {
-     "title": "이번 하락장 이후 올라갈 주식은 정해졌다? 기회가 될 주식들의 특징",
-     "publishedAt": "2026-11-26 17:06",
-     "url": "https://www.youtube.com/watch?v=HqQsZiSJFI8"
     }
    ]
   }
