@@ -50,5 +50,5 @@ window.DASH.dangjamsa = {
  "title": "[🔴12/04 #당잠사] 젠슨 황, 美 상원 공개 청문회ㅣ美 NSA·빅테크 “AI·양자 위협에 암호체계 개편해야”ㅣ양자컴 급등·비트코인 13% 급락ㅣ#엔비디아 #SPCX #비트코인",
  "url": "https://www.youtube.com/watch?v=7psbyr6mxfA",
  "length": 3228,
- "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
+ "status": "요약 실패 (다음 실행에 재시도 2/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
 };
