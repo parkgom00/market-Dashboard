@@ -2473,7 +2473,7 @@ window.DASH.longterm = {
      "S3",
      "S4"
     ],
-    "note": "급등 +37.0% 후 20일째 조정(-8.4%), 10일선 대비 +2.8% / 급등 +37.0% 후 거래량이 급등 때의 39%로 감소, 20일선 대비 +0.3%",
+    "note": "급등 +37.0% 후 20일째 조정(-8.4%), 10일선 대비 +2.8% / 급등 +37.0% 후 거래량이 급등 때의 40%로 감소, 20일선 대비 +0.3%",
     "new": false
    },
    {
@@ -2547,6 +2547,29 @@ window.DASH.longterm = {
     ],
     "note": "급등 +31.5% 후 29일째 조정(-8.2%), 10일선 대비 +1.5%",
     "new": false
+   },
+   {
+    "code": "CRDO",
+    "name": "Credo Technology Group Holding Ltd",
+    "market": "",
+    "sector": "",
+    "marcap": 0,
+    "themes": [],
+    "krRank": "서학개미 순매수 26위",
+    "prevClose": 113.02,
+    "changePct": 0.47,
+    "value": null,
+    "close": 113.55,
+    "ma10": 113.29,
+    "ma20": 120.44,
+    "ma60": 160.14,
+    "ma240": 173.13,
+    "ma480": 135.94,
+    "matched": [
+     "S3"
+    ],
+    "note": "급등 +47.1% 후 41일째 조정(-48.6%), 10일선 대비 +0.2%",
+    "new": true
    },
    {
     "code": "CCI",
@@ -2720,7 +2743,7 @@ window.DASH.longterm = {
     "sector": "",
     "marcap": 0,
     "themes": [],
-    "krRank": "서학개미 순매수 40위",
+    "krRank": "서학개미 순매수 49위",
     "prevClose": 3.88,
     "changePct": 1.55,
     "value": null,
@@ -2745,7 +2768,7 @@ window.DASH.longterm = {
     "themes": [
      "우주"
     ],
-    "krRank": "서학개미 보관 36위",
+    "krRank": "서학개미 보관 35위",
     "prevClose": 58.56,
     "changePct": 2.68,
     "value": null,
@@ -2797,7 +2820,7 @@ window.DASH.longterm = {
   },
   "us": {
    "asOf": "2026-12-03",
-   "scanned": 560
+   "scanned": 558
   }
  },
  "kr": [
@@ -4494,7 +4517,7 @@ window.DASH.longterm = {
    "sector": "",
    "marcap": 0,
    "themes": [],
-   "krRank": "서학개미 순매수 39위",
+   "krRank": "서학개미 순매수 43위",
    "prevClose": 376.83,
    "changePct": -0.79,
    "value": null,
@@ -4839,7 +4862,7 @@ window.DASH.longterm = {
    "sector": "",
    "marcap": 0,
    "themes": [],
-   "krRank": "서학개미 순매수 32위",
+   "krRank": "서학개미 순매수 40위",
    "prevClose": 147.84,
    "changePct": 11.32,
    "value": null,
@@ -4932,19 +4955,19 @@ window.DASH.longterm = {
    "marcap": 0,
    "themes": [],
    "krRank": "",
-   "prevClose": 523.16,
-   "changePct": 0.95,
+   "prevClose": 521.56,
+   "changePct": 1.26,
    "value": null,
    "close": 528.14,
-   "ma10": 520.95,
-   "ma20": 520.69,
-   "ma60": 497.63,
-   "ma240": 489.03,
-   "ma480": 467.25,
+   "ma10": 519.52,
+   "ma20": 519.18,
+   "ma60": 496.13,
+   "ma240": 487.54,
+   "ma480": 465.82,
    "matched": [
     "L4"
    ],
-   "note": "07/07 3년 내 최고가 후 -16.9% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -3.3%)",
+   "note": "07/07 3년 내 최고가 후 -16.9% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -3.0%)",
    "new": false
   },
   {
@@ -5278,7 +5301,7 @@ window.DASH.longterm = {
    "themes": [
     "바이오"
    ],
-   "krRank": "서학개미 순매수 31위",
+   "krRank": "서학개미 순매수 44위",
    "prevClose": 482.4,
    "changePct": -1.01,
    "value": null,
