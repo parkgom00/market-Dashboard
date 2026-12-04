@@ -47,9 +47,9 @@ window.DASH.usmarket = {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 20.56,
-   "changePct": 11.38,
-   "changeText": "20.56 (+11.38%)"
+   "close": 20.5,
+   "changePct": 11.05,
+   "changeText": "20.50 (+11.05%)"
   },
   {
    "group": "주가지수",
@@ -81,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 105.27,
-   "changePct": 0.22,
-   "changeText": "105.27 (+0.22%)"
+   "close": 105.28,
+   "changePct": 0.23,
+   "changeText": "105.28 (+0.23%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1321.9,
-   "changePct": -0.28,
-   "changeText": "1,321.90 (-0.28%)"
+   "close": 1321.6,
+   "changePct": -0.3,
+   "changeText": "1,321.60 (-0.30%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 161.07,
-   "changePct": 0.3,
-   "changeText": "161.07 (+0.30%)"
+   "close": 161.14,
+   "changePct": 0.35,
+   "changeText": "161.14 (+0.35%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 82.68,
-   "changePct": -1.99,
-   "changeText": "82.68 (-1.99%)"
+   "close": 82.64,
+   "changePct": -2.04,
+   "changeText": "82.64 (-2.04%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 90.94,
-   "changePct": -2.15,
-   "changeText": "90.94 (-2.15%)"
+   "close": 90.93,
+   "changePct": -2.16,
+   "changeText": "90.93 (-2.16%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3669.0,
-   "changePct": -2.7,
-   "changeText": "3,669.00 (-2.70%)"
+   "close": 3671.9,
+   "changePct": -2.63,
+   "changeText": "3,671.90 (-2.63%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
    "close": 5.58,
-   "changePct": -0.7,
-   "changeText": "5.58 (-0.70%)"
+   "changePct": -0.71,
+   "changeText": "5.58 (-0.71%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 51135.19,
-   "changePct": -3.08,
-   "changeText": "51,135.19 (-3.08%)"
+   "close": 51190.66,
+   "changePct": -2.98,
+   "changeText": "51,190.66 (-2.98%)"
   },
   {
    "group": "원자재·기타",
@@ -518,6 +518,48 @@ window.DASH.usmarket = {
    ]
   },
   {
+   "name": "메모리·스토리지",
+   "changePct": 5.21,
+   "why": "",
+   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
+   "usStocks": [
+    {
+     "ticker": "SNDK",
+     "name": "샌디스크",
+     "changePct": 12.27
+    },
+    {
+     "ticker": "MU",
+     "name": "마이크론",
+     "changePct": 5.78
+    },
+    {
+     "ticker": "WDC",
+     "name": "웨스턴디지털",
+     "changePct": 2.04
+    },
+    {
+     "ticker": "STX",
+     "name": "씨게이트",
+     "changePct": 0.75
+    }
+   ],
+   "krStocks": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
+     "strength": 3
+    },
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
+     "strength": 3
+    }
+   ]
+  },
+  {
    "name": "네오클라우드",
    "changePct": 5.09,
    "why": "",
@@ -682,43 +724,6 @@ window.DASH.usmarket = {
      "name": "삼성전기",
      "link": "AI 서버용 MLCC와 FC-BGA 기판 공급",
      "strength": 2
-    }
-   ]
-  },
-  {
-   "name": "메모리·스토리지",
-   "changePct": 2.85,
-   "why": "",
-   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
-   "usStocks": [
-    {
-     "ticker": "MU",
-     "name": "마이크론",
-     "changePct": 5.78
-    },
-    {
-     "ticker": "WDC",
-     "name": "웨스턴디지털",
-     "changePct": 2.04
-    },
-    {
-     "ticker": "STX",
-     "name": "씨게이트",
-     "changePct": 0.75
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "005930",
-     "name": "삼성전자",
-     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
-     "strength": 3
-    },
-    {
-     "code": "000660",
-     "name": "SK하이닉스",
-     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
-     "strength": 3
     }
    ]
   }
@@ -1075,7 +1080,7 @@ window.DASH.usmarket = {
     "name": "샌디스크",
     "usd": 1104591134,
     "etf": false,
-    "changePct": null
+    "changePct": 12.27
    },
    {
     "rank": 30,
@@ -1413,7 +1418,7 @@ window.DASH.usmarket = {
     "name": "샌디스크",
     "usd": 12679235,
     "etf": false,
-    "changePct": null
+    "changePct": 12.27
    },
    {
     "rank": 22,
@@ -2290,6 +2295,13 @@ window.DASH.usmarket = {
     "p": -0.44
    },
    {
+    "t": "SNDK",
+    "n": "Sandisk Corporation",
+    "s": "기술",
+    "c": 129.6,
+    "p": 12.27
+   },
+   {
     "t": "BMY",
     "n": "Bristol-Myers Squibb Company",
     "s": "헬스케어",
@@ -2347,6 +2359,6 @@ window.DASH.usmarket = {
    }
   ]
  },
- "staleNote": "시세가 늦게 들어와 제외한 종목·업종: 2개",
+ "staleNote": "시세가 늦게 들어와 제외한 종목·업종: 1개",
  "briefStatus": "AI 브리핑 생성 실패(다음 실행에 재시도): gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and  | gemini-3.7-flash: HTTP 429 You exceeded your current quota, please check your plan and  | gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and  | gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and "
 };
