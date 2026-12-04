@@ -47,9 +47,9 @@ window.DASH.usmarket = {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 20.5,
-   "changePct": 11.05,
-   "changeText": "20.50 (+11.05%)"
+   "close": 20.16,
+   "changePct": 9.21,
+   "changeText": "20.16 (+9.21%)"
   },
   {
    "group": "주가지수",
@@ -81,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 105.28,
-   "changePct": 0.23,
-   "changeText": "105.28 (+0.23%)"
+   "close": 105.23,
+   "changePct": 0.18,
+   "changeText": "105.23 (+0.18%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1321.6,
-   "changePct": -0.3,
-   "changeText": "1,321.60 (-0.30%)"
+   "close": 1321.75,
+   "changePct": -0.29,
+   "changeText": "1,321.75 (-0.29%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 161.14,
-   "changePct": 0.35,
-   "changeText": "161.14 (+0.35%)"
+   "close": 161.11,
+   "changePct": 0.33,
+   "changeText": "161.11 (+0.33%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 82.64,
-   "changePct": -2.04,
-   "changeText": "82.64 (-2.04%)"
+   "close": 82.69,
+   "changePct": -1.98,
+   "changeText": "82.69 (-1.98%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 90.93,
-   "changePct": -2.16,
-   "changeText": "90.93 (-2.16%)"
+   "close": 91.0,
+   "changePct": -2.09,
+   "changeText": "91.00 (-2.09%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3671.9,
-   "changePct": -2.63,
-   "changeText": "3,671.90 (-2.63%)"
+   "close": 3676.8,
+   "changePct": -2.5,
+   "changeText": "3,676.80 (-2.50%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.58,
-   "changePct": -0.71,
-   "changeText": "5.58 (-0.71%)"
+   "close": 5.59,
+   "changePct": -0.59,
+   "changeText": "5.59 (-0.59%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 51190.66,
-   "changePct": -2.98,
-   "changeText": "51,190.66 (-2.98%)"
+   "close": 50999.11,
+   "changePct": -3.34,
+   "changeText": "50,999.11 (-3.34%)"
   },
   {
    "group": "원자재·기타",
