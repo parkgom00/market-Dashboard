@@ -1,15 +1,45 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-04 20:12",
+ "asOf": "2026-12-04 20:15",
  "kr": {
   "news": [],
   "feature": [
+   {
+    "title": "[ETF 특징주] 미국 'NSA 경고' 불안감에 암호화폐 ETF 직격탄",
+    "src": "뉴스핌",
+    "ts": "2026-12-04 16:44",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TeTdJeFlILTNJVlpVQ2NnTFVybk5TX0F0RGF4MzN5T3ZrSTg5aV9vZ0J4WjlMa1ZnM2JYbWlFTmpVb0xHOS1yX1RFcDdnZGo2d2tHSmhERHFVbXZK?oc=5"
+   },
+   {
+    "title": "[ETF 특징주] 中 '국가대표팀' 11월 ETF 역대 최대 640억달러 매수",
+    "src": "뉴스핌",
+    "ts": "2026-12-04 16:14",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wTm1PdHNFTkFjUDNab1lSTWota0s3QS1zMV96cldGUjVrQktmY3dMUVc5LTJVZGpOWTJYRlNwZXR1YnFTQXl5TFlLOVh0VmJQbGVURmJJd1ByS1ZE?oc=5"
+   },
+   {
+    "title": "[특징주] 양자컴·보안주, 암호체계 우려에 상승했다 하락장에 혼조(종합2보)",
+    "src": "매일경제 마켓",
+    "ts": "2026-12-04 16:08",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jMVFLSko1TDNUZDdDaENmY2ZfMGZPQnk2NE40Zmc3eVIzWUdreDlyTkRDa3NuT1pmV2o5Tl9JLW9XR3pZSXNZeURPcjYtc0xWY1E?oc=5"
+   },
+   {
+    "title": "[12.04] 증시 마감시황 및 오늘의 특징주",
+    "src": "네이버 프리미엄콘텐츠",
+    "ts": "2026-12-04 15:48",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2RtSDhELTc2VG5pWDhHSEpxMTRyekR1Nm13UWR3YW5CbGlFOXlZVGkxY3lld3VLRmhoaktDWU1SbzZNeDF5WVVmQXU4NmdJWG5WZ0E3VUgwaHo0OUtaeS14MGtTU3dJN2tNZ1hkdU5kZGJYOERyVTNHWXFleldMMg?oc=5"
+   },
    {
     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)",
     "src": "연합뉴스",
     "ts": "2026-12-04 15:45",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BUEo4NDFxd1ZITWhtbmlCc0h2MFlTbDI0ODR6dUFmbkFvckxqU280SFlEek0ycVpZa3VTQlRNMmJ4bWJRMFJGbGVtUjcySURsTnhVc1FLdlltR2vSAWBBVV95cUxONHNYREN0aVpuWGpTMXUwUmJkaWVhUVdhOXNoSUlXRFhpODhaY0hRdjEyaGt6akRDMWg2YXk5NWctT1BtMTlXZHQyLUxyWnBLU1lUcVBQN2ZLcXBJUUwyOTU?oc=5"
+   },
+   {
+    "title": "벡트로보틱스, 美 AI 초전도체 플랫폼 사업 부각…4% 상승 마감[특징주]",
+    "src": "이데일리",
+    "ts": "2026-12-04 15:38",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWTBrLXhQamM2ZzZqd0liOTNEY2tEazllODRaWTFURjlvWWI4ZHRhZV9zTGdYZVhWUVJMcUFZck1NU0RDY0FkUEFkQm5IRTg2N2xhWkVibjg0cFJmVUtQVUtZUGlhckJTM0puNjI0R3NuOUd1X1pHNzZoMGFhMnA4SA?oc=5"
    },
    {
     "title": "[특징주] 오픈AI 성장 둔화 우려에 삼성전자·SK하이닉스 하락 전환",
@@ -22,12 +52,6 @@ window.DASH.live = {
     "src": "아주경제",
     "ts": "2026-12-04 13:52",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUck1UcUNOX21BSklPUjdPSTZPSEI0MnJIMG43dldRU1FhRXFxdUhHeVdKTjYtWDNVdnh5bVlMX2xVX04xcmZXckpkSV9zbW5IR2NKYUhxNUY4UdIBWEFVX3lxTE9YLUE3dy04OW04Tkw3eWdmamxERTFlZ1VicXA0RElXTXU3N3VkM01ORmxPemlKRWoyNlZFLVN2SUZkZEY1ZVdubk81bG9abnd6VWMxTFBmLWY?oc=5"
-   },
-   {
-    "title": "[특징주] 코오롱티슈진, 美 임상 결과 불확실성에 15% 급락",
-    "src": "www.ebn.co.kr",
-    "ts": "2026-12-04 13:20",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYT01ZaGV0dlNuWDBZczNxbzROMk8xX3Q4VExfLTkwa2Q0b0U1bktzRFJlZy1GeThRMk9rcHZTcWg0Y0kwcENiWVJYU3R3NFNoQ0ZuT0xxbTlsZ1YwMWR4cWFPbWxzTUh1?oc=5"
    },
    {
     "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환",
@@ -54,16 +78,16 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56WWJEWlNSOEwza2pvOXQ3RVF5YnlNelhTbzJJQldDNmlrNmRVZmlLdE11Vk56ZHlnRXdrbjFPZjk1RlpQa0JmWms1VkZRcnJMZXEwSGpmYW13cDZJTUdJcXpIeEtNeTJzbmxKVnFn?oc=5"
    },
    {
-    "title": "[특징주] 코나아이, 지역화폐 예산 확대에 3거래일 연속 강세",
-    "src": "비즈트리뷴",
-    "ts": "2026-12-04 11:52",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aSlVRVl82c1ZNSzdpSHU3X0Z5Wi1VNzdPWGpRTlY4NkVtR2QtbHUwUDMyTzBPSC1GVnBfN3BOQWl5NWZZRWNhbXZQaVFmSVg0bHA0WDQ1clpnX1pDQmZpRnBmc1Y1VzYzNzdscFM0Ykk?oc=5"
-   },
-   {
     "title": "12월 4일 오전장 특징테마/특징주",
     "src": "네이버 프리미엄콘텐츠",
     "ts": "2026-12-04 11:28",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkVvUF9DN2dEQjBrRVpCLWxLZVlDN05CbHhhbUF6cFBJal9GdWhod1RIZFJhNTEtUE1HUWJfMXVnSjN4ZTByRWVBeWZ4NXluN1dueWxGRjllMnNCM1NKcTZMYXVoSHREZWhsTVE0b2VYb2V5dEQ5bWRURGczNm9QeTJTT0NpZ09ISThB?oc=5"
+   },
+   {
+    "title": "[특징주] AI 암호체계 위협 우려 확산에 보안株 '불기둥'",
+    "src": "뉴스웍스",
+    "ts": "2026-12-04 10:43",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5USlQwc3M3UTdleHhyMy05SWpCcEk2QVpBbEhlX1B1cnBqX29RVG50Q1hBQklFdzBpY0tYZHVtRVNFbGR6V0xlTGtHZzBiSE8yTXlSMk1sT1hoMzI4c1VPWWRyaDB3LTRHSVh2U01fVdIBc0FVX3lxTE5iS2U5enlqUVhDRVZmM29TVHBHTzh4SVNkQ1Vmblk3emlpZVBKZ3BiWEV6TWw0dGx3S25NYVI4Ym56Q3U0MWRkU2lhaUdBTkNtLVFYM3VOaTkydXlGNVpNcW41MHhhTmhPMHRCdHlhRlZHMEk?oc=5"
    },
    {
     "title": "[ET특징주]코나아이, 지역화폐 예산 확대에 상승세",
@@ -108,16 +132,16 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlBEMW91VXM5LWJrb2JnVTY5Umotc1ZYcEZUTnBLaFZlRHh5OFRjY2pZQWdlV04tWmFJTUwxV0VYQVJoWWhTbGs3ejNVWHZiOXZGTTBfOVpMZXNRckR0RkxYRnpRT21kOVRJRGFGay1kQ3N3dzdCTEFraGszZHE5dUp6Um9iM0ty?oc=5"
    },
    {
-    "title": "[특징주] 코나아이, 지역화폐 예산 2조5600억원 확정.. '강세'",
-    "src": "글로벌이코노믹",
-    "ts": "2026-12-04 10:06",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2hEM0ZMS2hFd0RtemlJcTdyLUk3TElOaEpSeUtneDJjdXg0YUExT0dTem5JOTE1RnBUUDlDNE84Uk9oTkhOZHdqZlBRaHFmcTZiMEZxSWNCdElMRm5XcmFxYkNoZ0YwM0RtX01QbUhiNkd0aDVfM2JOX3FwczFHTVBLd1JWbXpl?oc=5"
-   },
-   {
     "title": "[특징주] 삼성에스디에스, 자사주 소각·AI 사업 기대.. '강세'",
     "src": "글로벌이코노믹",
     "ts": "2026-12-04 10:06",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNek8zNWdFTHRmNU9IdERGUFBKOGpEOTJiVy1wdlZ2RXItN2N3azFNR2RZTFUxR01vVlhqamJUNmVkS3c2TFVWamlHVEdaODVHQmlEcDBGTUJqR2ZaZ2haTWRsamljUnI3VE82U2VNX3ltMTlKNWhfMF9RRkVDNWppVDBLUjN0b1Q3?oc=5"
+   },
+   {
+    "title": "[특징주] 코나아이, 지역화폐 예산 2조5600억원 확정.. '강세'",
+    "src": "글로벌이코노믹",
+    "ts": "2026-12-04 10:06",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2hEM0ZMS2hFd0RtemlJcTdyLUk3TElOaEpSeUtneDJjdXg0YUExT0dTem5JOTE1RnBUUDlDNE84Uk9oTkhOZHdqZlBRaHFmcTZiMEZxSWNCdElMRm5XcmFxYkNoZ0YwM0RtX01QbUhiNkd0aDVfM2JOX3FwczFHTVBLd1JWbXpl?oc=5"
    },
    {
     "title": "[특징주] 코오롱티슈진, 美 임상 3상 결과 앞두고 16% 급락",
@@ -126,28 +150,10 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44YlV5NFVTTjlaMjh0X25zUG9ZbVV5eE4yc0xVZlVUajBDV0xaZ055VXF4VS1wOUhrSzFhUjFTRXNCZWhuVE9GbUp5M1FZT3BUM1E2ck44NWVJWndp?oc=5"
    },
    {
-    "title": "[특징주] SK하이닉스, 미국 반도체 훈풍에 6%대 강세…삼성전자도 21만원선 회복 시도",
-    "src": "센머니",
-    "ts": "2026-12-04 10:02",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNnFHY1gwc3F4dVp4SzBOODhyRFJ0WmVhWGtzX2lWNVNDblE5MUFmcEVCSFVWYnUtbUR2SnhPRlBoZUc0LXJ5aVplanI4YV9fWjVYMFg5NlM3LTBLdUlmMEtGWjJHeVhUcnZ0Ng?oc=5"
-   },
-   {
-    "title": "[특징주] 라닉스, AI발 암호체계 무력화 우려에 상한가…보안株 동반 강세",
-    "src": "아주경제",
-    "ts": "2026-12-04 10:01",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pODI4eGItaXZiNkVQcDNTckFmYXFxRTZNbnU3NEptT0Rpa1MydFlOQXRad1FycExlS0daQkQ2RFl1RDBnM3BiNklqLWhoYU53dkExZzdrcFc5Z9IBWEFVX3lxTE8wLTRNcWNrcHVmaXpBZXhfMllkWmVZdjFCUjFydEwxNTZWSlRjbHpJOXBuZTNwdm5nWV9tVmFRNll6ZHU4X2x3bEhPcHN2LWdYbzZPVXdXSlc?oc=5"
-   },
-   {
     "title": "[특징주] SK하이닉스, 한 달 만에 140만원 회복…삼성전자도 3%대 상승",
     "src": "뉴스핌",
     "ts": "2026-12-04 09:54",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11c2d4M09waWJsbHJxMlNWYlBaUkR6SFd0T0UyTVVMRzM5X2VMcHNYWGhCWmJCaWRWWGgybzFkRTE5cUpoaUFhLWVBM1NFbjROUEpXR0xxSTl1SW8x?oc=5"
-   },
-   {
-    "title": "[특징주] 코나아이, 지역화폐 예산 확대에 4%대 상승…사흘째 강세",
-    "src": "브릿지경제",
-    "ts": "2026-12-04 09:52",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByalhfUVR1Nk9EN0JYQXRvMXpVRnNIblBfX3FOQ3Z2U2V0ZllDTWx2bjdFT2x0RFU1U2dOeUUxY2xQc3ljZlVfRUk3aWxXeE1MdGpCcEtyZG41QQ?oc=5"
    },
    {
     "title": "[특징주] 보안株 '급등'⋯AI 해킹 '보안 투자' 기대감",
@@ -234,12 +240,6 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjJPWEhLaEFLVmIwT3FlTkZuNzFKNkU2RU52Uk9zUGNZLTdrV3VpcGRJTnd0a2pjZ1BzSXhzY1o0RVpmcHVkaUZ5QzdsWWpQTEU4R0UwaWJyc2VuaUk3Q29Ock5UQ2hyaUdkYTBZSUc0cFg5R00xZTVUeE5QYTBIbzA3aWtEeXl40gGcAUFVX3lxTE8wTVprMkFrRUJNbjdnNENIWkpZbkNzWnFGTGp2bVViTmJpOTJTWVRGaEhqWXMtbVJNTnQ5ZG9NTUNhYUhHRW5WRkYyc1JjVVh3Q2Jvc2tzLVZhUEltOVFfSE5FWlZ3TW01a3N2WVc3TDVnb2Nrd3JMMjJCYU94WXRoa3gteDE3ME5qN056NzY2Z1NLQzlGVlk1RHlicQ?oc=5"
    },
    {
-    "title": "[특징주] 양자컴퓨팅·보안주, 美 암호체계 전환 기대에 강세…엑스게이트 29%대↑",
-    "src": "브릿지경제",
-    "ts": "2026-12-04 09:27",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJaUVHMzVLZW9XUDNvZkVuTkp6RVIxa01uZk1kV1NmSm1jMlhiRzFTRERaVXFLOW40V1IyR2NnNVIwcWt6bjZtTzNFdTl6cTJlMjZLUUtOa2tOQQ?oc=5"
-   },
-   {
     "title": "특징주, 빛과전자-통신장비 테마 상승세에 5.94% ↑",
     "src": "매일경제 마켓",
     "ts": "2026-12-04 09:25",
@@ -248,97 +248,97 @@ window.DASH.live = {
   ],
   "market": [
    {
-    "title": "AI 우려에 증시 급락부터 삼성 낸드 1위까지 이시각 주요뉴스",
+    "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓",
+    "src": "한겨레",
+    "ts": "2026-12-04 19:34",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5"
+   },
+   {
+    "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락",
     "src": "연합인포맥스",
-    "ts": "2026-12-04 15:50",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vNkdLOEFLRmNSWVp1VS1ZVXJ6c2xabjdWaFpFNkFNVnc3LU9pdkswUm8zc19QMlhPZThiTWZVQ1BHdmhhbUtLVks5QzMzTnVTTTFPT2tEdmNBbFBnRUNwUV93QTltVFc1RkwzLVpMTzXSAXRBVV95cUxQdU4wYWlZckxtTjl5MU1vbkNFdElHbGFsd05jcUVVVnVqTG5ZNHUyWjJ6X25ER09xNTdUWWxRb2F6UnUxdHY1RTN3NmN5aEc0M0dFTnFmVnhmUmFzQ1JoV09tUTdaWDlUQW1TbkMxcHlrZUJhNw?oc=5"
+    "ts": "2026-12-04 19:16",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pVXZZTG1oZGlyYWI0RWtNUGtxalF1R2ZGZVk5M3F3RDdPTGVVWmFQM1A5RWhkeDlvUFJiMXJkY014aGhBMVdSdzhrZ05WMlZqeHo2S1Y4YzQzdlpkOTZKbnhWeWVPRGl2Qy1PMWt2X0E?oc=5"
    },
    {
-    "title": "증시 급락",
-    "src": "뉴스1",
-    "ts": "2026-12-04 15:50",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13VjlKNEtITVRxeUxMcm9pUlAwdGNxLXRLVU5qRWlvTnNRckxFNlVjT2hXOWh0YWVuS0RRTE96NjRlVlA5aDNOQ3dhVQ?oc=5"
+    "title": "'오픈 AI발 충격'으로 코스피 5%대 급락...5,300선 반납",
+    "src": "YTN",
+    "ts": "2026-12-04 18:36",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUUpfNldsU0xNWklmOE1jeWRaaDRaaDBkRzdGeGtXUXVxSG01aVRxOXZEMVhzdURORW5QN3pnTmhzbjJSMEpFYjJlejZZQ1FzaTEyX3FQUWN2c0dPUnc?oc=5"
    },
    {
-    "title": "'검은 금요일' 코스피 5%대 급락...양 시장 매도 사이드카",
-    "src": "조세일보",
-    "ts": "2026-12-04 15:50",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QY1kyaC1OdlV5QmFteWU5LTMzb1gwYm5SS0FrN0hnZGo2dFkyT2tXR3JjNE5oTzFUNEh4QW1wNFJSX0JOcnkxREswNVNYbDBhQ3BqX3hfUF9zOHpKSHlHa2g1UGhIaGRiRVNVb3lYZ1FvVmln?oc=5"
+    "title": "코스피 5% 급락…오픈AI 성장 둔화 우려",
+    "src": "코리아리포트",
+    "ts": "2026-12-04 18:32",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94QkR2VEZZRjJwU0xPY19IMzYyQlVDQ1lBLVd0a1BnUDRlc3RNcGtNTmZoOWIwM0dnS2xmeUJudjkzdW9PV3lmbXF3TFhBZW5oM0ZwRURnSFZZQldRMmtzbTQzMVJNTlVQM2xpSXY0aVc?oc=5"
    },
    {
-    "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
-    "src": "아시아경제",
-    "ts": "2026-12-04 15:48",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HZlBqdzh0NVdwWDcwZlpnTUJDU0Z2Nm1fRGtTWGYxVEt3azNGV0VlQ0NzcXhJRmlyZTdiV2lNS2JQTHpFbnZMakN3RWVmMU90bWxLY0t4V2RWMWZ4YjBTNQ?oc=5"
+    "title": "[중국증시-마감] 미·중 갈등 심화 우려에 하락",
+    "src": "연합인포맥스",
+    "ts": "2026-12-04 18:06",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KWFdHNU1KcHAxN1RjU0hzU2lqaGVtN2tGRTMxQlFzZkk3ajBHNkhHYjlDaU50dTU3MkZCUzJqdFAtS04tRGhPQl9iY3FVTXlIRGJfeE03b3Ewbnc5YUdzVVBvcXRNS0ZTak42V2tRYm8?oc=5"
    },
    {
-    "title": "외인 '팔자'에 후반 급락…코스피 5200선 마감",
-    "src": "뉴스드림",
-    "ts": "2026-12-04 15:48",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9feWdrdUF5RTZFLWFjLTZxU1Q2Ni0xOGkydG90QlptVnpnbnRoUVFEMk1za19qOVR2MUhieE9MQlpKWEp4TlJqUk5XZkkxWFBVUGZsTUYxUFM3Sy1ta1U1Si1Ia2NvNmdwYnZj0gFuQVVfeXFMUEFYV3pyRDh2U1ZJQ3RHWTVjeEhFemMwWXNHbnlLZTAtaHB0U2JkNkZfZk02TXdDSE1Wc3dEdmlEdWdPd1VxWURQb3hBSnFzMzNuMFRyQWpiMXhsRW1aNVdVU2p6OTdCUnBCazBubXc?oc=5"
+    "title": "\"이번엔 진짜 반등인 줄\"…삼전닉스 급락에 개미들 '멘붕' [분석+]",
+    "src": "한국경제",
+    "ts": "2026-12-04 18:03",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5raHplcFkyTUxGcksweVpOOTRKR011R054ZmhiSjVlOGdUYVRlbEdtdC1qRDIwalYxWnFVWmdheV91WmJ0b3lHekhETE95dG9vQWNIWHJCODJCUQ?oc=5"
    },
    {
-    "title": "코스피 5,300선 무너져…급락 마감",
-    "src": "뉴스1",
-    "ts": "2026-12-04 15:47",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PX2Fiazl6Z21XUE5Cekh5blNxTEtNRmhRMmhOOVBYcEJGSGxiOS10RThCb0ltMVE5X2I3V25nV1piU1ZSZ1JaYzdYdw?oc=5"
+    "title": "코스피·코스닥, 오픈AI 쇼크에 5%대 급락 마감",
+    "src": "연합뉴스TV",
+    "ts": "2026-12-04 17:52",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15d3pNSjFMZVhhdlNKWXhETmlEcHl3djloZXVYcUZ1VWtqQlRFM1FNMUVKMEZfQ2JMTUpydUQzMExjUnRKOEY1VGpnZF9DQTdLdXZwWHU3N0lrLUV2WmpSamJjWkhUUUk?oc=5"
    },
    {
-    "title": "코스피 급락 마감",
-    "src": "뉴스1",
-    "ts": "2026-12-04 15:46",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlNnlPRHRIMGFqTk1SNnJxQUtqYlZyMmlGNnlOaVUwZUVJM0NndDl3Wnhmd3Y4Nk9ldDlFQ3hwR3Jqd3Fud09EV2ZKMA?oc=5"
+    "title": "‘오픈AI 쇼크’에 코스피 5% 급락… 삼성전자·SK하이닉스 6%대 급락",
+    "src": "여성신문",
+    "ts": "2026-12-04 17:50",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54R3ltVUxFVHFMN2NPeG10cUlEYS1Bc0NHejVnNmRUZkp6VUZLUkxWcnBGbEFsWlFoSFdwLWhXMnQ3YVJVcUhXbzdxZURla3M2YUpFZ0E5R05BLUVNaldqUWMyLUZMV05GTkw4ZTV0UXNObmfSAXNBVV95cUxOeEd5bVVMRVRxTDdjT3htdHFJRGEtQXNDR3o1ZzZkVGZKelVGS1JMVnJwRmxBbFpRaEhXcC1oVzJ0N2FSVXFIV283cWVEZWtzNmFKRWdBOUdOQS1FTWpXalFjMi1GTFdORk5MOGU1dFFzTm5n?oc=5"
    },
    {
-    "title": "[시황발자국] 12월 4일(금) 마감 시황 : '오픈AI 쇼크'에 양 시장 매도 사이드카 발동! 코스피 5,241선(-5.01%)·코스닥 711선(-5.92%) 급락 마감",
-    "src": "네이버 프리미엄콘텐츠",
-    "ts": "2026-12-04 15:44",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0FHOWZidFNpSUhSbHdNVWVDNVdNT3UwSkRUVXF4Sy1TYXRrU3BCX1p6V0d1anZGalA1MnN5WExRR1NZa0duQlFobDlOOTdNc044dEl6cGZBUl9JOHFfTFhVME5BUDlxczd6V3pnQkdmUGR6eVJEQVlDTzVYSTFWbTdpeEMyZXZr?oc=5"
-   },
-   {
-    "title": "코스피 276포인트 폭락…5,241선 마감",
-    "src": "뉴스1",
-    "ts": "2026-12-04 15:44",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3TEVsVDBYTVV3ZTY3eC1CLWxqem1sS2JXazBkU1FOam1tQlB6SzZ0U0d2bDZMVzlXLXJvYTRNeklWRXRoNXZoTW9lVQ?oc=5"
-   },
-   {
-    "title": "국내 증시 동반 급락…코스피 5% 하락",
-    "src": "뉴스1",
-    "ts": "2026-12-04 15:43",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hcndweG9sNEtYcTRad2V2MmgxOURuV1A0dW9SLWZrMFlDWTZwVzZwQndRTHM3cjlYX0FEVldHT0c1ZC1WRkY1ZF82OA?oc=5"
-   },
-   {
-    "title": "코스피 5% 급락…5241선 후퇴",
-    "src": "뉴스1",
-    "ts": "2026-12-04 15:43",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JeUktVzZBS1RwNjRGT3JSdEphZlpNRGRaWTBkU0p3TGMyNXdndi0wX3BhazdYNU1hWVR2S3ZmcDRtYU1wLWN5N1VJTQ?oc=5"
-   },
-   {
-    "title": "증시 급락에 증권사 3분기 순이익 60% 급감…4분기 전망도 ‘먹구름’",
-    "src": "데일리e뉴스",
-    "ts": "2026-12-04 15:42",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wMFB0cmx5NG1wMmlUeHotbE5ZWUZONFk1MW5rX3JWTHY4b2d4TXhMR1FfaDdoRGl5TnN2Z0V1MUJoa3dCQUZpbTdVYkxnNkp1N25VTVVZWHQ4YmtTQWNRdXo5ZWRUNHpucU1SNzhXQQ?oc=5"
+    "title": "[‘클릭’ 증시] 오픈AI 매출 정체 충격...코스피 5%대 급락",
+    "src": "공공뉴스",
+    "ts": "2026-12-04 17:48",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pZV95dWhFd0ttd0luVm81b3U0VmpTa1lfZkVOTk1pZXo0MXItdTY2YS0tUklLRzFSS0ZkRzRJd25jWi1kWkZCem80dHJGWDY5c0ZfWDViZjI3aExmc1NlY3lyWmxNbDdQT1dMdDhR0gFuQVVfeXFMTmllX3l1aEV3S213SW5WbzVvdTRWalNrWV9mRU5OTWllejQxci11NjZhLS1SSUtHMVJLRmRHNEl3bmNaLWRaRkJ6bzR0ckZYNjlzRl9YNWJmMjdoTGZzU2VjeXJabE1sN1BPV0x0OFE?oc=5"
    },
    {
     "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
-    "src": "KB Think",
-    "ts": "2026-12-04 15:40",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oT1ZQbVpQV01TTEJzdkc5bFIwVS1FQXZWWUtReEdkeVFaUFNZb0ZzUUFPdWhKWktnRnhWalJmc0l5VXJlNVlPTHJzMFFRWUowMGlYYWk2azU0Z2FHMWVvOU9QdHRrNzBvVUliQUVycUZidw?oc=5"
+    "src": "연합인포맥스",
+    "ts": "2026-12-04 17:45",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Ymd2LS1jTUU4TTFvXzE4WlF5dHp3aHk1Zkc0N09Ub0JCSnQ2YjdnbEVkOUFoWDRhNWRSamVrMnVFZWtfTEJaSjJvYm1xQ3VjUVZtTm02bmZaQ1VXcXNqTmJvZFFYdEduSlNDZ3h1b1VXYTha0gF0QVVfeXFMTjViZ3YtLWNNRThNMW9fMThaUXl0endoeTVmRzQ3T1RvQkJKdDZiN2dsRWQ5QWhYNGE1ZFJqZWsydUVla19MQlpKMm9ibXFDdWNRVm1ObTZuZlpDVVdxc2pOYm9kUVh0R25KU0NneHVvVVdhOFo?oc=5"
    },
    {
-    "title": "코스피 5% 급락…양 시장 매도 사이드카 발동",
-    "src": "스트레이트뉴스",
-    "ts": "2026-12-04 15:40",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TcDVJSlRvWFVzVzAxQmxLYjNjX1pTSThoR0dBSnQ4cXBkQnJpNFJWR2J2b2dSWVJMa3JQZHhmMTI4TDVBMkVyNjVOaGNXUFFlY1lNS1lSR0VodGlUSUdENnpwTmhWOWgwOVlucWRBYTgzdDTSAXdBVV95cUxPT0dWZWJkc1ZDRjFRb3BuNEdPQkN1cm9INDV5YVJTVlozYWh5R1NmdWRKcnVkVXp4aE0tZXlEbWM4MGxCVFA3MFZvU3JYYkRFUm5SX0pmbW1XVFFMZUFFYnJUSzBkdkR2bGFjb1V1VkNFUXhXSktHZw?oc=5"
+    "title": "[1204마감체크] 코스피, 오픈AI 쇼크에 5% 급락… 5200선 후퇴 By 인포스탁데일리",
+    "src": "Investing.com 한국어",
+    "ts": "2026-12-04 17:41",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSXZHZEpYb3k4dUFzaW9menIxbTNQYllUVDViUjBpQU5NMk9FNUNzUFdEV3hZLWpzc3VzTHJHMmtvaTh6dFNONzZQLXFuVkpCdmZaeEh2bEYxUjhEa2ZGOW0tSFhIeFBDTnRrWF9mT0Y?oc=5"
    },
    {
-    "title": "[코스닥 마감] 44.74P(5.92%) 내린 711.39",
-    "src": "서울파이낸스",
-    "ts": "2026-12-04 15:40",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWRzQ5bFlQUGhsWXh5cnA1RWZvNlRVbVFMcU1FeG9OT29ZenlNVG8weXh4QjFNVXJIZU1Ddy1kOWItYUJHZlNlOEpreHV2MFdRZDVYTVdKb3g3bDRNakx1dXhFNWtYcElEb1E?oc=5"
+    "title": "젠슨 황 청문회 종료…AI 불확실성 여전에 코스피 급락 전환",
+    "src": "매일경제 마켓",
+    "ts": "2026-12-04 17:38",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XeUZQRnl6WTVBdnBLY183RllRc25CVXNURVE3YWcyN3lMdlJUV3BpYXNScVRsbTFHRkZxbDE0T09UNzBJSmNzWnU2OF96SjhteGc?oc=5"
+   },
+   {
+    "title": "코스피, 오픈AI발 한파에 5% 급락…7거래일 만에 하락 전환",
+    "src": "더나은미래",
+    "ts": "2026-12-04 17:35",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tSkxXSWlfdkdOSjJuaWlBWTBVOUpxX3lfMWJCQUpUak1hX21WNUlPQ0lrdVRzdVFoOUxSX2paYTZ1ZEluaHpoOGpCb3hIdEEtUGc?oc=5"
+   },
+   {
+    "title": "코스닥 제약지수 4.96% 급락, 유가증권 제약지수도 동반 하락",
+    "src": "의약뉴스",
+    "ts": "2026-12-04 17:33",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVlYtSFNCdThCTmliWHVmODlQOWI0c0pFM01FTENWbVd4QWtYQVVDenpYRTdWLUdyMXZTVWU3YzA5NV9Mb0FpZnhNWHdSRzB1Yzl1YUV3Y2g5UDhsc1hpZnI2TThGc2c?oc=5"
+   },
+   {
+    "title": "오픈AI 성장 둔화 충격…코스피 5.01% 급락 5241 마감",
+    "src": "https://www.theconnectmoney.com/",
+    "ts": "2026-12-04 17:10",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BU2VGRFExNjE3SjRUTmlOQjAyY2NmaXNrdVlpU1JJUUh1dU5KYnVjcE5HLUZNeVN1Q0d1WkxlMjJXU3Y3NWtBalAxUVNVUHR1eWZaMmg5N1JJaUJCSHNhZA?oc=5"
    }
   ],
-  "newsAsOf": "2026-12-04 15:57",
+  "newsAsOf": "2026-12-04 20:15",
   "gainers": [],
   "value": [],
   "themes": []
