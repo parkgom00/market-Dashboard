@@ -67,22 +67,6 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261204153000",
-   "currentPrice": 188800.0,
-   "openPrice": 188800.0,
-   "highPrice": 188800.0,
-   "lowPrice": 188800.0,
-   "accumulatedTradingVolume": 1624454
-  },
-  {
-   "localDateTime": "20261204154000",
-   "currentPrice": 188800.0,
-   "openPrice": 188800.0,
-   "highPrice": 188800.0,
-   "lowPrice": 188800.0,
-   "accumulatedTradingVolume": 99
-  },
-  {
    "localDateTime": "20261204154100",
    "currentPrice": 188800.0,
    "openPrice": 188800.0,
@@ -97,6 +81,22 @@
    "highPrice": 188800.0,
    "lowPrice": 188800.0,
    "accumulatedTradingVolume": 50
+  },
+  {
+   "localDateTime": "20261204154300",
+   "currentPrice": 188800.0,
+   "openPrice": 188800.0,
+   "highPrice": 188800.0,
+   "lowPrice": 188800.0,
+   "accumulatedTradingVolume": 65
+  },
+  {
+   "localDateTime": "20261204154500",
+   "currentPrice": 188800.0,
+   "openPrice": 188800.0,
+   "highPrice": 188800.0,
+   "lowPrice": 188800.0,
+   "accumulatedTradingVolume": 12
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "94333",
+    "rcnt": "94339",
     "wdt": "20261104"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "98534",
+    "rcnt": "98540",
     "wdt": "20261030"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "교보증권",
     "tit": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
-    "rcnt": "48044",
+    "rcnt": "48047",
     "wdt": "20261030"
    }
   ],
