@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-05 09:33",
+ "generatedAt": "2026-12-06 00:05",
  "events": [
   {
    "date": "2026-01-01",
@@ -1414,16 +1414,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-06",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 무역수지",
-   "time": "21:30",
-   "result": [
-    "실제 -105.60B · 예상 -100.80B · 이전 -92.80B"
-   ]
   },
   {
    "date": "2026-10-07",
@@ -3255,7 +3245,7 @@ window.DASH.calendar = {
    "title": "한국 GDP",
    "time": "07:00",
    "result": [
-    "예상 1.0% · 이전 1.0%"
+    "예상 3.4% · 이전 3.4%"
    ]
   },
   {
