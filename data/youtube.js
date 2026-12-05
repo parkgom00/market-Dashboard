@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-05 01:56",
+ "asOf": "2026-12-05 09:53",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "숏세력의 장난인가? 매번 이해할 수 없는 오픈AI 뉴스에 무너지는 증시! / 또다시 '검은 월요일' 급락장 올까? ㅣ 오로라투자자문 이지환 대표",
+     "publishedAt": "2026-12-05 08:30",
+     "url": "https://www.youtube.com/watch?v=tndtaoFpxyI"
+    },
     {
      "title": "[#찐시황]  코스피 -5%·코스닥 -6% 급락! 하루 만에 무너진 한국 증시, 하락의 시작인가 끝인가? / 다음 주 월·화요일이 중요한 이유! ㅣ하창봉 대표",
      "publishedAt": "2026-12-04 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황] 삼성전자·SK하이닉스 지금 추격 매수하지 마라! 다음 주, 12월 마지막 저가 매수 기회가 온다?ㅣ김태성 본부장",
      "publishedAt": "2026-12-04 14:30",
      "url": "https://www.youtube.com/watch?v=9p1zjjbS1Kw"
-    },
-    {
-     "title": "한국증시 7거래일 연속 상승? 다음 주 변동성에 대비하라! 단순 조정인가, 더 큰 상승을 위한 준비인가? ㅣ이권희 대표",
-     "publishedAt": "2026-12-04 13:00",
-     "url": "https://www.youtube.com/watch?v=mkk6YfM166Y"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 다음주 금리전망과 브로드컴 실적이 장의 방향을 결정한다",
+     "publishedAt": "2026-12-05 08:52",
+     "url": "https://www.youtube.com/watch?v=TCH7rbjjY2s"
+    },
     {
      "title": "(아이온큐,실스큐) 현재 시점에서 아이온큐,실스큐 매매는 어떻게 하나?",
      "publishedAt": "2026-12-04 14:37",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 반도체는 상승후 조정,조정기간은?",
      "publishedAt": "2026-12-03 06:36",
      "url": "https://www.youtube.com/watch?v=S9t2NhdIpHk"
-    },
-    {
-     "title": "(마이크론) UBS컨퍼런스 콜에서 밝힌내용은?",
-     "publishedAt": "2026-12-02 15:16",
-     "url": "https://www.youtube.com/watch?v=6OMc6BcpBz4"
     }
    ]
   },
@@ -137,6 +137,11 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
+     "title": "나스닥 하락....오픈AI 매출 부진보다 더 큰 문제??",
+     "publishedAt": "2026-12-05 04:59",
+     "url": "https://www.youtube.com/watch?v=kJDeVJR4YQM"
+    },
+    {
      "title": "어느 한 쪽은 틀렸다! #코스피 #OpenAI #하이닉스",
      "publishedAt": "2026-12-04 13:57",
      "url": "https://www.youtube.com/watch?v=WQDE365S_tc"
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "한 시대가 끝났습니다.",
      "publishedAt": "2026-12-02 17:35",
      "url": "https://www.youtube.com/watch?v=A11pWNMcgeE"
-    },
-    {
-     "title": "코스피 상승 3가지 이유 #코스피 #앤트로픽 #하이닉스",
-     "publishedAt": "2026-11-30 13:40",
-     "url": "https://www.youtube.com/watch?v=cNtW_avuE0o"
     }
    ]
   },
