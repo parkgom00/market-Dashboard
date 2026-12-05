@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-06 00:05",
+ "generatedAt": "2026-12-06 08:45",
  "events": [
   {
    "date": "2026-01-01",
@@ -709,8 +709,8 @@ window.DASH.calendar = {
    "title": "미국 소비자물가지수(CPI) 발표 · 11월분 (한국시간 저녁)",
    "time": "21:30",
    "result": [
-    "미국 CPI: 예상 0.0% · 이전 0.17%",
-    "미국 근원 CPI: 예상 0.2% · 이전 339.90"
+    "미국 CPI: 예상 3.7% · 이전 0.17%",
+    "미국 근원 CPI: 예상 2.9% · 이전 339.90"
    ]
   },
   {
@@ -3170,7 +3170,7 @@ window.DASH.calendar = {
    "title": "미국 무역수지",
    "time": "21:30",
    "result": [
-    "이전 -105.00B"
+    "예상 -119.40B · 이전 -105.00B"
    ]
   },
   {
@@ -3180,7 +3180,7 @@ window.DASH.calendar = {
    "title": "미국 생산성",
    "time": "21:30",
    "result": [
-    "예상 3.6% · 이전 3.6%"
+    "예상 4.3% · 이전 3.6%"
    ]
   },
   {
@@ -3255,7 +3255,7 @@ window.DASH.calendar = {
    "title": "중국 CPI",
    "time": "09:30",
    "result": [
-    "이전 0.0%"
+    "예상 -0.2% · 이전 0.0%"
    ]
   },
   {
@@ -3265,7 +3265,7 @@ window.DASH.calendar = {
    "title": "미국 기존주택판매",
    "time": "23:00",
    "result": [
-    "이전 3.75M"
+    "예상 3.65M · 이전 -5.5%"
    ]
   },
   {
@@ -3310,7 +3310,7 @@ window.DASH.calendar = {
    "title": "미국 신규 실업수당 청구",
    "time": "21:30",
    "result": [
-    "이전 181K"
+    "예상 193K · 이전 181K"
    ]
   },
   {
