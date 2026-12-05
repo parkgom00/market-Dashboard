@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-05 19:37",
+ "asOf": "2026-12-06 05:23",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황] 미국 반도체주 폭락에도 오른 코스피 야간 선물! 급락장에 선물 8천억 사들인 외국인, 다음 주 예상 밖 대반전 나올까? | 이주연 대표",
+     "publishedAt": "2026-12-05 20:00",
+     "url": "https://www.youtube.com/watch?v=EMEernPIKY0"
+    },
     {
      "title": "외국인 1.3조 매도에 불과 2시간 만에 6% 폭락! 아무리 그래도 너무 심하다… 한국증시 왜 이렇게까지 무너졌나?  (주가폭락) 이영훈 이사",
      "publishedAt": "2026-12-05 18:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "숏세력의 장난인가? 매번 이해할 수 없는 오픈AI 뉴스에 무너지는 증시! / 또다시 '검은 월요일' 급락장 올까? ㅣ 오로라투자자문 이지환 대표",
      "publishedAt": "2026-12-05 08:30",
      "url": "https://www.youtube.com/watch?v=tndtaoFpxyI"
-    },
-    {
-     "title": "[#찐시황]  코스피 -5%·코스닥 -6% 급락! 하루 만에 무너진 한국 증시, 하락의 시작인가 끝인가? / 다음 주 월·화요일이 중요한 이유! ㅣ하창봉 대표",
-     "publishedAt": "2026-12-04 20:00",
-     "url": "https://www.youtube.com/watch?v=5fHYkifTSVI"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "월가와 백악관이, 현시점 콕찝은 중장기 상승 테마",
+     "publishedAt": "2026-12-05 21:30",
+     "url": "https://www.youtube.com/watch?v=jXxZIlej0Js"
+    },
+    {
      "title": "주가가 회복되기 시작할 때 가장 조심해야 할 3가지",
      "publishedAt": "2026-12-05 18:43",
      "url": "https://www.youtube.com/watch?v=0vjRxWo_5rc"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.7~11)",
      "publishedAt": "2026-12-04 19:45",
      "url": "https://www.youtube.com/watch?v=lNawB2qu8eo"
-    },
-    {
-     "title": "폭등하기 시작한 '양자주', 얼마나 더 오를까?",
-     "publishedAt": "2026-12-04 19:00",
-     "url": "https://www.youtube.com/watch?v=zoH1ki0rvYg"
     }
    ]
   },
