@@ -1,25 +1,5 @@
 [
  {
-  "date": "2026-10-05",
-  "time": "22:45",
-  "title": "S&P글로벌 서비스업 PMI",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "58.7",
-  "actual": "58.8",
-  "previous": "58.7"
- },
- {
-  "date": "2026-10-05",
-  "time": "23:00",
-  "title": "ISM 서비스업",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "55.1",
-  "actual": "54.9",
-  "previous": "55.4"
- },
- {
   "date": "2026-10-06",
   "time": "21:30",
   "title": "미국 무역수지",
@@ -2408,8 +2388,8 @@
   "level": "major",
   "kind": "econ",
   "consensus": "86K",
-  "actual": "",
-  "previous": "159K"
+  "actual": "6K",
+  "previous": "141K"
  },
  {
   "date": "2026-12-04",
@@ -2418,7 +2398,7 @@
   "level": "major",
   "kind": "econ",
   "consensus": "4.1%",
-  "actual": "",
+  "actual": "4.0%",
   "previous": "4.1%"
  },
  {
@@ -2428,7 +2408,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "53.4",
-  "actual": "",
+  "actual": "55.7",
   "previous": "51.5"
  },
  {
@@ -2870,7 +2850,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "51.5"
+  "previous": "55.7"
  },
  {
   "date": "2026-12-22",
