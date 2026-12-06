@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-06 05:23",
+ "asOf": "2026-12-06 12:11",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "코스피 5,000 아래에서는 용감하게 살 구간! 모두가 두려워할 때 기회가 온다? 제가 보는 한국증시 이렇게 간다!ㅣ 베스트인컴 남석관 회장 (풀버전)",
+     "publishedAt": "2026-12-06 10:30",
+     "url": "https://www.youtube.com/watch?v=9UME5ZewWP0"
+    },
+    {
+     "title": "다음 주 증시, 단순 조정인가 또다시 폭락장인가? 삼성전자 1월 초대형 호재 터질까? ㅣ 오로라투자자문 이지환 대표",
+     "publishedAt": "2026-12-06 08:30",
+     "url": "https://www.youtube.com/watch?v=LZyCGAr7Wdc"
+    },
     {
      "title": "[#찐시황] 미국 반도체주 폭락에도 오른 코스피 야간 선물! 급락장에 선물 8천억 사들인 외국인, 다음 주 예상 밖 대반전 나올까? | 이주연 대표",
      "publishedAt": "2026-12-05 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "[#글로벌인사이트]  또다시 오픈AI발 충격! 삼성전자·SK하이닉스를 급락 시킬 만큼 큰 악재인가? 앤트로픽을 보면 답이 보인다!ㅣ세미콘리서치랩 노근창 대표",
      "publishedAt": "2026-12-05 16:30",
      "url": "https://www.youtube.com/watch?v=et6c8xNzYFI"
-    },
-    {
-     "title": "코스피 5,240선 마감! 폭락장은 끝난 걸까? 지금이 진짜 바닥인지 판단할 월요일 장이 중요한 이유ㅣ이주연 대표",
-     "publishedAt": "2026-12-05 11:30",
-     "url": "https://www.youtube.com/watch?v=OsCo0RrqpHE"
-    },
-    {
-     "title": "숏세력의 장난인가? 매번 이해할 수 없는 오픈AI 뉴스에 무너지는 증시! / 또다시 '검은 월요일' 급락장 올까? ㅣ 오로라투자자문 이지환 대표",
-     "publishedAt": "2026-12-05 08:30",
-     "url": "https://www.youtube.com/watch?v=tndtaoFpxyI"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(테슬라) 합병이 안되어도 주가가 갈수 있는 요건을 알아보자",
+     "publishedAt": "2026-12-06 08:00",
+     "url": "https://www.youtube.com/watch?v=L29thEDBFks"
+    },
     {
      "title": "(비트코인) 하락의 찐 이유는?그렇다면 대응은?",
      "publishedAt": "2026-12-05 18:30",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 보안이 시장의 중심에 있다!!!",
      "publishedAt": "2026-12-04 06:19",
      "url": "https://www.youtube.com/watch?v=WJkuMaV8ywQ"
-    },
-    {
-     "title": "(네오클라우드) 네오 3사,과연 상승의 미래를 위해서 기다려야 하는 시간은?",
-     "publishedAt": "2026-12-03 15:22",
-     "url": "https://www.youtube.com/watch?v=q0v9RqNf8dw"
     }
    ]
   },
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "대부분 잘못 알고 있는 연준 '금리 인상'의 진짜 의미",
+     "publishedAt": "2026-12-06 11:00",
+     "url": "https://www.youtube.com/watch?v=wyPDGxugYag"
+    },
+    {
+     "title": "삼성전자·하이닉스가 앞으로 2년간 돈 버는 방식이 달라지는 이유",
+     "publishedAt": "2026-12-06 09:00",
+     "url": "https://www.youtube.com/watch?v=bu1ycl70goA"
+    },
+    {
      "title": "월가와 백악관이, 현시점 콕찝은 중장기 상승 테마",
      "publishedAt": "2026-12-05 21:30",
      "url": "https://www.youtube.com/watch?v=jXxZIlej0Js"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "월가에서 비교하는 '현대차 vs 기아차' 주가",
      "publishedAt": "2026-12-05 12:00",
      "url": "https://www.youtube.com/watch?v=FHcCV981DTg"
-    },
-    {
-     "title": "투자자들이 미리 체크하는 다음주 '투자' 포인트(12.07~12.11)",
-     "publishedAt": "2026-12-05 10:00",
-     "url": "https://www.youtube.com/watch?v=nXp-CsttZq0"
-    },
-    {
-     "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.7~11)",
-     "publishedAt": "2026-12-04 19:45",
-     "url": "https://www.youtube.com/watch?v=lNawB2qu8eo"
     }
    ]
   },
