@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-06 12:11",
+ "asOf": "2026-12-06 22:21",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황]  미국 반도체주 폭락의 진짜 이유! 삼성전자·SK하이닉스 또 무너질까? 급락장에도 선물 3만 계약 사들인 외인에 주목하는 이유! | 미래에셋자산운용 최창규 이사",
+     "publishedAt": "2026-12-06 20:00",
+     "url": "https://www.youtube.com/watch?v=JAJMENmqeIo"
+    },
+    {
+     "title": "마이크론 자사주 매입 시작할까? / 반도체 폭락장을 끝낼 새로운 호재, 삼성전자·SK하이닉스 대반전의 계기가 될까?  | 이영훈 이사",
+     "publishedAt": "2026-12-06 18:00",
+     "url": "https://www.youtube.com/watch?v=znamhV16uqc"
+    },
+    {
+     "title": "[#글로벌인사이트] 젠슨 황 청문회 후폭풍! 엔비디아 독점 시대 끝나나? 오히려 메모리 수요는 더 늘고 삼성전자·SK하이닉스가 유리해지는 이유!ㅣ세미콘리서치랩 노근창 대표",
+     "publishedAt": "2026-12-06 16:30",
+     "url": "https://www.youtube.com/watch?v=bR8NVp4UxXE"
+    },
     {
      "title": "코스피 5,000 아래에서는 용감하게 살 구간! 모두가 두려워할 때 기회가 온다? 제가 보는 한국증시 이렇게 간다!ㅣ 베스트인컴 남석관 회장 (풀버전)",
      "publishedAt": "2026-12-06 10:30",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "다음 주 증시, 단순 조정인가 또다시 폭락장인가? 삼성전자 1월 초대형 호재 터질까? ㅣ 오로라투자자문 이지환 대표",
      "publishedAt": "2026-12-06 08:30",
      "url": "https://www.youtube.com/watch?v=LZyCGAr7Wdc"
-    },
-    {
-     "title": "[#찐시황] 미국 반도체주 폭락에도 오른 코스피 야간 선물! 급락장에 선물 8천억 사들인 외국인, 다음 주 예상 밖 대반전 나올까? | 이주연 대표",
-     "publishedAt": "2026-12-05 20:00",
-     "url": "https://www.youtube.com/watch?v=EMEernPIKY0"
-    },
-    {
-     "title": "외국인 1.3조 매도에 불과 2시간 만에 6% 폭락! 아무리 그래도 너무 심하다… 한국증시 왜 이렇게까지 무너졌나?  (주가폭락) 이영훈 이사",
-     "publishedAt": "2026-12-05 18:00",
-     "url": "https://www.youtube.com/watch?v=Lv5fvRl-VPY"
-    },
-    {
-     "title": "[#글로벌인사이트]  또다시 오픈AI발 충격! 삼성전자·SK하이닉스를 급락 시킬 만큼 큰 악재인가? 앤트로픽을 보면 답이 보인다!ㅣ세미콘리서치랩 노근창 대표",
-     "publishedAt": "2026-12-05 16:30",
-     "url": "https://www.youtube.com/watch?v=et6c8xNzYFI"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(주간시황) 젠슨황 문제와 금리 문제로 시장은 울퉁불퉁한 변동성 장세 심화예상",
+     "publishedAt": "2026-12-06 20:07",
+     "url": "https://www.youtube.com/watch?v=SgkRrQ0LL1o"
+    },
     {
      "title": "(테슬라) 합병이 안되어도 주가가 갈수 있는 요건을 알아보자",
      "publishedAt": "2026-12-06 08:00",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(아이온큐,실스큐) 현재 시점에서 아이온큐,실스큐 매매는 어떻게 하나?",
      "publishedAt": "2026-12-04 14:37",
      "url": "https://www.youtube.com/watch?v=oq9-vrZpcCc"
-    },
-    {
-     "title": "(시황분석) 보안이 시장의 중심에 있다!!!",
-     "publishedAt": "2026-12-04 06:19",
-     "url": "https://www.youtube.com/watch?v=WJkuMaV8ywQ"
     }
    ]
   },
