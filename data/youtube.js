@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-06 22:21",
+ "asOf": "2026-12-07 06:48",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월7일 #장시작전]  엔비디아, 20년만에 분기보고서 제출 연기.. 오픈AI, 젠슨 황 악재에 필 반도체 -6.4% 급락 / 선물 매수한 외인의 선택은?",
+     "publishedAt": "2026-12-07 06:10",
+     "url": "https://www.youtube.com/watch?v=2wRoWdSR4Xk"
+    },
     {
      "title": "[#찐시황]  미국 반도체주 폭락의 진짜 이유! 삼성전자·SK하이닉스 또 무너질까? 급락장에도 선물 3만 계약 사들인 외인에 주목하는 이유! | 미래에셋자산운용 최창규 이사",
      "publishedAt": "2026-12-06 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "코스피 5,000 아래에서는 용감하게 살 구간! 모두가 두려워할 때 기회가 온다? 제가 보는 한국증시 이렇게 간다!ㅣ 베스트인컴 남석관 회장 (풀버전)",
      "publishedAt": "2026-12-06 10:30",
      "url": "https://www.youtube.com/watch?v=9UME5ZewWP0"
-    },
-    {
-     "title": "다음 주 증시, 단순 조정인가 또다시 폭락장인가? 삼성전자 1월 초대형 호재 터질까? ㅣ 오로라투자자문 이지환 대표",
-     "publishedAt": "2026-12-06 08:30",
-     "url": "https://www.youtube.com/watch?v=LZyCGAr7Wdc"
     }
    ]
   },
