@@ -1,25 +1,5 @@
 [
  {
-  "date": "2026-10-07",
-  "time": "03:00",
-  "title": "FOMC 의사록",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "",
-  "previous": ""
- },
- {
-  "date": "2026-10-07",
-  "time": "08:00",
-  "title": "한국 경상수지",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "46.11B",
-  "previous": "42.08B"
- },
- {
   "date": "2026-10-08",
   "time": "03:00",
   "title": "FOMC 의사록",
