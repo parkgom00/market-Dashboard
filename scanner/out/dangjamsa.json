@@ -1,10 +1,4 @@
 {
- "tryDate": "2026-12-04",
- "attempts": 3,
- "videoId": "7psbyr6mxfA",
- "title": "[🔴12/04 #당잠사] 젠슨 황, 美 상원 공개 청문회ㅣ美 NSA·빅테크 “AI·양자 위협에 암호체계 개편해야”ㅣ양자컴 급등·비트코인 13% 급락ㅣ#엔비디아 #SPCX #비트코인",
- "url": "https://www.youtube.com/watch?v=7psbyr6mxfA",
- "length": 3228,
  "forDate": "2026-12-04",
  "headline": "간밤 미 증시는 AI 암호해독 우려와 엔비디아 청문회 악재 속 사이버보안·반도체주 강세에 힘입어 다우는 하락하고 나스닥과 S&P500은 강보합 혼조세로 마감했습니다.",
  "parts": [
@@ -78,9 +72,14 @@
    ]
   }
  ],
+ "generatedAt": "2026-12-04 20:26",
  "sumTitle": "[🔴12/04 #당잠사] 젠슨 황, 美 상원 공개 청문회ㅣ美 NSA·빅테크 “AI·양자 위협에 암호체계 개편해야”ㅣ양자컴 급등·비트코인 13% 급락ㅣ#엔비디아 #SPCX #비트코인",
  "sumUrl": "https://www.youtube.com/watch?v=7psbyr6mxfA",
- "generatedAt": "2026-12-04 20:26",
- "model": "gemini-3.6-flash",
- "status": ""
+ "tryDate": "2026-12-07",
+ "attempts": 1,
+ "videoId": "In1IVhmZ3pw",
+ "title": "[🔴12/07 #당잠사] 엔비디아, 분기 보고서 제출 연기ㅣ오픈AI, 매출 목표치 밑돌아ㅣ비트코인, 한 달새 반 토막ㅣ비농업고용 ‘쇼크’ㅣ#엔비디아 #스페이스X #오픈AI",
+ "url": "https://www.youtube.com/watch?v=In1IVhmZ3pw",
+ "length": 3095,
+ "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
 }
