@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-08 05:42",
+ "asOf": "2026-12-08 06:14",
  "kr": {
   "news": [],
   "stockNews": {
@@ -1629,6 +1629,42 @@ window.DASH.live = {
     ]
    },
    {
+    "name": "뉴로모픽 반도체",
+    "rate": -1.76,
+    "rise": 1,
+    "total": 7,
+    "stocks": [
+     {
+      "name": "삼성전자",
+      "changePct": -1.43
+     },
+     {
+      "name": "네패스",
+      "changePct": -2.63
+     },
+     {
+      "name": "네패스아크",
+      "changePct": -3.22
+     },
+     {
+      "name": "오픈엣지테크놀로지",
+      "changePct": -1.06
+     },
+     {
+      "name": "자람테크놀로지",
+      "changePct": 1.3
+     },
+     {
+      "name": "에이직랜드",
+      "changePct": -3.22
+     },
+     {
+      "name": "앤씨앤",
+      "changePct": -2.04
+     }
+    ]
+   },
+   {
     "name": "HBM(고대역폭메모리)",
     "rate": -1.98,
     "rise": 5,
@@ -1913,46 +1949,6 @@ window.DASH.live = {
      {
       "name": "펨트론",
       "changePct": -4.56
-     }
-    ]
-   },
-   {
-    "name": "2026 하반기 신규상장",
-    "rate": -3.08,
-    "rise": 9,
-    "total": 44,
-    "stocks": [
-     {
-      "name": "에이엘로봇",
-      "changePct": -0.14
-     },
-     {
-      "name": "인텔리빅스",
-      "changePct": 7.0
-     },
-     {
-      "name": "이에스티",
-      "changePct": -2.18
-     },
-     {
-      "name": "크리에이츠",
-      "changePct": -1.75
-     },
-     {
-      "name": "진코스텍",
-      "changePct": -1.83
-     },
-     {
-      "name": "레몬헬스케어",
-      "changePct": 1.09
-     },
-     {
-      "name": "기도산업",
-      "changePct": 1.64
-     },
-     {
-      "name": "케이앤에스아이앤씨",
-      "changePct": 0.62
      }
     ]
    },

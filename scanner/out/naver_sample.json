@@ -288,11 +288,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/196170_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
-   "marketValueRaw": "12547581948300",
-   "accumulatedTradingValueRaw": "45749000000",
-   "compareToPreviousClosePriceRaw": "-2900",
    "closePriceRaw": "180100",
-   "accumulatedTradingVolumeRaw": "251470"
+   "accumulatedTradingVolumeRaw": "251470",
+   "compareToPreviousClosePriceRaw": "-2900",
+   "accumulatedTradingValueRaw": "45749000000",
+   "marketValueRaw": "12547581948300"
   },
   {
    "stockType": "domestic",
@@ -366,11 +366,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/277810_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
-   "marketValueRaw": "10126725876000",
-   "accumulatedTradingValueRaw": "104895000000",
-   "compareToPreviousClosePriceRaw": "10000",
    "closePriceRaw": "522000",
-   "accumulatedTradingVolumeRaw": "198793"
+   "accumulatedTradingVolumeRaw": "198793",
+   "compareToPreviousClosePriceRaw": "10000",
+   "accumulatedTradingValueRaw": "104895000000",
+   "marketValueRaw": "10126725876000"
   },
   {
    "stockType": "domestic",
@@ -444,31 +444,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/086520_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock086520.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock086520.png",
-   "marketValueRaw": "9463597794400",
-   "accumulatedTradingValueRaw": "34932000000",
-   "compareToPreviousClosePriceRaw": "-300",
    "closePriceRaw": "69700",
-   "accumulatedTradingVolumeRaw": "501372"
-  }
- ],
- "industryGroups": [
-  {
-   "no": 287,
-   "name": "소프트웨어",
-   "totalCount": 76,
-   "changeRate": "11.79",
-   "riseCount": 59,
-   "fallCount": 10,
-   "steadyCount": 7
-  },
-  {
-   "no": 322,
-   "name": "비철금속",
-   "totalCount": 40,
-   "changeRate": "11.62",
-   "riseCount": 27,
-   "fallCount": 9,
-   "steadyCount": 4
+   "accumulatedTradingVolumeRaw": "501372",
+   "compareToPreviousClosePriceRaw": "-300",
+   "accumulatedTradingValueRaw": "34932000000",
+   "marketValueRaw": "9463597794400"
   }
  ]
 }
