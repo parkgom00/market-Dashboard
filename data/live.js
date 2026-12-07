@@ -1,27 +1,21 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-07 12:46",
+ "asOf": "2026-12-07 14:56",
  "kr": {
   "news": [],
   "stockNews": {
-   "317120": {
-    "title": "양자보안株 무더기 상한가…진짜 기술 PQC 보유 기업은 일부",
-    "src": "아시아경제",
-    "time": "08:00",
-    "url": "https://n.news.naver.com/mnews/article/277/0005852612"
+   "170790": {
+    "title": "[특징주] 보안주, 'AI발 암호체계 위협' 우려에 장 초반 강세",
+    "src": "연합뉴스",
+    "time": "09:59",
+    "url": "https://n.news.naver.com/mnews/article/001/0016483523"
    },
-   "131760": {
-    "title": "사이버 보안 위협에 보안주·양자컴퓨터주 동반 급등",
-    "src": "머니투데이",
-    "time": "09:15",
-    "url": "https://n.news.naver.com/mnews/article/008/0005451472"
-   },
-   "065350": {
-    "title": "[애프터마켓 리뷰] 신성델타테크 주가 ‘불기둥’…초전도체 테마 들...",
-    "src": "SBS Biz",
-    "time": "07:52",
-    "url": "https://n.news.naver.com/mnews/article/374/0000547907"
+   "263860": {
+    "title": "[특징주] 잇따르는 해킹 사고에…보안주 급등",
+    "src": "조선비즈",
+    "time": "09:52",
+    "url": "https://n.news.naver.com/mnews/article/366/0001209829"
    },
    "053300": {
     "title": "[특징주] 잇따르는 해킹 사고에…보안주 급등",
@@ -29,53 +23,29 @@ window.DASH.live = {
     "time": "09:52",
     "url": "https://n.news.naver.com/mnews/article/366/0001209829"
    },
-   "054220": {
-    "title": "[마감시황]코스닥, 5.92% 급락한 711.39 마감…기관 매도에 로봇·반도...",
-    "src": "서울신문",
-    "time": "15:54",
-    "url": "https://n.news.naver.com/mnews/article/081/0003706153"
+   "304840": {
+    "title": "타임X AI, 최대주주 변경 속 차입 부담…건물 매각 추진",
+    "src": "블로터",
+    "time": "15:00",
+    "url": "https://n.news.naver.com/mnews/article/293/0000094344"
    },
-   "047310": {
-    "title": "신성델타테크 주가 ‘불기둥’...초전도체 테마 들썩 [오늘, 이 종목]",
-    "src": "매경이코노미",
-    "time": "15:37",
-    "url": "https://n.news.naver.com/mnews/article/024/0000110088"
+   "290270": {
+    "title": "[특징주] 잇따르는 해킹 사고에…보안주 급등",
+    "src": "조선비즈",
+    "time": "09:52",
+    "url": "https://n.news.naver.com/mnews/article/366/0001209829"
    },
-   "011390": {
-    "title": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도",
-    "src": "서울신문",
-    "time": "15:53",
-    "url": "https://n.news.naver.com/mnews/article/081/0003706150"
+   "331740": {
+    "title": "아우토크립트, 車 넘어 피지컬 AI 보안 시장 공략",
+    "src": "전자신문",
+    "time": "14:25",
+    "url": "https://n.news.naver.com/mnews/article/030/0003494074"
    },
-   "356680": {
-    "title": "'양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등",
-    "src": "뉴시스",
-    "time": "10:01",
-    "url": "https://n.news.naver.com/mnews/article/003/0014366885"
-   },
-   "150900": {
-    "title": "코인주 폭락, 보안주 급등…AI가 비트코인 암호 푼다 '공포 확산'",
-    "src": "뉴스1",
-    "time": "11:59",
-    "url": "https://n.news.naver.com/mnews/article/421/0009329023"
-   },
-   "416180": {
-    "title": "배터리株 부진 속 ESS 수주株 ‘들썩’…커지는 전력저장 시장",
-    "src": "이데일리",
-    "time": "11:10",
-    "url": "https://n.news.naver.com/mnews/article/018/0006420806"
-   },
-   "054920": {
-    "title": "'암호체계 불안'에 보안주 또 급등…한국정보인증 28%↑[핫종목]",
-    "src": "뉴스1",
-    "time": "09:48",
-    "url": "https://n.news.naver.com/mnews/article/421/0009329924"
-   },
-   "056360": {
-    "title": "'양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등",
-    "src": "뉴시스",
-    "time": "10:01",
-    "url": "https://n.news.naver.com/mnews/article/003/0014366885"
+   "158430": {
+    "title": "[특징주] 보안주, 'AI발 암호체계 위협' 우려에 장 초반 강세",
+    "src": "연합뉴스",
+    "time": "09:59",
+    "url": "https://n.news.naver.com/mnews/article/001/0016483523"
    },
    "041460": {
     "title": "[특징주] 보안주, 'AI발 암호체계 위협' 우려에 장 초반 강세",
@@ -83,41 +53,65 @@ window.DASH.live = {
     "time": "09:59",
     "url": "https://n.news.naver.com/mnews/article/001/0016483523"
    },
-   "425040": {
-    "title": "\"AI 버블 우려에 사라진 메가딜\"…11월 스타트업 투자 '급랭'",
+   "136540": {
+    "title": "[특징주] 보안주, 'AI발 암호체계 위협' 우려에 장 초반 강세",
+    "src": "연합뉴스",
+    "time": "09:59",
+    "url": "https://n.news.naver.com/mnews/article/001/0016483523"
+   },
+   "054920": {
+    "title": "'암호체계 불안'에 보안주 또 급등…한국정보인증 28%↑[핫종목]",
     "src": "뉴스1",
-    "time": "06:15",
-    "url": "https://n.news.naver.com/mnews/article/421/0009329578"
+    "time": "09:48",
+    "url": "https://n.news.naver.com/mnews/article/421/0009329924"
    },
-   "462510": {
-    "title": "피의 금요일 뚫은 라메디텍, ‘기업가치 재평가’ 신호탄 쐈다[바이오...",
-    "src": "이데일리",
-    "time": "08:32",
-    "url": "https://n.news.naver.com/mnews/article/018/0006420747"
-   },
-   "232830": {
-    "title": "'양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등",
+   "179530": {
+    "title": "애드바이오텍 子 케이뷰티엑스, 라비오뜨와 중앙亞 시장 공략 MOU",
     "src": "뉴시스",
-    "time": "10:01",
-    "url": "https://n.news.naver.com/mnews/article/003/0014366885"
+    "time": "10:39",
+    "url": "https://n.news.naver.com/mnews/article/003/0014367110"
+   },
+   "408470": {
+    "title": "한패스, 4분기 흑자전환 전망…내년 영업익 92억원 기대",
+    "src": "머니투데이",
+    "time": "09:29",
+    "url": "https://n.news.naver.com/mnews/article/008/0005451484"
+   },
+   "115500": {
+    "title": "양자보안株 무더기 상한가…진짜 기술 PQC 보유 기업은 일부",
+    "src": "아시아경제",
+    "time": "08:00",
+    "url": "https://n.news.naver.com/mnews/article/277/0005852612"
+   },
+   "041020": {
+    "title": "폴라리스오피스, 모바일 문서 보안 공급 확대 \"대기업·금융·공공기관...",
+    "src": "파이낸셜뉴스",
+    "time": "10:12",
+    "url": "https://n.news.naver.com/mnews/article/014/0005615165"
+   },
+   "000210": {
+    "title": "DL, 'D타워 효제' 준공 전 엑시트 시동…내년 1월 매각입찰 [fn마켓워치...",
+    "src": "파이낸셜뉴스",
+    "time": "10:24",
+    "url": "https://n.news.naver.com/mnews/article/014/0005615186"
+   },
+   "042510": {
+    "title": "은행 뚫리고 공장까지 멈췄다…해킹 공포에 보안주 '줄상한가'",
+    "src": "머니투데이",
+    "time": "11:11",
+    "url": "https://n.news.naver.com/mnews/article/008/0005451595"
    },
    "000660": {
-    "title": "내년 韓 성장률 한은 4.1%·노무라 2.9%…엇갈린 전망",
-    "src": "서울경제",
-    "time": "12:45",
-    "url": "https://n.news.naver.com/mnews/article/011/0004690140"
+    "title": "수퍼위크 앞둔 변동성 '갈팡질팡 코스피'... \"AI 악재 소화 후 수급 회...",
+    "src": "한국경제TV",
+    "time": "14:47",
+    "url": "https://n.news.naver.com/mnews/article/215/0001275282"
    },
    "005930": {
-    "title": "\"내년 한국경제 3.9% 성장…반도체 제외시 1.6%\"한국경제硏",
-    "src": "SBS Biz",
-    "time": "12:35",
-    "url": "https://n.news.naver.com/mnews/article/374/0000547988"
-   },
-   "069500": {
-    "title": "“하락장에 레버리지 ETF, 상승장엔 배당 ETF 투자해 월 200만 원 배당...",
-    "src": "주간동아",
-    "time": "07:02",
-    "url": "https://n.news.naver.com/mnews/article/037/0000039270"
+    "title": "[르포]첨단통신, 제조 현장 난제 해결…순찰부터 용접까지 '피지컬AI'...",
+    "src": "전자신문",
+    "time": "14:53",
+    "url": "https://n.news.naver.com/mnews/article/030/0003494099"
    },
    "114800": {
     "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의...",
@@ -125,17 +119,17 @@ window.DASH.live = {
     "time": "20:01",
     "url": "https://n.news.naver.com/mnews/article/015/0005362545"
    },
+   "069500": {
+    "title": "“하락장에 레버리지 ETF, 상승장엔 배당 ETF 투자해 월 200만 원 배당...",
+    "src": "주간동아",
+    "time": "07:02",
+    "url": "https://n.news.naver.com/mnews/article/037/0000039270"
+   },
    "122630": {
     "title": "개미의 비명, 이러니 클 수밖에…ETF 거래 톱10, 절반이 레버리지·인...",
     "src": "매일경제",
     "time": "21:26",
     "url": "https://n.news.naver.com/mnews/article/009/0005774058"
-   },
-   "009150": {
-    "title": "삼전닉스 등돌린 상위 1%, 삼성전기·대한전선 담았다 [주식 초고수는...",
-    "src": "서울경제",
-    "time": "12:02",
-    "url": "https://n.news.naver.com/mnews/article/011/0004690131"
    },
    "252670": {
     "title": "개미의 비명, 이러니 클 수밖에…ETF 거래 톱10, 절반이 레버리지·인...",
@@ -143,11 +137,23 @@ window.DASH.live = {
     "time": "21:26",
     "url": "https://n.news.naver.com/mnews/article/009/0005774058"
    },
+   "009150": {
+    "title": "수퍼위크 앞둔 변동성 '갈팡질팡 코스피'... \"AI 악재 소화 후 수급 회...",
+    "src": "한국경제TV",
+    "time": "14:47",
+    "url": "https://n.news.naver.com/mnews/article/215/0001275282"
+   },
    "233740": {
     "title": "개미의 비명, 이러니 클 수밖에…ETF 거래 톱10, 절반이 레버리지·인...",
     "src": "매일경제",
     "time": "21:26",
     "url": "https://n.news.naver.com/mnews/article/009/0005774058"
+   },
+   "064400": {
+    "title": "제조업 덮친 '랜섬웨어' 해킹…LG엔솔 글로벌 공장까지 멈췄다",
+    "src": "연합뉴스",
+    "time": "14:50",
+    "url": "https://n.news.naver.com/mnews/article/001/0016484452"
    },
    "229200": {
     "title": "코스피 반등에 ‘파킹 자금’ 국내외 지수 ETF로 [마켓시그널]",
@@ -155,26 +161,116 @@ window.DASH.live = {
     "time": "06:02",
     "url": "https://n.news.naver.com/mnews/article/011/0004689982"
    },
+   "356680": {
+    "title": "'양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등",
+    "src": "뉴시스",
+    "time": "10:01",
+    "url": "https://n.news.naver.com/mnews/article/003/0014366885"
+   },
    "402340": {
-    "title": "사이버 해킹에 흔들리는 증시…배터리주 충격…보안주 급등 [LG엔솔 사...",
-    "src": "헤럴드경제",
-    "time": "11:34",
-    "url": "https://n.news.naver.com/mnews/article/016/0002733489"
+    "title": "코스피, 장중 2%대 하락 딛고 보합권…외국인은 매도 지속 [fn오후시황...",
+    "src": "파이낸셜뉴스",
+    "time": "14:43",
+    "url": "https://n.news.naver.com/mnews/article/014/0005615356"
    },
-   "064400": {
-    "title": "LG엔솔 사이버 공격에 LG CNS “비상 대응”…정보 유출은 미확인",
-    "src": "헤럴드경제",
-    "time": "12:37",
-    "url": "https://n.news.naver.com/mnews/article/016/0002733545"
+   "018260": {
+    "title": "[특징주] “암호체계 무력화되면 PQC 수혜 기대” 평가에...삼성SDS·LG...",
+    "src": "조선비즈",
+    "time": "10:04",
+    "url": "https://n.news.naver.com/mnews/article/366/0001209841"
    },
-   "396500": {
-    "title": "'삼전닉스로 노후 대비하자' 개미들 몰리더니…'깜짝 결과' [김연지의...",
-    "src": "한국경제",
-    "time": "09:01",
-    "url": "https://n.news.naver.com/mnews/article/015/0005362374"
+   "459580": {
+    "title": "[월간 ETF워치]시장 순자산 25조 감소…개미, 코스닥150 ETF 집중 매수",
+    "src": "비즈워치",
+    "time": "09:00",
+    "url": "https://n.news.naver.com/mnews/article/648/0000053291"
    }
   },
   "feature": [
+   {
+    "title": "[ET특징주] LG에너지솔루션, 사이버 공격으로 국내외 생산시설 가동 중단… 주가 2%↓",
+    "src": "전자신문",
+    "ts": "2026-12-07 14:34",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uMXpfSTJDNFU1MGNvWG9Zd0ZlczFWbUZSdTBhR2F5RzBfSGd3dG9YU1dmWkJBMjJ2cTZuRkZicUVTbUNzWHczeVcwRGQyQQ?oc=5"
+   },
+   {
+    "title": "[특징주] 삼성SDS, AI발 보안 위협에 양자내성암호 전환 수혜 기대…11%대 급등",
+    "src": "아주경제",
+    "ts": "2026-12-07 14:06",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ckp4Q0Zsak9RWWk3bXY2SXJhZExfSXN2VG1aWG02U20wd1NWaGk1cnBsRXdKTDFSeWxLWEd5WlNuRUxsTDhxLWduRWdfWW51UUhRVUg4NHotd9IBWEFVX3lxTE5ib3I1SzU2cWwxM0FuTkZqNU8wQVgzOHpxcS1FSkl1Vno2ay1CWG1HMDYtdVZVV3N0TkpsbHozR19ZV1FCT1pwUHN0eTBSVHV0V2VZUTNZbTE?oc=5"
+   },
+   {
+    "title": "[특징주] 지란지교시큐리티, 보안 테마 매수세 유입에 급등...메일·문서·모바일 보안 1위 제품 부각",
+    "src": "와이드경제",
+    "ts": "2026-12-07 13:58",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54akxIcE90S0poemFVRVRva1hza2l2UTJLTEVRc2pmNkZsMmxsQ09IOUdrRXpWc0RyelVjYjRjUF9NRzlEeFNzUXNoUV96S0UxWF9Rc3MwZEwzRS1NbEgybU1qZWNPcmFCbXFSMw?oc=5"
+   },
+   {
+    "title": "[특징주] 시선AI, AI·보안 테마 매수세 유입에 급등...폐쇄망 특화 AI 솔루션 역량 부각",
+    "src": "와이드경제",
+    "ts": "2026-12-07 13:57",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMmRlSWVWVTExRWI0cV9qTmxSUUlsUWZ5dW40U2RQNDZYMDRndG4yM1dNTzl6T1RBRmpLRzkwNnZJaUlyWXhWcDRhSWNVZGJ2RXJaVno3QUE2NHJuaEJfY1YzTW9GWFRzekZubQ?oc=5"
+   },
+   {
+    "title": "[특징주] 수산아이앤티, 국내 기업 잇단 해킹 사고·보안주 급등 속 13%대 강세",
+    "src": "와이드경제",
+    "ts": "2026-12-07 13:56",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLQ29fQ01ocUQ3UXByVlRsSHRtV2Y2NldreWJjcVdPUDZHR29hYzdrSEh1N3RCN2NrQzBxd3VlOG5iNC1CQ2o3UjRDWFVvVzZxcWtyZ1psMUVYek5DSkJNaEUzWFN2WTZjOS1rdg?oc=5"
+   },
+   {
+    "title": "[특징주] 코나아이, 핀테크 테마 매수세 유입에 급등...65개 지자체 지역화폐 플랫폼 부각",
+    "src": "와이드경제",
+    "ts": "2026-12-07 13:54",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80MHRFaEZlMDExRjVtRVdmMEtmZ3JyQ1ZCN0QxYVNjOWJOZ3FjTC1ESXhvSTdneGNVbE0wT2lYVTlrOXV2Qk4xOFRDbTRlcVNQZUJaLWJ2aVpKbnN4eWE3WnZSbFkwVTFEV3lpbQ?oc=5"
+   },
+   {
+    "title": "[특징주] 다올투자증권, 자본시장대전환위 인수 방식 우려 표명에 급등",
+    "src": "아주경제",
+    "ts": "2026-12-07 13:47",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zczVnV1RqekxBczVZa0U4dEFQclluRkR4UVI4ZGpBYXFxMnA3bk5zd2duX0NnTjZqQW1HX0REYnBsa3V1SzJDVHdSQzMxMTQ4RXQydDV6WGNyZ9IBWEFVX3lxTFBQcVU5MmlGS2FJT2dLeko2eUdIZ1gxWEdMalZhV3l4cVpLdmpYLTg0NXVkWmc3WXAta1JobFZQV0xyYXZ5M0pRbUYwQ19CZnJDd1pwNXJuUno?oc=5"
+   },
+   {
+    "title": "[특징주] AI發 암호체계 위협에 한국정보인증 상한가",
+    "src": "브릿지경제",
+    "ts": "2026-12-07 13:45",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSR2ZBWXRqQVVIVURvSG5MOHgzaTMwVk9CQnZHTmIyQ2tYeVdWaXlhRjNlQnZubldKVk0yYmF0ZUlrWUt1Ylc4WWtrUVpVTHFoYUhwUUVXRE1NZw?oc=5"
+   },
+   {
+    "title": "[특징주] 페스카로, 국내 기업 잇단 해킹 사고·보안주 급등 속 10%대 강세",
+    "src": "와이드경제",
+    "ts": "2026-12-07 13:32",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKcTh3SWNIUmV6bm95SlBXZTE4S2tNTHVNT0dYR0pzdmdoQVYzQjZZNzBUMnA3b2dkWHNVNVNWVXVrS1JwcXZSSnZORUItbWMyOXBDUTZpeHN4TWIydVN5UXFwRjQyYU5ZSy1sag?oc=5"
+   },
+   {
+    "title": "[ET특징주]제주항공, 현대화·중국 노선 확대 기대감에 상승세",
+    "src": "전자신문",
+    "ts": "2026-12-07 13:28",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Rbm42ZnEyNVpNaUJsNHJEUGFvOHNBdTYwNDZ1d3RUbGNYeUlJRnVid21TQWxobUM1NS1MNlhPcHotb21yaWFyYnhHUjVLdw?oc=5"
+   },
+   {
+    "title": "[특징주] 고려아연, 게르마늄 가격 상승 수혜 기대…13%대 급등",
+    "src": "아주경제",
+    "ts": "2026-12-07 13:28",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CWndrdDFuSjZ1X29KWnh3VUpGRjF6bmFqc1ozLUdtTnloVW4tOWk0eUJTQUlwMnZqMHNrQ3BpQUNsTjE4V3ViRmZKU29vMXY5X2RNTWVNSXQyd9IBWEFVX3lxTFBPM3VVMWdyQmE0WXVCQ2hlbUMwX2JIMU53UmVvZ1FNbGRqUFVETVRIM0FlSndld19tM052YWo0a3piRFg4cEhNcWFEVEJzNWpmOUI5QUxuRWQ?oc=5"
+   },
+   {
+    "title": "[ET특징주]고려아연, 게르마늄 가격 상승 수혜 기대감에 상승세",
+    "src": "전자신문",
+    "ts": "2026-12-07 13:27",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jTUQwMzFFOW8xVkt2bUhYZ1VXbTFKd1dtU1NuY2pHNjRqLXRzRV96OVRzdEV6Q1lTc3F2TUFpTlAxaUFMTS1DQ0c5Z0huUQ?oc=5"
+   },
+   {
+    "title": "[글로벌 특징주] 폭스콘 11월 매출 49% 급증…\"AI 인프라 수요 탄탄\"",
+    "src": "뉴스핌",
+    "ts": "2026-12-07 13:26",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RR0F1NWJweGowQm9ud0xlUzZOMmZoMEdZUXF3MjBHRl9ISmJfRzdia083ZUhkeVhVazd1dC15eWNzS3VMRmpfdy1NbmN2ZzFxR1c4Q19vZ2c3aWZQ?oc=5"
+   },
+   {
+    "title": "[특징주] LG에너지솔루션, 사이버 공격에 글로벌 공장 가동 중단…2%대 약세",
+    "src": "아주경제",
+    "ts": "2026-12-07 13:23",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tdnNBSDlsUFZlc2hJelREQkRsWTRlYlhfa241dlA5aC1jWG9IaVZSVmMtVlY3eUlncEtYRnJSd2dEczZxZWNmY2tPNlRsNGJETFp5allWdF9HQdIBWEFVX3lxTE56QktTUnEySFduRUxKajduREZCbzM1dFczLS1RLUE3MXAzbFROemw0eEFybTc4MkQwcmh6NDNYMkNfWVh4a3dfemVzT1k0ZnFQMVVQbVFkMDM?oc=5"
+   },
    {
     "title": "[특징주] 고려아연, 게르마늄 가격 상승 수혜 기대에 급등세",
     "src": "연합뉴스",
@@ -182,10 +278,10 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS1RTdm5jcGs5cFFPZWtuemx0VnRSZTBXeWs3MlJtSWlabS1UTFlzbXBUSF9jZ091NWZYQmFxWW1BeHZIYnFsM1dvVTAwbVBQY0xYS1lLY1hibGfSAWBBVV95cUxPX2hHMTV5SURKblpESjZsN3NKNUZiby1fTGVmQVl3aTI5enRBcVB3ajg1cEpnTUZ6MlpkOTZTcm5nYkVQVW9sLVJETUhxLWl6dVFNSFNKTHhybWJxdXF6ek0?oc=5"
    },
    {
-    "title": "[특징주] 보안주, 'AI발 암호체계 위협' 우려에 '급등'",
-    "src": "컨슈머타임스",
-    "ts": "2026-12-07 12:19",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INnpISzR0QXVYcEpzQ0Q4Sk9DcHNlS3c4dUszUzZPdjdoSXprUllkdHh0MndGTEtqV3dEUkpIUmRMSGZBOHdPOHBRREFIZlltTUZwSE5ZTlR5OTd0eWZwVVN0aGl6MkJPRkE?oc=5"
+    "title": "[특징주] '보안주' 한국전자인증, AI발 사이버 보안 위협 우려 확산 +23%대 급등",
+    "src": "전국매일신문",
+    "ts": "2026-12-07 11:56",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KRVlqSE1JX1hXakczQnp5a2tuOFg2aTlUd2xNbFlWcnl0RmVpZGVKTnA4Y252dVdTSWVDbnlfV0RpSF9CR2NCUDVHVUMzekkwdFdBRE15NEFmQjJnMGRtSm9nNlVBYmVkZ0Z1eE13?oc=5"
    },
    {
     "title": "[특징주] 인스피언 'AI발 암호체계 위협' 우려 속 上 기록",
@@ -236,64 +332,16 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sLWdrc3J4VW1ORV94U1JpdG56QmdRR2ZWZVpqZElDaDJRbDJQQVV5VjV1VEd5TmJja1Y1c3BfM3B2XzItcDBVendZejNNeTltcnk0Nno1VXpPZw?oc=5"
    },
    {
-    "title": "[특징주] 폴라리스오피스, AI 해킹 시대 모바일 문서보안 도입 문의 급증에 17%대 강세",
-    "src": "와이드경제",
-    "ts": "2026-12-07 10:52",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HM1VUSnVxN2hwd1RsN05mbVpOY2NTX1A3WFBCc09qRXdyOVdpVXhMM1lTYWVzVXhSRlZkU3NQTWM4MVo4TjlIaHJiUEVzS3ZmNXBzTXJPZEw3YVBKQ01wcUxNSGFXa0Q3MnlXcA?oc=5"
-   },
-   {
-    "title": "[특징주] 분기보고서 미제출 엔비디아에...두산 2%대 급락",
-    "src": "메트로신문",
-    "ts": "2026-12-07 10:31",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiNTFWUlg4SFpoTlkxMlFNbDhzN3lBN1dsWWowaDNOQ3VfRFNkdjNzVXJzUnl1bHNHYXlIeV9oV3BYajBZT1RPVmVfV25LT29QNUhvdEJrQV9HM1JmeUlDMQ?oc=5"
-   },
-   {
-    "title": "[특징주] 엑스게이트, 코스닥 시장서 7%대 상승세 : 기업주식정보",
-    "src": "재경일보",
-    "ts": "2026-12-07 10:25",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ca1JVdFNXdF9KaVIyNU5admJwQjlZTFJscnE5R1FNWDVaS1ZRM2N1MHkwXzExRlF1aHN2NVdTckx6cTEtcFlfQUozdw?oc=5"
-   },
-   {
     "title": "[특징주] AI 해킹 우려에 보안주 급등…파이오링크 29%↑",
     "src": "한스경제",
     "ts": "2026-12-07 10:24",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrLVVRV1RqODAxTTNUTXIwd0dSejRfZGloeXp3RkVYSUt3cjJPN2ZwNHdmQjlTaHVrSl8xMFJQR2ZKY3liZ1R6WE1meHU5X3hsMk4yc3B1YkVvSHUyTjlHQjVpN1BYLV9kT2s0?oc=5"
    },
    {
-    "title": "[특징주] 이글루, 21%대 상승세 보이며 9,080원 기록 : 기업주식정보",
-    "src": "재경일보",
-    "ts": "2026-12-07 10:23",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50aE50dGVacGxRTWd3ZzBDak9Fb2dwUUZhYXBOOEY3TmQwcFlZN2lCZTAweXk2QklCQzV6amxXQmJSLTc5TGlVRXVxVQ?oc=5"
-   },
-   {
-    "title": "[특징주] 한국정보인증, 가격 제한폭까지 급등 : 기업주식정보",
-    "src": "재경일보",
-    "ts": "2026-12-07 10:22",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoRjBXQThNX1hjZkNpTHkzOXE4ZUUwZ0pVX1MwQmFSM1o3cUpVeGdwSm1MRHA2SlFHR0djV09UU3kxSnhwMW9VcDNMVQ?oc=5"
-   },
-   {
     "title": "[특징주] 삼성에스디에스, 양자내성암호 전환 수혜 기대.. 8%대 '급등'",
     "src": "글로벌이코노믹",
     "ts": "2026-12-07 10:21",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORzB5cGczdzAxYzdpYk15ZnJRLWk3ZjcyQlgzMnJkWVVHZG9oOE5WLUJMcTBGbVRzNy1JcXZCOFh5REFOcmVhamZ3LUhZekVlU1hwMThEanJMbmp3am1jY0ROQWxzbHdQRms0eVVJNVR4QW9maHA5TnlGM1BvVVBQdzlBVQ?oc=5"
-   },
-   {
-    "title": "[특징주] 현대차 장중 약세, 26만4500원 기록 : 기업주식정보",
-    "src": "재경일보",
-    "ts": "2026-12-07 10:21",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wLVFxRzNJSlBZUVRMcnNWTWJucmlaTUxsUlBQNU53ZHd3eHhWU2VjYWlodUN3VmhZUEZrRndpc1VGM1VkY3Yxa2U4UQ?oc=5"
-   },
-   {
-    "title": "[특징주] SK스퀘어, 장중 약세… 4% 넘게 하락해 75만 원대 : 기업주식정보",
-    "src": "재경일보",
-    "ts": "2026-12-07 10:20",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBITFo0ekxlMUpIOEFYVDVWdmdSbElJcExXVWs3UUxaTmtuZHl4dUNwTU1SWFoyZUpYTmQ4TDV1Zk44N0gtQmJjb3NDaw?oc=5"
-   },
-   {
-    "title": "[특징주] 유가 하락에 항공주 동반 상승⋯제주항공 10%·진에어 8%↑",
-    "src": "이투데이",
-    "ts": "2026-12-07 10:18",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15RTNsczRLRXN6QzhtQS14bzlzNkJvTnozdTZzU2xnaXJFclA3ZW0xZk1Gd2pvZGI3NVlMa25Sem1PUzBUUHA3eVVJejE3MUJ0VHFCeA?oc=5"
    },
    {
     "title": "[특징주] 제주항공, 현대화·중국 노선 확대 기대.. 10%대 '급등'",
@@ -312,12 +360,6 @@ window.DASH.live = {
     "src": "뉴스핌",
     "ts": "2026-12-07 10:08",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jWGVoa1I5cVdTdHZ4YzFIZEQwNm1FY1REbE1jdWVWMXZfT1pIQVlkZ0xTRXdaN2Vpc0dKQXdOdGE0UUpnNDEtZUdkUTV3ck1tbG5jaUV3Z2V4cVRO?oc=5"
-   },
-   {
-    "title": "[특징주] 한국전자인증, 보안·AI 테마 매수세 유입에 급등...전자인증 전문기업 부각",
-    "src": "와이드경제",
-    "ts": "2026-12-07 10:08",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mS1FWY0dEdmJrdWRpVVZyVll0NDlGaUZkNlBUNlVqVGN3ZV90V011UWJvVGZGemx1VFJpYlZqZjN6TlIxZ2NvZE1SVlhIbGVUZmNOZEJMeElNRU1VZ0tmWnF0TThVcjV3R04yRA?oc=5"
    },
    {
     "title": "[특징주] “암호체계 무력화되면 PQC 수혜 기대” 평가에...삼성SDS·LG CNS 급등",
@@ -380,48 +422,36 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3VNbmR6YlVHUElCTjhoNlYxVWJuUnMtX1ZtbnA4MGlDSXJydTl4NEEwdzVoSFBLNTVEMG9yTzlkZkczNW9NeUs1LU1oN1NIUG84SFdXWjZIZ1NBblgwMm55aWVvb2ozZnY5SzM5RUJ2ZzNCT0trOE5PeFB3NkJUQVhQZ0lNWnVa0gGcAUFVX3lxTE9sR18zekJ1SHJoZlpJTmdQTUZpeVAweTdQTGJFRjlKS0V5MWRDWkhJZFVDT2dycEdtODJNdkxtT2R2LTZ0R1dXZjdxT0pYTC05TVk2ZDFjTGp2ZUZTTFF1dVg2WV9ITmtGVF90SVpTdmx1V2ZOc002cjR2RW1MRzNmS2N5M2FhZ09mNVk0NEVvaTEtdjJCaDVvaDlLZA?oc=5"
    },
    {
-    "title": "[특징주] 파이오링크, 기업 해킹 사고 속 보안주 강세에 상한가",
-    "src": "남도일보",
-    "ts": "2026-12-07 09:49",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4UVlKUFBQZzJ4N0RBQnhySkRRQW90SjByWkdndFZEcTlFdERWZXB0b3hCV3FVX2Z4cWx6TjdiNmE5Ymk2MWd2U3pmSmJlM0tGbG1OM0k1T0R0ekszRjZraldRcnh4T1ByM1pVcHJrNTXSAXBBVV95cUxQOFFZSlBQUGcyeDdEQUJ4ckpEUUFvdEowclpHZ3RWRHE5RXREVmVwdG94QldxVV9meHFsek43YjZhOWJpNjFndlN6ZkpiZTNLRmxtTjNJNU9EdHpLM0Y2a2pXUXJ4eE9QcjNaVXByazU1?oc=5"
-   },
-   {
     "title": "[특징주] 에이비엘바이오, 흑색종 치료제 FDA 패스트트랙 지정…5%대 강세",
     "src": "에너지경제신문",
     "ts": "2026-12-07 09:48",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83V3o5RGpxOUV5TWFKbnpBa3YxWWVuNlZEUG8yNTFPUF9VZHdhejNzRGxHcWsxeUNYb0c4VjU2V3Y0dGVMZ1FlYm9tUXM1aWVHLVRjRE0zck10SUE?oc=5"
-   },
-   {
-    "title": "[특징주] 제주항공, 기단 현대화·中 노선 확대 기대에 9%대 급등",
-    "src": "브릿지경제",
-    "ts": "2026-12-07 09:46",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uWjk5UFRkbTZydVdqYlBZQnpiSWRMRndZNHI0MGZPR1c4Z3Vja0x4QTF2Y0syMjkxeTRwa25XajZ0YkJOVE5pa05MdFBlcERHalJpY0RQR01hQQ?oc=5"
-   },
-   {
-    "title": "[특징주] AI 보안 투자 확대 기대에 삼성SDS 9%대 상승",
-    "src": "이투데이",
-    "ts": "2026-12-07 09:45",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54d0dpd2ZRNkV5ZDdhSjdqRkk3WTFrdkZYMm04UjRyT29lYUFzeTRsbG9pV0J3eWl1OU1LbDJoS05UZm9GU3RocktYTE1KT0x2dGFNVw?oc=5"
-   },
-   {
-    "title": "[특징주] 에이비엘바이오, 면역항암제 FDA 패스트트랙 지정 6% 상승",
-    "src": "아이뉴스24",
-    "ts": "2026-12-07 09:45",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pc1dVSlU3U25oNXNtQWkzbVVIYWR6NzVnNEZzazY3Y2JSRThCdFk1SlFSanl1bWg3ZnBrcUpBN1JxLVoyc2VmYzVnQQ?oc=5"
-   },
-   {
-    "title": "[특징주] TS트릴리온, 두 번째 액면병합 재개 첫날 장 초반 약세",
-    "src": "Chosunbiz",
-    "ts": "2026-12-07 09:44",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWk5qb3FoMHZPTTBJV2k0ZzZ6amlmdUtCa0pqN1ZLZ0l3am5BZ3FUM2F1VlB0Z0ZhUkxOVXRWUmctQzZNUHU1djN5RGs0Z3k4X0p1Ump4b3Y3NHRveHJVQTdTbjA5RDVJX2ZBSnZtNF9tbnMyNk1SNXRsZHJKZ21YWVhCb0hNd2V60gGcAUFVX3lxTE1nYkR6YzJydFFEZWN5a3lSMHJQYUlFS281UFZXOVpFaS12TkFMS1dUWlgwZ1ZTYXVYTU85c2dKdG90RDNFaXphYndiSUdhRW1WZlVGMTJXTnZLT29Fc3FJeHpyRjN3amlldDE4S0R6MHo3bmlmMHVUX1dSMVMtQldNTGdtVks3NlMxUUlfWmV0M2lNSEdXNVc1SE52ZQ?oc=5"
    }
   ],
   "market": [
+   {
+    "title": "엔비디아 불똥, 대만 증시 덮쳤다…개장 30분 만에 5% 급락",
+    "src": "파이낸셜뉴스",
+    "ts": "2026-12-07 14:26",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjbTUySHczc3Q3dmh6WEpuRFZSNlg4SWhWa0NLMzkzOW1pcUE5NGttN290T01FWkswZFpPcEZtR0JGLVlKUkc2dzFOSzkzSlNPOS1tOUxrSktzQQ?oc=5"
+   },
+   {
+    "title": "코스피 겨우 올랐는데 다시 조정?...하나證 “과거 회복 패턴과 유사”",
+    "src": "매일경제",
+    "ts": "2026-12-07 13:51",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80cEl3azBlRWpXaVpCaDRpV2VtZ2k3dnZfWXRscDVUb3JEbkxiUGJMYUpPY0RMdkhsRi1lMEQ0UDFCQjVaWGlmTVRwa3d1cmJxTExBQg?oc=5"
+   },
    {
     "title": "“삼전닉스 팔면 후회할 수도”…AI株 폭락에도 반등론 나오는 이유 [머니+]",
     "src": "에너지경제신문",
     "ts": "2026-12-07 12:36",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQeE0xWi0xemQyaTNJNVRISUJybW03WWlQM0h6elF6UDk3OUs0MEp0SFZaaTF2TXdNeTJqcTlzRHBCVVU0cjN0TXZvNTFfcVFjNXp4U3VaWDU5aG8?oc=5"
+   },
+   {
+    "title": "‘코스피 급락’에 3분기 순이익 급감한 저축은행...향후 대책은",
+    "src": "아시아에이",
+    "ts": "2026-12-07 11:56",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbDVLeGpEakp4N2JIV1JxTFRaODZ6RkszdnFrS0VIaldRUjhtWkRKZFVsaE8zaEFMQjd1QXIzeTQ4Y3lhemdLT0REUzdoZ1R5YTE0d3pBSVdNMmNMRm1kVHJhVkpoN05hQUHSAW5BVV95cUxOLUtmaDNMQ3g0MkUyRW1TWkx4QUZQZkRnem1xZVN2UnNTS0lQMGt3bHhET1Y2VmtWZjFuV29lanJfM3RSbXd2dEpiVmIwVXhJRV8wSms4NHNfeUh4TV9UYkREX1NQbUJiazVXYlF3QQ?oc=5"
    },
    {
     "title": "코스피, 급락 하루 만에 반등 시도…장중 5,300선 공방 : 금융",
@@ -430,10 +460,10 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIT25WQVNLMHNXV3R0MkFwVkE2QUN2amRWemFsVkpvc21nYkpQdkxYLVlhWlBIaXgyTWFwaTRTRjBiS2pURUVJQjNTYw?oc=5"
    },
    {
-    "title": "코스피 이대로 내려앉나...삼성전자·SK하이닉스 흔들 > 뉴스",
-    "src": "지데일리",
-    "ts": "2026-12-07 11:09",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ta3lycGpTdUhlY2JJTnJIMDFtNHJrSE1aRFp3aExlLUU3aHAxQnFrV2NaRXcxRGRxMVFPZ204UFdtamx4d2JxYkFUMExWRW44b1FQVloxUHNaTWxHWm9rbFFJUWNadHk5MjJtNQ?oc=5"
+    "title": "코스피 '줄다리기'…개인 순매수 전환에 5200선 회복",
+    "src": "뉴스핌",
+    "ts": "2026-12-07 11:37",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yc1pGWlJVSVlfY01BWHAzZEcxaTJRTldGSHNsZXdlWklGTEo5X0NGWWJDN2NlbC13bnMwdTJzM2tFRE9meTJrN0dsSFVmV2RaSGpoVGhDbW43WVRy?oc=5"
    },
    {
     "title": "대만증시 개장 초 5% 급락…엔비디아, 대만 반도체 출하 재검토",
@@ -446,6 +476,12 @@ window.DASH.live = {
     "src": "아주경제",
     "ts": "2026-12-07 10:37",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90SktCaW5CSWd4alJmeG1yOUV6bkdiY2U2bFg2UnM1bWZRdE5NYkg4aUJSdVBWSEhZdVpDN1JZZE9SYWFOdGtpVnVYSVlCdkpQRkdsaFJBZV9XUdIBWEFVX3lxTE83ckt6bktFOGo2X0VCb0FpMzd6X1ViYUlFdFNweTZQT0g2bmZrUWdsR0hyZ29EdmR2bnk4Rk1oSGZuSktmN1JlUVg5S3BBLUV1SDZael81cWw?oc=5"
+   },
+   {
+    "title": "코스피 급락 후 반등, 10일 빅 이벤트에 쏠린 시선",
+    "src": "네이버페이 머니스토리",
+    "ts": "2026-12-07 10:24",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11QU5rbGI3Y3V4cGY1THhYZWhDWXlRd29OckdmNVYwSFJGRGdhR2I5eW85RVhfUEQ3RWdRbElDMGZRbFNMT2dWSW8zOEp0eUtWcHp4VmxtS0MtZw?oc=5"
    },
    {
     "title": "[심층분석] 코스피 17% 반등 뒤 하루 새 5% 급락…개인 인버스·외국인 반도체 레버리지로 희비 쌍곡선",
@@ -482,1479 +518,1507 @@ window.DASH.live = {
     "src": "이데일리",
     "ts": "2026-12-07 09:50",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDNTdlV1Y1lTVC1nVUZLMGZPTmp5LUYyX28xSm5yMEluek0xSUtSUzhaSERiU2RybVAyLVBXUnRJQW1yVVJWQ2VHNG1OdUJlSGRxbTIxT1lzYWctNDlBT3NzN0NpcEJtbEZFMEhwS1VzV1JwLXUxdDNSQ0J5Q0x2RQ?oc=5"
-   },
-   {
-    "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도",
-    "src": "강원도민일보",
-    "ts": "2026-12-07 09:48",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lLTJISlcyNWN6bmYxZHZwdkx4Zm9VQ3A1blJ0Z3pleFExLUp5ZmNtY0NwOFNyWGZ0OWlrRm9FakZXUkVoOWZib2drUGI0SjZhMmk5dnhmMms1enZUNm5WRkduV2FSNmM?oc=5"
-   },
-   {
-    "title": "[개장시황] 오픈AI 악재 선반영했나… 코스피, 급락 뒤 반발 매수에 등락",
-    "src": "중앙이코노미뉴스",
-    "ts": "2026-12-07 09:45",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HSXNCOW1MM2ZRYUtIZVhmbGpmdjRiSlN5a2JkWFh6Mzh4U09wUzExSmFraG8zR1E2bHF3djV6Xzg2T21kMG5mN3FfWTNseXhPNDZHUEpUWFFrZzc4cUg2aUNjV1ZjYnFZaDhPZTE3UUwtdw?oc=5"
-   },
-   {
-    "title": "코스피, 5% 급락 딛고 반등…외국인 매도에 5,300선 공방",
-    "src": "https://www.ppss.kr/",
-    "ts": "2026-12-07 09:44",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PTi05OGFrMkI2eHpvMEhETTNRakRMd0lhWUJ3VmY1UkU1VmVEVGljR3QyNmVUTm1lSkt4ajZKT0VxeHhGLVN3QmJSdDVRanI0NnBzUHNva0ZCdTFQdXhKbF9WcC0?oc=5"
-   },
-   {
-    "title": "증시 급락에 운용사도 실적 ‘뚝’…10곳 중 6곳 적자",
-    "src": "더나은미래",
-    "ts": "2026-12-07 09:43",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TbkZNdkdLV3BhZGlZQ3BmWUpQNmF3M3NaM1Z0d1FoSHd0WnEwTHBxOXVpUnBnWTdVdHd0cVpRel94aXdkbUxuYWFsWk01MWVCcnc?oc=5"
    }
   ],
-  "newsAsOf": "2026-12-07 12:46",
+  "newsAsOf": "2026-12-07 14:56",
   "gainers": [
    {
-    "code": "317120",
-    "name": "라닉스",
-    "price": 1738,
-    "changePct": 29.99
+    "code": "170790",
+    "name": "파이오링크",
+    "price": 16640,
+    "changePct": 30.0
    },
    {
-    "code": "131760",
-    "name": "파인텍",
-    "price": 1474,
-    "changePct": 29.98
-   },
-   {
-    "code": "065350",
-    "name": "신성델타테크",
-    "price": 42500,
-    "changePct": 29.97
+    "code": "263860",
+    "name": "지니언스",
+    "price": 70700,
+    "changePct": 29.96
    },
    {
     "code": "053300",
     "name": "한국정보인증",
-    "price": 8420,
-    "changePct": 29.94
-   },
-   {
-    "code": "054220",
-    "name": "비츠로시스",
-    "price": 955,
+    "price": 10940,
     "changePct": 29.93
    },
    {
-    "code": "047310",
-    "name": "파워로직스",
-    "price": 3690,
+    "code": "067920",
+    "name": "이글루",
+    "price": 9680,
     "changePct": 29.93
    },
    {
-    "code": "027040",
-    "name": "서울전자통신",
-    "price": 2520,
-    "changePct": 29.76
+    "code": "304840",
+    "name": "타임X AI",
+    "price": 2190,
+    "changePct": 29.89
    },
    {
-    "code": "011390",
-    "name": "부산산업",
-    "price": 50800,
-    "changePct": 29.76
+    "code": "290270",
+    "name": "휴네시온",
+    "price": 3325,
+    "changePct": 29.88
    },
    {
-    "code": "140430",
-    "name": "카티스",
-    "price": 3085,
-    "changePct": 23.4
+    "code": "331740",
+    "name": "아우토크립트",
+    "price": 7700,
+    "changePct": 29.85
    },
    {
-    "code": "356680",
-    "name": "엑스게이트",
-    "price": 31650,
-    "changePct": 22.44
-   },
-   {
-    "code": "150900",
-    "name": "파수AI",
-    "price": 10250,
-    "changePct": 20.31
-   },
-   {
-    "code": "416180",
-    "name": "신성에스티",
-    "price": 24800,
-    "changePct": 18.1
-   },
-   {
-    "code": "054920",
-    "name": "한컴위드",
-    "price": 5670,
-    "changePct": 17.27
-   },
-   {
-    "code": "402490",
-    "name": "그린리소스",
-    "price": 6070,
-    "changePct": 16.96
-   },
-   {
-    "code": "030960",
-    "name": "양지사",
-    "price": 5650,
-    "changePct": 15.9
-   },
-   {
-    "code": "056360",
-    "name": "코위버",
-    "price": 7810,
-    "changePct": 15.36
+    "code": "158430",
+    "name": "아톤",
+    "price": 9135,
+    "changePct": 29.39
    },
    {
     "code": "041460",
     "name": "한국전자인증",
-    "price": 3895,
-    "changePct": 14.9
+    "price": 4710,
+    "changePct": 27.3
    },
    {
-    "code": "425040",
-    "name": "티이엠씨",
-    "price": 13150,
-    "changePct": 13.75
+    "code": "136540",
+    "name": "윈스테크넷",
+    "price": 16760,
+    "changePct": 25.36
    },
    {
-    "code": "462510",
-    "name": "라메디텍",
-    "price": 2150,
-    "changePct": 13.22
+    "code": "054920",
+    "name": "한컴위드",
+    "price": 7370,
+    "changePct": 24.92
    },
    {
-    "code": "232830",
-    "name": "아이티센피엔에스",
-    "price": 3460,
-    "changePct": 12.7
+    "code": "443670",
+    "name": "에스피소프트",
+    "price": 7590,
+    "changePct": 22.22
+   },
+   {
+    "code": "179530",
+    "name": "애드바이오텍",
+    "price": 900,
+    "changePct": 21.13
+   },
+   {
+    "code": "408470",
+    "name": "한패스",
+    "price": 4485,
+    "changePct": 19.76
+   },
+   {
+    "code": "115500",
+    "name": "케이씨에스",
+    "price": 16510,
+    "changePct": 19.46
+   },
+   {
+    "code": "131090",
+    "name": "시큐브",
+    "price": 4870,
+    "changePct": 18.93
+   },
+   {
+    "code": "041020",
+    "name": "폴라리스오피스",
+    "price": 3220,
+    "changePct": 18.38
+   },
+   {
+    "code": "000210",
+    "name": "DL",
+    "price": 46850,
+    "changePct": 17.71
+   },
+   {
+    "code": "025770",
+    "name": "한국정보통신",
+    "price": 9480,
+    "changePct": 17.62
+   },
+   {
+    "code": "042510",
+    "name": "라온시큐어",
+    "price": 24500,
+    "changePct": 17.22
    }
   ],
   "value": [
    {
     "code": "000660",
     "name": "SK하이닉스",
-    "price": 1268000,
-    "changePct": -5.16,
-    "valueEok": 76046
+    "price": 1225000,
+    "changePct": -2.23,
+    "valueEok": 33741
    },
    {
     "code": "005930",
     "name": "삼성전자",
-    "price": 190900,
-    "changePct": -5.02,
-    "valueEok": 51671
-   },
-   {
-    "code": "069500",
-    "name": "KODEX 200",
-    "price": 82330,
-    "changePct": -5.26,
-    "valueEok": 26812
+    "price": 185400,
+    "changePct": -1.8,
+    "valueEok": 24578
    },
    {
     "code": "114800",
     "name": "KODEX 인버스",
-    "price": 1253,
-    "changePct": 5.21,
-    "valueEok": 23294
+    "price": 1266,
+    "changePct": 1.04,
+    "valueEok": 18294
+   },
+   {
+    "code": "069500",
+    "name": "KODEX 200",
+    "price": 81650,
+    "changePct": -0.83,
+    "valueEok": 17012
    },
    {
     "code": "122630",
     "name": "KODEX 레버리지",
-    "price": 56890,
-    "changePct": -10.64,
-    "valueEok": 23287
-   },
-   {
-    "code": "009150",
-    "name": "삼성전기",
-    "price": 981000,
-    "changePct": -7.45,
-    "valueEok": 16041
+    "price": 55915,
+    "changePct": -1.71,
+    "valueEok": 12508
    },
    {
     "code": "252670",
     "name": "KODEX 200선물인버스2X",
-    "price": 105,
-    "changePct": 10.53,
-    "valueEok": 12539
-   },
-   {
-    "code": "233740",
-    "name": "KODEX 코스닥150레버리지",
-    "price": 4310,
-    "changePct": -14.4,
-    "valueEok": 10940
+    "price": 107,
+    "changePct": 1.9,
+    "valueEok": 9046
    },
    {
     "code": "102110",
     "name": "TIGER 200",
-    "price": 82075,
-    "changePct": -5.33,
-    "valueEok": 9838
+    "price": 81360,
+    "changePct": -0.87,
+    "valueEok": 6933
    },
    {
-    "code": "229200",
-    "name": "KODEX 코스닥150",
-    "price": 11605,
-    "changePct": -7.35,
-    "valueEok": 8201
+    "code": "009150",
+    "name": "삼성전기",
+    "price": 952000,
+    "changePct": -1.35,
+    "valueEok": 6754
+   },
+   {
+    "code": "233740",
+    "name": "KODEX 코스닥150레버리지",
+    "price": 4175,
+    "changePct": -3.13,
+    "valueEok": 5914
    },
    {
     "code": "360750",
     "name": "TIGER 미국S&P500",
-    "price": 23990,
-    "changePct": -1.03,
-    "valueEok": 7916
+    "price": 23670,
+    "changePct": -1.33,
+    "valueEok": 5627
    },
    {
     "code": "133690",
     "name": "TIGER 미국나스닥100",
-    "price": 157740,
-    "changePct": -1.79,
-    "valueEok": 6965
+    "price": 155025,
+    "changePct": -1.72,
+    "valueEok": 4625
    },
    {
-    "code": "402340",
-    "name": "SK스퀘어",
-    "price": 802000,
-    "changePct": -5.76,
-    "valueEok": 6342
-   },
-   {
-    "code": "356680",
-    "name": "엑스게이트",
-    "price": 31650,
-    "changePct": 22.44,
-    "valueEok": 5934
-   },
-   {
-    "code": "494310",
-    "name": "KODEX 반도체레버리지",
-    "price": 33405,
-    "changePct": -14.69,
-    "valueEok": 5549
+    "code": "379810",
+    "name": "KODEX 미국나스닥100",
+    "price": 23160,
+    "changePct": -1.7,
+    "valueEok": 4557
    },
    {
     "code": "064400",
     "name": "LG씨엔에스",
     "price": 84800,
-    "changePct": -6.61,
-    "valueEok": 5434
+    "changePct": -0.24,
+    "valueEok": 4496
+   },
+   {
+    "code": "229200",
+    "name": "KODEX 코스닥150",
+    "price": 11445,
+    "changePct": -1.38,
+    "valueEok": 4428
+   },
+   {
+    "code": "356680",
+    "name": "엑스게이트",
+    "price": 33500,
+    "changePct": 5.68,
+    "valueEok": 3765
+   },
+   {
+    "code": "263860",
+    "name": "지니언스",
+    "price": 70700,
+    "changePct": 29.96,
+    "valueEok": 3744
    },
    {
     "code": "488080",
     "name": "TIGER 반도체TOP10레버리지",
-    "price": 15730,
-    "changePct": -13.62,
-    "valueEok": 5302
+    "price": 15190,
+    "changePct": -3.43,
+    "valueEok": 3636
    },
    {
-    "code": "379810",
-    "name": "KODEX 미국나스닥100",
-    "price": 23560,
-    "changePct": -1.83,
-    "valueEok": 4845
+    "code": "402340",
+    "name": "SK스퀘어",
+    "price": 762000,
+    "changePct": -3.91,
+    "valueEok": 3245
    },
    {
-    "code": "396500",
-    "name": "TIGER 반도체TOP10",
-    "price": 26640,
-    "changePct": -7.18,
-    "valueEok": 4503
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "price": 262000,
+    "changePct": 10.08,
+    "valueEok": 3220
    },
    {
-    "code": "379800",
-    "name": "KODEX 미국S&P500",
-    "price": 21750,
-    "changePct": -1.02,
-    "valueEok": 4282
+    "code": "459580",
+    "name": "KODEX CD금리액티브(합성)",
+    "price": 1073782,
+    "changePct": 0.01,
+    "valueEok": 3150
    }
   ],
   "themes": [
    {
-    "name": "양자암호/양자컴퓨팅",
-    "rate": 5.49,
-    "rise": 17,
-    "total": 26,
-    "stocks": [
-     {
-      "name": "엑스게이트",
-      "changePct": 22.44
-     },
-     {
-      "name": "드림시큐리티",
-      "changePct": 2.46
-     },
-     {
-      "name": "SK텔레콤",
-      "changePct": -0.7
-     },
-     {
-      "name": "한컴위드",
-      "changePct": 17.27
-     },
-     {
-      "name": "아톤",
-      "changePct": 1.28
-     },
-     {
-      "name": "케이씨에스",
-      "changePct": -0.65
-     },
-     {
-      "name": "한국정보인증",
-      "changePct": 29.94
-     },
-     {
-      "name": "라온시큐어",
-      "changePct": 0.97
-     },
-     {
-      "name": "우리넷",
-      "changePct": 2.77
-     },
-     {
-      "name": "KT",
-      "changePct": 1.48
-     }
-    ]
-   },
-   {
-    "name": "초전도체",
-    "rate": 4.71,
-    "rise": 10,
-    "total": 16,
-    "stocks": [
-     {
-      "name": "LS ELECTRIC",
-      "changePct": -6.63
-     },
-     {
-      "name": "신성델타테크",
-      "changePct": 29.97
-     },
-     {
-      "name": "파워로직스",
-      "changePct": 29.93
-     },
-     {
-      "name": "비츠로테크",
-      "changePct": -7.04
-     },
-     {
-      "name": "그린리소스",
-      "changePct": 16.96
-     },
-     {
-      "name": "모비스",
-      "changePct": 3.36
-     },
-     {
-      "name": "서남",
-      "changePct": 6.82
-     },
-     {
-      "name": "덕성",
-      "changePct": 1.89
-     },
-     {
-      "name": "아모텍",
-      "changePct": -8.42
-     },
-     {
-      "name": "고려제강",
-      "changePct": 10.44
-     }
-    ]
-   },
-   {
-    "name": "유심(USIM)",
-    "rate": 4.31,
-    "rise": 1,
-    "total": 5,
-    "stocks": [
-     {
-      "name": "퀀텀레일",
-      "changePct": 29.88
-     },
-     {
-      "name": "이루온",
-      "changePct": -1.05
-     },
-     {
-      "name": "유비벨록스",
-      "changePct": -2.09
-     },
-     {
-      "name": "성우전자",
-      "changePct": -2.54
-     },
-     {
-      "name": "옴니시스템",
-      "changePct": -2.64
-     }
-    ]
-   },
-   {
     "name": "보안주(정보)",
-    "rate": 3.42,
-    "rise": 28,
+    "rate": 13.31,
+    "rise": 50,
     "total": 52,
     "stocks": [
      {
-      "name": "엑스게이트",
-      "changePct": 22.44
-     },
-     {
       "name": "지니언스",
-      "changePct": 10.6
-     },
-     {
-      "name": "한컴위드",
-      "changePct": 17.27
+      "changePct": 29.96
      },
      {
       "name": "한국정보인증",
-      "changePct": 29.94
-     },
-     {
-      "name": "파수AI",
-      "changePct": 20.31
-     },
-     {
-      "name": "한국전자인증",
-      "changePct": 14.9
-     },
-     {
-      "name": "아이티센피엔에스",
-      "changePct": 12.7
-     },
-     {
-      "name": "오픈베이스",
-      "changePct": 3.71
-     },
-     {
-      "name": "SGA솔루션즈",
-      "changePct": 9.04
-     },
-     {
-      "name": "파이오링크",
-      "changePct": 6.16
-     }
-    ]
-   },
-   {
-    "name": "CCTV＆DVR",
-    "rate": 2.68,
-    "rise": 3,
-    "total": 8,
-    "stocks": [
-     {
-      "name": "한화비전",
-      "changePct": 1.74
-     },
-     {
-      "name": "비츠로시스",
       "changePct": 29.93
      },
      {
-      "name": "DGI",
-      "changePct": -4.84
-     },
-     {
-      "name": "인콘",
-      "changePct": -3.81
-     },
-     {
-      "name": "포커스에이아이",
-      "changePct": -0.91
-     },
-     {
-      "name": "앤씨앤",
-      "changePct": -1.88
-     },
-     {
-      "name": "아이디스",
-      "changePct": 2.1
-     },
-     {
-      "name": "코콤",
-      "changePct": -0.93
-     }
-    ]
-   },
-   {
-    "name": "블록체인",
-    "rate": 2.62,
-    "rise": 12,
-    "total": 23,
-    "stocks": [
-     {
-      "name": "삼성에스디에스",
-      "changePct": 3.01
-     },
-     {
-      "name": "드림시큐리티",
-      "changePct": 2.46
-     },
-     {
-      "name": "SK텔레콤",
-      "changePct": -0.7
-     },
-     {
-      "name": "SK",
-      "changePct": -1.58
+      "name": "안랩",
+      "changePct": 13.7
      },
      {
       "name": "한컴위드",
-      "changePct": 17.27
-     },
-     {
-      "name": "파수AI",
-      "changePct": 20.31
-     },
-     {
-      "name": "라온시큐어",
-      "changePct": 0.97
-     },
-     {
-      "name": "카카오",
-      "changePct": -3.46
-     },
-     {
-      "name": "KT",
-      "changePct": 1.48
-     },
-     {
-      "name": "한국전자인증",
-      "changePct": 14.9
-     }
-    ]
-   },
-   {
-    "name": "인터넷은행",
-    "rate": 1.85,
-    "rise": 11,
-    "total": 28,
-    "stocks": [
-     {
-      "name": "드림시큐리티",
-      "changePct": 2.46
-     },
-     {
-      "name": "KB금융",
-      "changePct": -0.4
-     },
-     {
-      "name": "한컴위드",
-      "changePct": 17.27
-     },
-     {
-      "name": "한국정보인증",
-      "changePct": 29.94
-     },
-     {
-      "name": "라온시큐어",
-      "changePct": 0.97
-     },
-     {
-      "name": "KT",
-      "changePct": 1.48
-     },
-     {
-      "name": "한국전자인증",
-      "changePct": 14.9
-     },
-     {
-      "name": "코나아이",
-      "changePct": -1.19
-     },
-     {
-      "name": "카카오뱅크",
-      "changePct": -0.87
-     },
-     {
-      "name": "케이뱅크",
-      "changePct": -1.16
-     }
-    ]
-   },
-   {
-    "name": "토스(toss)",
-    "rate": 1.8,
-    "rise": 4,
-    "total": 6,
-    "stocks": [
-     {
-      "name": "하나금융지주",
-      "changePct": 1.8
-     },
-     {
-      "name": "한국전자인증",
-      "changePct": 14.9
-     },
-     {
-      "name": "한화투자증권",
-      "changePct": -6.67
-     },
-     {
-      "name": "대신정보통신",
-      "changePct": 1.95
-     },
-     {
-      "name": "엔비티",
-      "changePct": 1.59
-     },
-     {
-      "name": "이월드",
-      "changePct": -2.75
-     }
-    ]
-   },
-   {
-    "name": "재택근무/스마트워크",
-    "rate": 1.29,
-    "rise": 6,
-    "total": 15,
-    "stocks": [
-     {
-      "name": "파수AI",
-      "changePct": 20.31
-     },
-     {
-      "name": "NHN",
-      "changePct": -4.61
-     },
-     {
-      "name": "휴네시온",
-      "changePct": 1.92
-     },
-     {
-      "name": "폴라리스오피스",
-      "changePct": -0.36
-     },
-     {
-      "name": "링네트",
-      "changePct": 1.39
-     },
-     {
-      "name": "오파스넷",
-      "changePct": -0.79
-     },
-     {
-      "name": "에스넷",
-      "changePct": -1.14
-     },
-     {
-      "name": "세종텔레콤",
-      "changePct": 6.95
-     },
-     {
-      "name": "제이씨현시스템",
-      "changePct": -2.35
-     },
-     {
-      "name": "소프트캠프",
-      "changePct": -1.29
-     }
-    ]
-   },
-   {
-    "name": "바이오인식(생체인식)",
-    "rate": 0.5,
-    "rise": 8,
-    "total": 19,
-    "stocks": [
-     {
-      "name": "드림시큐리티",
-      "changePct": 2.46
-     },
-     {
-      "name": "라온시큐어",
-      "changePct": 0.97
-     },
-     {
-      "name": "파워로직스",
-      "changePct": 29.93
-     },
-     {
-      "name": "아이티센피엔에스",
-      "changePct": 12.7
-     },
-     {
-      "name": "에프에스티",
-      "changePct": -5.32
-     },
-     {
-      "name": "슈프리마",
-      "changePct": 4.83
-     },
-     {
-      "name": "유니퀘스트",
-      "changePct": -3.84
-     },
-     {
-      "name": "동운아나텍",
-      "changePct": -5.64
-     },
-     {
-      "name": "드림텍",
-      "changePct": -5.02
-     },
-     {
-      "name": "포톤",
-      "changePct": 1.89
-     }
-    ]
-   },
-   {
-    "name": "마이데이터",
-    "rate": 0.49,
-    "rise": 5,
-    "total": 12,
-    "stocks": [
-     {
-      "name": "NAVER",
-      "changePct": -4.13
+      "changePct": 24.92
      },
      {
       "name": "아톤",
-      "changePct": 1.28
+      "changePct": 29.39
      },
      {
-      "name": "파수AI",
-      "changePct": 20.31
+      "name": "에스피소프트",
+      "changePct": 22.22
      },
      {
-      "name": "쿠콘",
-      "changePct": -13.08
+      "name": "아이씨티케이",
+      "changePct": 15.88
      },
      {
-      "name": "파이오링크",
-      "changePct": 6.16
+      "name": "한국전자인증",
+      "changePct": 27.3
      },
      {
-      "name": "핑거",
-      "changePct": -3.13
+      "name": "라온시큐어",
+      "changePct": 17.22
      },
      {
-      "name": "헥토이노베이션",
-      "changePct": -2.56
-     },
-     {
-      "name": "NICE평가정보",
-      "changePct": 0.35
-     },
-     {
-      "name": "세종텔레콤",
-      "changePct": 6.95
-     },
-     {
-      "name": "유비벨록스",
-      "changePct": -2.09
+      "name": "윈스테크넷",
+      "changePct": 25.36
      }
     ]
    },
    {
     "name": "핀테크(FinTech)",
-    "rate": 0.39,
-    "rise": 11,
+    "rate": 8.9,
+    "rise": 29,
     "total": 33,
     "stocks": [
      {
-      "name": "SK",
-      "changePct": -1.58
+      "name": "한국정보인증",
+      "changePct": 29.93
      },
      {
       "name": "한컴위드",
-      "changePct": 17.27
+      "changePct": 24.92
      },
      {
       "name": "아톤",
-      "changePct": 1.28
+      "changePct": 29.39
      },
      {
-      "name": "한국정보인증",
-      "changePct": 29.94
-     },
-     {
-      "name": "라온시큐어",
-      "changePct": 0.97
-     },
-     {
-      "name": "KT",
-      "changePct": 1.48
+      "name": "SK",
+      "changePct": 5.05
      },
      {
       "name": "한국전자인증",
-      "changePct": 14.9
+      "changePct": 27.3
      },
      {
-      "name": "코나아이",
-      "changePct": -1.19
-     },
-     {
-      "name": "아이티센피엔에스",
-      "changePct": 12.7
+      "name": "라온시큐어",
+      "changePct": 17.22
      },
      {
       "name": "한국정보통신",
-      "changePct": 3.16
+      "changePct": 17.62
+     },
+     {
+      "name": "이글루",
+      "changePct": 29.93
+     },
+     {
+      "name": "코나아이",
+      "changePct": 12.06
+     },
+     {
+      "name": "아이티센피엔에스",
+      "changePct": 4.63
      }
     ]
    },
    {
-    "name": "서울고속버스터미널 재개발 수혜",
-    "rate": 0.34,
-    "rise": 2,
+    "name": "블록체인",
+    "rate": 8.09,
+    "rise": 20,
+    "total": 23,
+    "stocks": [
+     {
+      "name": "삼성에스디에스",
+      "changePct": 10.08
+     },
+     {
+      "name": "한컴위드",
+      "changePct": 24.92
+     },
+     {
+      "name": "SK",
+      "changePct": 5.05
+     },
+     {
+      "name": "한국전자인증",
+      "changePct": 27.3
+     },
+     {
+      "name": "SK텔레콤",
+      "changePct": 2.28
+     },
+     {
+      "name": "드림시큐리티",
+      "changePct": 4.72
+     },
+     {
+      "name": "라온시큐어",
+      "changePct": 17.22
+     },
+     {
+      "name": "LG",
+      "changePct": 8.0
+     },
+     {
+      "name": "파수AI",
+      "changePct": 8.23
+     },
+     {
+      "name": "카카오",
+      "changePct": 1.48
+     }
+    ]
+   },
+   {
+    "name": "양자암호/양자컴퓨팅",
+    "rate": 7.56,
+    "rise": 22,
+    "total": 27,
+    "stocks": [
+     {
+      "name": "엑스게이트",
+      "changePct": 5.68
+     },
+     {
+      "name": "한국정보인증",
+      "changePct": 29.93
+     },
+     {
+      "name": "한컴위드",
+      "changePct": 24.92
+     },
+     {
+      "name": "아톤",
+      "changePct": 29.39
+     },
+     {
+      "name": "아이씨티케이",
+      "changePct": 15.88
+     },
+     {
+      "name": "케이씨에스",
+      "changePct": 19.46
+     },
+     {
+      "name": "SK텔레콤",
+      "changePct": 2.28
+     },
+     {
+      "name": "드림시큐리티",
+      "changePct": 4.72
+     },
+     {
+      "name": "라온시큐어",
+      "changePct": 17.22
+     },
+     {
+      "name": "우리넷",
+      "changePct": 4.83
+     }
+    ]
+   },
+   {
+    "name": "인터넷은행",
+    "rate": 7.55,
+    "rise": 23,
+    "total": 28,
+    "stocks": [
+     {
+      "name": "한국정보인증",
+      "changePct": 29.93
+     },
+     {
+      "name": "한컴위드",
+      "changePct": 24.92
+     },
+     {
+      "name": "한국전자인증",
+      "changePct": 27.3
+     },
+     {
+      "name": "드림시큐리티",
+      "changePct": 4.72
+     },
+     {
+      "name": "라온시큐어",
+      "changePct": 17.22
+     },
+     {
+      "name": "이글루",
+      "changePct": 29.93
+     },
+     {
+      "name": "카카오",
+      "changePct": 1.48
+     },
+     {
+      "name": "코나아이",
+      "changePct": 12.06
+     },
+     {
+      "name": "KT",
+      "changePct": 1.8
+     },
+     {
+      "name": "한화생명",
+      "changePct": 1.44
+     }
+    ]
+   },
+   {
+    "name": "재택근무/스마트워크",
+    "rate": 7.2,
+    "rise": 14,
+    "total": 15,
+    "stocks": [
+     {
+      "name": "파수AI",
+      "changePct": 8.23
+     },
+     {
+      "name": "폴라리스오피스",
+      "changePct": 18.38
+     },
+     {
+      "name": "에스넷",
+      "changePct": 11.77
+     },
+     {
+      "name": "NHN",
+      "changePct": -2.67
+     },
+     {
+      "name": "알서포트",
+      "changePct": 16.82
+     },
+     {
+      "name": "휴네시온",
+      "changePct": 29.88
+     },
+     {
+      "name": "링네트",
+      "changePct": 3.56
+     },
+     {
+      "name": "오파스넷",
+      "changePct": 3.2
+     },
+     {
+      "name": "소프트캠프",
+      "changePct": 11.5
+     },
+     {
+      "name": "제이씨현시스템",
+      "changePct": 2.07
+     }
+    ]
+   },
+   {
+    "name": "마이데이터",
+    "rate": 7.02,
+    "rise": 8,
+    "total": 12,
+    "stocks": [
+     {
+      "name": "아톤",
+      "changePct": 29.39
+     },
+     {
+      "name": "NAVER",
+      "changePct": -0.74
+     },
+     {
+      "name": "파수AI",
+      "changePct": 8.23
+     },
+     {
+      "name": "파이오링크",
+      "changePct": 30.0
+     },
+     {
+      "name": "헥토이노베이션",
+      "changePct": 8.44
+     },
+     {
+      "name": "쿠콘",
+      "changePct": 4.72
+     },
+     {
+      "name": "핑거",
+      "changePct": 1.67
+     },
+     {
+      "name": "NICE평가정보",
+      "changePct": 4.44
+     },
+     {
+      "name": "유비벨록스",
+      "changePct": 0.0
+     },
+     {
+      "name": "세종텔레콤",
+      "changePct": 0.31
+     }
+    ]
+   },
+   {
+    "name": "딥페이크(deepfake)",
+    "rate": 6.7,
+    "rise": 11,
+    "total": 14,
+    "stocks": [
+     {
+      "name": "에스피소프트",
+      "changePct": 22.22
+     },
+     {
+      "name": "아이씨티케이",
+      "changePct": 15.88
+     },
+     {
+      "name": "라온시큐어",
+      "changePct": 17.22
+     },
+     {
+      "name": "파수AI",
+      "changePct": 8.23
+     },
+     {
+      "name": "샌즈랩",
+      "changePct": 11.51
+     },
+     {
+      "name": "이스트소프트",
+      "changePct": 7.8
+     },
+     {
+      "name": "시선AI",
+      "changePct": 10.37
+     },
+     {
+      "name": "크라우드웍스",
+      "changePct": -7.72
+     },
+     {
+      "name": "M83",
+      "changePct": 2.13
+     },
+     {
+      "name": "디지캡",
+      "changePct": 1.3
+     }
+    ]
+   },
+   {
+    "name": "토스(toss)",
+    "rate": 6.05,
+    "rise": 3,
+    "total": 6,
+    "stocks": [
+     {
+      "name": "한국전자인증",
+      "changePct": 27.3
+     },
+     {
+      "name": "하나금융지주",
+      "changePct": -0.4
+     },
+     {
+      "name": "한화투자증권",
+      "changePct": 2.4
+     },
+     {
+      "name": "대신정보통신",
+      "changePct": 8.77
+     },
+     {
+      "name": "엔비티",
+      "changePct": -1.18
+     },
+     {
+      "name": "이월드",
+      "changePct": -0.71
+     }
+    ]
+   },
+   {
+    "name": "스테이블코인",
+    "rate": 6.02,
+    "rise": 19,
+    "total": 24,
+    "stocks": [
+     {
+      "name": "LG씨엔에스",
+      "changePct": -0.24
+     },
+     {
+      "name": "한국정보인증",
+      "changePct": 29.93
+     },
+     {
+      "name": "한컴위드",
+      "changePct": 24.92
+     },
+     {
+      "name": "아톤",
+      "changePct": 29.39
+     },
+     {
+      "name": "드림시큐리티",
+      "changePct": 4.72
+     },
+     {
+      "name": "라온시큐어",
+      "changePct": 17.22
+     },
+     {
+      "name": "아이티센피엔에스",
+      "changePct": 4.63
+     },
+     {
+      "name": "헥토이노베이션",
+      "changePct": 8.44
+     },
+     {
+      "name": "아이티센글로벌",
+      "changePct": 1.19
+     },
+     {
+      "name": "카카오페이",
+      "changePct": 2.24
+     }
+    ]
+   },
+   {
+    "name": "클라우드 컴퓨팅",
+    "rate": 5.97,
+    "rise": 30,
+    "total": 36,
+    "stocks": [
+     {
+      "name": "삼성에스디에스",
+      "changePct": 10.08
+     },
+     {
+      "name": "안랩",
+      "changePct": 13.7
+     },
+     {
+      "name": "에스피소프트",
+      "changePct": 22.22
+     },
+     {
+      "name": "SK",
+      "changePct": 5.05
+     },
+     {
+      "name": "SK텔레콤",
+      "changePct": 2.28
+     },
+     {
+      "name": "폴라리스오피스",
+      "changePct": 18.38
+     },
+     {
+      "name": "파이오링크",
+      "changePct": 30.0
+     },
+     {
+      "name": "DB",
+      "changePct": 3.89
+     },
+     {
+      "name": "케이사인",
+      "changePct": 15.53
+     },
+     {
+      "name": "오픈베이스",
+      "changePct": 15.66
+     }
+    ]
+   },
+   {
+    "name": "편의점",
+    "rate": 5.52,
+    "rise": 5,
     "total": 5,
     "stocks": [
      {
-      "name": "동양고속",
-      "changePct": 8.46
+      "name": "롯데지주",
+      "changePct": 14.57
      },
      {
-      "name": "천일고속",
-      "changePct": 2.86
+      "name": "이마트",
+      "changePct": 4.44
      },
      {
-      "name": "신세계",
-      "changePct": -4.12
+      "name": "BGF리테일",
+      "changePct": 2.81
      },
      {
-      "name": "대성산업",
-      "changePct": -3.96
+      "name": "GS리테일",
+      "changePct": 2.87
      },
      {
-      "name": "동원산업",
-      "changePct": -1.53
-     }
-    ]
-   },
-   {
-    "name": "해저터널(지하화/지하도로 등)",
-    "rate": -0.03,
-    "rise": 2,
-    "total": 9,
-    "stocks": [
-     {
-      "name": "LS",
-      "changePct": -7.28
-     },
-     {
-      "name": "부산산업",
-      "changePct": 29.76
-     },
-     {
-      "name": "티씨머티리얼즈",
-      "changePct": -6.26
-     },
-     {
-      "name": "세명전기",
-      "changePct": -5.08
-     },
-     {
-      "name": "LS마린솔루션",
-      "changePct": -6.94
-     },
-     {
-      "name": "한국선재",
-      "changePct": -5.02
-     },
-     {
-      "name": "동아지질",
-      "changePct": 1.0
-     },
-     {
-      "name": "우원개발",
-      "changePct": -0.41
-     },
-     {
-      "name": "특수건설",
-      "changePct": 0.0
+      "name": "유성티엔에스",
+      "changePct": 2.88
      }
     ]
    },
    {
     "name": "NI(네트워크통합)",
-    "rate": -0.05,
-    "rise": 3,
+    "rate": 5.22,
+    "rise": 6,
     "total": 7,
     "stocks": [
      {
       "name": "오픈베이스",
-      "changePct": 3.71
-     },
-     {
-      "name": "링네트",
-      "changePct": 1.39
-     },
-     {
-      "name": "오파스넷",
-      "changePct": -0.79
+      "changePct": 15.66
      },
      {
       "name": "에스넷",
-      "changePct": -1.14
+      "changePct": 11.77
+     },
+     {
+      "name": "링네트",
+      "changePct": 3.56
+     },
+     {
+      "name": "오파스넷",
+      "changePct": 3.2
      },
      {
       "name": "아이티센씨티에스",
-      "changePct": 3.44
+      "changePct": 3.13
      },
      {
       "name": "광무",
-      "changePct": -3.99
+      "changePct": -1.94
      },
      {
       "name": "인성정보",
-      "changePct": -2.99
+      "changePct": 0.5
      }
     ]
    },
    {
-    "name": "카카오뱅크(kakao BANK)",
-    "rate": -0.07,
-    "rise": 3,
-    "total": 11,
+    "name": "항공/저가 항공사(LCC)",
+    "rate": 4.62,
+    "rise": 8,
+    "total": 9,
     "stocks": [
      {
-      "name": "드림시큐리티",
-      "changePct": 2.46
+      "name": "대한항공",
+      "changePct": 3.92
      },
      {
-      "name": "KB금융",
-      "changePct": -0.4
+      "name": "한진칼",
+      "changePct": -4.7
      },
      {
-      "name": "한국금융지주",
-      "changePct": -2.48
+      "name": "제주항공",
+      "changePct": 13.37
      },
      {
-      "name": "카카오",
-      "changePct": -3.46
+      "name": "진에어",
+      "changePct": 7.46
      },
      {
-      "name": "카카오뱅크",
-      "changePct": -0.87
+      "name": "에어부산",
+      "changePct": 5.67
      },
      {
-      "name": "이니텍",
-      "changePct": 8.87
+      "name": "아시아나항공",
+      "changePct": 4.36
      },
      {
-      "name": "엑셈",
-      "changePct": 1.56
+      "name": "AK홀딩스",
+      "changePct": 1.77
      },
      {
-      "name": "알서포트",
-      "changePct": -0.23
+      "name": "트리니티항공",
+      "changePct": 6.42
      },
      {
-      "name": "한세예스24홀딩스",
-      "changePct": -0.6
-     },
-     {
-      "name": "예스24",
-      "changePct": 0.0
+      "name": "티웨이홀딩스",
+      "changePct": 3.3
      }
     ]
    },
    {
-    "name": "시멘트/레미콘",
-    "rate": -0.08,
-    "rise": 3,
-    "total": 15,
+    "name": "탄소나노튜브(CNT)",
+    "rate": 4.59,
+    "rise": 4,
+    "total": 5,
     "stocks": [
      {
-      "name": "삼표시멘트",
-      "changePct": -4.64
-     },
-     {
-      "name": "서산",
-      "changePct": -5.6
-     },
-     {
-      "name": "부산산업",
-      "changePct": 29.76
-     },
-     {
-      "name": "SG",
-      "changePct": -4.85
-     },
-     {
-      "name": "한일시멘트",
-      "changePct": 1.2
-     },
-     {
-      "name": "유진기업",
-      "changePct": -1.19
-     },
-     {
-      "name": "아세아시멘트",
-      "changePct": -2.75
-     },
-     {
-      "name": "강동씨앤엘",
-      "changePct": -1.96
-     },
-     {
-      "name": "성신양회",
-      "changePct": -2.94
-     },
-     {
-      "name": "동양",
-      "changePct": -2.66
-     }
-    ]
-   },
-   {
-    "name": "스포츠행사 수혜(올림픽, 월드컵 등)",
-    "rate": -0.24,
-    "rise": 3,
-    "total": 10,
-    "stocks": [
-     {
-      "name": "하이트진로",
-      "changePct": 1.04
-     },
-     {
-      "name": "SOOP",
-      "changePct": -2.48
-     },
-     {
-      "name": "이지홀딩스",
-      "changePct": 0.0
-     },
-     {
-      "name": "하림",
-      "changePct": -0.58
-     },
-     {
-      "name": "하이트진로홀딩스",
-      "changePct": -0.66
-     },
-     {
-      "name": "팜스토리",
-      "changePct": -0.91
-     },
-     {
-      "name": "SBS",
-      "changePct": -2.0
-     },
-     {
-      "name": "동우팜투테이블",
-      "changePct": -1.7
-     },
-     {
-      "name": "마니커",
-      "changePct": 2.9
-     },
-     {
-      "name": "대산F&B",
+      "name": "LG화학",
       "changePct": 2.04
+     },
+     {
+      "name": "오픈베이스",
+      "changePct": 15.66
+     },
+     {
+      "name": "금호석유화학",
+      "changePct": 2.57
+     },
+     {
+      "name": "제이오",
+      "changePct": -0.38
+     },
+     {
+      "name": "상보",
+      "changePct": 2.6
      }
     ]
    },
    {
-    "name": "광고",
-    "rate": -0.27,
-    "rise": 12,
+    "name": "삼성페이",
+    "rate": 4.4,
+    "rise": 19,
     "total": 26,
     "stocks": [
      {
-      "name": "제일기획",
-      "changePct": -2.14
+      "name": "한국정보인증",
+      "changePct": 29.93
      },
      {
-      "name": "지어소프트",
-      "changePct": 0.55
+      "name": "드림시큐리티",
+      "changePct": 4.72
      },
      {
-      "name": "아티스트컴퍼니",
-      "changePct": 12.36
+      "name": "라온시큐어",
+      "changePct": 17.22
      },
      {
-      "name": "이노션",
-      "changePct": -0.52
+      "name": "한국정보통신",
+      "changePct": 17.62
      },
      {
-      "name": "HS애드",
-      "changePct": -0.15
+      "name": "코나아이",
+      "changePct": 12.06
      },
      {
-      "name": "KT나스미디어",
-      "changePct": 0.31
+      "name": "케이사인",
+      "changePct": 15.53
      },
      {
-      "name": "인크로스",
-      "changePct": -2.48
+      "name": "효성",
+      "changePct": 6.6
      },
      {
-      "name": "오리콤",
-      "changePct": 0.31
+      "name": "다날",
+      "changePct": 3.16
      },
      {
-      "name": "드림인사이트",
-      "changePct": 3.76
+      "name": "삼성카드",
+      "changePct": 1.9
      },
      {
-      "name": "SM C&C",
+      "name": "NHN KCP",
+      "changePct": 2.96
+     }
+    ]
+   },
+   {
+    "name": "면세점",
+    "rate": 4.37,
+    "rise": 6,
+    "total": 8,
+    "stocks": [
+     {
+      "name": "한국정보통신",
+      "changePct": 17.62
+     },
+     {
+      "name": "신세계",
+      "changePct": 1.96
+     },
+     {
+      "name": "현대백화점",
+      "changePct": 3.32
+     },
+     {
+      "name": "글로벌텍스프리",
+      "changePct": 1.23
+     },
+     {
+      "name": "HDC",
+      "changePct": 11.98
+     },
+     {
+      "name": "호텔신라",
+      "changePct": 0.28
+     },
+     {
+      "name": "토니모리",
+      "changePct": -1.42
+     },
+     {
+      "name": "JTC",
+      "changePct": 0.0
+     }
+    ]
+   },
+   {
+    "name": "지역화폐",
+    "rate": 4.27,
+    "rise": 5,
+    "total": 5,
+    "stocks": [
+     {
+      "name": "코나아이",
+      "changePct": 12.06
+     },
+     {
+      "name": "쿠콘",
+      "changePct": 4.72
+     },
+     {
+      "name": "갤럭시아머니트리",
+      "changePct": 2.78
+     },
+     {
+      "name": "웹케시",
+      "changePct": 0.95
+     },
+     {
+      "name": "유라클",
       "changePct": -0.2
      }
     ]
    },
    {
-    "name": "피지컬 AI/휴머노이드 로봇",
-    "rate": -6.09,
-    "rise": 3,
-    "total": 49,
+    "name": "SI(시스템통합)",
+    "rate": 4.25,
+    "rise": 25,
+    "total": 30,
     "stocks": [
      {
-      "name": "삼성전자",
-      "changePct": -5.02
+      "name": "삼성에스디에스",
+      "changePct": 10.08
      },
      {
-      "name": "현대차",
-      "changePct": -3.21
+      "name": "SK",
+      "changePct": 5.05
      },
      {
-      "name": "기아",
-      "changePct": -0.4
+      "name": "케이씨에스",
+      "changePct": 19.46
      },
      {
-      "name": "현대모비스",
-      "changePct": -2.95
-     },
-     {
-      "name": "현대글로비스",
-      "changePct": -3.31
-     },
-     {
-      "name": "아진엑스텍",
-      "changePct": -2.18
+      "name": "DB",
+      "changePct": 3.89
      },
      {
       "name": "포스코DX",
-      "changePct": -2.34
+      "changePct": 6.14
      },
      {
-      "name": "현대위아",
-      "changePct": -0.98
+      "name": "SGA솔루션즈",
+      "changePct": 13.33
      },
      {
-      "name": "에스오에스랩",
-      "changePct": -3.79
+      "name": "신세계 I&C",
+      "changePct": 6.97
      },
      {
-      "name": "슈어소프트테크",
-      "changePct": 0.0
+      "name": "다우기술",
+      "changePct": 4.25
+     },
+     {
+      "name": "링네트",
+      "changePct": 3.56
+     },
+     {
+      "name": "롯데이노베이트",
+      "changePct": 11.71
      }
     ]
    },
    {
-    "name": "조선",
-    "rate": -6.11,
-    "rise": 0,
-    "total": 6,
+    "name": "키오스크(KIOSK)",
+    "rate": 4.14,
+    "rise": 5,
+    "total": 10,
     "stocks": [
      {
-      "name": "삼성중공업",
-      "changePct": -6.99
+      "name": "케이씨에스",
+      "changePct": 19.46
      },
      {
-      "name": "HD현대중공업",
-      "changePct": -6.42
+      "name": "윈스테크넷",
+      "changePct": 25.36
      },
      {
-      "name": "HD한국조선해양",
-      "changePct": -3.56
+      "name": "푸른로보틱스",
+      "changePct": -0.18
      },
      {
-      "name": "한화오션",
-      "changePct": -5.65
+      "name": "케이씨티",
+      "changePct": -1.02
      },
      {
-      "name": "HJ중공업",
-      "changePct": -7.49
+      "name": "씨아이테크",
+      "changePct": -2.57
      },
      {
-      "name": "대한조선",
-      "changePct": -6.53
+      "name": "NICE인프라",
+      "changePct": 0.36
+     },
+     {
+      "name": "포스뱅크",
+      "changePct": 0.53
+     },
+     {
+      "name": "한네트",
+      "changePct": 1.31
+     },
+     {
+      "name": "인바이오젠",
+      "changePct": -1.08
+     },
+     {
+      "name": "파버나인",
+      "changePct": -0.72
+     }
+    ]
+   },
+   {
+    "name": "HBM(고대역폭메모리)",
+    "rate": -2.9,
+    "rise": 3,
+    "total": 35,
+    "stocks": [
+     {
+      "name": "SK하이닉스",
+      "changePct": -2.23
+     },
+     {
+      "name": "삼성전자",
+      "changePct": -1.8
+     },
+     {
+      "name": "한미반도체",
+      "changePct": -1.01
+     },
+     {
+      "name": "케이씨텍",
+      "changePct": -2.7
+     },
+     {
+      "name": "한화비전",
+      "changePct": -0.81
+     },
+     {
+      "name": "엠케이전자",
+      "changePct": -2.63
+     },
+     {
+      "name": "오픈엣지테크놀로지",
+      "changePct": -1.82
+     },
+     {
+      "name": "레이저쎌",
+      "changePct": -2.85
+     },
+     {
+      "name": "워트",
+      "changePct": 1.38
+     },
+     {
+      "name": "넥스틴",
+      "changePct": -1.7
+     }
+    ]
+   },
+   {
+    "name": "핵융합에너지",
+    "rate": -2.97,
+    "rise": 1,
+    "total": 9,
+    "stocks": [
+     {
+      "name": "두산에너빌리티",
+      "changePct": -0.2
+     },
+     {
+      "name": "삼화콘덴서",
+      "changePct": 0.0
+     },
+     {
+      "name": "비츠로테크",
+      "changePct": -2.82
+     },
+     {
+      "name": "모비스",
+      "changePct": -9.63
+     },
+     {
+      "name": "고려제강",
+      "changePct": -5.96
+     },
+     {
+      "name": "SFA",
+      "changePct": 1.3
+     },
+     {
+      "name": "비츠로넥스텍",
+      "changePct": -7.98
+     },
+     {
+      "name": "일진파워",
+      "changePct": -0.1
+     },
+     {
+      "name": "신화프리텍",
+      "changePct": -1.71
      }
     ]
    },
    {
     "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
-    "rate": -6.19,
-    "rise": 1,
-    "total": 14,
-    "stocks": [
-     {
-      "name": "삼성전기",
-      "changePct": -7.45
-     },
-     {
-      "name": "심텍",
-      "changePct": -8.92
-     },
-     {
-      "name": "대덕전자",
-      "changePct": -6.16
-     },
-     {
-      "name": "이수페타시스",
-      "changePct": -7.9
-     },
-     {
-      "name": "LG이노텍",
-      "changePct": -5.99
-     },
-     {
-      "name": "코리아써키트",
-      "changePct": -10.49
-     },
-     {
-      "name": "티엘비",
-      "changePct": -7.07
-     },
-     {
-      "name": "인텍플러스",
-      "changePct": 0.22
-     },
-     {
-      "name": "태성",
-      "changePct": -11.25
-     },
-     {
-      "name": "기가비스",
-      "changePct": -2.71
-     }
-    ]
-   },
-   {
-    "name": "스페이스X(SpaceX)",
-    "rate": -6.27,
+    "rate": -3.25,
     "rise": 0,
     "total": 14,
     "stocks": [
      {
-      "name": "한미반도체",
-      "changePct": -7.1
+      "name": "삼성전기",
+      "changePct": -1.35
      },
      {
-      "name": "LG에너지솔루션",
-      "changePct": -4.13
+      "name": "심텍",
+      "changePct": -5.87
      },
      {
-      "name": "미래에셋증권",
-      "changePct": -5.26
+      "name": "대덕전자",
+      "changePct": -1.56
      },
      {
-      "name": "스피어",
-      "changePct": -17.62
+      "name": "LG이노텍",
+      "changePct": -0.32
      },
      {
-      "name": "미래에셋벤처투자",
-      "changePct": -8.31
+      "name": "이수페타시스",
+      "changePct": -0.65
      },
      {
-      "name": "에이치브이엠",
-      "changePct": -8.36
+      "name": "티엘비",
+      "changePct": -4.2
      },
      {
-      "name": "아주IB투자",
-      "changePct": -2.98
+      "name": "코리아써키트",
+      "changePct": -3.5
      },
      {
-      "name": "세아베스틸지주",
-      "changePct": -4.01
+      "name": "태성",
+      "changePct": -5.35
      },
      {
-      "name": "센서뷰",
-      "changePct": -3.92
+      "name": "인텍플러스",
+      "changePct": -4.54
      },
      {
-      "name": "와이제이링크",
-      "changePct": -5.22
+      "name": "심텍홀딩스",
+      "changePct": -3.55
+     }
+    ]
+   },
+   {
+    "name": "CXL(컴퓨트익스프레스링크)",
+    "rate": -3.35,
+    "rise": 1,
+    "total": 13,
+    "stocks": [
+     {
+      "name": "SK하이닉스",
+      "changePct": -2.23
+     },
+     {
+      "name": "삼성전자",
+      "changePct": -1.8
+     },
+     {
+      "name": "엑시콘",
+      "changePct": -11.09
+     },
+     {
+      "name": "티엘비",
+      "changePct": -4.2
+     },
+     {
+      "name": "코리아써키트",
+      "changePct": -3.5
+     },
+     {
+      "name": "네오셈",
+      "changePct": -3.84
+     },
+     {
+      "name": "파두",
+      "changePct": -4.48
+     },
+     {
+      "name": "오킨스전자",
+      "changePct": -5.43
+     },
+     {
+      "name": "오픈엣지테크놀로지",
+      "changePct": -1.82
+     },
+     {
+      "name": "큐알티",
+      "changePct": -2.11
      }
     ]
    },
    {
     "name": "소캠(SOCAMM)",
-    "rate": -6.39,
-    "rise": 0,
+    "rate": -3.37,
+    "rise": 1,
     "total": 11,
     "stocks": [
      {
       "name": "SK하이닉스",
-      "changePct": -5.16
+      "changePct": -2.23
      },
      {
       "name": "삼성전자",
-      "changePct": -5.02
+      "changePct": -1.8
      },
      {
       "name": "심텍",
-      "changePct": -8.92
+      "changePct": -5.87
      },
      {
       "name": "대덕전자",
-      "changePct": -6.16
-     },
-     {
-      "name": "코리아써키트",
-      "changePct": -10.49
-     },
-     {
-      "name": "ISC",
-      "changePct": -11.34
+      "changePct": -1.56
      },
      {
       "name": "티엘비",
-      "changePct": -7.07
+      "changePct": -4.2
+     },
+     {
+      "name": "ISC",
+      "changePct": -3.2
+     },
+     {
+      "name": "코리아써키트",
+      "changePct": -3.5
      },
      {
       "name": "티에프이",
-      "changePct": -9.24
+      "changePct": -6.49
      },
      {
       "name": "엠케이전자",
-      "changePct": -5.18
+      "changePct": -2.63
      },
      {
       "name": "펨트론",
-      "changePct": -0.63
-     }
-    ]
-   },
-   {
-    "name": "전선",
-    "rate": -7.22,
-    "rise": 0,
-    "total": 8,
-    "stocks": [
-     {
-      "name": "대한전선",
-      "changePct": -8.84
-     },
-     {
-      "name": "대원전선",
-      "changePct": -6.42
-     },
-     {
-      "name": "일진전기",
-      "changePct": -5.93
-     },
-     {
-      "name": "가온전선",
-      "changePct": -7.01
-     },
-     {
-      "name": "LS",
-      "changePct": -7.28
-     },
-     {
-      "name": "KBI메탈",
-      "changePct": -8.06
-     },
-     {
-      "name": "LS에코에너지",
-      "changePct": -7.28
-     },
-     {
-      "name": "LS마린솔루션",
-      "changePct": -6.94
-     }
-    ]
-   },
-   {
-    "name": "2026 하반기 신규상장",
-    "rate": -7.5,
-    "rise": 2,
-    "total": 44,
-    "stocks": [
-     {
-      "name": "하나에어로",
-      "changePct": 6.54
-     },
-     {
-      "name": "인제니아테라퓨틱스(Reg.S)",
-      "changePct": -2.01
-     },
-     {
-      "name": "멜콘",
-      "changePct": -7.68
-     },
-     {
-      "name": "진코스텍",
-      "changePct": -7.74
-     },
-     {
-      "name": "레몬헬스케어",
-      "changePct": -7.24
-     },
-     {
-      "name": "딜리셔스",
-      "changePct": -3.05
-     },
-     {
-      "name": "케이앤에스아이앤씨",
-      "changePct": -7.45
-     },
-     {
-      "name": "기도산업",
-      "changePct": -2.42
+      "changePct": -5.99
      }
     ]
    },
    {
     "name": "고체산화물 연료전지(SOFC)",
-    "rate": -8.43,
+    "rate": -3.38,
     "rise": 1,
     "total": 16,
     "stocks": [
      {
       "name": "서진시스템",
-      "changePct": -10.76
+      "changePct": -6.13
      },
      {
       "name": "비나텍",
-      "changePct": -12.62
+      "changePct": -6.31
      },
      {
       "name": "코세스",
-      "changePct": -15.49
-     },
-     {
-      "name": "두산퓨얼셀",
-      "changePct": -8.95
+      "changePct": -7.96
      },
      {
       "name": "엘티씨",
-      "changePct": 1.52
+      "changePct": -7.87
      },
      {
-      "name": "SK이터닉스",
-      "changePct": -6.1
-     },
-     {
-      "name": "LS머트리얼즈",
-      "changePct": -8.57
+      "name": "두산퓨얼셀",
+      "changePct": -2.39
      },
      {
       "name": "비에이치아이",
-      "changePct": -8.72
+      "changePct": -0.27
+     },
+     {
+      "name": "SK이터닉스",
+      "changePct": -1.56
+     },
+     {
+      "name": "LS머트리얼즈",
+      "changePct": -2.81
      },
      {
       "name": "미코",
-      "changePct": -8.02
+      "changePct": -4.01
      },
      {
-      "name": "한선엔지니어링",
-      "changePct": -6.87
+      "name": "금양그린파워",
+      "changePct": -1.93
+     }
+    ]
+   },
+   {
+    "name": "2026 하반기 신규상장",
+    "rate": -3.65,
+    "rise": 7,
+    "total": 44,
+    "stocks": [
+     {
+      "name": "에이엘로봇",
+      "changePct": -2.18
+     },
+     {
+      "name": "인텔리빅스",
+      "changePct": 4.49
+     },
+     {
+      "name": "이에스티",
+      "changePct": -2.59
+     },
+     {
+      "name": "영광",
+      "changePct": -1.76
+     },
+     {
+      "name": "크리에이츠",
+      "changePct": -1.44
+     },
+     {
+      "name": "진코스텍",
+      "changePct": -2.2
+     },
+     {
+      "name": "레몬헬스케어",
+      "changePct": -1.52
+     },
+     {
+      "name": "기도산업",
+      "changePct": 1.64
+     },
+     {
+      "name": "케이앤에스아이앤씨",
+      "changePct": -0.74
+     }
+    ]
+   },
+   {
+    "name": "초전도체",
+    "rate": -4.08,
+    "rise": 3,
+    "total": 16,
+    "stocks": [
+     {
+      "name": "LS ELECTRIC",
+      "changePct": -1.93
+     },
+     {
+      "name": "신성델타테크",
+      "changePct": -5.53
+     },
+     {
+      "name": "파워로직스",
+      "changePct": -12.06
+     },
+     {
+      "name": "그린리소스",
+      "changePct": -12.91
+     },
+     {
+      "name": "비츠로테크",
+      "changePct": -2.82
+     },
+     {
+      "name": "아모텍",
+      "changePct": -3.63
+     },
+     {
+      "name": "모비스",
+      "changePct": -9.63
+     },
+     {
+      "name": "한양이엔지",
+      "changePct": -0.2
+     },
+     {
+      "name": "고려제강",
+      "changePct": -5.96
+     },
+     {
+      "name": "서남",
+      "changePct": -6.78
      }
     ]
    }
