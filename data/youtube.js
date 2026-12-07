@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-07 06:48",
+ "asOf": "2026-12-07 12:24",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "코스피 5,000선 지지냐, 6,000선 회복이냐? 연준과 브로드컴 실적 발표 앞둔, 이번 주 증시 3가지 시나리오! | 이슬이 대표",
+     "publishedAt": "2026-12-07 11:14",
+     "url": "https://www.youtube.com/watch?v=7IT8B7mLC5U"
+    },
     {
      "title": "[12월7일 #장시작전]  엔비디아, 20년만에 분기보고서 제출 연기.. 오픈AI, 젠슨 황 악재에 필 반도체 -6.4% 급락 / 선물 매수한 외인의 선택은?",
      "publishedAt": "2026-12-07 06:10",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#글로벌인사이트] 젠슨 황 청문회 후폭풍! 엔비디아 독점 시대 끝나나? 오히려 메모리 수요는 더 늘고 삼성전자·SK하이닉스가 유리해지는 이유!ㅣ세미콘리서치랩 노근창 대표",
      "publishedAt": "2026-12-06 16:30",
      "url": "https://www.youtube.com/watch?v=bR8NVp4UxXE"
-    },
-    {
-     "title": "코스피 5,000 아래에서는 용감하게 살 구간! 모두가 두려워할 때 기회가 온다? 제가 보는 한국증시 이렇게 간다!ㅣ 베스트인컴 남석관 회장 (풀버전)",
-     "publishedAt": "2026-12-06 10:30",
-     "url": "https://www.youtube.com/watch?v=9UME5ZewWP0"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "하이닉스가 '60조' 미국 공장을 포기한 진짜 이유",
+     "publishedAt": "2026-12-07 11:43",
+     "url": "https://www.youtube.com/watch?v=tyvhqXcLHqA"
+    },
+    {
      "title": "대부분 잘못 알고 있는 연준 '금리 인상'의 진짜 의미",
      "publishedAt": "2026-12-06 11:00",
      "url": "https://www.youtube.com/watch?v=wyPDGxugYag"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "주가가 회복되기 시작할 때 가장 조심해야 할 3가지",
      "publishedAt": "2026-12-05 18:43",
      "url": "https://www.youtube.com/watch?v=0vjRxWo_5rc"
-    },
-    {
-     "title": "월가에서 비교하는 '현대차 vs 기아차' 주가",
-     "publishedAt": "2026-12-05 12:00",
-     "url": "https://www.youtube.com/watch?v=FHcCV981DTg"
     }
    ]
   },
