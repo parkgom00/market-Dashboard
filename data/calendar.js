@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-07 14:48",
+ "generatedAt": "2026-12-08 03:13",
  "events": [
   {
    "date": "2026-01-01",
@@ -846,12 +846,6 @@ window.DASH.calendar = {
    "title": "애플 실적 발표 (예정)"
   },
   {
-   "date": "2027-01-29",
-   "type": "earnings",
-   "market": "US",
-   "title": "엑슨모빌 실적 발표 (예정)"
-  },
-  {
    "date": "2027-02-02",
    "type": "earnings",
    "market": "US",
@@ -1414,34 +1408,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-08",
-   "type": "econ",
-   "market": "US",
-   "title": "FOMC 의사록",
-   "time": "03:00",
-   "major": true
-  },
-  {
-   "date": "2026-10-08",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 경상수지",
-   "time": "08:00",
-   "result": [
-    "실제 46.11B · 이전 42.08B"
-   ]
-  },
-  {
-   "date": "2026-10-08",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 신규 실업수당 청구",
-   "time": "21:30",
-   "result": [
-    "실제 197K · 예상 200K · 이전 199K"
-   ]
   },
   {
    "date": "2026-10-09",
@@ -3162,7 +3128,7 @@ window.DASH.calendar = {
    "title": "미국 생산성",
    "time": "21:30",
    "result": [
-    "예상 4.3% · 이전 3.6%"
+    "예상 3.6% · 이전 3.6%"
    ]
   },
   {
@@ -3293,6 +3259,36 @@ window.DASH.calendar = {
    "time": "21:30",
    "result": [
     "예상 193K · 이전 181K"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 PPI",
+   "time": "21:30",
+   "result": [
+    "이전 0.5%"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 근원 PPI",
+   "time": "21:30",
+   "result": [
+    "이전 0.3%"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 실업률",
+   "time": "07:00",
+   "result": [
+    "이전 2.5%"
    ]
   },
   {
@@ -3536,6 +3532,16 @@ window.DASH.calendar = {
    ]
   },
   {
+   "date": "2026-12-28",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 무역수지",
+   "time": "21:30",
+   "result": [
+    "이전 -135.08B"
+   ]
+  },
+  {
    "date": "2027-01-12",
    "type": "earnings",
    "market": "US",
@@ -3659,6 +3665,15 @@ window.DASH.calendar = {
    "title": "FOMC 기자회견",
    "time": "03:30",
    "major": true
+  },
+  {
+   "date": "2027-01-29",
+   "type": "earnings",
+   "market": "US",
+   "title": "엑슨모빌 실적 발표",
+   "result": [
+    "EPS 예상 $4.29"
+   ]
   }
  ]
 };

@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-10-08",
-  "time": "03:00",
-  "title": "FOMC 의사록",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "",
-  "previous": ""
- },
- {
-  "date": "2026-10-08",
-  "time": "08:00",
-  "title": "한국 경상수지",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "46.11B",
-  "previous": "42.08B"
- },
- {
-  "date": "2026-10-08",
-  "time": "21:30",
-  "title": "미국 신규 실업수당 청구",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "200K",
-  "actual": "197K",
-  "previous": "199K"
- },
- {
   "date": "2026-10-09",
   "time": "23:00",
   "title": "미시간 소비심리",
@@ -2407,7 +2377,7 @@
   "title": "미국 생산성",
   "level": "macro",
   "kind": "econ",
-  "consensus": "4.3%",
+  "consensus": "3.6%",
   "actual": "",
   "previous": "3.6%"
  },
@@ -2603,9 +2573,29 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
-  "epsForecast": "$4.88",
+  "epsForecast": "$4.90",
   "eps": "",
   "surprise": ""
+ },
+ {
+  "date": "2026-12-14",
+  "time": "21:30",
+  "title": "미국 PPI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "0.5%"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "21:30",
+  "title": "미국 근원 PPI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "0.3%"
  },
  {
   "date": "2026-12-15",
@@ -2617,6 +2607,16 @@
   "epsForecast": "$1.56",
   "eps": "",
   "surprise": ""
+ },
+ {
+  "date": "2026-12-15",
+  "time": "07:00",
+  "title": "한국 실업률",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "2.5%"
  },
  {
   "date": "2026-12-15",
@@ -2903,6 +2903,16 @@
   "previous": "103.1"
  },
  {
+  "date": "2026-12-28",
+  "time": "21:30",
+  "title": "미국 무역수지",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "-135.08B"
+ },
+ {
   "date": "2027-01-12",
   "time": "",
   "title": "JP모건 실적 발표",
@@ -3075,5 +3085,16 @@
   "consensus": "",
   "actual": "",
   "previous": ""
+ },
+ {
+  "date": "2027-01-29",
+  "time": "",
+  "title": "엑슨모빌 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$4.29",
+  "eps": "",
+  "surprise": ""
  }
 ]
