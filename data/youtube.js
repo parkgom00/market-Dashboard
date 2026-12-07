@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-07 12:24",
+ "asOf": "2026-12-08 00:07",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "코스피 5,000선 지지냐, 6,000선 회복이냐? 연준과 브로드컴 실적 발표 앞둔, 이번 주 증시 3가지 시나리오! | 이슬이 대표",
-     "publishedAt": "2026-12-07 11:14",
-     "url": "https://www.youtube.com/watch?v=7IT8B7mLC5U"
+     "title": "[#찐시황] 내일 상승장 베팅한 외국인.. 동시호가에 콜옵션 대량 매수! / 오늘 증시가 하락한 진짜 이유 | 이권희 대표",
+     "publishedAt": "2026-12-07 20:00",
+     "url": "https://www.youtube.com/watch?v=8KDUS0q2jNM"
     },
     {
-     "title": "[12월7일 #장시작전]  엔비디아, 20년만에 분기보고서 제출 연기.. 오픈AI, 젠슨 황 악재에 필 반도체 -6.4% 급락 / 선물 매수한 외인의 선택은?",
-     "publishedAt": "2026-12-07 06:10",
-     "url": "https://www.youtube.com/watch?v=2wRoWdSR4Xk"
+     "title": "[#긴급인터뷰]  강한 반등장을 기대했는데 단기 상승 추세가 깨졌다! 그러나 중기 바닥은 잡았다… 살아만 있으면 더 큰 기회는 온다! (SK하이닉스) 황유현 팀장",
+     "publishedAt": "2026-12-07 18:30",
+     "url": "https://www.youtube.com/watch?v=su4awd-XmGw"
     },
     {
-     "title": "[#찐시황]  미국 반도체주 폭락의 진짜 이유! 삼성전자·SK하이닉스 또 무너질까? 급락장에도 선물 3만 계약 사들인 외인에 주목하는 이유! | 미래에셋자산운용 최창규 이사",
-     "publishedAt": "2026-12-06 20:00",
-     "url": "https://www.youtube.com/watch?v=JAJMENmqeIo"
+     "title": "[#긴급시황] 삼성전자·SK하이닉스에 매도 폭탄! 데이터센터 관련주로 몰리는 자금… 한국증시 주도주 대이동 시작되나?ㅣ유창희 대표",
+     "publishedAt": "2026-12-07 17:15",
+     "url": "https://www.youtube.com/watch?v=7QkV-JaKGw4"
     },
     {
-     "title": "마이크론 자사주 매입 시작할까? / 반도체 폭락장을 끝낼 새로운 호재, 삼성전자·SK하이닉스 대반전의 계기가 될까?  | 이영훈 이사",
-     "publishedAt": "2026-12-06 18:00",
-     "url": "https://www.youtube.com/watch?v=znamhV16uqc"
+     "title": "[#긴급시황] 외국인의 무차별 폭풍 매도에도 버티는 한국증시! 급락하던 증시가 말아 올린 진짜 이유는? 추세 반전의 신호일까?ㅣ박근형 부장",
+     "publishedAt": "2026-12-07 16:00",
+     "url": "https://www.youtube.com/watch?v=BaWj2OXckis"
     },
     {
-     "title": "[#글로벌인사이트] 젠슨 황 청문회 후폭풍! 엔비디아 독점 시대 끝나나? 오히려 메모리 수요는 더 늘고 삼성전자·SK하이닉스가 유리해지는 이유!ㅣ세미콘리서치랩 노근창 대표",
-     "publishedAt": "2026-12-06 16:30",
-     "url": "https://www.youtube.com/watch?v=bR8NVp4UxXE"
+     "title": "[#긴급시황] 오르던 증시가 순식간에 또다시 하락장으로! 극심한 변동성에 지친 투자자들… 차라리 주식 다 팔고 쉬어갈까? | 김태성본부장",
+     "publishedAt": "2026-12-07 14:30",
+     "url": "https://www.youtube.com/watch?v=rO8pe42EA6k"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(아이온큐) 양자는 창과 방패이다",
+     "publishedAt": "2026-12-07 14:41",
+     "url": "https://www.youtube.com/watch?v=PQ1Lr3Dq8-s"
+    },
     {
      "title": "(주간시황) 젠슨황 문제와 금리 문제로 시장은 울퉁불퉁한 변동성 장세 심화예상",
      "publishedAt": "2026-12-06 20:07",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 다음주 금리전망과 브로드컴 실적이 장의 방향을 결정한다",
      "publishedAt": "2026-12-05 08:52",
      "url": "https://www.youtube.com/watch?v=TCH7rbjjY2s"
-    },
-    {
-     "title": "(아이온큐,실스큐) 현재 시점에서 아이온큐,실스큐 매매는 어떻게 하나?",
-     "publishedAt": "2026-12-04 14:37",
-     "url": "https://www.youtube.com/watch?v=oq9-vrZpcCc"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[아테네] 메모리 반도체로 벌어들인 달러가 금융으로 털리는 이유?",
+     "publishedAt": "2026-12-07 19:00",
+     "url": "https://www.youtube.com/watch?v=O9MjtiM9ik4"
+    },
     {
      "title": "[몰아보기] 실적 전망은 상향되는데 주가는 빠지는 AI 반도체, 내년에는 이렇게 됩니다!!",
      "publishedAt": "2026-12-05 14:00",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[아테네] AI혁명의 주역, 한국과 대만 희비가 엇갈린 이유!!",
      "publishedAt": "2026-12-02 19:00",
      "url": "https://www.youtube.com/watch?v=RvMawurtGYI"
-    },
-    {
-     "title": "2027년 반도체 대반등 시나리오",
-     "publishedAt": "2026-12-02 11:10",
-     "url": "https://www.youtube.com/watch?v=xeJpPxeTgjw"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "하이닉스가 '60조' 미국 공장을 포기한 진짜 이유",
-     "publishedAt": "2026-12-07 11:43",
-     "url": "https://www.youtube.com/watch?v=tyvhqXcLHqA"
+     "title": "빌 게이츠가 앞으로 매주 대형 사이버 공격이 발생할 수 있다고 경고한 이유",
+     "publishedAt": "2026-12-07 21:00",
+     "url": "https://www.youtube.com/watch?v=g78y4tx1Oa8"
     },
     {
-     "title": "대부분 잘못 알고 있는 연준 '금리 인상'의 진짜 의미",
-     "publishedAt": "2026-12-06 11:00",
-     "url": "https://www.youtube.com/watch?v=wyPDGxugYag"
+     "title": "나스닥 '23시간 거래' 1일차, 외국인이 빠져 나간 이유",
+     "publishedAt": "2026-12-07 19:30",
+     "url": "https://www.youtube.com/watch?v=IHbBPf1Hjw8"
     },
     {
-     "title": "삼성전자·하이닉스가 앞으로 2년간 돈 버는 방식이 달라지는 이유",
-     "publishedAt": "2026-12-06 09:00",
-     "url": "https://www.youtube.com/watch?v=bu1ycl70goA"
+     "title": "양자vs코인 사태로, 이번에 새롭게 열리는 '수혜 시장' 정체",
+     "publishedAt": "2026-12-07 18:28",
+     "url": "https://www.youtube.com/watch?v=8EJyTz3otH4"
     },
     {
-     "title": "월가와 백악관이, 현시점 콕찝은 중장기 상승 테마",
-     "publishedAt": "2026-12-05 21:30",
-     "url": "https://www.youtube.com/watch?v=jXxZIlej0Js"
+     "title": "오늘 '삼전·닉스'만 못 오른 진짜 이유",
+     "publishedAt": "2026-12-07 18:00",
+     "url": "https://www.youtube.com/watch?v=kLRV97ZCQQg"
     },
     {
-     "title": "주가가 회복되기 시작할 때 가장 조심해야 할 3가지",
-     "publishedAt": "2026-12-05 18:43",
-     "url": "https://www.youtube.com/watch?v=0vjRxWo_5rc"
+     "title": "공매도 '22조' 돌파.. 증안펀드로 막을 수 있을까?",
+     "publishedAt": "2026-12-07 16:30",
+     "url": "https://www.youtube.com/watch?v=pXUF_sjCYl8"
     }
    ]
   },
@@ -169,6 +169,11 @@ window.DASH.youtube = {
    "handle": "@sosumonkey",
    "videos": [
     {
+     "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
+     "publishedAt": "2026-12-07 19:55",
+     "url": "https://www.youtube.com/watch?v=DiU9UPPbcgE"
+    },
+    {
      "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
      "publishedAt": "2026-12-04 17:31",
      "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ"
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
      "publishedAt": "2026-11-28 18:41",
      "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4"
-    },
-    {
-     "title": "미국주식 적립식 투자 이걸로 고민 끝? 미국 주요 지수 한번에 투자하는 법",
-     "publishedAt": "2026-11-27 19:06",
-     "url": "https://www.youtube.com/watch?v=8WXUg04sqKg"
     }
    ]
   }
