@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-08 00:07",
+ "asOf": "2026-12-08 13:59",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "美 반도체 4% 급락에도 지나친 공포는 금물... 오늘 한국증시 전약후강 기대하는 이유 ㅣ이권희 대표",
+     "publishedAt": "2026-12-08 13:00",
+     "url": "https://www.youtube.com/watch?v=_f_bN0IRNTc"
+    },
+    {
+     "title": "[12월8일 #장시작전] 스페이스X 합병 무산에 테슬라 -10% 폭락! CEO의 속도조절론에 앤트로픽 -8% 급락하며·반도체주 투매",
+     "publishedAt": "2026-12-08 12:13",
+     "url": "https://www.youtube.com/watch?v=VMPdWIUf8_E"
+    },
+    {
+     "title": "반도체 버블 아니다! 삼성전자 19만 원 돌파하면 시장이 달라진다?  반도체 소부장·2차전지 순환매에 주목하라!ㅣ김태성 본부장",
+     "publishedAt": "2026-12-08 11:21",
+     "url": "https://www.youtube.com/watch?v=WQF8Q-POW8s"
+    },
     {
      "title": "[#찐시황] 내일 상승장 베팅한 외국인.. 동시호가에 콜옵션 대량 매수! / 오늘 증시가 하락한 진짜 이유 | 이권희 대표",
      "publishedAt": "2026-12-07 20:00",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급인터뷰]  강한 반등장을 기대했는데 단기 상승 추세가 깨졌다! 그러나 중기 바닥은 잡았다… 살아만 있으면 더 큰 기회는 온다! (SK하이닉스) 황유현 팀장",
      "publishedAt": "2026-12-07 18:30",
      "url": "https://www.youtube.com/watch?v=su4awd-XmGw"
-    },
-    {
-     "title": "[#긴급시황] 삼성전자·SK하이닉스에 매도 폭탄! 데이터센터 관련주로 몰리는 자금… 한국증시 주도주 대이동 시작되나?ㅣ유창희 대표",
-     "publishedAt": "2026-12-07 17:15",
-     "url": "https://www.youtube.com/watch?v=7QkV-JaKGw4"
-    },
-    {
-     "title": "[#긴급시황] 외국인의 무차별 폭풍 매도에도 버티는 한국증시! 급락하던 증시가 말아 올린 진짜 이유는? 추세 반전의 신호일까?ㅣ박근형 부장",
-     "publishedAt": "2026-12-07 16:00",
-     "url": "https://www.youtube.com/watch?v=BaWj2OXckis"
-    },
-    {
-     "title": "[#긴급시황] 오르던 증시가 순식간에 또다시 하락장으로! 극심한 변동성에 지친 투자자들… 차라리 주식 다 팔고 쉬어갈까? | 김태성본부장",
-     "publishedAt": "2026-12-07 14:30",
-     "url": "https://www.youtube.com/watch?v=rO8pe42EA6k"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 엔비디아 10Q자료 미제출의  블확실성이 반도체 하락 이끌었다.수요일이 금리와 엔비문제가 풀리는 시간이다",
+     "publishedAt": "2026-12-08 06:14",
+     "url": "https://www.youtube.com/watch?v=NF1fxPCnhng"
+    },
     {
      "title": "(아이온큐) 양자는 창과 방패이다",
      "publishedAt": "2026-12-07 14:41",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(비트코인) 하락의 찐 이유는?그렇다면 대응은?",
      "publishedAt": "2026-12-05 18:30",
      "url": "https://www.youtube.com/watch?v=RCY_nJzC-nk"
-    },
-    {
-     "title": "(시황분석) 다음주 금리전망과 브로드컴 실적이 장의 방향을 결정한다",
-     "publishedAt": "2026-12-05 08:52",
-     "url": "https://www.youtube.com/watch?v=TCH7rbjjY2s"
     }
    ]
   },
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "\"전 세계 공장 셧다운\"에도 LG엔솔 주가가 반등한 이유",
+     "publishedAt": "2026-12-08 11:57",
+     "url": "https://www.youtube.com/watch?v=u8IrgoSCiOY"
+    },
+    {
+     "title": "일론머스크가, 스페이스X+테슬라 합병을 포기한 진짜 이유",
+     "publishedAt": "2026-12-08 10:19",
+     "url": "https://www.youtube.com/watch?v=kyXi49GFceU"
+    },
+    {
      "title": "빌 게이츠가 앞으로 매주 대형 사이버 공격이 발생할 수 있다고 경고한 이유",
      "publishedAt": "2026-12-07 21:00",
      "url": "https://www.youtube.com/watch?v=g78y4tx1Oa8"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "양자vs코인 사태로, 이번에 새롭게 열리는 '수혜 시장' 정체",
      "publishedAt": "2026-12-07 18:28",
      "url": "https://www.youtube.com/watch?v=8EJyTz3otH4"
-    },
-    {
-     "title": "오늘 '삼전·닉스'만 못 오른 진짜 이유",
-     "publishedAt": "2026-12-07 18:00",
-     "url": "https://www.youtube.com/watch?v=kLRV97ZCQQg"
-    },
-    {
-     "title": "공매도 '22조' 돌파.. 증안펀드로 막을 수 있을까?",
-     "publishedAt": "2026-12-07 16:30",
-     "url": "https://www.youtube.com/watch?v=pXUF_sjCYl8"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "GPU가 남아돈다? 중국정부 도왔다? 절제절명에 빠진 젠슨황과 엔비디아",
+     "publishedAt": "2026-12-08 04:03",
+     "url": "https://www.youtube.com/watch?v=jHPBjQDakZA"
+    },
     {
      "title": "존재를 위협받는 비트코인. 역대급 폭락!",
      "publishedAt": "2026-12-05 14:22",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "인터넷 보안 붕괴? 비트코인 폭락?",
      "publishedAt": "2026-12-03 20:35",
      "url": "https://www.youtube.com/watch?v=8HwIkVX5Li8"
-    },
-    {
-     "title": "미국 의회가 도와주는 코스피? #코스피 #전력기기 #하이닉스",
-     "publishedAt": "2026-12-03 14:55",
-     "url": "https://www.youtube.com/watch?v=3y92X55ZhjU"
     }
    ]
   },
