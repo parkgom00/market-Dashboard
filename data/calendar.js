@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-08 18:29",
+ "generatedAt": "2026-12-09 07:59",
  "events": [
   {
    "date": "2026-01-01",
@@ -846,12 +846,6 @@ window.DASH.calendar = {
    "title": "애플 실적 발표 (예정)"
   },
   {
-   "date": "2027-02-02",
-   "type": "earnings",
-   "market": "US",
-   "title": "팔란티어 실적 발표 (예정)"
-  },
-  {
    "date": "2027-02-03",
    "type": "earnings",
    "market": "US",
@@ -1408,16 +1402,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-09",
-   "type": "econ",
-   "market": "US",
-   "title": "미시간 소비심리",
-   "time": "23:00",
-   "result": [
-    "실제 46.3 · 예상 47.5 · 이전 48.1"
-   ]
   },
   {
    "date": "2026-10-12",
@@ -3118,7 +3102,7 @@ window.DASH.calendar = {
    "title": "미국 무역수지",
    "time": "21:30",
    "result": [
-    "예상 -119.30B · 이전 -105.00B"
+    "실제 -120.30B · 예상 -119.30B · 이전 -104.50B"
    ]
   },
   {
@@ -3128,7 +3112,7 @@ window.DASH.calendar = {
    "title": "미국 생산성",
    "time": "21:30",
    "result": [
-    "예상 3.6% · 이전 1.4%"
+    "실제 4.9% · 예상 3.6% · 이전 1.4%"
    ]
   },
   {
@@ -3193,7 +3177,7 @@ window.DASH.calendar = {
    "title": "한국 GDP",
    "time": "07:00",
    "result": [
-    "예상 1.0% · 이전 0.6%"
+    "예상 3.4% · 이전 3.7%"
    ]
   },
   {
@@ -3545,7 +3529,7 @@ window.DASH.calendar = {
    "title": "미국 무역수지",
    "time": "21:30",
    "result": [
-    "이전 -135.08B"
+    "이전 -149.68B"
    ]
   },
   {
@@ -3581,7 +3565,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "골드만삭스 실적 발표",
    "result": [
-    "EPS 예상 $15.53"
+    "EPS 예상 $15.38"
    ]
   },
   {
@@ -3680,6 +3664,15 @@ window.DASH.calendar = {
    "title": "엑슨모빌 실적 발표",
    "result": [
     "EPS 예상 $4.29"
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "type": "earnings",
+   "market": "US",
+   "title": "팔란티어 실적 발표",
+   "result": [
+    "EPS 예상 $0.41"
    ]
   }
  ]

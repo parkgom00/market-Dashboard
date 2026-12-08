@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-10-09",
-  "time": "23:00",
-  "title": "미시간 소비심리",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "47.5",
-  "actual": "46.3",
-  "previous": "48.1"
- },
- {
   "date": "2026-10-12",
   "time": "23:00",
   "title": "미국 기존주택판매",
@@ -2368,8 +2358,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "-119.30B",
-  "actual": "",
-  "previous": "-105.00B"
+  "actual": "-120.30B",
+  "previous": "-104.50B"
  },
  {
   "date": "2026-12-08",
@@ -2378,7 +2368,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "3.6%",
-  "actual": "",
+  "actual": "4.9%",
   "previous": "1.4%"
  },
  {
@@ -2449,9 +2439,9 @@
   "title": "한국 GDP",
   "level": "macro",
   "kind": "econ",
-  "consensus": "1.0%",
+  "consensus": "3.4%",
   "actual": "",
-  "previous": "0.6%"
+  "previous": "3.7%"
  },
  {
   "date": "2026-12-09",
@@ -2797,7 +2787,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
-  "epsForecast": "$0.34",
+  "epsForecast": "$0.36",
   "eps": "",
   "surprise": ""
  },
@@ -2920,7 +2910,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "-135.08B"
+  "previous": "-149.68B"
  },
  {
   "date": "2027-01-12",
@@ -2940,7 +2930,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장 시작 전",
-  "epsForecast": "$5.94",
+  "epsForecast": "$5.91",
   "eps": "",
   "surprise": ""
  },
@@ -2973,7 +2963,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$15.53",
+  "epsForecast": "$15.38",
   "eps": "",
   "surprise": ""
  },
@@ -3104,6 +3094,17 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$4.29",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-01",
+  "time": "",
+  "title": "팔란티어 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$0.41",
   "eps": "",
   "surprise": ""
  }
