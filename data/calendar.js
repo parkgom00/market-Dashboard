@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-08 03:13",
+ "generatedAt": "2026-12-08 18:29",
  "events": [
   {
    "date": "2026-01-01",
@@ -3108,7 +3108,7 @@ window.DASH.calendar = {
    "title": "한국 경상수지",
    "time": "07:00",
    "result": [
-    "이전 61.46B"
+    "실제 50.36B · 이전 61.46B"
    ]
   },
   {
@@ -3118,7 +3118,7 @@ window.DASH.calendar = {
    "title": "미국 무역수지",
    "time": "21:30",
    "result": [
-    "예상 -119.40B · 이전 -105.00B"
+    "예상 -119.30B · 이전 -105.00B"
    ]
   },
   {
@@ -3128,7 +3128,7 @@ window.DASH.calendar = {
    "title": "미국 생산성",
    "time": "21:30",
    "result": [
-    "예상 3.6% · 이전 3.6%"
+    "예상 3.6% · 이전 1.4%"
    ]
   },
   {
@@ -3193,7 +3193,7 @@ window.DASH.calendar = {
    "title": "한국 GDP",
    "time": "07:00",
    "result": [
-    "예상 3.4% · 이전 3.4%"
+    "예상 1.0% · 이전 0.6%"
    ]
   },
   {
@@ -3329,7 +3329,7 @@ window.DASH.calendar = {
    "title": "미국 PPI",
    "time": "21:30",
    "result": [
-    "이전 0.5%"
+    "이전 4.9%"
    ]
   },
   {
@@ -3339,7 +3339,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "이전 0.3%"
+    "이전 5.0%"
    ]
   },
   {
@@ -3429,6 +3429,13 @@ window.DASH.calendar = {
    "result": [
     "이전 1.1%"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 신규 실업수당 청구",
+   "time": "21:30"
   },
   {
    "date": "2026-12-17",

@@ -2358,7 +2358,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "",
-  "actual": "",
+  "actual": "50.36B",
   "previous": "61.46B"
  },
  {
@@ -2367,7 +2367,7 @@
   "title": "미국 무역수지",
   "level": "macro",
   "kind": "econ",
-  "consensus": "-119.40B",
+  "consensus": "-119.30B",
   "actual": "",
   "previous": "-105.00B"
  },
@@ -2379,7 +2379,7 @@
   "kind": "econ",
   "consensus": "3.6%",
   "actual": "",
-  "previous": "3.6%"
+  "previous": "1.4%"
  },
  {
   "date": "2026-12-08",
@@ -2449,9 +2449,9 @@
   "title": "한국 GDP",
   "level": "macro",
   "kind": "econ",
-  "consensus": "3.4%",
+  "consensus": "1.0%",
   "actual": "",
-  "previous": "3.4%"
+  "previous": "0.6%"
  },
  {
   "date": "2026-12-09",
@@ -2656,7 +2656,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "0.5%"
+  "previous": "4.9%"
  },
  {
   "date": "2026-12-15",
@@ -2666,7 +2666,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "0.3%"
+  "previous": "5.0%"
  },
  {
   "date": "2026-12-16",
@@ -2759,6 +2759,16 @@
   "consensus": "",
   "actual": "",
   "previous": "1.1%"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "21:30",
+  "title": "미국 신규 실업수당 청구",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
  },
  {
   "date": "2026-12-17",
