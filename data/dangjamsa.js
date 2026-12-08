@@ -1,11 +1,6 @@
 // 자동 생성 파일 (scanner/dangjamsa.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.dangjamsa = {
- "tryDate": "2026-12-07",
- "videoId": "In1IVhmZ3pw",
- "title": "[🔴12/07 #당잠사] 엔비디아, 분기 보고서 제출 연기ㅣ오픈AI, 매출 목표치 밑돌아ㅣ비트코인, 한 달새 반 토막ㅣ비농업고용 ‘쇼크’ㅣ#엔비디아 #스페이스X #오픈AI",
- "url": "https://www.youtube.com/watch?v=In1IVhmZ3pw",
- "length": 3095,
  "forDate": "2026-12-07",
  "headline": "엔비디아의 분기보고서 제출 연기와 오픈AI의 매출 목표 미달 소식에 AI·반도체주가 급락하며 미 증시 3대 지수가 일제히 하락했습니다.",
  "parts": [
@@ -74,9 +69,13 @@ window.DASH.dangjamsa = {
    ]
   }
  ],
+ "generatedAt": "2026-12-07 16:21",
  "sumTitle": "[🔴12/07 #당잠사] 엔비디아, 분기 보고서 제출 연기ㅣ오픈AI, 매출 목표치 밑돌아ㅣ비트코인, 한 달새 반 토막ㅣ비농업고용 ‘쇼크’ㅣ#엔비디아 #스페이스X #오픈AI",
  "sumUrl": "https://www.youtube.com/watch?v=In1IVhmZ3pw",
- "generatedAt": "2026-12-07 16:21",
- "model": "gemini-3.6-flash",
- "status": ""
+ "tryDate": "2026-12-08",
+ "videoId": "u0xTLytQbGw",
+ "title": "[🔴12/08 #당잠사] 테슬라·스페이스X 합병 무산 | 번스타인, 마이크론 목표가 하향 | 필라델피아반도체 하락 | #엔비디아 #스페이스X #테슬라",
+ "url": "https://www.youtube.com/watch?v=u0xTLytQbGw",
+ "length": 3258,
+ "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
 };
