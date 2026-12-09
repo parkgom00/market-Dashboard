@@ -2440,7 +2440,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "3.4%",
-  "actual": "",
+  "actual": "3.5%",
   "previous": "3.7%"
  },
  {
@@ -2450,7 +2450,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "-0.2%",
-  "actual": "",
+  "actual": "-0.2%",
   "previous": "0.0%"
  },
  {
@@ -2614,9 +2614,9 @@
   "title": "한국 무역수지",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "48.61B",
   "actual": "",
-  "previous": "48.61B"
+  "previous": "42.65B"
  },
  {
   "date": "2026-12-15",
@@ -2624,9 +2624,9 @@
   "title": "한국 수입",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "42.4%",
   "actual": "",
-  "previous": "42.4%"
+  "previous": "36.0%"
  },
  {
   "date": "2026-12-15",
@@ -2634,9 +2634,9 @@
   "title": "한국 수출",
   "level": "major",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "100.2%",
   "actual": "",
-  "previous": "100.2%"
+  "previous": "93.9%"
  },
  {
   "date": "2026-12-15",
@@ -2646,7 +2646,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "4.9%"
+  "previous": "0.5%"
  },
  {
   "date": "2026-12-15",
@@ -2656,7 +2656,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "5.0%"
+  "previous": "0.3%"
  },
  {
   "date": "2026-12-16",
@@ -2697,7 +2697,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "1.70%"
+  "previous": "2.15%"
  },
  {
   "date": "2026-12-16",
@@ -2818,9 +2818,9 @@
   "title": "미시간 소비심리",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "55.7",
   "actual": "",
-  "previous": "55.7"
+  "previous": "51.5"
  },
  {
   "date": "2026-12-22",
@@ -2911,6 +2911,26 @@
   "consensus": "",
   "actual": "",
   "previous": "-149.68B"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "07:00",
+  "title": "한국 산업생산",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "-3.6%"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "07:00",
+  "title": "한국 소매판매",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "-4.2%"
  },
  {
   "date": "2027-01-12",

@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-09 07:59",
+ "generatedAt": "2026-12-09 18:08",
  "events": [
   {
    "date": "2026-01-01",
@@ -3177,7 +3177,7 @@ window.DASH.calendar = {
    "title": "한국 GDP",
    "time": "07:00",
    "result": [
-    "예상 3.4% · 이전 3.7%"
+    "실제 3.5% · 예상 3.4% · 이전 3.7%"
    ]
   },
   {
@@ -3187,7 +3187,7 @@ window.DASH.calendar = {
    "title": "중국 CPI",
    "time": "09:30",
    "result": [
-    "예상 -0.2% · 이전 0.0%"
+    "실제 -0.2% · 예상 -0.2% · 이전 0.0%"
    ]
   },
   {
@@ -3282,7 +3282,7 @@ window.DASH.calendar = {
    "title": "한국 무역수지",
    "time": "08:00",
    "result": [
-    "이전 48.61B"
+    "예상 48.61B · 이전 42.65B"
    ]
   },
   {
@@ -3292,7 +3292,7 @@ window.DASH.calendar = {
    "title": "한국 수입",
    "time": "08:00",
    "result": [
-    "이전 42.4%"
+    "예상 42.4% · 이전 36.0%"
    ]
   },
   {
@@ -3303,7 +3303,7 @@ window.DASH.calendar = {
    "time": "08:00",
    "major": true,
    "result": [
-    "이전 100.2%"
+    "예상 100.2% · 이전 93.9%"
    ]
   },
   {
@@ -3313,7 +3313,7 @@ window.DASH.calendar = {
    "title": "미국 PPI",
    "time": "21:30",
    "result": [
-    "이전 4.9%"
+    "이전 0.5%"
    ]
   },
   {
@@ -3323,7 +3323,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "이전 5.0%"
+    "이전 0.3%"
    ]
   },
   {
@@ -3362,7 +3362,7 @@ window.DASH.calendar = {
    "title": "미국 산업생산",
    "time": "22:15",
    "result": [
-    "이전 1.70%"
+    "이전 2.15%"
    ]
   },
   {
@@ -3459,7 +3459,7 @@ window.DASH.calendar = {
    "title": "미시간 소비심리",
    "time": "23:00",
    "result": [
-    "이전 55.7"
+    "예상 55.7 · 이전 51.5"
    ]
   },
   {
@@ -3530,6 +3530,26 @@ window.DASH.calendar = {
    "time": "21:30",
    "result": [
     "이전 -149.68B"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 산업생산",
+   "time": "07:00",
+   "result": [
+    "이전 -3.6%"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 소매판매",
+   "time": "07:00",
+   "result": [
+    "이전 -4.2%"
    ]
   },
   {
