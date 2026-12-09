@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-09 03:11",
+ "asOf": "2026-12-09 13:44",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "주가누르기방지법 통과 이후 달라진 자금 흐름! 급등하는 저평가주들, 일회성 상승인가 본격적인 재평가의 시작인가? ㅣ이권희 대표",
+     "publishedAt": "2026-12-09 13:00",
+     "url": "https://www.youtube.com/watch?v=h0eyukUWqsQ"
+    },
+    {
+     "title": "[12월9일 #장시작전]  반도체주 약세에도 상승한 뉴욕증시! 주가누르기방지법 통과로 급등한 종목들, 오늘도 상승 이어갈까",
+     "publishedAt": "2026-12-09 12:15",
+     "url": "https://www.youtube.com/watch?v=tKKftc7C5hU"
+    },
+    {
+     "title": "삼성전자 19조 원 초대형 M&A! 유리기판에 이어 냉각 기술에 베팅한 이유는? AI 산업의 새로운 주도주가 움직인다?ㅣ김태성 본부장",
+     "publishedAt": "2026-12-09 10:49",
+     "url": "https://www.youtube.com/watch?v=8CQrHujCCTI"
+    },
+    {
+     "title": "AI 버블론을 잠재울 결정적 이벤트가 온다.. 빅테크 실적 발표가 한국증시의 판도를 바꿀 수 있는 이유!  | 한지영 연구위원",
+     "publishedAt": "2026-12-09 06:00",
+     "url": "https://www.youtube.com/watch?v=sZT_9VRubGY"
+    },
+    {
      "title": "[#찐시황] 반도체 악재 쏟아지고, 외인 9천억 팔았는데.. 한국증시는 급등했다!  하락장의 끝일까?ㅣ박현상 이사",
      "publishedAt": "2026-12-08 20:00",
      "url": "https://www.youtube.com/watch?v=mVgF_fuI7As"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 주가 폭락 공포가 너무 과도한 이유! 이번 코스피 반등은 어디까지 갈 수 있을까?ㅣ김민수 대표",
-     "publishedAt": "2026-12-08 18:30",
-     "url": "https://www.youtube.com/watch?v=fJQNHDxvun8"
-    },
-    {
-     "title": "반복되는 주가급락, 더 이상 비관할 필요 없다! / 삼성전자·SK하이닉스보다 더 많이 오를 주식들, 순환매 장세가 온다!ㅣ황유현 팀장",
-     "publishedAt": "2026-12-08 17:00",
-     "url": "https://www.youtube.com/watch?v=sGi97xrsuYI"
-    },
-    {
-     "title": "[#긴급시황]  미국증시 급락에도 상승한 한국증시! 삼성전자·SK하이닉스, 이제 미국 기술주와 다른 흐름을 보일까? | 박근형 부장",
-     "publishedAt": "2026-12-08 15:30",
-     "url": "https://www.youtube.com/watch?v=vSDDrLJrLdk"
-    },
-    {
-     "title": "[#긴급인터뷰] 급락장의 끝을 알리는 신호가 나왔나? 과거 증안펀드가 등장했을 때 증시는 어떻게 움직였을까? | 키움증권 한지영 연구위원",
-     "publishedAt": "2026-12-08 14:30",
-     "url": "https://www.youtube.com/watch?v=RcV7pTbnRtU"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 내일 금리발표가 있겠지만 상승보다는 변동성이 큰장세가 계속된다",
+     "publishedAt": "2026-12-09 06:20",
+     "url": "https://www.youtube.com/watch?v=4bQjcBr6ccw"
+    },
     {
      "title": "(양자,사이버 보안) 어떠한 사이버 보안종목에 투자해야하나?",
      "publishedAt": "2026-12-08 15:25",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(주간시황) 젠슨황 문제와 금리 문제로 시장은 울퉁불퉁한 변동성 장세 심화예상",
      "publishedAt": "2026-12-06 20:07",
      "url": "https://www.youtube.com/watch?v=SgkRrQ0LL1o"
-    },
-    {
-     "title": "(테슬라) 합병이 안되어도 주가가 갈수 있는 요건을 알아보자",
-     "publishedAt": "2026-12-06 08:00",
-     "url": "https://www.youtube.com/watch?v=L29thEDBFks"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "\"미국 금리 인상 D-1\" 월가가 오히려 '매수 기회'라는 이유",
+     "publishedAt": "2026-12-09 13:28",
+     "url": "https://www.youtube.com/watch?v=avSdQxWsAxA"
+    },
+    {
      "title": "삼성전자 2027년이 진짜 기대되는 이유",
      "publishedAt": "2026-12-08 21:00",
      "url": "https://www.youtube.com/watch?v=PCPbV5r9q9s"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "노무라가 삼전·닉스 역대급 하락장 올 수도 있다는 이유",
      "publishedAt": "2026-12-08 18:00",
      "url": "https://www.youtube.com/watch?v=GR2IcHjUgMg"
-    },
-    {
-     "title": "월가가 분석한 '트럼프의 새로운 계획' 전부 뜯어왔습니다.",
-     "publishedAt": "2026-12-08 17:00",
-     "url": "https://www.youtube.com/watch?v=cDDOqq4RxHI"
     }
    ]
   },
