@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-09 13:44",
+ "asOf": "2026-12-10 05:44",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "주가누르기방지법 통과 이후 달라진 자금 흐름! 급등하는 저평가주들, 일회성 상승인가 본격적인 재평가의 시작인가? ㅣ이권희 대표",
-     "publishedAt": "2026-12-09 13:00",
-     "url": "https://www.youtube.com/watch?v=h0eyukUWqsQ"
+     "title": "[#찐시황]  2년 뒤 반도체 불황까지 미리 반영하는 시장! 브로드컴 실적이 메모리 반도체 비관론을 뒤집을 수 있을까?ㅣ오로라 투자자문 이지환 대표",
+     "publishedAt": "2026-12-09 20:00",
+     "url": "https://www.youtube.com/watch?v=NmOlAwP8-nk"
     },
     {
-     "title": "[12월9일 #장시작전]  반도체주 약세에도 상승한 뉴욕증시! 주가누르기방지법 통과로 급등한 종목들, 오늘도 상승 이어갈까",
-     "publishedAt": "2026-12-09 12:15",
-     "url": "https://www.youtube.com/watch?v=tKKftc7C5hU"
+     "title": "[#심층인터뷰]  LG엔솔 15곳 올스톱·비트코인 4만불 붕괴, AI 해킹 공포가 현실이 됐다!ㅣ 순천향대학교 권혁준 교수",
+     "publishedAt": "2026-12-09 19:00",
+     "url": "https://www.youtube.com/watch?v=YQeyWKGWkHU"
     },
     {
-     "title": "삼성전자 19조 원 초대형 M&A! 유리기판에 이어 냉각 기술에 베팅한 이유는? AI 산업의 새로운 주도주가 움직인다?ㅣ김태성 본부장",
-     "publishedAt": "2026-12-09 10:49",
-     "url": "https://www.youtube.com/watch?v=8CQrHujCCTI"
+     "title": "[#긴급시황]  내일 이후 한국증시의 판도가 바뀔까? 오늘 현대차그룹주가 급등한 진짜 이유! 새로운 주도주가 움직이기 시작했나? ㅣ 이주연 대표",
+     "publishedAt": "2026-12-09 18:00",
+     "url": "https://www.youtube.com/watch?v=h0tVW_z0Wng"
     },
     {
-     "title": "AI 버블론을 잠재울 결정적 이벤트가 온다.. 빅테크 실적 발표가 한국증시의 판도를 바꿀 수 있는 이유!  | 한지영 연구위원",
-     "publishedAt": "2026-12-09 06:00",
-     "url": "https://www.youtube.com/watch?v=sZT_9VRubGY"
+     "title": "[#긴급인터뷰]  삼성전자는 왜 지금 냉각 기술에 베팅했나? AI 버블론을 잠재울 결정적 실적이 나올까? ㅣ유니스토리 자산운용 김장열 센터장",
+     "publishedAt": "2026-12-09 17:00",
+     "url": "https://www.youtube.com/watch?v=WHDXaRN5eqI"
     },
     {
-     "title": "[#찐시황] 반도체 악재 쏟아지고, 외인 9천억 팔았는데.. 한국증시는 급등했다!  하락장의 끝일까?ㅣ박현상 이사",
-     "publishedAt": "2026-12-08 20:00",
-     "url": "https://www.youtube.com/watch?v=mVgF_fuI7As"
+     "title": "보안주·저평가주 거침없는 급등! 일시적인 테마인가, 2027년을 이끌 새로운 주도주인가?ㅣ김민수 대표",
+     "publishedAt": "2026-12-09 16:00",
+     "url": "https://www.youtube.com/watch?v=hpAEDi9PpaQ"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(금리결정) 나스닥 3개월 연속 하락후 시장장세는?",
+     "publishedAt": "2026-12-09 15:09",
+     "url": "https://www.youtube.com/watch?v=z1qb-0s5d-c"
+    },
     {
      "title": "(시황분석) 내일 금리발표가 있겠지만 상승보다는 변동성이 큰장세가 계속된다",
      "publishedAt": "2026-12-09 06:20",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(아이온큐) 양자는 창과 방패이다",
      "publishedAt": "2026-12-07 14:41",
      "url": "https://www.youtube.com/watch?v=PQ1Lr3Dq8-s"
-    },
-    {
-     "title": "(주간시황) 젠슨황 문제와 금리 문제로 시장은 울퉁불퉁한 변동성 장세 심화예상",
-     "publishedAt": "2026-12-06 20:07",
-     "url": "https://www.youtube.com/watch?v=SgkRrQ0LL1o"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[아테네] 무너지는 B2C 시장, AI 서버 메모리에 타격줄까?",
+     "publishedAt": "2026-12-09 19:00",
+     "url": "https://www.youtube.com/watch?v=jbqhgsd--94"
+    },
     {
      "title": "AI 캐펙스 컷? 메모리 주가는 어떻게 될까?",
      "publishedAt": "2026-12-08 19:49",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[몰아보기] 실적 전망은 상향되는데 주가는 빠지는 AI 반도체, 내년에는 이렇게 됩니다!!",
      "publishedAt": "2026-12-05 14:00",
      "url": "https://www.youtube.com/watch?v=3EvckI5TtVQ"
-    },
-    {
-     "title": "고객 돈으로 신공장 짓는 이 섹터, AI 투자 중심으로 부상!!",
-     "publishedAt": "2026-12-04 19:00",
-     "url": "https://www.youtube.com/watch?v=CaaIlYb1FQw"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "\"미국 금리 인상 D-1\" 월가가 오히려 '매수 기회'라는 이유",
-     "publishedAt": "2026-12-09 13:28",
-     "url": "https://www.youtube.com/watch?v=avSdQxWsAxA"
+     "title": "요즘 반도체 못 오르는 대신, 다른 주식들이 오르기 시작한 진짜 이유",
+     "publishedAt": "2026-12-09 22:00",
+     "url": "https://www.youtube.com/watch?v=AUPYjO9joA0"
     },
     {
-     "title": "삼성전자 2027년이 진짜 기대되는 이유",
-     "publishedAt": "2026-12-08 21:00",
-     "url": "https://www.youtube.com/watch?v=PCPbV5r9q9s"
+     "title": "역대급 호재 뜬 '현대차', 이제 진짜 반등할까?(+모비스)",
+     "publishedAt": "2026-12-09 21:00",
+     "url": "https://www.youtube.com/watch?v=Mlf-MBxtAic"
     },
     {
-     "title": "\"한국도 예외 없다\" 트럼프가 한국을 만만하게 보는 진짜 이유",
-     "publishedAt": "2026-12-08 20:00",
-     "url": "https://www.youtube.com/watch?v=rFC0gL4T6ys"
+     "title": "8년 전 폭락장과 닮은 지금, 월가가 이번에는 다르다고 말하는 이유",
+     "publishedAt": "2026-12-09 20:00",
+     "url": "https://www.youtube.com/watch?v=BkaLaV6AXBc"
     },
     {
-     "title": "요즘 AI 기업들이 흔들리는 근본적인 이유",
-     "publishedAt": "2026-12-08 19:00",
-     "url": "https://www.youtube.com/watch?v=E_p2DXtZ7cA"
+     "title": "요즘 주식시장이 기다리고 있는 '진짜 호재'의 정체",
+     "publishedAt": "2026-12-09 19:01",
+     "url": "https://www.youtube.com/watch?v=RQQTN0yTKN4"
     },
     {
-     "title": "노무라가 삼전·닉스 역대급 하락장 올 수도 있다는 이유",
-     "publishedAt": "2026-12-08 18:00",
-     "url": "https://www.youtube.com/watch?v=GR2IcHjUgMg"
+     "title": "월가 쪽집개가, 12월 말 하이닉스보다 삼성전자에 주목해야 한다는 이유",
+     "publishedAt": "2026-12-09 18:09",
+     "url": "https://www.youtube.com/watch?v=d2N7BrGr2Jo"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "비트코인 반등의 진짜 이유",
+     "publishedAt": "2026-12-10 02:20",
+     "url": "https://www.youtube.com/watch?v=hor31r4QTkw"
+    },
     {
      "title": "GPU가 남아돈다? 중국정부 도왔다? 절제절명에 빠진 젠슨황과 엔비디아",
      "publishedAt": "2026-12-08 04:03",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "어느 한 쪽은 틀렸다! #코스피 #OpenAI #하이닉스",
      "publishedAt": "2026-12-04 13:57",
      "url": "https://www.youtube.com/watch?v=WQDE365S_tc"
-    },
-    {
-     "title": "인터넷 보안 붕괴? 비트코인 폭락?",
-     "publishedAt": "2026-12-03 20:35",
-     "url": "https://www.youtube.com/watch?v=8HwIkVX5Li8"
     }
    ]
   },
