@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-08 17:38",
- "holdAsOf": "2026-12-04",
- "netPeriod": "2026-12-01~2026-12-07",
+ "generatedAt": "2026-12-09 15:58",
+ "holdAsOf": "2026-12-07",
+ "netPeriod": "2026-12-02~2026-12-08",
  "hold": [
   {
    "rank": 1,
    "isin": "US88160R1014",
    "ticker": "TSLA",
    "name": "TESLA INC",
-   "usd": 23143002380,
+   "usd": 20715752770,
    "etf": false
   },
   {
@@ -16,7 +16,7 @@
    "isin": "US67066G1040",
    "ticker": "NVDA",
    "name": "NVIDIA CORP",
-   "usd": 12000179115,
+   "usd": 11446114082,
    "etf": false
   },
   {
@@ -24,7 +24,7 @@
    "isin": "US02079K3059",
    "ticker": "GOOGL",
    "name": "ALPHABET INC CL A",
-   "usd": 8112091422,
+   "usd": 8179881048,
    "etf": false
   },
   {
@@ -32,7 +32,7 @@
    "isin": "US9229083632",
    "ticker": "VOO",
    "name": "VANGUARD SP 500 ETF",
-   "usd": 5383976907,
+   "usd": 5337686809,
    "etf": true
   },
   {
@@ -40,7 +40,7 @@
    "isin": "US46090E1038",
    "ticker": "QQQ",
    "name": "INVESCO QQQ TRUST SRS 1 ETF",
-   "usd": 5287779531,
+   "usd": 5220395928,
    "etf": true
   },
   {
@@ -48,47 +48,47 @@
    "isin": "US0378331005",
    "ticker": "AAPL",
    "name": "APPLE INC",
-   "usd": 5070537710,
+   "usd": 5120242220,
    "etf": false
   },
   {
    "rank": 7,
-   "isin": "US25459W4583",
-   "ticker": "SOXL",
-   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
-   "usd": 4436490142,
-   "etf": true
-  },
-  {
-   "rank": 8,
    "isin": "US69608A1088",
    "ticker": "PLTR",
    "name": "PALANTIR TECHNOLOGIES INC CL A",
-   "usd": 4208318908,
+   "usd": 4198848810,
    "etf": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "isin": "US8085247976",
    "ticker": "SCHD",
    "name": "SCHWAB US DIVIDEND EQUITY ETF",
-   "usd": 4120191728,
+   "usd": 4092708346,
+   "etf": true
+  },
+  {
+   "rank": 9,
+   "isin": "US46138G6492",
+   "ticker": "QQQM",
+   "name": "INVESCO NASDAQ 100 ETF",
+   "usd": 3693669533,
    "etf": true
   },
   {
    "rank": 10,
-   "isin": "US74347X8314",
-   "ticker": "TQQQ",
-   "name": "PROSHARES ULTRAPRO QQQ ETF",
-   "usd": 3864734144,
+   "isin": "US25459W4583",
+   "ticker": "SOXL",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "usd": 3692023056,
    "etf": true
   },
   {
    "rank": 11,
-   "isin": "US46138G6492",
-   "ticker": "QQQM",
-   "name": "INVESCO NASDAQ 100 ETF",
-   "usd": 3748545823,
+   "isin": "US74347X8314",
+   "ticker": "TQQQ",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "usd": 3686874876,
    "etf": true
   },
   {
@@ -96,55 +96,55 @@
    "isin": "US84615Q1031",
    "ticker": "SPCX",
    "name": "SPACE EXPLORATION TECHN-CL A",
-   "usd": 3428995771,
+   "usd": 3329493247,
    "etf": false
   },
   {
    "rank": 13,
-   "isin": "US74347R2067",
-   "ticker": "QLD",
-   "name": "PROSHARES ULTRA QQQ ETF",
-   "usd": 3157409634,
-   "etf": true
+   "isin": "US46222L1089",
+   "ticker": "IONQ",
+   "name": "IONQ INC. CL.A DL- 0001",
+   "usd": 3067105074,
+   "etf": false
   },
   {
    "rank": 14,
-   "isin": "US5951121038",
-   "ticker": "MU",
-   "name": "MICRON TECHNOLOGY INC",
-   "usd": 3138283470,
-   "etf": false
+   "isin": "US74347R2067",
+   "ticker": "QLD",
+   "name": "PROSHARES ULTRA QQQ ETF",
+   "usd": 3062726961,
+   "etf": true
   },
   {
    "rank": 15,
    "isin": "US5949181045",
    "ticker": "MSFT",
    "name": "MICROSOFT CORP",
-   "usd": 3088237500,
+   "usd": 3045575327,
    "etf": false
   },
   {
    "rank": 16,
-   "isin": "US46222L1089",
-   "ticker": "IONQ",
-   "name": "IONQ INC. CL.A DL- 0001",
-   "usd": 3063647042,
-   "etf": false
-  },
-  {
-   "rank": 17,
    "isin": "US78462F1030",
    "ticker": "SPY",
    "name": "SPDR SP 500 ETF TRUST",
-   "usd": 3038378890,
+   "usd": 3009279000,
    "etf": true
+  },
+  {
+   "rank": 17,
+   "isin": "US5951121038",
+   "ticker": "MU",
+   "name": "MICRON TECHNOLOGY INC",
+   "usd": 2938333800,
+   "etf": false
   },
   {
    "rank": 18,
    "isin": "US11135F1012",
    "ticker": "AVGO",
    "name": "BROADCOM INC EXOF",
-   "usd": 2498547196,
+   "usd": 2444330920,
    "etf": false
   },
   {
@@ -152,7 +152,7 @@
    "isin": "US0231351067",
    "ticker": "AMZN",
    "name": "AMAZON.COM INC",
-   "usd": 2448260969,
+   "usd": 2420154470,
    "etf": false
   },
   {
@@ -160,7 +160,7 @@
    "isin": "US46436E7186",
    "ticker": "SGOV",
    "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
-   "usd": 2237839945,
+   "usd": 2240182906,
    "etf": true
   },
   {
@@ -168,7 +168,7 @@
    "isin": "US46654Q2030",
    "ticker": "JEPQ",
    "name": "J.P. MORGAN NASDAQ EQUITY PREMIUM INCOME ETF",
-   "usd": 1782178057,
+   "usd": 1759667575,
    "etf": true
   },
   {
@@ -176,47 +176,47 @@
    "isin": "US78464A8541",
    "ticker": "SPYM",
    "name": "SPDR PORTFOLIO SP 500 ETF",
-   "usd": 1622154308,
+   "usd": 1610944050,
    "etf": true
   },
   {
    "rank": 23,
-   "isin": "US8740391003",
-   "ticker": "TSM",
-   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD ADR",
-   "usd": 1466310505,
+   "isin": "US30303M1027",
+   "ticker": "META",
+   "name": "META PLATFORMS INC CL A",
+   "usd": 1511622207,
    "etf": false
   },
   {
    "rank": 24,
-   "isin": "US0079031078",
-   "ticker": "AMD",
-   "name": "ADVANCED MICRO DEVICES INC",
-   "usd": 1461987559,
+   "isin": "US02079K1079",
+   "ticker": "GOOG",
+   "name": "ALPHABET INC CL C CHAN",
+   "usd": 1405130956,
    "etf": false
   },
   {
    "rank": 25,
-   "isin": "US30303M1027",
-   "ticker": "META",
-   "name": "META PLATFORMS INC CL A",
-   "usd": 1453875379,
+   "isin": "US8740391003",
+   "ticker": "TSM",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD ADR",
+   "usd": 1389154646,
    "etf": false
   },
   {
    "rank": 26,
-   "isin": "US02079K1079",
-   "ticker": "GOOG",
-   "name": "ALPHABET INC CL C CHAN",
-   "usd": 1393937187,
+   "isin": "US0079031078",
+   "ticker": "AMD",
+   "name": "ADVANCED MICRO DEVICES INC",
+   "usd": 1388117865,
    "etf": false
   },
   {
    "rank": 27,
-   "isin": "US25460G2865",
-   "ticker": "TSLL",
-   "name": "DIREXION DAILY TSLA BULL 2X SHARES",
-   "usd": 1379133604,
+   "isin": "US4642875235",
+   "ticker": "SOXX",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "usd": 1196770217,
    "etf": true
   },
   {
@@ -224,15 +224,15 @@
    "isin": "US80004C2008",
    "ticker": "SNDK",
    "name": "SNDSK CRP ORD WI",
-   "usd": 1261632702,
+   "usd": 1119502679,
    "etf": false
   },
   {
    "rank": 29,
-   "isin": "US4642875235",
-   "ticker": "SOXX",
-   "name": "ISHARES SEMICONDUCTOR ETF",
-   "usd": 1253032412,
+   "isin": "US25460G2865",
+   "ticker": "TSLL",
+   "name": "DIREXION DAILY TSLA BULL 2X SHARES",
+   "usd": 1089593506,
    "etf": true
   },
   {
@@ -240,7 +240,7 @@
    "isin": "US4581401001",
    "ticker": "INTC",
    "name": "INTEL CORP",
-   "usd": 869318852,
+   "usd": 825842367,
    "etf": false
   },
   {
@@ -248,7 +248,7 @@
    "isin": "US78433H6751",
    "ticker": "QQQI",
    "name": "NEOS NASDAQ 100 HIGH INCOME ETF",
-   "usd": 804858988,
+   "usd": 793502900,
    "etf": true
   },
   {
@@ -256,7 +256,7 @@
    "isin": "US0846707026",
    "ticker": "BRK-B",
    "name": "BERKSHIRE HATHAWAY INC CL B",
-   "usd": 791254719,
+   "usd": 783407710,
    "etf": false
   },
   {
@@ -264,7 +264,7 @@
    "isin": "US4642872000",
    "ticker": "IVV",
    "name": "ISHARES CORE SP 500 ETF",
-   "usd": 725982310,
+   "usd": 719344289,
    "etf": true
   },
   {
@@ -272,31 +272,31 @@
    "isin": "US46641Q3323",
    "ticker": "JEPI",
    "name": "JP MORGAN EQUITY PREMIUM INCOME ETF",
-   "usd": 721123920,
+   "usd": 714418456,
    "etf": true
   },
   {
    "rank": 35,
-   "isin": "US92189F6768",
-   "ticker": "SMH",
-   "name": "VANECK SEMICONDUCTOR ETF CHAN",
-   "usd": 690927002,
-   "etf": true
-  },
-  {
-   "rank": 36,
    "isin": "US7731211089",
    "ticker": "RKLB",
    "name": "ROCKET LAB CORPORATION COM USD0.0001",
-   "usd": 683195241,
+   "usd": 664195393,
    "etf": false
+  },
+  {
+   "rank": 36,
+   "isin": "US92189F6768",
+   "ticker": "SMH",
+   "name": "VANECK SEMICONDUCTOR ETF CHAN",
+   "usd": 663210163,
+   "etf": true
   },
   {
    "rank": 37,
    "isin": "US5738741041",
    "ticker": "MRVL",
    "name": "MARVELL TECHNOLOGY INC",
-   "usd": 677061592,
+   "usd": 654812466,
    "etf": false
   },
   {
@@ -304,7 +304,7 @@
    "isin": "US7561091049",
    "ticker": "O",
    "name": "REALTY INCOME CORP",
-   "usd": 639514226,
+   "usd": 634411055,
    "etf": false
   },
   {
@@ -312,7 +312,7 @@
    "isin": "US1912161007",
    "ticker": "KO",
    "name": "THE COCA COLA COMPANY",
-   "usd": 599139335,
+   "usd": 602894371,
    "etf": false
   },
   {
@@ -320,15 +320,15 @@
    "isin": "USN070592100",
    "ticker": "ASML",
    "name": "ASML HOLDING NV ADR",
-   "usd": 567593870,
+   "usd": 570668835,
    "etf": false
   },
   {
    "rank": 41,
-   "isin": "AU0000185993",
-   "ticker": "IREN",
-   "name": "IRIS ENERGY LTD",
-   "usd": 566033524,
+   "isin": "US03703U1079",
+   "ticker": "ANT",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "usd": 549855540,
    "etf": false
   },
   {
@@ -336,47 +336,47 @@
    "isin": "US77926X3200",
    "ticker": "DRAM",
    "name": "ROUNDHILL MEMORY ETF",
-   "usd": 565277415,
+   "usd": 530536256,
    "etf": true
   },
   {
    "rank": 43,
-   "isin": "US0937121079",
-   "ticker": "BE",
-   "name": "BLOOM ENERGY CORP CL A",
-   "usd": 557202829,
+   "isin": "US6974351057",
+   "ticker": "PANW",
+   "name": "PALO ALTO NETWORKS INC",
+   "usd": 528402490,
    "etf": false
   },
   {
    "rank": 44,
-   "isin": "US6974351057",
-   "ticker": "PANW",
-   "name": "PALO ALTO NETWORKS INC",
-   "usd": 530155173,
+   "isin": "AU0000185993",
+   "ticker": "IREN",
+   "name": "IRIS ENERGY LTD",
+   "usd": 521108813,
    "etf": false
   },
   {
    "rank": 45,
-   "isin": "US03703U1079",
-   "ticker": "ANT",
-   "name": "ANTHROPIC PBC CL. A O.N.",
-   "usd": 516364178,
-   "etf": false
-  },
-  {
-   "rank": 46,
    "isin": "US4642874329",
    "ticker": "TLT",
    "name": "ISHARES 20+ YEAR TREASURY BOND ETF",
-   "usd": 508251579,
+   "usd": 511384622,
    "etf": true
+  },
+  {
+   "rank": 46,
+   "isin": "US0937121079",
+   "ticker": "BE",
+   "name": "BLOOM ENERGY CORP CL A",
+   "usd": 509412760,
+   "etf": false
   },
   {
    "rank": 47,
    "isin": "US09175A2069",
    "ticker": "BMNR",
    "name": "BITMINE IMMERSION TECHNOLOGI",
-   "usd": 485803288,
+   "usd": 472260967,
    "etf": false
   },
   {
@@ -384,7 +384,7 @@
    "isin": "US0846701086",
    "ticker": "BRK-A",
    "name": "BERKSHIRE HATHAWAY INC CL A",
-   "usd": 475894000,
+   "usd": 471732925,
    "etf": false
   },
   {
@@ -392,15 +392,15 @@
    "isin": "US5324571083",
    "ticker": "LLY",
    "name": "ELI LILLY & CO",
-   "usd": 461985397,
+   "usd": 464781203,
    "etf": false
   },
   {
    "rank": 50,
-   "isin": "US78392B2060",
-   "ticker": "SKHY",
-   "name": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS WI",
-   "usd": 460957313,
+   "isin": "US1725731079",
+   "ticker": "CRCL",
+   "name": "Circle Internet",
+   "usd": 454468288,
    "etf": false
   }
  ],
@@ -410,7 +410,7 @@
    "isin": "US67066G1040",
    "ticker": "NVDA",
    "name": "NVIDIA CORP",
-   "usd": 367670397,
+   "usd": 415989363,
    "etf": false
   },
   {
@@ -418,7 +418,7 @@
    "isin": "US03703U1079",
    "ticker": "ANT",
    "name": "ANTHROPIC PBC CL. A O.N.",
-   "usd": 200216417,
+   "usd": 220822228,
    "etf": false
   },
   {
@@ -426,7 +426,7 @@
    "isin": "US25461H2913",
    "ticker": "SOXS",
    "name": "DIREX DAI SEMI BE 3X ETF-USD",
-   "usd": 179039209,
+   "usd": 94298244,
    "etf": true
   },
   {
@@ -434,7 +434,7 @@
    "isin": "US6974351057",
    "ticker": "PANW",
    "name": "PALO ALTO NETWORKS INC",
-   "usd": 108385571,
+   "usd": 91695417,
    "etf": false
   },
   {
@@ -442,7 +442,7 @@
    "isin": "US30303M1027",
    "ticker": "META",
    "name": "META PLATFORMS INC CL A",
-   "usd": 74274573,
+   "usd": 68162952,
    "etf": false
   },
   {
@@ -450,15 +450,15 @@
    "isin": "US18915M1071",
    "ticker": "NET",
    "name": "CLOUDFLARE INC",
-   "usd": 68873581,
+   "usd": 60116391,
    "etf": false
   },
   {
    "rank": 7,
-   "isin": "US46090E1038",
-   "ticker": "QQQ",
-   "name": "INVESCO QQQ TRUST SRS 1 ETF",
-   "usd": 54272429,
+   "isin": "US46436E7186",
+   "ticker": "SGOV",
+   "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+   "usd": 52519904,
    "etf": true
   },
   {
@@ -466,71 +466,71 @@
    "isin": "US46138G6492",
    "ticker": "QQQM",
    "name": "INVESCO NASDAQ 100 ETF",
-   "usd": 45469190,
+   "usd": 40362871,
    "etf": true
   },
   {
    "rank": 9,
-   "isin": "US46436E7186",
-   "ticker": "SGOV",
-   "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
-   "usd": 41625426,
-   "etf": true
+   "isin": "US5951121038",
+   "ticker": "MU",
+   "name": "MICRON TECHNOLOGY INC",
+   "usd": 39539601,
+   "etf": false
   },
   {
    "rank": 10,
-   "isin": "US9229083632",
-   "ticker": "VOO",
-   "name": "VANGUARD SP 500 ETF",
-   "usd": 36260113,
+   "isin": "US74347R2067",
+   "ticker": "QLD",
+   "name": "PROSHARES ULTRA QQQ ETF",
+   "usd": 38567273,
    "etf": true
   },
   {
    "rank": 11,
-   "isin": "US02079K3059",
-   "ticker": "GOOGL",
-   "name": "ALPHABET INC CL A",
-   "usd": 33613732,
-   "etf": false
-  },
-  {
-   "rank": 12,
-   "isin": "US4642875235",
-   "ticker": "SOXX",
-   "name": "ISHARES SEMICONDUCTOR ETF",
-   "usd": 31596350,
+   "isin": "US9229083632",
+   "ticker": "VOO",
+   "name": "VANGUARD SP 500 ETF",
+   "usd": 33504599,
    "etf": true
   },
   {
+   "rank": 12,
+   "isin": "US8334451098",
+   "ticker": "SNOW",
+   "name": "SNOWFLAKE INC",
+   "usd": 31568919,
+   "etf": false
+  },
+  {
    "rank": 13,
-   "isin": "US74347R2067",
-   "ticker": "QLD",
-   "name": "PROSHARES ULTRA QQQ ETF",
-   "usd": 30895099,
+   "isin": "US46090E1038",
+   "ticker": "QQQ",
+   "name": "INVESCO QQQ TRUST SRS 1 ETF",
+   "usd": 30951271,
    "etf": true
   },
   {
    "rank": 14,
-   "isin": "US5951121038",
-   "ticker": "MU",
-   "name": "MICRON TECHNOLOGY INC",
-   "usd": 26994570,
-   "etf": false
+   "isin": "US92864M3016",
+   "ticker": "BITX",
+   "name": "2X BITCOIN STRATEGY ETF",
+   "usd": 26358741,
+   "etf": true
   },
   {
    "rank": 15,
-   "isin": "US8334451098",
-   "ticker": "SNOW",
-   "name": "SNOWFLAKE INC",
-   "usd": 23262200,
+   "isin": "US0846707026",
+   "ticker": "BRK-B",
+   "name": "BERKSHIRE HATHAWAY INC CL B",
+   "usd": 25375957,
    "etf": false
   },
   {
    "rank": 16,
-   "isin": "US4642882579",
-   "ticker": "ACWI",
-   "name": "ISHARES MSCI ACWI ETF",
-   "usd": 23198337,
+   "isin": "US4642875235",
+   "ticker": "SOXX",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "usd": 24745065,
    "etf": true
   },
   {
@@ -538,167 +538,167 @@
    "isin": "US5949724083",
    "ticker": "MSTR",
    "name": "MICROSTRATEGY INC CL A",
-   "usd": 22936893,
+   "usd": 23475992,
    "etf": false
   },
   {
    "rank": 18,
-   "isin": "US92864M3016",
-   "ticker": "BITX",
-   "name": "2X BITCOIN STRATEGY ETF",
-   "usd": 22136651,
+   "isin": "US4642882579",
+   "ticker": "ACWI",
+   "name": "ISHARES MSCI ACWI ETF",
+   "usd": 22097188,
    "etf": true
   },
   {
    "rank": 19,
-   "isin": "US80004C2008",
-   "ticker": "SNDK",
-   "name": "SNDSK CRP ORD WI",
-   "usd": 20967335,
+   "isin": "US15675D1037",
+   "ticker": "CBRS",
+   "name": "CEREBRAS SYSTEMS INC",
+   "usd": 21335065,
    "etf": false
   },
   {
    "rank": 20,
-   "isin": "US03831W1080",
-   "ticker": "APP",
-   "name": "APPLOVIN CL A ORD",
-   "usd": 20501290,
-   "etf": false
-  },
-  {
-   "rank": 21,
-   "isin": "US33734X8469",
-   "ticker": "CIBR",
-   "name": "FIRST TRUST NASDAQ CYBERSECURITY ETF",
-   "usd": 19858444,
+   "isin": "US92864M7983",
+   "ticker": "ETHU",
+   "name": "VOLATILITY SHARES TRUST 2X ETHER ETF NEW",
+   "usd": 19759847,
    "etf": true
   },
   {
+   "rank": 21,
+   "isin": "US80004C2008",
+   "ticker": "SNDK",
+   "name": "SNDSK CRP ORD WI",
+   "usd": 18465253,
+   "etf": false
+  },
+  {
    "rank": 22,
-   "isin": "US78464A8541",
-   "ticker": "SPYM",
-   "name": "SPDR PORTFOLIO SP 500 ETF",
-   "usd": 19092730,
+   "isin": "US46654Q2030",
+   "ticker": "JEPQ",
+   "name": "J.P. MORGAN NASDAQ EQUITY PREMIUM INCOME ETF",
+   "usd": 17495371,
    "etf": true
   },
   {
    "rank": 23,
-   "isin": "US92864M7983",
-   "ticker": "ETHU",
-   "name": "VOLATILITY SHARES TRUST 2X ETHER ETF NEW",
-   "usd": 18690989,
+   "isin": "US02072L5654",
+   "ticker": "BOXX",
+   "name": "ALPHA ARCHITECT 1-3 MONTH BOX ETF",
+   "usd": 17151726,
    "etf": true
   },
   {
    "rank": 24,
-   "isin": "US46654Q2030",
-   "ticker": "JEPQ",
-   "name": "J.P. MORGAN NASDAQ EQUITY PREMIUM INCOME ETF",
-   "usd": 15795124,
+   "isin": "US78464A8541",
+   "ticker": "SPYM",
+   "name": "SPDR PORTFOLIO SP 500 ETF",
+   "usd": 16599285,
    "etf": true
   },
   {
    "rank": 25,
-   "isin": "US98956A1051",
-   "ticker": "ZETA",
-   "name": "ZETA GLOBAL HOLDINGS CORP CL A",
-   "usd": 15466326,
+   "isin": "US1725731079",
+   "ticker": "CRCL",
+   "name": "Circle Internet",
+   "usd": 14554440,
    "etf": false
   },
   {
    "rank": 26,
-   "isin": "US15675D1037",
-   "ticker": "CBRS",
-   "name": "CEREBRAS SYSTEMS INC",
-   "usd": 14368375,
+   "isin": "US98956A1051",
+   "ticker": "ZETA",
+   "name": "ZETA GLOBAL HOLDINGS CORP CL A",
+   "usd": 14397057,
    "etf": false
   },
   {
    "rank": 27,
-   "isin": "US5738741041",
-   "ticker": "MRVL",
-   "name": "MARVELL TECHNOLOGY INC",
-   "usd": 14040622,
-   "etf": false
+   "isin": "US74347X8314",
+   "ticker": "TQQQ",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "usd": 14302522,
+   "etf": true
   },
   {
    "rank": 28,
-   "isin": "US30233Q1085",
-   "ticker": "XOM",
-   "name": "EXXONMOBIL",
-   "usd": 13979609,
+   "isin": "US03831W1080",
+   "ticker": "APP",
+   "name": "APPLOVIN CL A ORD",
+   "usd": 13801545,
    "etf": false
   },
   {
    "rank": 29,
-   "isin": "US0231351067",
-   "ticker": "AMZN",
-   "name": "AMAZON.COM INC",
-   "usd": 13599182,
-   "etf": false
+   "isin": "US37954Y3844",
+   "ticker": "BUG",
+   "name": "GLOBAL X CYBERSECURITY ETF",
+   "usd": 12094247,
+   "etf": true
   },
   {
    "rank": 30,
-   "isin": "US1725731079",
-   "ticker": "CRCL",
-   "name": "Circle Internet",
-   "usd": 12748190,
-   "etf": false
-  },
-  {
-   "rank": 31,
-   "isin": "US02072L5654",
-   "ticker": "BOXX",
-   "name": "ALPHA ARCHITECT 1-3 MONTH BOX ETF",
-   "usd": 12528531,
-   "etf": true
-  },
-  {
-   "rank": 32,
    "isin": "US74349Y7040",
    "ticker": "BITU",
    "name": "PROSHARES ULTRA BITCOIN ETF",
-   "usd": 12040297,
+   "usd": 11696880,
    "etf": true
   },
   {
-   "rank": 33,
+   "rank": 31,
    "isin": "US6792951054",
    "ticker": "OKTA",
    "name": "OKTA INC",
-   "usd": 11921324,
+   "usd": 11597054,
+   "etf": false
+  },
+  {
+   "rank": 32,
+   "isin": "US5738741041",
+   "ticker": "MRVL",
+   "name": "MARVELL TECHNOLOGY INC",
+   "usd": 11143998,
+   "etf": false
+  },
+  {
+   "rank": 33,
+   "isin": "US30233Q1085",
+   "ticker": "XOM",
+   "name": "EXXONMOBIL",
+   "usd": 10129876,
    "etf": false
   },
   {
    "rank": 34,
-   "isin": "AU0000185993",
-   "ticker": "IREN",
-   "name": "IRIS ENERGY LTD",
-   "usd": 10985508,
-   "etf": false
-  },
-  {
-   "rank": 35,
-   "isin": "US74347X8314",
-   "ticker": "TQQQ",
-   "name": "PROSHARES ULTRAPRO QQQ ETF",
-   "usd": 10553949,
+   "isin": "US78462F1030",
+   "ticker": "SPY",
+   "name": "SPDR SP 500 ETF TRUST",
+   "usd": 10035856,
    "etf": true
   },
   {
-   "rank": 36,
-   "isin": "US0937121079",
-   "ticker": "BE",
-   "name": "BLOOM ENERGY CORP CL A",
-   "usd": 9263307,
+   "rank": 35,
+   "isin": "AU0000185993",
+   "ticker": "IREN",
+   "name": "IRIS ENERGY LTD",
+   "usd": 9690444,
    "etf": false
+  },
+  {
+   "rank": 36,
+   "isin": "US46432F3394",
+   "ticker": "QUAL",
+   "name": "ISHARES MSCI USA QUALITY FACTOR ETF",
+   "usd": 9101261,
+   "etf": true
   },
   {
    "rank": 37,
    "isin": "US88340F1755",
    "ticker": "ANSS",
    "name": "LEVERAGE SHARES 1X SHORT ANTHROPIC DAILY ETF",
-   "usd": 8938448,
+   "usd": 8493317,
    "etf": true
   },
   {
@@ -706,7 +706,7 @@
    "isin": "US74347R6696",
    "ticker": "USD",
    "name": "PROSHARES ULTRA SEMICONDUCTORS ETF",
-   "usd": 6544552,
+   "usd": 6942482,
    "etf": true
   },
   {
@@ -714,95 +714,95 @@
    "isin": "US92891H7052",
    "ticker": "UVIX",
    "name": "2X LONG VIX FUTURES ETF",
-   "usd": 6512899,
+   "usd": 6527878,
    "etf": true
   },
   {
    "rank": 40,
-   "isin": "US6078281002",
-   "ticker": "MOD",
-   "name": "MODEXUS SOLUTIONS ORD",
-   "usd": 6230579,
-   "etf": false
+   "isin": "US33734X8469",
+   "ticker": "CIBR",
+   "name": "FIRST TRUST NASDAQ CYBERSECURITY ETF",
+   "usd": 6419266,
+   "etf": true
   },
   {
    "rank": 41,
-   "isin": "KYG254571055",
-   "ticker": "CRDO",
-   "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
-   "usd": 5735186,
+   "isin": "US19247G1076",
+   "ticker": "COHR",
+   "name": "II-VI INCORPORATED Com CHAN",
+   "usd": 6143213,
    "etf": false
   },
   {
    "rank": 42,
-   "isin": "US19247G1076",
-   "ticker": "COHR",
-   "name": "II-VI INCORPORATED Com CHAN",
-   "usd": 5629762,
+   "isin": "US6078281002",
+   "ticker": "MOD",
+   "name": "MODEXUS SOLUTIONS ORD",
+   "usd": 5876185,
    "etf": false
   },
   {
    "rank": 43,
-   "isin": "US02079K1079",
-   "ticker": "GOOG",
-   "name": "ALPHABET INC CL C CHAN",
-   "usd": 5554922,
-   "etf": false
+   "isin": "US4642874329",
+   "ticker": "TLT",
+   "name": "ISHARES 20+ YEAR TREASURY BOND ETF",
+   "usd": 5776361,
+   "etf": true
   },
   {
    "rank": 44,
-   "isin": "US57636Q1040",
-   "ticker": "MA",
-   "name": "MASTERCARD INC CL A",
-   "usd": 5286663,
+   "isin": "US09175A2069",
+   "ticker": "BMNR",
+   "name": "BITMINE IMMERSION TECHNOLOGI",
+   "usd": 5670492,
    "etf": false
   },
   {
    "rank": 45,
-   "isin": "US1912161007",
-   "ticker": "KO",
-   "name": "THE COCA COLA COMPANY",
-   "usd": 5107521,
-   "etf": false
+   "isin": "US78463V1070",
+   "ticker": "GLD",
+   "name": "SPDR GOLD SHARES ETF",
+   "usd": 5622941,
+   "etf": true
   },
   {
    "rank": 46,
-   "isin": "US88023B1035",
-   "ticker": "TEM",
-   "name": "Tempus AI Inc",
-   "usd": 5081740,
+   "isin": "US1912161007",
+   "ticker": "KO",
+   "name": "THE COCA COLA COMPANY",
+   "usd": 5329958,
    "etf": false
   },
   {
    "rank": 47,
-   "isin": "US38149W6306",
-   "ticker": "GPIQ",
-   "name": "GOLDMAN SACHS NASDAQ 100 CORE PREMIUM INCOME ETF",
-   "usd": 5016008,
-   "etf": true
+   "isin": "KYG6S38M1318",
+   "ticker": "OMH",
+   "name": "OHMYHOME LIMITED",
+   "usd": 5261614,
+   "etf": false
   },
   {
    "rank": 48,
-   "isin": "US78462F1030",
-   "ticker": "SPY",
-   "name": "SPDR SP 500 ETF TRUST",
-   "usd": 4998760,
+   "isin": "US8085247976",
+   "ticker": "SCHD",
+   "name": "SCHWAB US DIVIDEND EQUITY ETF",
+   "usd": 5235440,
    "etf": true
   },
   {
    "rank": 49,
-   "isin": "US74350P6759",
-   "ticker": "SQQQ",
-   "name": "PROSHARES ULTRAPRO SHORT QQ ULTRAPRO SHORT QQQ NEW",
-   "usd": 4767563,
+   "isin": "US0636795595",
+   "ticker": "BULZ",
+   "name": "BOM MICROSECTORS FANG INN 3X LEV ETN",
+   "usd": 5005877,
    "etf": true
   },
   {
    "rank": 50,
-   "isin": "US0636795595",
-   "ticker": "BULZ",
-   "name": "BOM MICROSECTORS FANG INN 3X LEV ETN",
-   "usd": 4672251,
+   "isin": "US78433H6751",
+   "ticker": "QQQI",
+   "name": "NEOS NASDAQ 100 HIGH INCOME ETF",
+   "usd": 4848512,
    "etf": true
   }
  ]
