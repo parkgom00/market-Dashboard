@@ -2459,9 +2459,9 @@
   "title": "미국 기존주택판매",
   "level": "macro",
   "kind": "econ",
-  "consensus": "3.65M",
-  "actual": "",
-  "previous": "-5.5%"
+  "consensus": "-2.7%",
+  "actual": "-6.2%",
+  "previous": "-6.3%"
  },
  {
   "date": "2026-12-10",
@@ -2503,7 +2503,7 @@
   "level": "major",
   "kind": "econ",
   "consensus": "4.25%",
-  "actual": "",
+  "actual": "4.25%",
   "previous": "4.00%"
  },
  {
@@ -2532,7 +2532,7 @@
   "title": "미국 CPI",
   "level": "major",
   "kind": "econ",
-  "consensus": "3.7%",
+  "consensus": "335.89",
   "actual": "",
   "previous": "0.17%"
  },
@@ -2552,7 +2552,7 @@
   "title": "미국 신규 실업수당 청구",
   "level": "macro",
   "kind": "econ",
-  "consensus": "193K",
+  "consensus": "192K",
   "actual": "",
   "previous": "181K"
  },
@@ -2656,7 +2656,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "0.3%"
+  "previous": "5.0%"
  },
  {
   "date": "2026-12-16",
@@ -2933,6 +2933,26 @@
   "previous": "-4.2%"
  },
  {
+  "date": "2026-12-31",
+  "time": "07:00",
+  "title": "한국 CPI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "-0.3%"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "09:30",
+  "title": "중국 제조업 PMI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "49.7"
+ },
+ {
   "date": "2027-01-12",
   "time": "",
   "title": "JP모건 실적 발표",
@@ -3125,6 +3145,28 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$0.41",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-02",
+  "time": "",
+  "title": "AMD 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$2.59",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-02",
+  "time": "",
+  "title": "슈퍼마이크로 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$1.66",
   "eps": "",
   "surprise": ""
  }

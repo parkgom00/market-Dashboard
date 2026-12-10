@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-09 18:08",
+ "generatedAt": "2026-12-10 11:11",
  "events": [
   {
    "date": "2026-01-01",
@@ -699,7 +699,8 @@ window.DASH.calendar = {
    "title": "FOMC 금리 결정 발표 (한국시간 새벽, 미국 12/9)",
    "time": "03:00",
    "result": [
-    "FOMC 금리결정: 예상 4.25% · 이전 4.00%"
+    "기준금리 상단 4.00% (동결)",
+    "FOMC 금리결정: 실제 4.25% · 예상 4.25% · 이전 4.00%"
    ]
   },
   {
@@ -709,7 +710,7 @@ window.DASH.calendar = {
    "title": "미국 소비자물가지수(CPI) 발표 · 11월분 (한국시간 저녁)",
    "time": "21:30",
    "result": [
-    "미국 CPI: 예상 3.7% · 이전 0.17%",
+    "미국 CPI: 예상 335.89 · 이전 0.17%",
     "미국 근원 CPI: 예상 2.9% · 이전 339.90"
    ]
   },
@@ -844,18 +845,6 @@ window.DASH.calendar = {
    "type": "earnings",
    "market": "US",
    "title": "애플 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-02-03",
-   "type": "earnings",
-   "market": "US",
-   "title": "AMD 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-02-03",
-   "type": "earnings",
-   "market": "US",
-   "title": "슈퍼마이크로 실적 발표 (예정)"
   },
   {
    "date": "2027-02-03",
@@ -3197,7 +3186,7 @@ window.DASH.calendar = {
    "title": "미국 기존주택판매",
    "time": "23:00",
    "result": [
-    "예상 3.65M · 이전 -5.5%"
+    "실제 -6.2% · 예상 -2.7% · 이전 -6.3%"
    ]
   },
   {
@@ -3242,7 +3231,7 @@ window.DASH.calendar = {
    "title": "미국 신규 실업수당 청구",
    "time": "21:30",
    "result": [
-    "예상 193K · 이전 181K"
+    "예상 192K · 이전 181K"
    ]
   },
   {
@@ -3323,7 +3312,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "이전 0.3%"
+    "이전 5.0%"
    ]
   },
   {
@@ -3553,6 +3542,26 @@ window.DASH.calendar = {
    ]
   },
   {
+   "date": "2026-12-31",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 CPI",
+   "time": "07:00",
+   "result": [
+    "이전 -0.3%"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "type": "econ",
+   "market": "CN",
+   "title": "중국 제조업 PMI",
+   "time": "09:30",
+   "result": [
+    "이전 49.7"
+   ]
+  },
+  {
    "date": "2027-01-12",
    "type": "earnings",
    "market": "US",
@@ -3693,6 +3702,24 @@ window.DASH.calendar = {
    "title": "팔란티어 실적 발표",
    "result": [
     "EPS 예상 $0.41"
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "type": "earnings",
+   "market": "US",
+   "title": "AMD 실적 발표",
+   "result": [
+    "EPS 예상 $2.59"
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "type": "earnings",
+   "market": "US",
+   "title": "슈퍼마이크로 실적 발표",
+   "result": [
+    "EPS 예상 $1.66"
    ]
   }
  ]
