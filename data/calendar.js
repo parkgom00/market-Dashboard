@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-10 11:11",
+ "generatedAt": "2026-12-11 06:51",
  "events": [
   {
    "date": "2026-01-01",
@@ -710,8 +710,10 @@ window.DASH.calendar = {
    "title": "미국 소비자물가지수(CPI) 발표 · 11월분 (한국시간 저녁)",
    "time": "21:30",
    "result": [
-    "미국 CPI: 예상 335.89 · 이전 0.17%",
-    "미국 근원 CPI: 예상 2.9% · 이전 339.90"
+    "전체: 전월 대비 -0.08% · 전년 대비 +3.7%",
+    "근원: 전월 대비 +0.24% · 전년 대비 +2.9%",
+    "미국 CPI: 실제 -0.44% · 예상 335.89 · 이전 0.17%",
+    "미국 근원 CPI: 실제 340.73 · 예상 2.9% · 이전 339.90"
    ]
   },
   {
@@ -847,30 +849,6 @@ window.DASH.calendar = {
    "title": "애플 실적 발표 (예정)"
   },
   {
-   "date": "2027-02-03",
-   "type": "earnings",
-   "market": "US",
-   "title": "일라이릴리 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-02-04",
-   "type": "earnings",
-   "market": "US",
-   "title": "ARM 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-02-04",
-   "type": "earnings",
-   "market": "US",
-   "title": "알파벳 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-02-04",
-   "type": "earnings",
-   "market": "US",
-   "title": "퀄컴 실적 발표 (예정)"
-  },
-  {
    "date": "2027-02-05",
    "type": "earnings",
    "market": "KR",
@@ -943,10 +921,22 @@ window.DASH.calendar = {
    "title": "삼일절 (증시 휴장)"
   },
   {
+   "date": "2027-03-04",
+   "type": "earnings",
+   "market": "US",
+   "title": "브로드컴 실적 발표 (예정)"
+  },
+  {
    "date": "2027-03-05",
    "type": "earnings",
    "market": "US",
    "title": "마벨 실적 발표 (예정)"
+  },
+  {
+   "date": "2027-03-12",
+   "type": "earnings",
+   "market": "US",
+   "title": "어도비 실적 발표 (예정)"
   },
   {
    "date": "2027-03-18",
@@ -3118,9 +3108,18 @@ window.DASH.calendar = {
    "date": "2026-12-09",
    "type": "earnings",
    "market": "US",
+   "title": "브로드컴 실적 발표",
+   "result": [
+    "EPS 실제 $3.60 (예상 $3.45) · 서프라이즈 4.35%"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "type": "earnings",
+   "market": "US",
    "title": "어도비 실적 발표",
    "result": [
-    "EPS 예상 $5.11"
+    "EPS 실제 $5.14 (예상 $5.11) · 서프라이즈 0.59%"
    ]
   },
   {
@@ -3193,16 +3192,6 @@ window.DASH.calendar = {
    "date": "2026-12-10",
    "type": "earnings",
    "market": "US",
-   "title": "브로드컴 실적 발표",
-   "result": [
-    "EPS 예상 $3.45",
-    "장마감 후(한국 다음 날 새벽)"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "type": "earnings",
-   "market": "US",
    "title": "코스트코 실적 발표",
    "result": [
     "EPS 예상 $4.87"
@@ -3231,7 +3220,7 @@ window.DASH.calendar = {
    "title": "미국 신규 실업수당 청구",
    "time": "21:30",
    "result": [
-    "예상 192K · 이전 181K"
+    "실제 193K · 예상 192K · 이전 181K"
    ]
   },
   {
@@ -3271,7 +3260,7 @@ window.DASH.calendar = {
    "title": "한국 무역수지",
    "time": "08:00",
    "result": [
-    "예상 48.61B · 이전 42.65B"
+    "예상 48.61B · 이전 48.61B"
    ]
   },
   {
@@ -3281,7 +3270,7 @@ window.DASH.calendar = {
    "title": "한국 수입",
    "time": "08:00",
    "result": [
-    "예상 42.4% · 이전 36.0%"
+    "예상 42.4% · 이전 42.4%"
    ]
   },
   {
@@ -3292,7 +3281,7 @@ window.DASH.calendar = {
    "time": "08:00",
    "major": true,
    "result": [
-    "예상 100.2% · 이전 93.9%"
+    "예상 100.2% · 이전 100.2%"
    ]
   },
   {
@@ -3312,7 +3301,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "이전 5.0%"
+    "이전 0.3%"
    ]
   },
   {
@@ -3351,7 +3340,7 @@ window.DASH.calendar = {
    "title": "미국 산업생산",
    "time": "22:15",
    "result": [
-    "이전 2.15%"
+    "이전 1.70%"
    ]
   },
   {
@@ -3648,7 +3637,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "메타 실적 발표",
    "result": [
-    "EPS 예상 $8.14"
+    "EPS 예상 $8.12"
    ]
   },
   {
@@ -3720,6 +3709,42 @@ window.DASH.calendar = {
    "title": "슈퍼마이크로 실적 발표",
    "result": [
     "EPS 예상 $1.66"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "type": "earnings",
+   "market": "US",
+   "title": "ARM 실적 발표",
+   "result": [
+    "EPS 예상 $0.29"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "type": "earnings",
+   "market": "US",
+   "title": "알파벳 실적 발표",
+   "result": [
+    "EPS 예상 $3.11"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "type": "earnings",
+   "market": "US",
+   "title": "일라이릴리 실적 발표",
+   "result": [
+    "EPS 예상 $11.09"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "type": "earnings",
+   "market": "US",
+   "title": "퀄컴 실적 발표",
+   "result": [
+    "EPS 예상 $1.33"
    ]
   }
  ]

@@ -2384,13 +2384,24 @@
  {
   "date": "2026-12-09",
   "time": "",
+  "title": "브로드컴 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$3.45",
+  "eps": "$3.60",
+  "surprise": "4.35"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "",
   "title": "어도비 실적 발표",
   "level": "earnings",
   "kind": "earnings",
   "note": "",
   "epsForecast": "$5.11",
-  "eps": "",
-  "surprise": ""
+  "eps": "$5.14",
+  "surprise": "0.59"
  },
  {
   "date": "2026-12-09",
@@ -2533,7 +2544,7 @@
   "level": "major",
   "kind": "econ",
   "consensus": "335.89",
-  "actual": "",
+  "actual": "-0.44%",
   "previous": "0.17%"
  },
  {
@@ -2543,7 +2554,7 @@
   "level": "major",
   "kind": "econ",
   "consensus": "2.9%",
-  "actual": "",
+  "actual": "340.73",
   "previous": "339.90"
  },
  {
@@ -2553,7 +2564,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "192K",
-  "actual": "",
+  "actual": "193K",
   "previous": "181K"
  },
  {
@@ -2563,7 +2574,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
-  "epsForecast": "$4.90",
+  "epsForecast": "$4.92",
   "eps": "",
   "surprise": ""
  },
@@ -2616,7 +2627,7 @@
   "kind": "econ",
   "consensus": "48.61B",
   "actual": "",
-  "previous": "42.65B"
+  "previous": "48.61B"
  },
  {
   "date": "2026-12-15",
@@ -2626,7 +2637,7 @@
   "kind": "econ",
   "consensus": "42.4%",
   "actual": "",
-  "previous": "36.0%"
+  "previous": "42.4%"
  },
  {
   "date": "2026-12-15",
@@ -2636,7 +2647,7 @@
   "kind": "econ",
   "consensus": "100.2%",
   "actual": "",
-  "previous": "93.9%"
+  "previous": "100.2%"
  },
  {
   "date": "2026-12-15",
@@ -2656,7 +2667,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "5.0%"
+  "previous": "0.3%"
  },
  {
   "date": "2026-12-16",
@@ -2697,7 +2708,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "2.15%"
+  "previous": "1.70%"
  },
  {
   "date": "2026-12-16",
@@ -3069,7 +3080,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$8.14",
+  "epsForecast": "$8.12",
   "eps": "",
   "surprise": ""
  },
@@ -3167,6 +3178,50 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$1.66",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-03",
+  "time": "",
+  "title": "ARM 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$0.29",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-03",
+  "time": "",
+  "title": "알파벳 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$3.11",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-03",
+  "time": "",
+  "title": "일라이릴리 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$11.09",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-03",
+  "time": "",
+  "title": "퀄컴 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$1.33",
   "eps": "",
   "surprise": ""
  }
