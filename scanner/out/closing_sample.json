@@ -67,14 +67,6 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261211151600",
-   "currentPrice": 176400.0,
-   "openPrice": 176400.0,
-   "highPrice": 176500.0,
-   "lowPrice": 176400.0,
-   "accumulatedTradingVolume": 31876
-  },
-  {
    "localDateTime": "20261211151700",
    "currentPrice": 176400.0,
    "openPrice": 176400.0,
@@ -97,6 +89,14 @@
    "highPrice": 176400.0,
    "lowPrice": 176300.0,
    "accumulatedTradingVolume": 65611
+  },
+  {
+   "localDateTime": "20261211153000",
+   "currentPrice": 175900.0,
+   "openPrice": 175900.0,
+   "highPrice": 175900.0,
+   "lowPrice": 175900.0,
+   "accumulatedTradingVolume": 1764400
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "107396",
+    "rcnt": "107399",
     "wdt": "20261104"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "112357",
+    "rcnt": "112361",
     "wdt": "20261030"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "교보증권",
     "tit": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
-    "rcnt": "53045",
+    "rcnt": "53048",
     "wdt": "20261030"
    }
   ],
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "679,000",
-    "compareToPreviousClosePrice": "-65,000",
+    "closePrice": "680,000",
+    "compareToPreviousClosePrice": "-64,000",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-8.74",
+    "fluctuationsRatio": "-8.60",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "89,576,394",
+    "marketValue": "89,708,318",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -298,17 +298,17 @@
     "reutersCode": "042700",
     "stockName": "한미반도체",
     "sosok": "0",
-    "closePrice": "159,200",
-    "compareToPreviousClosePrice": "-11,200",
+    "closePrice": "158,900",
+    "compareToPreviousClosePrice": "-11,500",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-6.57",
+    "fluctuationsRatio": "-6.75",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "15,173,702",
+    "marketValue": "15,145,108",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
