@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-11 14:48",
+ "asOf": "2026-12-12 08:19",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "[#찐시황] 금요일마다 급락장...  AI 신용위기 정말 터지나? / 현물 팔고 선물 사는 외국인, 대규모 숏커버링 나온다.ㅣ에스원투자연구소 김동엽 대표",
+     "publishedAt": "2026-12-11 20:00",
+     "url": "https://www.youtube.com/watch?v=kUtRywMRWfc"
+    },
+    {
+     "title": "[#긴급시황]  AI발 신용 붕괴 우려가 만든 폭락장! 삼성전자·SK하이닉스, 정말 반도체 호황은 끝난 걸까?  | 이주연 대표",
+     "publishedAt": "2026-12-11 18:15",
+     "url": "https://www.youtube.com/watch?v=yJxCCjUDc-0"
+    },
+    {
+     "title": "[#긴급인터뷰] 한국 주식을 팔고 달러 선물을 사는 외국인! 유동성 위기의 전조인가? / 돈의 방향이 바뀌었다!  (급락장) 이코노보이스 이주호 대표",
+     "publishedAt": "2026-12-11 17:00",
+     "url": "https://www.youtube.com/watch?v=Y_3S2DWTUO8"
+    },
+    {
+     "title": "[#긴급시황] 수조 원을 무차별적으로 던지는 외국인! 한국증시가 갑자기 공포장으로 바뀐 진짜 이유  | 박근형 부장",
+     "publishedAt": "2026-12-11 15:30",
+     "url": "https://www.youtube.com/watch?v=ngLIbXd5CyE"
+    },
+    {
      "title": "[#긴급시황] AI 데이터센터발 돌발 악재에 주가 급락하는 반도체주! 이제는 투자 전략을 바꿔야 할 때인가? | 김태성 본부장",
      "publishedAt": "2026-12-11 14:30",
      "url": "https://www.youtube.com/watch?v=XKIOsfaZx4I"
-    },
-    {
-     "title": "브로드컴 호실적에도 무너진 반도체주! AI 버블론보다 더 주목해야 할 바젤Ⅲ의 충격과 소프트뱅크 신용 불안! ㅣ이권희 대표",
-     "publishedAt": "2026-12-11 13:00",
-     "url": "https://www.youtube.com/watch?v=Zcs9_7vW9u8"
-    },
-    {
-     "title": "[12월11일 #장시작전] 물가·긴축 우려에 뉴욕증시 급락! 엔비디아 해외 AI칩 공급 방식 대전환, 반도체 산업에 미칠 영향은?",
-     "publishedAt": "2026-12-11 12:17",
-     "url": "https://www.youtube.com/watch?v=ryuMR-MMXu0"
-    },
-    {
-     "title": "브로드컴 호재에도 삼성전자·SK하이닉스 급락! 도대체 왜 이러나? 코스피 5,100선 지켜낼 수 있을까?   | 이정호 대표",
-     "publishedAt": "2026-12-11 11:16",
-     "url": "https://www.youtube.com/watch?v=24F6vN4mNYo"
-    },
-    {
-     "title": "[#찐시황] 동시호가에 1조 원 비차익 매수 들어온 이유? / 증시 상승, 데드캣 바운스인가, 역헤드앤숄더인가? 결국 '여기'에 달렸다!ㅣ황유현 팀장",
-     "publishedAt": "2026-12-10 20:00",
-     "url": "https://www.youtube.com/watch?v=eriZD61N9K8"
     }
    ]
   },
@@ -40,6 +40,16 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 반도체가 달렸지만 당분간 장세는 횡보장세이다",
+     "publishedAt": "2026-12-12 06:21",
+     "url": "https://www.youtube.com/watch?v=CXzCba2ZgKs"
+    },
+    {
+     "title": "(아이온큐,실스큐) 투자논리를 정립하고 장기투자하자!!!",
+     "publishedAt": "2026-12-11 15:27",
+     "url": "https://www.youtube.com/watch?v=e7mtW9G6Olo"
+    },
     {
      "title": "(시황분석)  대세하락으로 장이 끝나나?",
      "publishedAt": "2026-12-11 06:22",
@@ -54,16 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 금리인상에도 불구하고 장기물 금리는 하락",
      "publishedAt": "2026-12-10 07:30",
      "url": "https://www.youtube.com/watch?v=6pq85CxAX2A"
-    },
-    {
-     "title": "(금리결정) 나스닥 3개월 연속 하락후 시장장세는?",
-     "publishedAt": "2026-12-09 15:09",
-     "url": "https://www.youtube.com/watch?v=z1qb-0s5d-c"
-    },
-    {
-     "title": "(시황분석) 내일 금리발표가 있겠지만 상승보다는 변동성이 큰장세가 계속된다",
-     "publishedAt": "2026-12-09 06:20",
-     "url": "https://www.youtube.com/watch?v=4bQjcBr6ccw"
     }
    ]
   },
@@ -72,6 +72,16 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "2027년 두 차례 가격 인상 준비 TSMC, AI 수요 우려 맞나?",
+     "publishedAt": "2026-12-11 19:00",
+     "url": "https://www.youtube.com/watch?v=CBT4_lFf7mQ"
+    },
+    {
+     "title": "[실전 투자 스터디] 업사이클로 접어들 때 이런 악재가?!",
+     "publishedAt": "2026-12-11 16:30",
+     "url": "https://www.youtube.com/watch?v=7jTCKPOMku0"
+    },
     {
      "title": "[아테네] 반도체 사이클이 바뀐 이유? 내년 전망은?",
      "publishedAt": "2026-12-10 19:00",
@@ -86,16 +96,6 @@ window.DASH.youtube = {
      "title": "AI 캐펙스 컷? 메모리 주가는 어떻게 될까?",
      "publishedAt": "2026-12-08 19:49",
      "url": "https://www.youtube.com/watch?v=3sQPiWyW9UQ"
-    },
-    {
-     "title": "[실전 투자 스터디] 수혜는 AI 쪽으로 부작용은 다 같이?",
-     "publishedAt": "2026-12-08 18:00",
-     "url": "https://www.youtube.com/watch?v=YBhqZ3xmgeo"
-    },
-    {
-     "title": "[아테네] 메모리 반도체로 벌어들인 달러가 금융으로 털리는 이유?",
-     "publishedAt": "2026-12-07 19:00",
-     "url": "https://www.youtube.com/watch?v=O9MjtiM9ik4"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "SK최태원이 AI시대 경고한 충격적인 '대기업 미래'",
-     "publishedAt": "2026-12-11 14:00",
-     "url": "https://www.youtube.com/watch?v=uwrTWddYSI8"
+     "title": "2027년 코스피 4000부터 9300까지, 증권사 전망 전부 모아왔습니다",
+     "publishedAt": "2026-12-12 08:00",
+     "url": "https://www.youtube.com/watch?v=BUwi3Rf1TDw"
     },
     {
-     "title": "현재 미국장이 역대급 폭락한 이유(+엔비디아)",
-     "publishedAt": "2026-12-11 11:47",
-     "url": "https://www.youtube.com/watch?v=AWVSFk1vNgA"
+     "title": "앤트로픽, 나스닥100 편입되면 주가가 오를까?",
+     "publishedAt": "2026-12-11 22:00",
+     "url": "https://www.youtube.com/watch?v=k03CtDhjs0A"
     },
     {
-     "title": "케빈 워시가 '제2의 파월'로 불리고 있는 이유",
-     "publishedAt": "2026-12-10 21:37",
-     "url": "https://www.youtube.com/watch?v=lhwb5H10yjA"
+     "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.14~18)",
+     "publishedAt": "2026-12-11 21:00",
+     "url": "https://www.youtube.com/watch?v=eQKTCZ5zIQc"
     },
     {
-     "title": "CES 2027에서 터질 '돈 되는 기술' 5가지, 미리 알려드립니다",
-     "publishedAt": "2026-12-10 21:00",
-     "url": "https://www.youtube.com/watch?v=JPz-ZMcwBhs"
+     "title": "투자자들이 꼭 알아야 하는 2027년 상반기 '날짜' 10개",
+     "publishedAt": "2026-12-11 18:30",
+     "url": "https://www.youtube.com/watch?v=0d8JL8quxp8"
     },
     {
-     "title": "삼성전자 대신 '삼성SDS'에 돈이 몰리는 진짜 이유",
-     "publishedAt": "2026-12-10 19:22",
-     "url": "https://www.youtube.com/watch?v=3iwoLGqbGK4"
+     "title": "월가에서 '브로드컴'이 2028년 '시총 1위' 될 수도 있다는 이유",
+     "publishedAt": "2026-12-11 18:00",
+     "url": "https://www.youtube.com/watch?v=cKA6Ned-qvw"
     }
    ]
   },
