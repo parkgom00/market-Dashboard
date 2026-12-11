@@ -1,172 +1,172 @@
 // 자동 생성 파일 (scanner/collect_us.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.usmarket = {
- "asOf": "2026-12-09 (수) 미국 정규장 기준",
+ "asOf": "2026-12-10 (목) 미국 정규장 기준",
  "indices": [
   {
    "group": "주가지수",
    "name": "나스닥",
    "kind": "index",
-   "close": 24063.38,
-   "changePct": 0.16,
-   "changeText": "24,063.38 (+0.16%)"
+   "close": 23334.34,
+   "changePct": -3.03,
+   "changeText": "23,334.34 (-3.03%)"
   },
   {
    "group": "주가지수",
    "name": "S&P 500",
    "kind": "index",
-   "close": 7258.07,
-   "changePct": 0.01,
-   "changeText": "7,258.07 (+0.01%)"
+   "close": 7046.57,
+   "changePct": -2.91,
+   "changeText": "7,046.57 (-2.91%)"
   },
   {
    "group": "주가지수",
    "name": "다우",
    "kind": "index",
-   "close": 50735.17,
-   "changePct": -0.01,
-   "changeText": "50,735.17 (-0.01%)"
+   "close": 49148.59,
+   "changePct": -3.13,
+   "changeText": "49,148.59 (-3.13%)"
   },
   {
    "group": "주가지수",
    "name": "러셀 2000",
    "kind": "index",
-   "close": 2734.86,
-   "changePct": 0.68,
-   "changeText": "2,734.86 (+0.68%)"
+   "close": 2653.03,
+   "changePct": -2.99,
+   "changeText": "2,653.03 (-2.99%)"
   },
   {
    "group": "주가지수",
    "name": "필라델피아 반도체",
    "kind": "index",
-   "close": 9228.14,
-   "changePct": 3.29,
-   "changeText": "9,228.14 (+3.29%)"
+   "close": 8794.95,
+   "changePct": -4.69,
+   "changeText": "8,794.95 (-4.69%)"
   },
   {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 21.08,
-   "changePct": 1.69,
-   "changeText": "21.08 (+1.69%)"
+   "close": 25.64,
+   "changePct": -2.25,
+   "changeText": "25.64 (-2.25%)"
   },
   {
    "group": "주가지수",
    "name": "한국 ETF (EWY)",
    "kind": "usd",
-   "close": 150.86,
-   "changePct": 2.96,
-   "changeText": "150.86 (+2.96%)"
+   "close": 142.93,
+   "changePct": -5.26,
+   "changeText": "142.93 (-5.26%)"
   },
   {
    "group": "금리·환율",
    "name": "미국 10년물 금리",
    "kind": "yield",
-   "close": 4.94,
-   "changePct": -1.34,
-   "changeText": "4.94% (-6.7bp)",
-   "changeBp": -6.7
+   "close": 4.93,
+   "changePct": -0.16,
+   "changeText": "4.93% (-0.8bp)",
+   "changeBp": -0.8
   },
   {
    "group": "금리·환율",
    "name": "미국 5년물 금리",
    "kind": "yield",
    "close": 4.78,
-   "changePct": -1.44,
-   "changeText": "4.78% (-7.0bp)",
-   "changeBp": -7.0
+   "changePct": -0.06,
+   "changeText": "4.78% (-0.3bp)",
+   "changeBp": -0.3
   },
   {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 104.8,
-   "changePct": 0.14,
-   "changeText": "104.80 (+0.14%)"
+   "close": 105.14,
+   "changePct": -0.5,
+   "changeText": "105.14 (-0.50%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1321.38,
-   "changePct": 0.31,
-   "changeText": "1,321.38 (+0.31%)"
+   "close": 1323.84,
+   "changePct": 0.51,
+   "changeText": "1,323.84 (+0.51%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 161.14,
-   "changePct": 0.25,
-   "changeText": "161.14 (+0.25%)"
+   "close": 161.22,
+   "changePct": 0.08,
+   "changeText": "161.22 (+0.08%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 82.19,
-   "changePct": 0.22,
-   "changeText": "82.19 (+0.22%)"
+   "close": 77.55,
+   "changePct": -5.32,
+   "changeText": "77.55 (-5.32%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 90.01,
-   "changePct": 0.35,
-   "changeText": "90.01 (+0.35%)"
+   "close": 83.69,
+   "changePct": -7.2,
+   "changeText": "83.69 (-7.20%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3808.6,
-   "changePct": 0.18,
-   "changeText": "3,808.60 (+0.18%)"
+   "close": 3752.2,
+   "changePct": 0.17,
+   "changeText": "3,752.20 (+0.17%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.63,
-   "changePct": 0.97,
-   "changeText": "5.63 (+0.97%)"
+   "close": 5.54,
+   "changePct": 1.18,
+   "changeText": "5.54 (+1.18%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 48138.28,
-   "changePct": -4.53,
-   "changeText": "48,138.28 (-4.53%)"
+   "close": 46884.72,
+   "changePct": 0.02,
+   "changeText": "46,884.72 (+0.02%)"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR5 16Gb",
    "kind": "usd",
-   "close": 55.833,
-   "changePct": -0.6,
-   "changeText": "$55.833 (-0.60%)",
-   "note": "현물 평균가 · Dec.10 2026 18:10 대만시간"
+   "close": 54.833,
+   "changePct": -1.79,
+   "changeText": "$54.833 (-1.79%)",
+   "note": "현물 평균가 · Dec.11 2026 18:10 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 16Gb",
    "kind": "usd",
-   "close": 71.625,
-   "changePct": -0.69,
-   "changeText": "$71.625 (-0.69%)",
-   "note": "현물 평균가 · Dec.10 2026 18:10 대만시간"
+   "close": 70.625,
+   "changePct": -1.4,
+   "changeText": "$70.625 (-1.40%)",
+   "note": "현물 평균가 · Dec.11 2026 18:10 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 8Gb",
    "kind": "usd",
-   "close": 40.607,
-   "changePct": -0.22,
-   "changeText": "$40.607 (-0.22%)",
-   "note": "현물 평균가 · Dec.10 2026 18:10 대만시간"
+   "close": 40.321,
+   "changePct": -0.7,
+   "changeText": "$40.321 (-0.70%)",
+   "note": "현물 평균가 · Dec.11 2026 18:10 대만시간"
   }
  ],
  "sectors": [
@@ -175,415 +175,496 @@ window.DASH.usmarket = {
    "name": "기술",
    "symbol": "XLK",
    "kr": "IT·반도체",
-   "changePct": 0.83
+   "changePct": -4.15
   },
   {
    "group": "S&P 11개 섹터",
    "name": "금융",
    "symbol": "XLF",
    "kr": "은행·증권·보험",
-   "changePct": -0.3
+   "changePct": -2.72
   },
   {
    "group": "S&P 11개 섹터",
    "name": "에너지",
    "symbol": "XLE",
    "kr": "정유·가스",
-   "changePct": 0.26
+   "changePct": -1.64
   },
   {
    "group": "S&P 11개 섹터",
    "name": "헬스케어",
    "symbol": "XLV",
    "kr": "제약·바이오",
-   "changePct": -0.7
+   "changePct": -2.27
   },
   {
    "group": "S&P 11개 섹터",
    "name": "경기소비재",
    "symbol": "XLY",
    "kr": "자동차·유통·여행",
-   "changePct": -0.41
+   "changePct": -2.01
   },
   {
    "group": "S&P 11개 섹터",
    "name": "필수소비재",
    "symbol": "XLP",
    "kr": "음식료·화장품",
-   "changePct": -0.64
+   "changePct": -1.62
   },
   {
    "group": "S&P 11개 섹터",
    "name": "산업재",
    "symbol": "XLI",
    "kr": "기계·조선·방산",
-   "changePct": 1.09
+   "changePct": -3.63
   },
   {
    "group": "S&P 11개 섹터",
    "name": "소재",
    "symbol": "XLB",
    "kr": "화학·철강",
-   "changePct": 1.27
+   "changePct": -3.92
   },
   {
    "group": "S&P 11개 섹터",
    "name": "유틸리티",
    "symbol": "XLU",
    "kr": "전력·가스",
-   "changePct": 0.0
+   "changePct": -1.92
   },
   {
    "group": "S&P 11개 섹터",
    "name": "부동산",
    "symbol": "XLRE",
    "kr": "리츠",
-   "changePct": 0.29
+   "changePct": -1.88
   },
   {
    "group": "S&P 11개 섹터",
    "name": "커뮤니케이션",
    "symbol": "XLC",
    "kr": "플랫폼·미디어·게임",
-   "changePct": -0.38
+   "changePct": -1.63
   },
   {
    "group": "반도체·IT",
    "name": "반도체",
    "symbol": "SOXX",
    "kr": "반도체 대형주·HBM",
-   "changePct": 3.51
+   "changePct": -5.02
   },
   {
    "group": "반도체·IT",
    "name": "소프트웨어",
    "symbol": "IGV",
    "kr": "소프트웨어·AI 서비스",
-   "changePct": -1.38
+   "changePct": -3.46
   },
   {
    "group": "반도체·IT",
    "name": "클라우드",
    "symbol": "SKYY",
    "kr": "클라우드·데이터센터",
-   "changePct": -1.66
+   "changePct": -3.74
   },
   {
    "group": "반도체·IT",
    "name": "사이버보안",
    "symbol": "CIBR",
    "kr": "정보보안",
-   "changePct": -2.62
+   "changePct": -3.08
   },
   {
    "group": "반도체·IT",
    "name": "AI·로봇",
    "symbol": "BOTZ",
    "kr": "로봇·AI",
-   "changePct": 0.5
+   "changePct": -3.82
   },
   {
    "group": "반도체·IT",
    "name": "통신장비",
    "symbol": "XTL",
    "kr": "광통신·통신장비",
-   "changePct": 0.51
+   "changePct": -3.04
   },
   {
    "group": "반도체·IT",
    "name": "인터넷 플랫폼",
    "symbol": "FDN",
    "kr": "플랫폼",
-   "changePct": -0.58
+   "changePct": -3.04
   },
   {
    "group": "반도체·IT",
    "name": "양자컴퓨팅",
    "symbol": "QTUM",
    "kr": "양자 테마",
-   "changePct": 1.53
+   "changePct": -4.37
   },
   {
    "group": "반도체·IT",
    "name": "게임",
    "symbol": "ESPO",
    "kr": "게임",
-   "changePct": 1.79
+   "changePct": -1.12
   },
   {
    "group": "에너지·산업",
    "name": "전력망·전력기기",
    "symbol": "GRID",
    "kr": "변압기·전선·전력 인프라",
-   "changePct": 0.95
+   "changePct": -3.72
   },
   {
    "group": "에너지·산업",
    "name": "원자력",
    "symbol": "URA",
    "kr": "원전",
-   "changePct": 1.21
+   "changePct": -5.32
   },
   {
    "group": "에너지·산업",
    "name": "태양광",
    "symbol": "TAN",
    "kr": "태양광",
-   "changePct": 0.88
+   "changePct": -4.18
   },
   {
    "group": "에너지·산업",
    "name": "클린에너지",
    "symbol": "ICLN",
    "kr": "신재생",
-   "changePct": 0.14
+   "changePct": -2.98
   },
   {
    "group": "에너지·산업",
    "name": "원유·가스 개발",
    "symbol": "XOP",
    "kr": "정유·화학",
-   "changePct": 0.19
+   "changePct": -1.85
   },
   {
    "group": "에너지·산업",
    "name": "방산·우주항공",
    "symbol": "ITA",
    "kr": "방산·우주",
-   "changePct": 2.07
+   "changePct": -2.14
   },
   {
    "group": "에너지·산업",
    "name": "운송",
    "symbol": "IYT",
    "kr": "해운·항공·물류",
-   "changePct": 0.2
+   "changePct": -3.25
   },
   {
    "group": "에너지·산업",
    "name": "항공",
    "symbol": "JETS",
    "kr": "항공·여행",
-   "changePct": 2.7
+   "changePct": -3.02
   },
   {
    "group": "에너지·산업",
    "name": "주택건설",
    "symbol": "XHB",
    "kr": "건설",
-   "changePct": 2.64
+   "changePct": -3.78
   },
   {
    "group": "자동차·배터리",
    "name": "2차전지(리튬)",
    "symbol": "LIT",
    "kr": "2차전지",
-   "changePct": 0.69
+   "changePct": -2.28
   },
   {
    "group": "자동차·배터리",
    "name": "전기차·자율주행",
    "symbol": "IDRV",
    "kr": "전기차·부품",
-   "changePct": 0.65
+   "changePct": -1.83
   },
   {
    "group": "소재",
    "name": "구리",
    "symbol": "COPX",
    "kr": "비철금속",
-   "changePct": 1.7
+   "changePct": -5.76
   },
   {
    "group": "소재",
    "name": "금광",
    "symbol": "GDX",
    "kr": "금·귀금속",
-   "changePct": 3.41
+   "changePct": -6.86
   },
   {
    "group": "소재",
    "name": "철강",
    "symbol": "SLX",
    "kr": "철강",
-   "changePct": 0.74
+   "changePct": -4.11
   },
   {
    "group": "소재",
    "name": "희토류·전략광물",
    "symbol": "REMX",
    "kr": "희토류·소재",
-   "changePct": 2.5
+   "changePct": -3.44
   },
   {
    "group": "헬스케어",
    "name": "바이오",
    "symbol": "XBI",
    "kr": "바이오",
-   "changePct": 1.87
+   "changePct": -2.52
   },
   {
    "group": "헬스케어",
    "name": "제약",
    "symbol": "XPH",
    "kr": "제약",
-   "changePct": 2.08
+   "changePct": -3.0
   },
   {
    "group": "헬스케어",
    "name": "의료기기",
    "symbol": "IHI",
    "kr": "의료기기",
-   "changePct": -1.39
+   "changePct": -2.67
   },
   {
    "group": "금융·소비",
    "name": "지역은행",
    "symbol": "KRE",
    "kr": "은행",
-   "changePct": -0.73
+   "changePct": -2.15
   },
   {
    "group": "금융·소비",
    "name": "증권·자산운용",
    "symbol": "IAI",
    "kr": "증권",
-   "changePct": 0.4
+   "changePct": -3.15
   },
   {
    "group": "금융·소비",
    "name": "핀테크",
    "symbol": "FINX",
    "kr": "핀테크·결제",
-   "changePct": 1.2
+   "changePct": -4.44
   },
   {
    "group": "금융·소비",
    "name": "소매",
    "symbol": "XRT",
    "kr": "유통",
-   "changePct": 1.12
+   "changePct": -2.18
   },
   {
    "group": "금융·소비",
    "name": "중국 인터넷",
    "symbol": "KWEB",
    "kr": "중국 관련주",
-   "changePct": -0.09
+   "changePct": -0.64
   }
  ],
  "summary": [],
  "brief": null,
  "themes": [
   {
-   "name": "가상자산",
-   "changePct": 11.06,
+   "name": "방산·우주항공",
+   "changePct": -0.32,
    "why": "",
-   "logic": "비트코인 가격과 미국 가상자산 관련주가 오르면 거래소 실적 기대가 커집니다. 국내에서는 거래소(두나무) 지분을 가진 회사가 같은 방향으로 움직입니다.",
+   "logic": "글로벌 국방비 증액 흐름은 미국 방산주에 먼저 반영됩니다. 같은 수요로 수출을 늘리고 있는 국내 방산 업체 주가와 방향이 비슷합니다.",
    "usStocks": [
     {
-     "ticker": "MARA",
-     "name": "마라홀딩스",
-     "changePct": 16.46
+     "ticker": "NOC",
+     "name": "노스롭그루먼",
+     "changePct": 0.32
     },
     {
-     "ticker": "RIOT",
-     "name": "라이엇플랫폼스",
-     "changePct": 10.09
+     "ticker": "RTX",
+     "name": "RTX",
+     "changePct": -0.44
     },
     {
-     "ticker": "MSTR",
-     "name": "스트래티지",
-     "changePct": 8.85
+     "ticker": "LMT",
+     "name": "록히드마틴",
+     "changePct": -0.56
     },
     {
-     "ticker": "COIN",
-     "name": "코인베이스",
-     "changePct": 8.84
+     "ticker": "GD",
+     "name": "제너럴다이내믹스",
+     "changePct": -0.62
     }
    ],
    "krStocks": [
     {
-     "code": "041190",
-     "name": "우리기술투자",
-     "link": "업비트 운영사 두나무 지분 보유",
+     "code": "012450",
+     "name": "한화에어로스페이스",
+     "link": "자주포·엔진 수출, 글로벌 국방비 증가의 수혜",
      "strength": 2
     },
     {
-     "code": "003530",
-     "name": "한화투자증권",
-     "link": "업비트 운영사 두나무 지분 보유",
+     "code": "079550",
+     "name": "LIG디펜스앤에어로스페이스",
+     "link": "유도무기 수출, 글로벌 국방비 증가의 수혜",
      "strength": 2
     }
    ]
   },
   {
-   "name": "메모리·스토리지",
-   "changePct": 6.41,
+   "name": "엔터",
+   "changePct": -0.78,
    "why": "",
-   "logic": "마이크론·샌디스크 주가는 D램·낸드 가격과 수요 전망을 가장 먼저 반영합니다. 같은 제품을 파는 국내 메모리 업체의 실적 기대가 같은 방향으로 움직입니다.",
+   "logic": "글로벌 스트리밍·음악 플랫폼 실적은 콘텐츠 소비 흐름을 보여줍니다. 해외 음원·공연 매출이 큰 국내 엔터사에 간접적으로 연결됩니다.",
    "usStocks": [
     {
-     "ticker": "MU",
-     "name": "마이크론",
-     "changePct": 11.11
+     "ticker": "NFLX",
+     "name": "넷플릭스",
+     "changePct": 0.08
     },
     {
-     "ticker": "WDC",
-     "name": "웨스턴디지털",
-     "changePct": 5.56
+     "ticker": "DIS",
+     "name": "디즈니",
+     "changePct": -0.57
     },
     {
-     "ticker": "STX",
-     "name": "씨게이트",
-     "changePct": 4.7
+     "ticker": "WMG",
+     "name": "워너뮤직",
+     "changePct": -0.68
     },
     {
-     "ticker": "SNDK",
-     "name": "샌디스크",
-     "changePct": 4.26
+     "ticker": "SPOT",
+     "name": "스포티파이",
+     "changePct": -1.94
     }
    ],
    "krStocks": [
     {
-     "code": "005930",
-     "name": "삼성전자",
-     "link": "D램·낸드 세계 1위, 메모리 가격에 실적이 직접 연동",
+     "code": "352820",
+     "name": "하이브",
+     "link": "글로벌 음원·공연 매출 비중이 큼",
+     "strength": 1
+    },
+    {
+     "code": "041510",
+     "name": "에스엠",
+     "link": "글로벌 음원·공연 매출",
+     "strength": 1
+    }
+   ]
+  },
+  {
+   "name": "2차전지·전기차",
+   "changePct": -0.99,
+   "why": "",
+   "logic": "테슬라 판매와 리튬 가격은 배터리 수요·판가의 선행 신호입니다. 북미 전기차용 배터리와 양극재를 공급하는 국내 업체가 영향을 받습니다.",
+   "usStocks": [
+    {
+     "ticker": "RIVN",
+     "name": "리비안",
+     "changePct": 1.85
+    },
+    {
+     "ticker": "TSLA",
+     "name": "테슬라",
+     "changePct": -0.33
+    },
+    {
+     "ticker": "ALB",
+     "name": "앨버말",
+     "changePct": -4.5
+    }
+   ],
+   "krStocks": [
+    {
+     "code": "373220",
+     "name": "LG에너지솔루션",
+     "link": "테슬라·GM 등 북미 전기차 업체에 배터리를 공급",
      "strength": 3
     },
     {
-     "code": "000660",
-     "name": "SK하이닉스",
-     "link": "D램·낸드 2위권, 메모리 업황에 실적이 직접 연동",
-     "strength": 3
+     "code": "247540",
+     "name": "에코프로비엠",
+     "link": "배터리 양극재 공급, 리튬 등 소재 가격과 연동",
+     "strength": 2
+    }
+   ]
+  }
+ ],
+ "weakThemes": [
+  {
+   "name": "화장품",
+   "changePct": -7.97,
+   "why": "",
+   "logic": "미국 화장품 소비·유통(울타, 엘프) 실적은 미국 내 화장품 판매 흐름을 보여줍니다. 미국 수출 비중이 커진 국내 브랜드·ODM 업체가 영향을 받습니다.",
+   "usStocks": [
+    {
+     "ticker": "COTY",
+     "name": "코티",
+     "changePct": -16.82
+    },
+    {
+     "ticker": "ELF",
+     "name": "엘프뷰티",
+     "changePct": -7.21
+    },
+    {
+     "ticker": "EL",
+     "name": "에스티로더",
+     "changePct": -4.61
+    },
+    {
+     "ticker": "ULTA",
+     "name": "울타뷰티",
+     "changePct": -3.25
+    }
+   ],
+   "krStocks": [
+    {
+     "code": "278470",
+     "name": "에이피알",
+     "link": "미국 매출 비중이 큰 화장품·미용기기 브랜드",
+     "strength": 2
+    },
+    {
+     "code": "192820",
+     "name": "코스맥스",
+     "link": "글로벌 브랜드에 화장품을 만들어 주는 ODM",
+     "strength": 2
     }
    ]
   },
   {
    "name": "네오클라우드",
-   "changePct": 5.21,
+   "changePct": -7.73,
    "why": "",
    "logic": "코어위브·네비우스·아이렌은 엔비디아 GPU를 대량으로 사서 AI 연산을 빌려주는 데이터센터 업체입니다. 이들의 증설은 GPU에 들어가는 HBM과 데이터센터 전력기기 수요로 이어집니다.",
    "usStocks": [
     {
-     "ticker": "NBIS",
-     "name": "네비우스",
-     "changePct": 8.19
+     "ticker": "APLD",
+     "name": "어플라이드디지털",
+     "changePct": -10.8
     },
     {
-     "ticker": "IREN",
-     "name": "아이렌",
-     "changePct": 7.04
+     "ticker": "NBIS",
+     "name": "네비우스",
+     "changePct": -9.87
     },
     {
      "ticker": "CRWV",
      "name": "코어위브",
-     "changePct": 4.61
+     "changePct": -6.41
     },
     {
-     "ticker": "APLD",
-     "name": "어플라이드디지털",
-     "changePct": 1.01
+     "ticker": "IREN",
+     "name": "아이렌",
+     "changePct": -3.85
     }
    ],
    "krStocks": [
@@ -602,1018 +683,848 @@ window.DASH.usmarket = {
    ]
   },
   {
-   "name": "양자컴퓨터",
-   "changePct": 4.1,
+   "name": "로봇",
+   "changePct": -7.15,
    "why": "",
-   "logic": "미국 양자컴퓨터 종목은 기술 발표와 정부 지원 뉴스에 크게 움직입니다. 국내에는 직접 거래 관계가 있는 회사가 드물고, 양자암호·보안 사업을 하는 종목이 테마로 함께 움직입니다.",
+   "logic": "미국 자동화·휴머노이드 관련주 강세는 로봇 투자 심리로 이어집니다. 국내 협동로봇·휴머노이드 업체가 같은 테마로 묶여 움직입니다.",
    "usStocks": [
     {
-     "ticker": "QUBT",
-     "name": "퀀텀컴퓨팅",
-     "changePct": 6.92
+     "ticker": "SYM",
+     "name": "심보틱",
+     "changePct": -10.17
     },
     {
-     "ticker": "IONQ",
-     "name": "아이온큐",
-     "changePct": 3.61
+     "ticker": "TER",
+     "name": "테라다인",
+     "changePct": -7.53
     },
     {
-     "ticker": "RGTI",
-     "name": "리게티컴퓨팅",
-     "changePct": 3.29
-    },
-    {
-     "ticker": "QBTS",
-     "name": "디웨이브퀀텀",
-     "changePct": 2.57
+     "ticker": "ROK",
+     "name": "로크웰오토메이션",
+     "changePct": -3.74
     }
    ],
    "krStocks": [
     {
-     "code": "046970",
-     "name": "우리로",
-     "link": "양자암호통신용 광 검출 소자 개발, 양자 테마로 함께 움직임",
+     "code": "277810",
+     "name": "레인보우로보틱스",
+     "link": "휴머노이드·협동로봇, 로봇 테마 대표주",
      "strength": 1
     },
     {
-     "code": "456010",
-     "name": "아이씨티케이",
-     "link": "양자내성암호 보안칩 사업, 양자 테마로 함께 움직임",
-     "strength": 1
-    }
-   ]
-  },
-  {
-   "name": "반도체·AI 인프라",
-   "changePct": 4.08,
-   "why": "",
-   "logic": "엔비디아·브로드컴의 AI 가속기 수요가 늘면 거기에 들어가는 HBM 메모리와 후공정 장비 주문이 함께 늘어납니다.",
-   "usStocks": [
-    {
-     "ticker": "MU",
-     "name": "마이크론",
-     "changePct": 11.11
-    },
-    {
-     "ticker": "AMD",
-     "name": "AMD",
-     "changePct": 4.51
-    },
-    {
-     "ticker": "NVDA",
-     "name": "엔비디아",
-     "changePct": 2.28
-    },
-    {
-     "ticker": "AVGO",
-     "name": "브로드컴",
-     "changePct": 1.39
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "000660",
-     "name": "SK하이닉스",
-     "link": "엔비디아 AI 가속기에 들어가는 HBM 메모리를 공급",
-     "strength": 3
-    },
-    {
-     "code": "042700",
-     "name": "한미반도체",
-     "link": "HBM 제조 공정에 쓰는 TC본더 장비를 공급",
-     "strength": 3
-    }
-   ]
-  },
-  {
-   "name": "AI 서버·네트워크",
-   "changePct": 3.88,
-   "why": "",
-   "logic": "AI 서버와 데이터센터 네트워크 장비 주문이 늘면 그 안에 들어가는 고다층 기판·MLCC 수요가 따라 늘어납니다.",
-   "usStocks": [
-    {
-     "ticker": "SMCI",
-     "name": "슈퍼마이크로",
-     "changePct": 6.85
-    },
-    {
-     "ticker": "COHR",
-     "name": "코히런트",
-     "changePct": 4.45
-    },
-    {
-     "ticker": "DELL",
-     "name": "델",
-     "changePct": 3.51
-    },
-    {
-     "ticker": "ANET",
-     "name": "아리스타네트웍스",
-     "changePct": 0.71
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "007660",
-     "name": "이수페타시스",
-     "link": "AI 서버·네트워크 장비용 고다층 기판(MLB)을 북미 고객에 공급",
-     "strength": 3
-    },
-    {
-     "code": "009150",
-     "name": "삼성전기",
-     "link": "AI 서버용 MLCC와 FC-BGA 기판 공급",
-     "strength": 2
-    }
-   ]
-  }
- ],
- "weakThemes": [
-  {
-   "name": "2차전지·전기차",
-   "changePct": -3.44,
-   "why": "",
-   "logic": "테슬라 판매와 리튬 가격은 배터리 수요·판가의 선행 신호입니다. 북미 전기차용 배터리와 양극재를 공급하는 국내 업체가 영향을 받습니다.",
-   "usStocks": [
-    {
-     "ticker": "RIVN",
-     "name": "리비안",
-     "changePct": -8.7
-    },
-    {
-     "ticker": "TSLA",
-     "name": "테슬라",
-     "changePct": -4.3
-    },
-    {
-     "ticker": "ALB",
-     "name": "앨버말",
-     "changePct": 2.67
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "373220",
-     "name": "LG에너지솔루션",
-     "link": "테슬라·GM 등 북미 전기차 업체에 배터리를 공급",
-     "strength": 3
-    },
-    {
-     "code": "247540",
-     "name": "에코프로비엠",
-     "link": "배터리 양극재 공급, 리튬 등 소재 가격과 연동",
-     "strength": 2
-    }
-   ]
-  },
-  {
-   "name": "화장품",
-   "changePct": -1.21,
-   "why": "",
-   "logic": "미국 화장품 소비·유통(울타, 엘프) 실적은 미국 내 화장품 판매 흐름을 보여줍니다. 미국 수출 비중이 커진 국내 브랜드·ODM 업체가 영향을 받습니다.",
-   "usStocks": [
-    {
-     "ticker": "EL",
-     "name": "에스티로더",
-     "changePct": -2.4
-    },
-    {
-     "ticker": "COTY",
-     "name": "코티",
-     "changePct": -1.36
-    },
-    {
-     "ticker": "ULTA",
-     "name": "울타뷰티",
-     "changePct": -0.68
-    },
-    {
-     "ticker": "ELF",
-     "name": "엘프뷰티",
-     "changePct": -0.41
-    }
-   ],
-   "krStocks": [
-    {
-     "code": "278470",
-     "name": "에이피알",
-     "link": "미국 매출 비중이 큰 화장품·미용기기 브랜드",
-     "strength": 2
-    },
-    {
-     "code": "192820",
-     "name": "코스맥스",
-     "link": "글로벌 브랜드에 화장품을 만들어 주는 ODM",
+     "code": "454910",
+     "name": "두산로보틱스",
+     "link": "협동로봇 제조 (테라다인 자회사 유니버설로봇과 같은 시장)",
      "strength": 2
     }
    ]
   }
  ],
  "seohak": {
-  "holdAsOf": "2026-12-08",
-  "netPeriod": "2026-12-03~2026-12-09",
+  "holdAsOf": "2026-12-09",
+  "netPeriod": "2026-12-04~2026-12-10",
   "hold": [
    {
     "rank": 1,
     "ticker": "TSLA",
     "name": "테슬라",
-    "usd": 20496033440,
+    "usd": 19674182357,
     "etf": false,
-    "changePct": -4.3
+    "changePct": -0.33
    },
    {
     "rank": 2,
     "ticker": "NVDA",
     "name": "엔비디아",
-    "usd": 11459405157,
+    "usd": 11774608411,
     "etf": false,
-    "changePct": 2.28
+    "changePct": -5.46
    },
    {
     "rank": 3,
     "ticker": "GOOGL",
     "name": "알파벳 A",
-    "usd": 8068875081,
+    "usd": 8023904392,
     "etf": false,
-    "changePct": -0.71
+    "changePct": -3.74
    },
    {
     "rank": 4,
     "ticker": "VOO",
     "name": "S&P500 (VOO)",
-    "usd": 5366007083,
+    "usd": 5375238078,
     "etf": true,
-    "changePct": 0.03
+    "changePct": -2.91
    },
    {
     "rank": 5,
     "ticker": "QQQ",
     "name": "나스닥100 (QQQ)",
-    "usd": 5260484355,
+    "usd": 5291493623,
     "etf": true,
-    "changePct": 0.61
+    "changePct": -3.23
    },
    {
     "rank": 6,
     "ticker": "AAPL",
     "name": "애플",
-    "usd": 5189774796,
+    "usd": 5155375265,
     "etf": false,
-    "changePct": -0.5
+    "changePct": -3.08
    },
    {
     "rank": 7,
     "ticker": "PLTR",
     "name": "팔란티어",
-    "usd": 4356159554,
+    "usd": 4443369662,
     "etf": false,
-    "changePct": 2.16
+    "changePct": -4.0
    },
    {
     "rank": 8,
-    "ticker": "SCHD",
-    "name": "미국배당 (SCHD)",
-    "usd": 4105786228,
+    "ticker": "SOXL",
+    "name": "반도체 3배 (SOXL)",
+    "usd": 4441732728,
     "etf": true,
-    "changePct": -0.31
+    "changePct": -15.23
    },
    {
     "rank": 9,
-    "ticker": "TQQQ",
-    "name": "나스닥100 3배 (TQQQ)",
-    "usd": 3789356151,
+    "ticker": "SCHD",
+    "name": "미국배당 (SCHD)",
+    "usd": 4061124367,
     "etf": true,
-    "changePct": 1.93
+    "changePct": -2.36
    },
    {
     "rank": 10,
-    "ticker": "SOXL",
-    "name": "반도체 3배 (SOXL)",
-    "usd": 3763405937,
+    "ticker": "TQQQ",
+    "name": "나스닥100 3배 (TQQQ)",
+    "usd": 3873735491,
     "etf": true,
-    "changePct": 10.41
+    "changePct": -9.65
    },
    {
     "rank": 11,
     "ticker": "QQQM",
     "name": "나스닥100 (QQQM)",
-    "usd": 3727946329,
+    "usd": 3759008045,
     "etf": true,
-    "changePct": 0.61
+    "changePct": -3.22
    },
    {
     "rank": 12,
     "ticker": "SPCX",
     "name": "스페이스X",
-    "usd": 3534288980,
+    "usd": 3631978274,
     "etf": false,
-    "changePct": 2.11
+    "changePct": 0.9
    },
    {
     "rank": 13,
-    "ticker": "MSFT",
-    "name": "마이크로소프트",
-    "usd": 3163628491,
+    "ticker": "MU",
+    "name": "마이크론",
+    "usd": 3207833299,
     "etf": false,
-    "changePct": -3.98
+    "changePct": -3.97
    },
    {
     "rank": 14,
     "ticker": "QLD",
     "name": "나스닥100 2배 (QLD)",
-    "usd": 3125670257,
+    "usd": 3164370439,
     "etf": true,
-    "changePct": 1.26
+    "changePct": -6.58
    },
    {
     "rank": 15,
     "ticker": "IONQ",
     "name": "아이온큐",
-    "usd": 3030796306,
+    "usd": 3150950132,
     "etf": false,
-    "changePct": 3.61
+    "changePct": -6.68
    },
    {
     "rank": 16,
-    "ticker": "SPY",
-    "name": "S&P500 (SPY)",
-    "usd": 3028723849,
-    "etf": true,
-    "changePct": 0.05
+    "ticker": "MSFT",
+    "name": "마이크로소프트",
+    "usd": 3025903794,
+    "etf": false,
+    "changePct": -3.56
    },
    {
     "rank": 17,
-    "ticker": "MU",
-    "name": "마이크론",
-    "usd": 2892875198,
-    "etf": false,
-    "changePct": 11.11
+    "ticker": "SPY",
+    "name": "S&P500 (SPY)",
+    "usd": 3025131701,
+    "etf": true,
+    "changePct": -2.93
    },
    {
     "rank": 18,
     "ticker": "AVGO",
     "name": "브로드컴",
-    "usd": 2463686501,
+    "usd": 2496232189,
     "etf": false,
-    "changePct": 1.39
+    "changePct": 1.99
    },
    {
     "rank": 19,
     "ticker": "AMZN",
     "name": "아마존",
-    "usd": 2351476463,
+    "usd": 2333640667,
     "etf": false,
-    "changePct": -0.72
+    "changePct": -2.97
    },
    {
     "rank": 20,
     "ticker": "SGOV",
     "name": "초단기국채 (SGOV)",
-    "usd": 2246458372,
+    "usd": 2250907968,
     "etf": true,
-    "changePct": 0.0
+    "changePct": 0.01
    },
    {
     "rank": 21,
     "ticker": "JEPQ",
     "name": "나스닥 커버드콜 (JEPQ)",
-    "usd": 1778084692,
+    "usd": 1789576774,
     "etf": true,
-    "changePct": 0.58
+    "changePct": -2.77
    },
    {
     "rank": 22,
     "ticker": "SPYM",
     "name": "S&P500 (SPYM)",
-    "usd": 1619189683,
+    "usd": 1622907319,
     "etf": true,
-    "changePct": 0.05
+    "changePct": -2.94
    },
    {
     "rank": 23,
     "ticker": "META",
     "name": "메타",
-    "usd": 1529683435,
+    "usd": 1529148120,
     "etf": false,
-    "changePct": -1.43
+    "changePct": -0.28
    },
    {
     "rank": 24,
-    "ticker": "GOOG",
-    "name": "알파벳 C",
-    "usd": 1382459838,
+    "ticker": "AMD",
+    "name": "AMD",
+    "usd": 1413368184,
     "etf": false,
-    "changePct": -0.52
+    "changePct": -6.94
    },
    {
     "rank": 25,
     "ticker": "TSM",
     "name": "TSMC",
-    "usd": 1372765908,
+    "usd": 1386590592,
     "etf": false,
-    "changePct": 1.12
+    "changePct": -4.73
    },
    {
     "rank": 26,
-    "ticker": "AMD",
-    "name": "AMD",
-    "usd": 1360319510,
+    "ticker": "GOOG",
+    "name": "알파벳 C",
+    "usd": 1374128832,
     "etf": false,
-    "changePct": 4.51
+    "changePct": -3.68
    },
    {
     "rank": 27,
     "ticker": "SOXX",
     "name": "반도체 (SOXX)",
-    "usd": 1191571085,
+    "usd": 1222140851,
     "etf": true,
-    "changePct": 3.51
+    "changePct": -5.02
    },
    {
     "rank": 28,
     "ticker": "SNDK",
     "name": "샌디스크",
-    "usd": 1105869738,
+    "usd": 1151969260,
     "etf": false,
-    "changePct": 4.26
+    "changePct": -8.55
    },
    {
     "rank": 29,
     "ticker": "TSLL",
     "name": "테슬라 2배 (TSLL)",
-    "usd": 1064573517,
+    "usd": 981379045,
     "etf": true,
-    "changePct": -8.55
+    "changePct": -1.01
    },
    {
     "rank": 30,
     "ticker": "INTC",
     "name": "인텔",
-    "usd": 822306191,
+    "usd": 857956925,
     "etf": false,
-    "changePct": 3.97
+    "changePct": -7.42
    },
    {
     "rank": 31,
-    "ticker": "BRK-B",
-    "name": "버크셔해서웨이 B",
-    "usd": 812751624,
-    "etf": false,
-    "changePct": -1.02
+    "ticker": "QQQI",
+    "name": "나스닥 고배당 (QQQI)",
+    "usd": 810059063,
+    "etf": true,
+    "changePct": -2.88
    },
    {
     "rank": 32,
-    "ticker": "QQQI",
-    "name": "나스닥 고배당 (QQQI)",
-    "usd": 803721202,
-    "etf": true,
-    "changePct": 0.53
+    "ticker": "BRK-B",
+    "name": "버크셔해서웨이 B",
+    "usd": 805674029,
+    "etf": false,
+    "changePct": -1.39
    },
    {
     "rank": 33,
     "ticker": "IVV",
     "name": "S&P500 (IVV)",
-    "usd": 723419213,
+    "usd": 723828127,
     "etf": true,
-    "changePct": 0.03
+    "changePct": -2.9
    },
    {
     "rank": 34,
     "ticker": "JEPI",
     "name": "S&P 커버드콜 (JEPI)",
-    "usd": 715663309,
+    "usd": 716901719,
     "etf": true,
-    "changePct": 0.14
+    "changePct": -2.39
    },
    {
     "rank": 35,
     "ticker": "RKLB",
     "name": "로켓랩",
-    "usd": 693390815,
+    "usd": 703894462,
     "etf": false,
-    "changePct": 1.61
+    "changePct": -2.39
    },
    {
     "rank": 36,
     "ticker": "SMH",
     "name": "반도체 (SMH)",
-    "usd": 662527365,
+    "usd": 681655304,
     "etf": true,
-    "changePct": 3.04
+    "changePct": -5.11
    },
    {
     "rank": 37,
     "ticker": "MRVL",
     "name": "마벨",
-    "usd": 652206769,
+    "usd": 653361207,
     "etf": false,
-    "changePct": 4.83
+    "changePct": -5.66
    },
    {
     "rank": 38,
     "ticker": "O",
     "name": "리얼티인컴",
-    "usd": 627034564,
+    "usd": 626147218,
     "etf": false,
-    "changePct": 0.07
+    "changePct": -1.2
    },
    {
     "rank": 39,
     "ticker": "KO",
     "name": "코카콜라",
-    "usd": 608169260,
+    "usd": 602549867,
     "etf": false,
-    "changePct": -1.0
+    "changePct": -0.94
    },
    {
     "rank": 40,
-    "ticker": "ANT",
-    "name": "Anthropic Pbc Cl. A O.N.",
-    "usd": 586525157,
+    "ticker": "PANW",
+    "name": "팔로알토네트웍스",
+    "usd": 591537335,
     "etf": false,
-    "changePct": 1.43
+    "changePct": -3.67
    },
    {
     "rank": 41,
-    "ticker": "ASML",
-    "name": "ASML",
-    "usd": 566445499,
+    "ticker": "ANT",
+    "name": "Anthropic Pbc Cl. A O.N.",
+    "usd": 581797962,
     "etf": false,
-    "changePct": -1.53
+    "changePct": -1.92
    },
    {
     "rank": 42,
-    "ticker": "PANW",
-    "name": "팔로알토네트웍스",
-    "usd": 543566958,
+    "ticker": "IREN",
+    "name": "아이렌",
+    "usd": 568725902,
     "etf": false,
-    "changePct": -3.23
+    "changePct": -3.85
    },
    {
     "rank": 43,
-    "ticker": "DRAM",
-    "name": "메모리 (DRAM)",
-    "usd": 531577357,
-    "etf": true,
-    "changePct": 5.68
+    "ticker": "ASML",
+    "name": "ASML",
+    "usd": 558573477,
+    "etf": false,
+    "changePct": -4.75
    },
    {
     "rank": 44,
-    "ticker": "IREN",
-    "name": "아이렌",
-    "usd": 525407148,
-    "etf": false,
-    "changePct": 7.04
+    "ticker": "DRAM",
+    "name": "메모리 (DRAM)",
+    "usd": 558565279,
+    "etf": true,
+    "changePct": -5.85
    },
    {
     "rank": 45,
     "ticker": "TLT",
     "name": "미국 장기국채 (TLT)",
-    "usd": 509603827,
+    "usd": 512334448,
     "etf": true,
-    "changePct": 0.86
+    "changePct": 0.59
    },
    {
     "rank": 46,
-    "ticker": "BE",
-    "name": "블룸에너지",
-    "usd": 487457288,
+    "ticker": "BMNR",
+    "name": "비트마인",
+    "usd": 504085075,
     "etf": false,
-    "changePct": 2.57
+    "changePct": -6.8
    },
    {
     "rank": 47,
-    "ticker": "BRK-A",
-    "name": "Berkshire Hathaway Inc Cl A",
-    "usd": 472395100,
+    "ticker": "BE",
+    "name": "블룸에너지",
+    "usd": 493213115,
     "etf": false,
-    "changePct": -0.98
+    "changePct": -6.86
    },
    {
     "rank": 48,
-    "ticker": "BMNR",
-    "name": "비트마인",
-    "usd": 468517495,
+    "ticker": "CRCL",
+    "name": "서클",
+    "usd": 488903208,
     "etf": false,
-    "changePct": 7.3
+    "changePct": -5.95
    },
    {
     "rank": 49,
-    "ticker": "CRCL",
-    "name": "서클",
-    "usd": 465808082,
+    "ticker": "MSTR",
+    "name": "스트래티지",
+    "usd": 481515195,
     "etf": false,
-    "changePct": 5.08
+    "changePct": -8.23
    },
    {
     "rank": 50,
-    "ticker": "LLY",
-    "name": "일라이릴리",
-    "usd": 462841045,
+    "ticker": "BRK-A",
+    "name": "Berkshire Hathaway Inc Cl A",
+    "usd": 466924448,
     "etf": false,
-    "changePct": -1.15
+    "changePct": -1.58
    }
   ],
   "netbuy": [
    {
     "rank": 1,
-    "ticker": "NVDA",
-    "name": "엔비디아",
-    "usd": 441425345,
-    "etf": false,
-    "changePct": 2.28
+    "ticker": "SOXL",
+    "name": "반도체 3배 (SOXL)",
+    "usd": 504335589,
+    "etf": true,
+    "changePct": -15.23
    },
    {
     "rank": 2,
-    "ticker": "SOXL",
-    "name": "반도체 3배 (SOXL)",
-    "usd": 218484230,
-    "etf": true,
-    "changePct": 10.41
+    "ticker": "NVDA",
+    "name": "엔비디아",
+    "usd": 426874619,
+    "etf": false,
+    "changePct": -5.46
    },
    {
     "rank": 3,
-    "ticker": "ANT",
-    "name": "Anthropic Pbc Cl. A O.N.",
-    "usd": 159222030,
+    "ticker": "PANW",
+    "name": "팔로알토네트웍스",
+    "usd": 140433583,
     "etf": false,
-    "changePct": 1.43
+    "changePct": -3.67
    },
    {
     "rank": 4,
-    "ticker": "PANW",
-    "name": "팔로알토네트웍스",
-    "usd": 139859857,
+    "ticker": "ANT",
+    "name": "Anthropic Pbc Cl. A O.N.",
+    "usd": 133789794,
     "etf": false,
-    "changePct": -3.23
+    "changePct": -1.92
    },
    {
     "rank": 5,
-    "ticker": "SGOV",
-    "name": "초단기국채 (SGOV)",
-    "usd": 63926788,
+    "ticker": "IVV",
+    "name": "S&P500 (IVV)",
+    "usd": 77340850,
     "etf": true,
-    "changePct": 0.0
+    "changePct": -2.9
    },
    {
     "rank": 6,
-    "ticker": "SOXS",
-    "name": "반도체 인버스 3배 (SOXS)",
-    "usd": 61461935,
-    "etf": true,
-    "changePct": -11.01
+    "ticker": "NET",
+    "name": "Cloudflare Inc",
+    "usd": 43779499,
+    "etf": false,
+    "changePct": -5.36
    },
    {
     "rank": 7,
-    "ticker": "NET",
-    "name": "Cloudflare Inc",
-    "usd": 49201209,
+    "ticker": "SPCX",
+    "name": "스페이스X",
+    "usd": 39771561,
     "etf": false,
-    "changePct": -7.02
+    "changePct": 0.9
    },
    {
     "rank": 8,
-    "ticker": "META",
-    "name": "메타",
-    "usd": 39418030,
+    "ticker": "SNOW",
+    "name": "Snowflake Inc",
+    "usd": 36375694,
     "etf": false,
-    "changePct": -1.43
+    "changePct": -4.4
    },
    {
     "rank": 9,
-    "ticker": "SNOW",
-    "name": "Snowflake Inc",
-    "usd": 36934311,
-    "etf": false,
-    "changePct": -2.02
+    "ticker": "QLD",
+    "name": "나스닥100 2배 (QLD)",
+    "usd": 33060511,
+    "etf": true,
+    "changePct": -6.58
    },
    {
     "rank": 10,
-    "ticker": "QLD",
-    "name": "나스닥100 2배 (QLD)",
-    "usd": 36848101,
+    "ticker": "QQQM",
+    "name": "나스닥100 (QQQM)",
+    "usd": 32645560,
     "etf": true,
-    "changePct": 1.26
+    "changePct": -3.22
    },
    {
     "rank": 11,
-    "ticker": "QQQM",
-    "name": "나스닥100 (QQQM)",
-    "usd": 36713520,
+    "ticker": "VOO",
+    "name": "S&P500 (VOO)",
+    "usd": 32228044,
     "etf": true,
-    "changePct": 0.61
+    "changePct": -2.91
    },
    {
     "rank": 12,
-    "ticker": "VOO",
-    "name": "S&P500 (VOO)",
-    "usd": 36452639,
-    "etf": true,
-    "changePct": 0.03
+    "ticker": "MU",
+    "name": "마이크론",
+    "usd": 30667015,
+    "etf": false,
+    "changePct": -3.97
    },
    {
     "rank": 13,
-    "ticker": "MU",
-    "name": "마이크론",
-    "usd": 27995459,
-    "etf": false,
-    "changePct": 11.11
+    "ticker": "TQQQ",
+    "name": "나스닥100 3배 (TQQQ)",
+    "usd": 30486145,
+    "etf": true,
+    "changePct": -9.65
    },
    {
     "rank": 14,
-    "ticker": "BITX",
-    "name": "2X Bitcoin Strategy Etf",
-    "usd": 27455085,
+    "ticker": "SGOV",
+    "name": "초단기국채 (SGOV)",
+    "usd": 27843210,
     "etf": true,
-    "changePct": 11.28
+    "changePct": 0.01
    },
    {
     "rank": 15,
-    "ticker": "MSTR",
-    "name": "스트래티지",
-    "usd": 27185521,
+    "ticker": "BRK-B",
+    "name": "버크셔해서웨이 B",
+    "usd": 27361312,
     "etf": false,
-    "changePct": 8.85
+    "changePct": -1.39
    },
    {
     "rank": 16,
-    "ticker": "BRK-B",
-    "name": "버크셔해서웨이 B",
-    "usd": 26635616,
-    "etf": false,
-    "changePct": -1.02
+    "ticker": "BITX",
+    "name": "2X Bitcoin Strategy Etf",
+    "usd": 27095854,
+    "etf": true,
+    "changePct": -11.37
    },
    {
     "rank": 17,
-    "ticker": "CBRS",
-    "name": "세레브라스",
-    "usd": 21665499,
-    "etf": false,
-    "changePct": 10.22
+    "ticker": "BUG",
+    "name": "Global X Cybersecurity Etf",
+    "usd": 25233640,
+    "etf": true,
+    "changePct": -3.3
    },
    {
     "rank": 18,
-    "ticker": "BUG",
-    "name": "Global X Cybersecurity Etf",
-    "usd": 21634663,
+    "ticker": "QQQ",
+    "name": "나스닥100 (QQQ)",
+    "usd": 22223459,
     "etf": true,
-    "changePct": -4.59
+    "changePct": -3.23
    },
    {
     "rank": 19,
-    "ticker": "SPCX",
-    "name": "스페이스X",
-    "usd": 21529215,
+    "ticker": "MSTR",
+    "name": "스트래티지",
+    "usd": 21284149,
     "etf": false,
-    "changePct": 2.11
+    "changePct": -8.23
    },
    {
     "rank": 20,
-    "ticker": "ACWI",
-    "name": "Ishares Msci Acwi Etf",
-    "usd": 20877708,
+    "ticker": "ETHU",
+    "name": "Volatility Shares Trust 2X Ether Etf New",
+    "usd": 20004208,
     "etf": true,
-    "changePct": 0.19
+    "changePct": -5.39
    },
    {
     "rank": 21,
-    "ticker": "QQQ",
-    "name": "나스닥100 (QQQ)",
-    "usd": 19799278,
+    "ticker": "ACWI",
+    "name": "Ishares Msci Acwi Etf",
+    "usd": 19632654,
     "etf": true,
-    "changePct": 0.61
+    "changePct": -2.99
    },
    {
     "rank": 22,
-    "ticker": "TQQQ",
-    "name": "나스닥100 3배 (TQQQ)",
-    "usd": 18451399,
-    "etf": true,
-    "changePct": 1.93
+    "ticker": "CBRS",
+    "name": "세레브라스",
+    "usd": 19102000,
+    "etf": false,
+    "changePct": -5.03
    },
    {
     "rank": 23,
-    "ticker": "SOXX",
-    "name": "반도체 (SOXX)",
-    "usd": 18299364,
+    "ticker": "BITU",
+    "name": "Proshares Ultra Bitcoin Etf",
+    "usd": 15428420,
     "etf": true,
-    "changePct": 3.51
+    "changePct": -11.18
    },
    {
     "rank": 24,
-    "ticker": "ETHU",
-    "name": "Volatility Shares Trust 2X Ether Etf New",
-    "usd": 17884865,
+    "ticker": "SPYM",
+    "name": "S&P500 (SPYM)",
+    "usd": 14973466,
     "etf": true,
-    "changePct": 9.55
+    "changePct": -2.94
    },
    {
     "rank": 25,
-    "ticker": "SPYM",
-    "name": "S&P500 (SPYM)",
-    "usd": 16809465,
+    "ticker": "NVDL",
+    "name": "엔비디아 2배 (NVDL)",
+    "usd": 13808410,
     "etf": true,
-    "changePct": 0.05
+    "changePct": -11.14
    },
    {
     "rank": 26,
-    "ticker": "CRCL",
-    "name": "서클",
-    "usd": 13406430,
+    "ticker": "OKTA",
+    "name": "Okta Inc",
+    "usd": 13140949,
     "etf": false,
-    "changePct": 5.08
+    "changePct": -5.89
    },
    {
     "rank": 27,
     "ticker": "JEPQ",
     "name": "나스닥 커버드콜 (JEPQ)",
-    "usd": 12891899,
+    "usd": 12131482,
     "etf": true,
-    "changePct": 0.58
+    "changePct": -2.77
    },
    {
     "rank": 28,
-    "ticker": "NVDL",
-    "name": "엔비디아 2배 (NVDL)",
-    "usd": 12106991,
-    "etf": true,
-    "changePct": 4.96
+    "ticker": "CRCL",
+    "name": "서클",
+    "usd": 11973715,
+    "etf": false,
+    "changePct": -5.95
    },
    {
     "rank": 29,
-    "ticker": "ZETA",
-    "name": "Zeta Global Holdings Corp Cl A",
-    "usd": 11995030,
+    "ticker": "IREN",
+    "name": "아이렌",
+    "usd": 11879845,
     "etf": false,
-    "changePct": -0.85
+    "changePct": -3.85
    },
    {
     "rank": 30,
-    "ticker": "BITU",
-    "name": "Proshares Ultra Bitcoin Etf",
-    "usd": 11737034,
-    "etf": true,
-    "changePct": 11.09
+    "ticker": "OMH",
+    "name": "Ohmyhome Limited",
+    "usd": 11824633,
+    "etf": false,
+    "changePct": -1.12
    },
    {
     "rank": 31,
-    "ticker": "OKTA",
-    "name": "Okta Inc",
-    "usd": 11075964,
+    "ticker": "MOD",
+    "name": "Modexus Solutions Ord",
+    "usd": 11602413,
     "etf": false,
-    "changePct": -6.67
+    "changePct": 0.8
    },
    {
     "rank": 32,
-    "ticker": "BOXX",
-    "name": "초단기 (BOXX)",
-    "usd": 10737074,
-    "etf": true,
-    "changePct": 0.0
+    "ticker": "BMNR",
+    "name": "비트마인",
+    "usd": 10935559,
+    "etf": false,
+    "changePct": -6.8
    },
    {
     "rank": 33,
-    "ticker": "IREN",
-    "name": "아이렌",
-    "usd": 10637005,
+    "ticker": "AVGO",
+    "name": "브로드컴",
+    "usd": 10913531,
     "etf": false,
-    "changePct": 7.04
+    "changePct": 1.99
    },
    {
     "rank": 34,
-    "ticker": "QUAL",
-    "name": "Ishares Msci Usa Quality Factor Etf",
-    "usd": 9017145,
-    "etf": true,
-    "changePct": 0.04
+    "ticker": "META",
+    "name": "메타",
+    "usd": 9295690,
+    "etf": false,
+    "changePct": -0.28
    },
    {
     "rank": 35,
-    "ticker": "ANSS",
-    "name": "Leverage Shares 1X Short Anthropic Daily Etf",
-    "usd": 7824334,
+    "ticker": "QUAL",
+    "name": "Ishares Msci Usa Quality Factor Etf",
+    "usd": 9021551,
     "etf": true,
-    "changePct": -1.76
+    "changePct": -3.18
    },
    {
     "rank": 36,
-    "ticker": "MOD",
-    "name": "Modexus Solutions Ord",
-    "usd": 7133087,
+    "ticker": "FTNT",
+    "name": "Fortinet Inc",
+    "usd": 8793194,
     "etf": false,
-    "changePct": 22.7
+    "changePct": -2.51
    },
    {
     "rank": 37,
-    "ticker": "BMNR",
-    "name": "비트마인",
-    "usd": 6754129,
-    "etf": false,
-    "changePct": 7.3
+    "ticker": "SPY",
+    "name": "S&P500 (SPY)",
+    "usd": 8731975,
+    "etf": true,
+    "changePct": -2.93
    },
    {
     "rank": 38,
-    "ticker": "SPY",
-    "name": "S&P500 (SPY)",
-    "usd": 6664591,
-    "etf": true,
-    "changePct": 0.05
+    "ticker": "GTLB",
+    "name": "Gitlab Inc Cl A",
+    "usd": 8355512,
+    "etf": false,
+    "changePct": -5.27
    },
    {
     "rank": 39,
-    "ticker": "CIBR",
-    "name": "First Trust Nasdaq Cybersecurity Etf",
-    "usd": 6652429,
+    "ticker": "ANSS",
+    "name": "Leverage Shares 1X Short Anthropic Daily Etf",
+    "usd": 7012822,
     "etf": true,
-    "changePct": -2.62
+    "changePct": 2.27
    },
    {
     "rank": 40,
-    "ticker": "QQQI",
-    "name": "나스닥 고배당 (QQQI)",
-    "usd": 6259470,
-    "etf": true,
-    "changePct": 0.53
+    "ticker": "CRWD",
+    "name": "크라우드스트라이크",
+    "usd": 6591670,
+    "etf": false,
+    "changePct": -4.79
    },
    {
     "rank": 41,
-    "ticker": "ORCL",
-    "name": "오라클",
-    "usd": 6227314,
-    "etf": false,
-    "changePct": 2.23
+    "ticker": "QQQI",
+    "name": "나스닥 고배당 (QQQI)",
+    "usd": 6354891,
+    "etf": true,
+    "changePct": -2.88
    },
    {
     "rank": 42,
-    "ticker": "GLD",
-    "name": "Spdr Gold Shares Etf",
-    "usd": 6159659,
+    "ticker": "USD",
+    "name": "Proshares Ultra Semiconductors Etf",
+    "usd": 6219237,
     "etf": true,
-    "changePct": 2.35
+    "changePct": -8.6
    },
    {
     "rank": 43,
-    "ticker": "USD",
-    "name": "Proshares Ultra Semiconductors Etf",
-    "usd": 5977928,
+    "ticker": "SCHD",
+    "name": "미국배당 (SCHD)",
+    "usd": 6199854,
     "etf": true,
-    "changePct": 6.72
+    "changePct": -2.36
    },
    {
     "rank": 44,
-    "ticker": "TLT",
-    "name": "미국 장기국채 (TLT)",
-    "usd": 5861762,
-    "etf": true,
-    "changePct": 0.86
+    "ticker": "RETO",
+    "name": "Reto Eco-Solutions, Inc.",
+    "usd": 6009683,
+    "etf": false,
+    "changePct": 14.56
    },
    {
     "rank": 45,
-    "ticker": "FTNT",
-    "name": "Fortinet Inc",
-    "usd": 5770645,
+    "ticker": "ZCMD",
+    "name": "Zhongchao Inc.",
+    "usd": 5851609,
     "etf": false,
-    "changePct": -4.74
+    "changePct": 24.39
    },
    {
     "rank": 46,
-    "ticker": "ZCMD",
-    "name": "Zhongchao Inc.",
-    "usd": 5635951,
-    "etf": false,
-    "changePct": -21.15
+    "ticker": "GGLL",
+    "name": "Direxion Daily Googl Bull 1.5X Shares",
+    "usd": 5721185,
+    "etf": true,
+    "changePct": -7.61
    },
    {
     "rank": 47,
-    "ticker": "BULZ",
-    "name": "Bom Microsectors Fang Inn 3X Lev Etn",
-    "usd": 5408683,
+    "ticker": "GLD",
+    "name": "Spdr Gold Shares Etf",
+    "usd": 5441932,
     "etf": true,
-    "changePct": 4.76
+    "changePct": -4.13
    },
    {
     "rank": 48,
-    "ticker": "UVIX",
-    "name": "2X Long Vix Futures Etf",
-    "usd": 5281998,
+    "ticker": "BULZ",
+    "name": "Bom Microsectors Fang Inn 3X Lev Etn",
+    "usd": 5326904,
     "etf": true,
-    "changePct": -4.44
+    "changePct": -10.66
    },
    {
     "rank": 49,
-    "ticker": "OMH",
-    "name": "Ohmyhome Limited",
-    "usd": 5153784,
+    "ticker": "XOM",
+    "name": "엑슨모빌",
+    "usd": 5278459,
     "etf": false,
-    "changePct": 16.23
+    "changePct": -1.41
    },
    {
     "rank": 50,
-    "ticker": "XOM",
-    "name": "엑슨모빌",
-    "usd": 5100071,
-    "etf": false,
-    "changePct": 0.35
+    "ticker": "MSTU",
+    "name": "T-Rex 2X Long Mstr Daily Target Etf",
+    "usd": 5248309,
+    "etf": true,
+    "changePct": -16.79
    }
   ]
  },
@@ -1624,701 +1535,701 @@ window.DASH.usmarket = {
     "t": "AAPL",
     "n": "Apple Inc.",
     "s": "기술",
-    "c": 5122.6,
-    "p": -0.5
+    "c": 4961.1,
+    "p": -3.08
    },
    {
     "t": "GOOGL",
     "n": "Alphabet Inc.",
     "s": "커뮤니케이션",
-    "c": 3474.8,
-    "p": -0.71
+    "c": 3342.7,
+    "p": -3.74
    },
    {
     "t": "MSFT",
     "n": "Microsoft Corporation",
     "s": "기술",
-    "c": 3400.1,
-    "p": -3.98
+    "c": 3277.0,
+    "p": -3.56
    },
    {
     "t": "NVDA",
     "n": "NVIDIA Corporation",
     "s": "기술",
-    "c": 3203.1,
-    "p": 2.28
+    "c": 3024.8,
+    "p": -5.46
    },
    {
     "t": "AMZN",
     "n": "Amazon.com Inc.",
     "s": "경기소비재",
-    "c": 2786.2,
-    "p": -0.72
+    "c": 2702.2,
+    "p": -2.97
    },
    {
     "t": "META",
     "n": "Meta Platforms Inc.",
     "s": "커뮤니케이션",
-    "c": 1664.8,
-    "p": -1.43
+    "c": 1659.9,
+    "p": -0.28
    },
    {
     "t": "AVGO",
     "n": "Broadcom Inc.",
     "s": "기술",
-    "c": 1510.4,
-    "p": 1.39
+    "c": 1538.3,
+    "p": 1.99
    },
    {
     "t": "TSLA",
     "n": "Tesla Inc.",
     "s": "경기소비재",
-    "c": 1379.6,
-    "p": -4.3
+    "c": 1374.8,
+    "p": -0.33
    },
    {
     "t": "LLY",
     "n": "Eli Lilly and Company",
     "s": "헬스케어",
-    "c": 1324.4,
-    "p": -1.15
+    "c": 1288.6,
+    "p": -2.68
    },
    {
     "t": "BRK.B",
     "n": "Berkshire Hathaway Inc.",
     "s": "금융",
-    "c": 1260.9,
-    "p": -1.02
+    "c": 1243.5,
+    "p": -1.39
    },
    {
     "t": "WMT",
     "n": "Walmart Inc.",
     "s": "필수소비재",
-    "c": 999.5,
-    "p": -0.07
-   },
-   {
-    "t": "MU",
-    "n": "Micron Technology Inc.",
-    "s": "기술",
-    "c": 837.2,
-    "p": 11.11
+    "c": 986.9,
+    "p": -1.27
    },
    {
     "t": "JPM",
     "n": "JP Morgan Chase & Co.",
     "s": "금융",
-    "c": 830.4,
-    "p": 0.37
+    "c": 805.1,
+    "p": -3.04
+   },
+   {
+    "t": "MU",
+    "n": "Micron Technology Inc.",
+    "s": "기술",
+    "c": 803.1,
+    "p": -3.97
    },
    {
     "t": "V",
     "n": "Visa Inc.",
     "s": "금융",
-    "c": 792.9,
-    "p": 0.51
+    "c": 775.7,
+    "p": -2.09
    },
    {
     "t": "AMD",
     "n": "Advanced Micro Devices Inc.",
     "s": "기술",
-    "c": 725.4,
-    "p": 4.51
+    "c": 674.2,
+    "p": -6.94
    },
    {
     "t": "XOM",
     "n": "ExxonMobil Holdings Corporation",
     "s": "에너지",
-    "c": 666.1,
-    "p": 0.35
+    "c": 656.8,
+    "p": -1.41
    },
    {
     "t": "JNJ",
     "n": "Johnson & Johnson",
     "s": "헬스케어",
-    "c": 641.7,
-    "p": -0.47
+    "c": 619.0,
+    "p": -3.52
    },
    {
     "t": "MA",
     "n": "Mastercard Incorporated",
     "s": "금융",
-    "c": 589.6,
-    "p": -0.11
+    "c": 578.0,
+    "p": -1.97
    },
    {
     "t": "ABBV",
     "n": "AbbVie Inc.",
     "s": "헬스케어",
-    "c": 515.2,
-    "p": 0.22
+    "c": 517.8,
+    "p": 0.51
    },
    {
     "t": "COST",
     "n": "Costco Wholesale Corporation",
     "s": "필수소비재",
-    "c": 479.1,
-    "p": -0.42
+    "c": 472.9,
+    "p": -1.38
    },
    {
     "t": "CSCO",
     "n": "Cisco Systems Inc.",
     "s": "기술",
-    "c": 475.8,
-    "p": 3.04
+    "c": 457.7,
+    "p": -3.72
    },
    {
     "t": "PLTR",
     "n": "Palantir Technologies Inc.",
     "s": "기술",
-    "c": 454.1,
-    "p": 2.16
+    "c": 435.4,
+    "p": -4.0
    },
    {
     "t": "CVX",
     "n": "Chevron Corporation",
     "s": "에너지",
-    "c": 417.4,
-    "p": -0.04
+    "c": 412.8,
+    "p": -1.08
    },
    {
     "t": "KO",
     "n": "Coca-Cola Company",
     "s": "필수소비재",
-    "c": 413.3,
-    "p": -1.0
+    "c": 409.4,
+    "p": -0.94
    },
    {
     "t": "PG",
     "n": "Procter & Gamble Company",
     "s": "필수소비재",
-    "c": 409.2,
-    "p": -0.31
+    "c": 402.6,
+    "p": -1.59
    },
    {
     "t": "PANW",
     "n": "Palo Alto Networks Inc.",
     "s": "기술",
-    "c": 374.3,
-    "p": -3.23
+    "c": 360.4,
+    "p": -3.67
    },
    {
     "t": "GE",
     "n": "GE Aerospace",
     "s": "산업재",
-    "c": 357.6,
-    "p": 3.41
+    "c": 346.2,
+    "p": -3.21
    },
    {
     "t": "HD",
     "n": "Home Depot Inc.",
     "s": "경기소비재",
-    "c": 349.9,
-    "p": 0.63
+    "c": 344.5,
+    "p": -1.56
    },
    {
     "t": "MRK",
     "n": "Merck & Company Inc.",
     "s": "헬스케어",
-    "c": 349.9,
-    "p": -1.35
-   },
-   {
-    "t": "UNH",
-    "n": "UnitedHealth Group Incorporated",
-    "s": "헬스케어",
-    "c": 322.4,
-    "p": -0.53
+    "c": 343.8,
+    "p": -1.71
    },
    {
     "t": "BAC",
     "n": "Bank of America Corporation",
     "s": "금융",
-    "c": 320.4,
-    "p": -0.21
+    "c": 312.5,
+    "p": -2.41
    },
    {
-    "t": "INTC",
-    "n": "Intel Corporation",
-    "s": "기술",
-    "c": 305.9,
-    "p": 3.97
+    "t": "UNH",
+    "n": "UnitedHealth Group Incorporated",
+    "s": "헬스케어",
+    "c": 310.0,
+    "p": -3.8
    },
    {
     "t": "ORCL",
     "n": "Oracle Corporation",
     "s": "기술",
-    "c": 300.3,
-    "p": 2.23
+    "c": 292.9,
+    "p": -2.61
    },
    {
     "t": "PM",
     "n": "Philip Morris International Inc",
     "s": "필수소비재",
-    "c": 292.3,
-    "p": -0.6
+    "c": 283.5,
+    "p": -2.97
+   },
+   {
+    "t": "INTC",
+    "n": "Intel Corporation",
+    "s": "기술",
+    "c": 283.1,
+    "p": -7.42
    },
    {
     "t": "RTX",
     "n": "RTX Corporation",
     "s": "산업재",
-    "c": 277.4,
-    "p": 1.0
+    "c": 276.2,
+    "p": -0.44
    },
    {
     "t": "IBM",
     "n": "International Business Machines Corporation",
     "s": "기술",
-    "c": 268.1,
-    "p": -0.91
-   },
-   {
-    "t": "MS",
-    "n": "Morgan Stanley",
-    "s": "금융",
-    "c": 263.6,
-    "p": -0.04
-   },
-   {
-    "t": "CAT",
-    "n": "Caterpillar Inc.",
-    "s": "산업재",
     "c": 263.1,
-    "p": 2.04
+    "p": -1.84
    },
    {
     "t": "AMGN",
     "n": "Amgen Inc.",
     "s": "헬스케어",
-    "c": 260.7,
-    "p": 0.17
+    "c": 255.1,
+    "p": -2.13
    },
    {
-    "t": "TXN",
-    "n": "Texas Instruments Incorporated",
-    "s": "기술",
-    "c": 260.1,
-    "p": 3.02
-   },
-   {
-    "t": "AMAT",
-    "n": "Applied Materials Inc.",
-    "s": "기술",
-    "c": 258.6,
-    "p": 3.03
+    "t": "MS",
+    "n": "Morgan Stanley",
+    "s": "금융",
+    "c": 254.1,
+    "p": -3.6
    },
    {
     "t": "TMO",
     "n": "Thermo Fisher Scientific Inc",
     "s": "헬스케어",
-    "c": 258.0,
-    "p": -2.49
-   },
-   {
-    "t": "CRWD",
-    "n": "CrowdStrike Holdings Inc.",
-    "s": "기술",
-    "c": 254.0,
-    "p": -4.22
-   },
-   {
-    "t": "ANET",
-    "n": "Arista Networks Inc.",
-    "s": "기술",
-    "c": 246.3,
-    "p": 0.71
+    "c": 249.6,
+    "p": -3.23
    },
    {
     "t": "NFLX",
     "n": "Netflix Inc.",
     "s": "커뮤니케이션",
-    "c": 246.2,
-    "p": 0.81
+    "c": 246.4,
+    "p": 0.08
    },
    {
-    "t": "LRCX",
-    "n": "Lam Research Corporation",
+    "t": "TXN",
+    "n": "Texas Instruments Incorporated",
     "s": "기술",
-    "c": 239.5,
-    "p": 1.46
+    "c": 246.4,
+    "p": -5.18
+   },
+   {
+    "t": "CAT",
+    "n": "Caterpillar Inc.",
+    "s": "산업재",
+    "c": 242.5,
+    "p": -7.77
+   },
+   {
+    "t": "CRWD",
+    "n": "CrowdStrike Holdings Inc.",
+    "s": "기술",
+    "c": 241.9,
+    "p": -4.79
+   },
+   {
+    "t": "ANET",
+    "n": "Arista Networks Inc.",
+    "s": "기술",
+    "c": 237.5,
+    "p": -3.55
+   },
+   {
+    "t": "AMAT",
+    "n": "Applied Materials Inc.",
+    "s": "기술",
+    "c": 235.4,
+    "p": -8.92
    },
    {
     "t": "LIN",
     "n": "Linde plc",
     "s": "소재",
-    "c": 238.7,
-    "p": 0.49
+    "c": 233.2,
+    "p": -2.3
    },
    {
     "t": "WFC",
     "n": "Wells Fargo & Company",
     "s": "금융",
-    "c": 238.2,
-    "p": -0.04
+    "c": 230.6,
+    "p": -3.23
    },
    {
     "t": "GS",
     "n": "Goldman Sachs Group Inc.",
     "s": "금융",
-    "c": 235.5,
-    "p": 1.24
+    "c": 227.9,
+    "p": -3.13
    },
    {
     "t": "DIS",
     "n": "Walt Disney Company",
     "s": "커뮤니케이션",
-    "c": 227.4,
-    "p": 0.08
+    "c": 226.2,
+    "p": -0.57
    },
    {
-    "t": "DELL",
-    "n": "Dell Technologies Inc.",
+    "t": "LRCX",
+    "n": "Lam Research Corporation",
     "s": "기술",
-    "c": 220.6,
-    "p": 3.51
+    "c": 222.1,
+    "p": -7.22
    },
    {
     "t": "GILD",
     "n": "Gilead Sciences Inc.",
     "s": "헬스케어",
-    "c": 212.8,
-    "p": -0.09
+    "c": 210.1,
+    "p": -1.27
+   },
+   {
+    "t": "DELL",
+    "n": "Dell Technologies Inc.",
+    "s": "기술",
+    "c": 205.7,
+    "p": -6.79
    },
    {
     "t": "AXP",
     "n": "American Express Company",
     "s": "금융",
-    "c": 209.0,
-    "p": 0.59
-   },
-   {
-    "t": "VZ",
-    "n": "Verizon Communications Inc.",
-    "s": "커뮤니케이션",
-    "c": 200.5,
-    "p": -1.28
+    "c": 202.7,
+    "p": -3.06
    },
    {
     "t": "MCD",
     "n": "McDonald's Corporation",
     "s": "경기소비재",
-    "c": 199.3,
-    "p": -0.37
+    "c": 199.9,
+    "p": 0.36
    },
    {
-    "t": "GEV",
-    "n": "GE Vernova Inc.",
-    "s": "산업재",
-    "c": 196.2,
-    "p": 0.26
-   },
-   {
-    "t": "APH",
-    "n": "Amphenol Corporation",
-    "s": "기술",
-    "c": 190.9,
-    "p": 0.48
+    "t": "VZ",
+    "n": "Verizon Communications Inc.",
+    "s": "커뮤니케이션",
+    "c": 199.0,
+    "p": -0.81
    },
    {
     "t": "PEP",
     "n": "PepsiCo Inc.",
     "s": "필수소비재",
-    "c": 188.1,
-    "p": -0.47
-   },
-   {
-    "t": "KLAC",
-    "n": "KLA Corporation",
-    "s": "기술",
-    "c": 187.1,
-    "p": 2.78
-   },
-   {
-    "t": "C",
-    "n": "Citigroup Inc.",
-    "s": "금융",
-    "c": 186.2,
-    "p": -0.71
-   },
-   {
-    "t": "WMB",
-    "n": "Williams Companies Inc.",
-    "s": "에너지",
-    "c": 186.1,
-    "p": -0.26
+    "c": 184.9,
+    "p": -1.68
    },
    {
     "t": "WELL",
     "n": "Welltower Inc.",
     "s": "부동산",
-    "c": 185.2,
-    "p": -0.78
+    "c": 184.0,
+    "p": -0.65
+   },
+   {
+    "t": "GEV",
+    "n": "GE Vernova Inc.",
+    "s": "산업재",
+    "c": 183.1,
+    "p": -6.71
+   },
+   {
+    "t": "APH",
+    "n": "Amphenol Corporation",
+    "s": "기술",
+    "c": 180.9,
+    "p": -5.25
+   },
+   {
+    "t": "WMB",
+    "n": "Williams Companies Inc.",
+    "s": "에너지",
+    "c": 180.8,
+    "p": -2.95
+   },
+   {
+    "t": "C",
+    "n": "Citigroup Inc.",
+    "s": "금융",
+    "c": 180.4,
+    "p": -3.16
    },
    {
     "t": "ABT",
     "n": "Abbott Laboratories",
     "s": "헬스케어",
-    "c": 182.0,
-    "p": -2.41
+    "c": 178.7,
+    "p": -1.81
    },
    {
-    "t": "DE",
-    "n": "Deere & Company",
-    "s": "산업재",
-    "c": 179.0,
-    "p": 1.71
+    "t": "KLAC",
+    "n": "KLA Corporation",
+    "s": "기술",
+    "c": 177.2,
+    "p": -5.12
    },
    {
     "t": "NEE",
     "n": "NextEra Energy Inc.",
     "s": "유틸리티",
-    "c": 178.1,
-    "p": -0.56
+    "c": 172.9,
+    "p": -2.92
    },
    {
-    "t": "BLK",
-    "n": "BlackRock Inc.",
-    "s": "금융",
-    "c": 175.9,
-    "p": 0.39
-   },
-   {
-    "t": "UNP",
-    "n": "Union Pacific Corporation",
+    "t": "DE",
+    "n": "Deere & Company",
     "s": "산업재",
-    "c": 174.1,
-    "p": -0.32
+    "c": 171.1,
+    "p": -4.42
    },
    {
     "t": "TMUS",
     "n": "T-Mobile US Inc.",
     "s": "커뮤니케이션",
-    "c": 172.8,
-    "p": -1.32
+    "c": 171.0,
+    "p": -1.05
+   },
+   {
+    "t": "UNP",
+    "n": "Union Pacific Corporation",
+    "s": "산업재",
+    "c": 169.2,
+    "p": -2.89
+   },
+   {
+    "t": "BLK",
+    "n": "BlackRock Inc.",
+    "s": "금융",
+    "c": 168.4,
+    "p": -4.25
    },
    {
     "t": "QCOM",
     "n": "QUALCOMM Incorporated",
     "s": "기술",
-    "c": 172.3,
-    "p": 2.72
-   },
-   {
-    "t": "ADI",
-    "n": "Analog Devices Inc.",
-    "s": "기술",
-    "c": 166.8,
-    "p": 2.16
+    "c": 162.6,
+    "p": -5.6
    },
    {
     "t": "ACN",
     "n": "Accenture plc",
     "s": "기술",
-    "c": 163.5,
-    "p": -3.27
-   },
-   {
-    "t": "DHR",
-    "n": "Danaher Corporation",
-    "s": "헬스케어",
-    "c": 162.3,
-    "p": -2.11
-   },
-   {
-    "t": "PFE",
-    "n": "Pfizer Inc.",
-    "s": "헬스케어",
-    "c": 161.7,
-    "p": -1.25
-   },
-   {
-    "t": "SCHW",
-    "n": "Charles Schwab Corporation",
-    "s": "금융",
-    "c": 161.2,
-    "p": -0.81
+    "c": 161.0,
+    "p": -1.5
    },
    {
     "t": "COP",
     "n": "ConocoPhillips",
     "s": "에너지",
-    "c": 161.0,
-    "p": -0.46
+    "c": 159.9,
+    "p": -0.68
    },
    {
-    "t": "TJX",
-    "n": "TJX Companies Inc.",
-    "s": "경기소비재",
-    "c": 150.6,
-    "p": 0.54
+    "t": "PFE",
+    "n": "Pfizer Inc.",
+    "s": "헬스케어",
+    "c": 159.9,
+    "p": -1.13
+   },
+   {
+    "t": "SCHW",
+    "n": "Charles Schwab Corporation",
+    "s": "금융",
+    "c": 159.6,
+    "p": -1.02
+   },
+   {
+    "t": "ADI",
+    "n": "Analog Devices Inc.",
+    "s": "기술",
+    "c": 158.3,
+    "p": -5.1
+   },
+   {
+    "t": "DHR",
+    "n": "Danaher Corporation",
+    "s": "헬스케어",
+    "c": 156.3,
+    "p": -3.69
    },
    {
     "t": "T",
     "n": "AT&T Inc.",
     "s": "커뮤니케이션",
-    "c": 150.4,
-    "p": -2.45
+    "c": 151.3,
+    "p": 0.63
+   },
+   {
+    "t": "TJX",
+    "n": "TJX Companies Inc.",
+    "s": "경기소비재",
+    "c": 145.5,
+    "p": -3.34
    },
    {
     "t": "APP",
     "n": "Applovin Corporation",
     "s": "커뮤니케이션",
-    "c": 144.9,
-    "p": 0.84
+    "c": 145.2,
+    "p": 0.31
    },
    {
     "t": "LMT",
     "n": "Lockheed Martin Corporation",
     "s": "산업재",
-    "c": 143.6,
-    "p": -0.19
-   },
-   {
-    "t": "ISRG",
-    "n": "Intuitive Surgical Inc.",
-    "s": "헬스케어",
-    "c": 143.1,
-    "p": -2.49
+    "c": 142.9,
+    "p": -0.56
    },
    {
     "t": "CB",
     "n": "Chubb Limited",
     "s": "금융",
-    "c": 142.1,
-    "p": -1.8
+    "c": 140.0,
+    "p": -1.55
+   },
+   {
+    "t": "ISRG",
+    "n": "Intuitive Surgical Inc.",
+    "s": "헬스케어",
+    "c": 137.1,
+    "p": -4.12
    },
    {
     "t": "CRM",
     "n": "Salesforce Inc.",
     "s": "기술",
-    "c": 139.1,
-    "p": -4.7
+    "c": 134.9,
+    "p": -3.06
    },
    {
     "t": "SPGI",
     "n": "S&P Global Inc.",
     "s": "금융",
-    "c": 137.7,
-    "p": -0.76
+    "c": 133.6,
+    "p": -3.02
    },
    {
     "t": "VRTX",
     "n": "Vertex Pharmaceuticals Incorporated",
     "s": "헬스케어",
-    "c": 137.1,
-    "p": 0.2
-   },
-   {
-    "t": "MRVL",
-    "n": "Marvell Technology Inc.",
-    "s": "기술",
-    "c": 135.2,
-    "p": 4.83
+    "c": 133.0,
+    "p": -3.05
    },
    {
     "t": "PGR",
     "n": "Progressive Corporation",
     "s": "금융",
-    "c": 133.8,
-    "p": -0.31
-   },
-   {
-    "t": "LOW",
-    "n": "Lowe's Companies Inc.",
-    "s": "경기소비재",
-    "c": 131.9,
-    "p": 2.08
-   },
-   {
-    "t": "ETN",
-    "n": "Eaton Corporation PLC",
-    "s": "산업재",
-    "c": 130.8,
-    "p": 2.29
+    "c": 131.7,
+    "p": -1.53
    },
    {
     "t": "MO",
     "n": "Altria Group Inc.",
     "s": "필수소비재",
-    "c": 130.7,
-    "p": -0.49
+    "c": 128.6,
+    "p": -1.58
+   },
+   {
+    "t": "LOW",
+    "n": "Lowe's Companies Inc.",
+    "s": "경기소비재",
+    "c": 128.1,
+    "p": -2.87
+   },
+   {
+    "t": "MRVL",
+    "n": "Marvell Technology Inc.",
+    "s": "기술",
+    "c": 127.5,
+    "p": -5.66
    },
    {
     "t": "FTNT",
     "n": "Fortinet Inc.",
     "s": "기술",
-    "c": 129.2,
-    "p": -4.74
+    "c": 125.9,
+    "p": -2.51
    },
    {
     "t": "BA",
     "n": "Boeing Company",
     "s": "산업재",
-    "c": 128.7,
-    "p": -0.93
-   },
-   {
-    "t": "BMY",
-    "n": "Bristol-Myers Squibb Company",
-    "s": "헬스케어",
-    "c": 127.4,
-    "p": 0.43
+    "c": 125.2,
+    "p": -2.68
    },
    {
     "t": "ADP",
     "n": "Automatic Data Processing Inc.",
     "s": "산업재",
-    "c": 127.1,
-    "p": 0.06
-   },
-   {
-    "t": "UBER",
-    "n": "Uber Technologies Inc.",
-    "s": "산업재",
-    "c": 125.7,
-    "p": -1.3
+    "c": 124.9,
+    "p": -1.71
    },
    {
     "t": "MCK",
     "n": "McKesson Corporation",
     "s": "헬스케어",
-    "c": 123.9,
-    "p": -1.01
+    "c": 124.9,
+    "p": 0.77
    },
    {
-    "t": "STX",
-    "n": "Seagate Technology Holdings PLC",
-    "s": "기술",
-    "c": 123.5,
-    "p": 4.7
+    "t": "BMY",
+    "n": "Bristol-Myers Squibb Company",
+    "s": "헬스케어",
+    "c": 124.7,
+    "p": -2.17
+   },
+   {
+    "t": "ETN",
+    "n": "Eaton Corporation PLC",
+    "s": "산업재",
+    "c": 124.3,
+    "p": -4.94
+   },
+   {
+    "t": "UBER",
+    "n": "Uber Technologies Inc.",
+    "s": "산업재",
+    "c": 123.6,
+    "p": -1.66
    },
    {
     "t": "SBUX",
     "n": "Starbucks Corporation",
     "s": "경기소비재",
-    "c": 123.2,
-    "p": -0.43
-   },
-   {
-    "t": "PH",
-    "n": "Parker-Hannifin Corporation",
-    "s": "산업재",
-    "c": 121.7,
-    "p": 2.12
+    "c": 118.8,
+    "p": -3.6
    },
    {
     "t": "PLD",
     "n": "Prologis Inc.",
     "s": "부동산",
-    "c": 121.0,
-    "p": -0.61
+    "c": 118.4,
+    "p": -2.17
    },
    {
-    "t": "SNDK",
-    "n": "Sandisk Corporation",
+    "t": "PH",
+    "n": "Parker-Hannifin Corporation",
+    "s": "산업재",
+    "c": 116.5,
+    "p": -4.32
+   },
+   {
+    "t": "STX",
+    "n": "Seagate Technology Holdings PLC",
     "s": "기술",
-    "c": 119.8,
-    "p": 4.26
+    "c": 115.8,
+    "p": -6.2
+   },
+   {
+    "t": "CME",
+    "n": "CME Group Inc.",
+    "s": "금융",
+    "c": 114.7,
+    "p": -0.91
    }
   ]
  },

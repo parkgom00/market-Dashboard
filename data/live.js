@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-11 09:33",
+ "asOf": "2026-12-11 20:42",
  "kr": {
   "news": [],
   "stockNews": {
@@ -1839,23 +1839,23 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "엔비디아",
-      "changePct": 2.28
+      "changePct": -5.46
      },
      {
       "name": "브로드컴",
-      "changePct": 1.39
+      "changePct": 1.99
      },
      {
       "name": "AMD",
-      "changePct": 4.51
+      "changePct": -6.94
      },
      {
       "name": "TSMC",
-      "changePct": 1.12
+      "changePct": -4.73
      },
      {
       "name": "마이크론",
-      "changePct": 11.11
+      "changePct": -3.97
      }
     ]
    },
@@ -1864,19 +1864,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "마이크론",
-      "changePct": 11.11
+      "changePct": -3.97
      },
      {
       "name": "샌디스크",
-      "changePct": 4.26
+      "changePct": -8.55
      },
      {
       "name": "웨스턴디지털",
-      "changePct": 5.56
+      "changePct": -5.83
      },
      {
       "name": "씨게이트",
-      "changePct": 4.7
+      "changePct": -6.2
      }
     ]
    },
@@ -1885,19 +1885,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "어플라이드머티리얼즈",
-      "changePct": 3.03
+      "changePct": -8.92
      },
      {
       "name": "램리서치",
-      "changePct": 1.46
+      "changePct": -7.22
      },
      {
       "name": "KLA",
-      "changePct": 2.78
+      "changePct": -5.12
      },
      {
       "name": "ASML",
-      "changePct": -1.53
+      "changePct": -4.75
      }
     ]
    },
@@ -1906,19 +1906,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "델",
-      "changePct": 3.51
+      "changePct": -6.79
      },
      {
       "name": "슈퍼마이크로",
-      "changePct": 6.85
+      "changePct": -6.28
      },
      {
       "name": "아리스타네트웍스",
-      "changePct": 0.71
+      "changePct": -3.55
      },
      {
       "name": "코히런트",
-      "changePct": 4.45
+      "changePct": -0.65
      }
     ]
    },
@@ -1927,19 +1927,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "코어위브",
-      "changePct": 4.61
+      "changePct": -6.41
      },
      {
       "name": "네비우스",
-      "changePct": 8.19
+      "changePct": -9.87
      },
      {
       "name": "아이렌",
-      "changePct": 7.04
+      "changePct": -3.85
      },
      {
       "name": "어플라이드디지털",
-      "changePct": 1.01
+      "changePct": -10.8
      }
     ]
    },
@@ -1948,19 +1948,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "아이온큐",
-      "changePct": 3.61
+      "changePct": -6.68
      },
      {
       "name": "리게티컴퓨팅",
-      "changePct": 3.29
+      "changePct": -5.66
      },
      {
       "name": "디웨이브퀀텀",
-      "changePct": 2.57
+      "changePct": -7.32
      },
      {
       "name": "퀀텀컴퓨팅",
-      "changePct": 6.92
+      "changePct": -5.96
      }
     ]
    },
@@ -1969,23 +1969,23 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "마이크로소프트",
-      "changePct": -3.98
+      "changePct": -3.56
      },
      {
       "name": "알파벳",
-      "changePct": -0.71
+      "changePct": -3.74
      },
      {
       "name": "메타",
-      "changePct": -1.43
+      "changePct": -0.28
      },
      {
       "name": "팔란티어",
-      "changePct": 2.16
+      "changePct": -4.0
      },
      {
       "name": "오라클",
-      "changePct": 2.23
+      "changePct": -2.61
      }
     ]
    },
@@ -1994,11 +1994,11 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "애플",
-      "changePct": -0.5
+      "changePct": -3.08
      },
      {
       "name": "퀄컴",
-      "changePct": 2.72
+      "changePct": -5.6
      }
     ]
    },
@@ -2007,15 +2007,15 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "테슬라",
-      "changePct": -4.3
+      "changePct": -0.33
      },
      {
       "name": "앨버말",
-      "changePct": 2.67
+      "changePct": -4.5
      },
      {
       "name": "리비안",
-      "changePct": -8.7
+      "changePct": 1.85
      }
     ]
    },
@@ -2024,19 +2024,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "GE베르노바",
-      "changePct": 0.26
+      "changePct": -6.71
      },
      {
       "name": "이튼",
-      "changePct": 2.29
+      "changePct": -4.94
      },
      {
       "name": "버티브",
-      "changePct": 3.46
+      "changePct": -7.87
      },
      {
       "name": "콴타서비스",
-      "changePct": 3.1
+      "changePct": -6.52
      }
     ]
    },
@@ -2045,23 +2045,23 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "컨스텔레이션에너지",
-      "changePct": 0.92
+      "changePct": -3.78
      },
      {
       "name": "비스트라",
-      "changePct": 4.57
+      "changePct": -3.96
      },
      {
       "name": "오클로",
-      "changePct": 3.25
+      "changePct": -6.6
      },
      {
       "name": "카메코",
-      "changePct": 0.81
+      "changePct": -5.02
      },
      {
       "name": "뉴스케일파워",
-      "changePct": -4.66
+      "changePct": -9.45
      }
     ]
    },
@@ -2070,19 +2070,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "록히드마틴",
-      "changePct": -0.19
+      "changePct": -0.56
      },
      {
       "name": "RTX",
-      "changePct": 1.0
+      "changePct": -0.44
      },
      {
       "name": "노스롭그루먼",
-      "changePct": -0.3
+      "changePct": 0.32
      },
      {
       "name": "제너럴다이내믹스",
-      "changePct": 0.66
+      "changePct": -0.62
      }
     ]
    },
@@ -2091,19 +2091,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "로켓랩",
-      "changePct": 1.61
+      "changePct": -2.39
      },
      {
       "name": "AST스페이스모바일",
-      "changePct": -0.96
+      "changePct": -7.39
      },
      {
       "name": "플래닛랩스",
-      "changePct": 9.44
+      "changePct": 4.57
      },
      {
       "name": "인튜이티브머신스",
-      "changePct": 2.6
+      "changePct": -3.71
      }
     ]
    },
@@ -2112,15 +2112,15 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "테라다인",
-      "changePct": 3.26
+      "changePct": -7.53
      },
      {
       "name": "심보틱",
-      "changePct": -2.63
+      "changePct": -10.17
      },
      {
       "name": "로크웰오토메이션",
-      "changePct": 1.29
+      "changePct": -3.74
      }
     ]
    },
@@ -2129,19 +2129,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "JP모건",
-      "changePct": 0.37
+      "changePct": -3.04
      },
      {
       "name": "뱅크오브아메리카",
-      "changePct": -0.21
+      "changePct": -2.41
      },
      {
       "name": "웰스파고",
-      "changePct": -0.04
+      "changePct": -3.23
      },
      {
       "name": "씨티그룹",
-      "changePct": -0.71
+      "changePct": -3.16
      }
     ]
    },
@@ -2150,19 +2150,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "골드만삭스",
-      "changePct": 1.24
+      "changePct": -3.13
      },
      {
       "name": "모건스탠리",
-      "changePct": -0.04
+      "changePct": -3.6
      },
      {
       "name": "찰스슈왑",
-      "changePct": -0.81
+      "changePct": -1.02
      },
      {
       "name": "로빈후드",
-      "changePct": 7.16
+      "changePct": -6.93
      }
     ]
    },
@@ -2171,19 +2171,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "코인베이스",
-      "changePct": 8.84
+      "changePct": -6.33
      },
      {
       "name": "스트래티지",
-      "changePct": 8.85
+      "changePct": -8.23
      },
      {
       "name": "마라홀딩스",
-      "changePct": 16.46
+      "changePct": -7.97
      },
      {
       "name": "라이엇플랫폼스",
-      "changePct": 10.09
+      "changePct": -5.67
      }
     ]
    },
@@ -2192,19 +2192,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "넷플릭스",
-      "changePct": 0.81
-     },
-     {
-      "name": "스포티파이",
-      "changePct": 0.3
-     },
-     {
-      "name": "디즈니",
       "changePct": 0.08
      },
      {
+      "name": "스포티파이",
+      "changePct": -1.94
+     },
+     {
+      "name": "디즈니",
+      "changePct": -0.57
+     },
+     {
       "name": "워너뮤직",
-      "changePct": 0.42
+      "changePct": -0.68
      }
     ]
    },
@@ -2213,19 +2213,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "에스티로더",
-      "changePct": -2.4
+      "changePct": -4.61
      },
      {
       "name": "엘프뷰티",
-      "changePct": -0.41
+      "changePct": -7.21
      },
      {
       "name": "울타뷰티",
-      "changePct": -0.68
+      "changePct": -3.25
      },
      {
       "name": "코티",
-      "changePct": -1.36
+      "changePct": -16.82
      }
     ]
    },
@@ -2234,19 +2234,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "GM",
-      "changePct": -0.75
+      "changePct": -1.62
      },
      {
       "name": "포드",
-      "changePct": -2.29
+      "changePct": -0.95
      },
      {
       "name": "도요타",
-      "changePct": -1.15
+      "changePct": -1.16
      },
      {
       "name": "스텔란티스",
-      "changePct": 0.93
+      "changePct": -1.53
      }
     ]
    },
@@ -2255,19 +2255,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "일라이릴리",
-      "changePct": -1.15
+      "changePct": -2.68
      },
      {
       "name": "노보노디스크",
-      "changePct": 1.89
+      "changePct": -2.26
      },
      {
       "name": "암젠",
-      "changePct": 0.17
+      "changePct": -2.13
      },
      {
       "name": "버텍스",
-      "changePct": 0.2
+      "changePct": -3.05
      }
     ]
    },
@@ -2276,19 +2276,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "엑슨모빌",
-      "changePct": 0.35
+      "changePct": -1.41
      },
      {
       "name": "셰브론",
-      "changePct": -0.04
+      "changePct": -1.08
      },
      {
       "name": "코노코필립스",
-      "changePct": -0.46
+      "changePct": -0.68
      },
      {
       "name": "옥시덴탈",
-      "changePct": -0.04
+      "changePct": -2.85
      }
     ]
    },
@@ -2297,19 +2297,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "퍼스트솔라",
-      "changePct": 0.88
+      "changePct": -3.81
      },
      {
       "name": "엔페이즈",
-      "changePct": -0.1
+      "changePct": -4.74
      },
      {
       "name": "넥스트에라에너지",
-      "changePct": -0.56
+      "changePct": -2.92
      },
      {
       "name": "선런",
-      "changePct": 5.82
+      "changePct": -2.06
      }
     ]
    },
@@ -2318,11 +2318,11 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "프리포트맥모란",
-      "changePct": 2.05
+      "changePct": -4.69
      },
      {
       "name": "서던코퍼",
-      "changePct": 2.39
+      "changePct": -5.07
      }
     ]
    },
@@ -2331,15 +2331,15 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "뉴코",
-      "changePct": 0.93
+      "changePct": -4.99
      },
      {
       "name": "스틸다이내믹스",
-      "changePct": 1.32
+      "changePct": -5.43
      },
      {
       "name": "클리블랜드클리프스",
-      "changePct": 2.6
+      "changePct": -5.24
      }
     ]
    },
@@ -2348,19 +2348,19 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "델타항공",
-      "changePct": 3.4
+      "changePct": -2.41
      },
      {
       "name": "유나이티드항공",
-      "changePct": 5.2
+      "changePct": -3.92
      },
      {
       "name": "부킹홀딩스",
-      "changePct": 2.71
+      "changePct": -2.47
      },
      {
       "name": "에어비앤비",
-      "changePct": 2.06
+      "changePct": -2.91
      }
     ]
    },
@@ -2369,11 +2369,11 @@ window.DASH.live = {
     "stocks": [
      {
       "name": "테이크투",
-      "changePct": 1.38
+      "changePct": -6.12
      },
      {
       "name": "로블록스",
-      "changePct": 2.35
+      "changePct": -0.54
      }
     ]
    }
