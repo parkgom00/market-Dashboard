@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-11 06:51",
+ "generatedAt": "2026-12-11 22:21",
  "events": [
   {
    "date": "2026-01-01",
@@ -794,12 +794,6 @@ window.DASH.calendar = {
    "title": "삼성전자 확정실적·컨퍼런스콜 (예정)"
   },
   {
-   "date": "2027-01-27",
-   "type": "earnings",
-   "market": "US",
-   "title": "비자 실적 발표 (예정)"
-  },
-  {
    "date": "2027-01-28",
    "type": "earnings",
    "market": "KR",
@@ -825,40 +819,16 @@ window.DASH.calendar = {
    "time": "02:00"
   },
   {
-   "date": "2027-01-28",
-   "type": "earnings",
-   "market": "US",
-   "title": "마스터카드 실적 발표 (예정)"
-  },
-  {
    "date": "2027-01-29",
    "type": "earnings",
    "market": "KR",
    "title": "LG전자 확정실적·컨퍼런스콜 (예정)"
   },
   {
-   "date": "2027-01-29",
-   "type": "earnings",
-   "market": "US",
-   "title": "KLA 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-01-29",
-   "type": "earnings",
-   "market": "US",
-   "title": "애플 실적 발표 (예정)"
-  },
-  {
    "date": "2027-02-05",
    "type": "earnings",
    "market": "KR",
    "title": "NAVER 실적 발표 (예정)"
-  },
-  {
-   "date": "2027-02-05",
-   "type": "earnings",
-   "market": "US",
-   "title": "아마존 실적 발표 (예정)"
   },
   {
    "date": "2027-02-08",
@@ -3194,7 +3164,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "코스트코 실적 발표",
    "result": [
-    "EPS 예상 $4.87"
+    "EPS 실제 $4.93 (예상 $4.92) · 서프라이즈 0.2%"
    ]
   },
   {
@@ -3301,7 +3271,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "이전 0.3%"
+    "이전 5.0%"
    ]
   },
   {
@@ -3397,7 +3367,10 @@ window.DASH.calendar = {
    "type": "econ",
    "market": "US",
    "title": "미국 신규 실업수당 청구",
-   "time": "21:30"
+   "time": "21:30",
+   "result": [
+    "이전 193K"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -3406,7 +3379,7 @@ window.DASH.calendar = {
    "title": "미국 주택착공",
    "time": "21:30",
    "result": [
-    "이전 1.309M"
+    "이전 9.9%"
    ]
   },
   {
@@ -3427,7 +3400,7 @@ window.DASH.calendar = {
    "time": "11:00",
    "major": true,
    "result": [
-    "이전 1.25%"
+    "예상 1.50% · 이전 1.25%"
    ]
   },
   {
@@ -3549,6 +3522,28 @@ window.DASH.calendar = {
    "result": [
     "이전 49.7"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 무역수지",
+   "time": "08:00"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 수입",
+   "time": "08:00"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 수출",
+   "time": "08:00",
+   "major": true
   },
   {
    "date": "2027-01-12",
@@ -3735,7 +3730,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "일라이릴리 실적 발표",
    "result": [
-    "EPS 예상 $11.09"
+    "EPS 예상 $11.16"
    ]
   },
   {
@@ -3745,6 +3740,51 @@ window.DASH.calendar = {
    "title": "퀄컴 실적 발표",
    "result": [
     "EPS 예상 $1.33"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "earnings",
+   "market": "US",
+   "title": "KLA 실적 발표",
+   "result": [
+    "EPS 예상 $1.44"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "earnings",
+   "market": "US",
+   "title": "마스터카드 실적 발표",
+   "result": [
+    "EPS 예상 $5.09"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "earnings",
+   "market": "US",
+   "title": "비자 실적 발표",
+   "result": [
+    "EPS 예상 $3.63"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "earnings",
+   "market": "US",
+   "title": "아마존 실적 발표",
+   "result": [
+    "EPS 예상 $2.47"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "earnings",
+   "market": "US",
+   "title": "애플 실적 발표",
+   "result": [
+    "EPS 예상 $2.94"
    ]
   }
  ]

@@ -2503,9 +2503,9 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$4.87",
-  "eps": "",
-  "surprise": ""
+  "epsForecast": "$4.92",
+  "eps": "$4.93",
+  "surprise": "0.2"
  },
  {
   "date": "2026-12-10",
@@ -2667,7 +2667,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "0.3%"
+  "previous": "5.0%"
  },
  {
   "date": "2026-12-16",
@@ -2769,7 +2769,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": ""
+  "previous": "193K"
  },
  {
   "date": "2026-12-17",
@@ -2779,7 +2779,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "1.309M"
+  "previous": "9.9%"
  },
  {
   "date": "2026-12-17",
@@ -2809,7 +2809,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
-  "epsForecast": "$37.95",
+  "epsForecast": "$38.01",
   "eps": "",
   "surprise": ""
  },
@@ -2819,7 +2819,7 @@
   "title": "BOJ 금리결정",
   "level": "major",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "1.50%",
   "actual": "",
   "previous": "1.25%"
  },
@@ -2962,6 +2962,36 @@
   "consensus": "",
   "actual": "",
   "previous": "49.7"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "08:00",
+  "title": "한국 무역수지",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
+ },
+ {
+  "date": "2027-01-01",
+  "time": "08:00",
+  "title": "한국 수입",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
+ },
+ {
+  "date": "2027-01-01",
+  "time": "08:00",
+  "title": "한국 수출",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
  },
  {
   "date": "2027-01-12",
@@ -3210,7 +3240,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$11.09",
+  "epsForecast": "$11.16",
   "eps": "",
   "surprise": ""
  },
@@ -3222,6 +3252,61 @@
   "kind": "earnings",
   "note": "",
   "epsForecast": "$1.33",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-04",
+  "time": "",
+  "title": "KLA 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$1.44",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-04",
+  "time": "",
+  "title": "마스터카드 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$5.09",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-04",
+  "time": "",
+  "title": "비자 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$3.63",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-04",
+  "time": "",
+  "title": "아마존 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$2.47",
+  "eps": "",
+  "surprise": ""
+ },
+ {
+  "date": "2027-02-04",
+  "time": "",
+  "title": "애플 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$2.94",
   "eps": "",
   "surprise": ""
  }
