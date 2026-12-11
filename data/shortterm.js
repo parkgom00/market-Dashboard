@@ -1,9 +1,9 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-11 15:30",
+ "asOf": "2026-12-11 15:34",
  "window": "15:20~15:40",
- "status": "전 종목 2423개 중 후보 46개 점검 (기준 일봉 2026-12-09)",
+ "status": "전 종목 2424개 중 후보 47개 점검 (기준 일봉 2026-12-09)",
  "types": [
   {
    "id": "A",
@@ -25,15 +25,15 @@ window.DASH.shortterm = {
       {
        "code": "004310",
        "name": "현대약품",
-       "close": 8170.0,
+       "close": 8220.0,
        "market": "KOSPI",
        "sector": "제약",
        "after": null,
-       "marcap": 2614,
+       "marcap": 2630,
        "prevClose": 8180.0,
-       "changePct": -0.12,
-       "value": 561,
-       "note": "전일 +29.7% 급등 · 오늘 거래량 전일의 32% · 도지(몸통 6%) · 10일선 6,809 / 20일선 6,410 위 마감"
+       "changePct": 0.49,
+       "value": 565,
+       "note": "전일 +29.7% 급등 · 오늘 거래량 전일의 32% · 도지(몸통 11%) · 10일선 6,814 / 20일선 6,412 위 마감"
       },
       {
        "code": "010280",
@@ -51,15 +51,15 @@ window.DASH.shortterm = {
       {
        "code": "488280",
        "name": "에스투더블유",
-       "close": 17260.0,
+       "close": 17290.0,
        "market": "KOSDAQ",
        "sector": "IT서비스",
        "after": null,
-       "marcap": 1870,
+       "marcap": 1874,
        "prevClose": 17310.0,
-       "changePct": -0.29,
-       "value": 203,
-       "note": "전일 +22.9% 급등 · 오늘 거래량 전일의 17% · 도지(몸통 21%) · 10일선 12,804 / 20일선 10,622 위 마감"
+       "changePct": -0.12,
+       "value": 204,
+       "note": "전일 +22.9% 급등 · 오늘 거래량 전일의 18% · 도지(몸통 24%) · 10일선 12,807 / 20일선 10,624 위 마감"
       },
       {
        "code": "264850",
@@ -391,28 +391,26 @@ window.DASH.shortterm = {
   }
  ],
  "diag": {
-  "quotes": 2423,
-  "candidates": 46,
-  "bars": 46,
+  "quotes": 2424,
+  "candidates": 47,
+  "bars": 47,
   "naverBars": 0,
-  "kisBars": 46,
+  "kisBars": 47,
   "a1": {
-   "후보": 40,
+   "후보": 41,
    "분봉지연": 0,
    "사유": {
     "고가에서 멂": 37,
-    "막판 거래량 비중 부족": 3
+    "막판 거래량 비중 부족": 4
    },
-   "수급자료": 40,
+   "수급자료": 41,
    "막판비중_중앙값": 0.014,
    "막판비중_최대": 0.067
   },
   "kis": {
-   "calls": 133,
-   "ok": 132,
-   "err": {
-    "FHKST01010100:EGW00201": 1
-   }
+   "calls": 135,
+   "ok": 135,
+   "err": {}
   }
  },
  "flowConfirmed": false,
