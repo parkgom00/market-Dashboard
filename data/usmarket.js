@@ -47,9 +47,9 @@ window.DASH.usmarket = {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 25.58,
-   "changePct": -2.48,
-   "changeText": "25.58 (-2.48%)"
+   "close": 25.07,
+   "changePct": -4.42,
+   "changeText": "25.07 (-4.42%)"
   },
   {
    "group": "주가지수",
@@ -81,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 105.14,
-   "changePct": -0.5,
-   "changeText": "105.14 (-0.50%)"
+   "close": 105.16,
+   "changePct": -0.48,
+   "changeText": "105.16 (-0.48%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1324.03,
-   "changePct": 0.53,
-   "changeText": "1,324.03 (+0.53%)"
+   "close": 1323.77,
+   "changePct": 0.51,
+   "changeText": "1,323.77 (+0.51%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 161.25,
-   "changePct": 0.1,
-   "changeText": "161.25 (+0.10%)"
+   "close": 161.18,
+   "changePct": 0.05,
+   "changeText": "161.18 (+0.05%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 77.31,
-   "changePct": -5.62,
-   "changeText": "77.31 (-5.62%)"
+   "close": 77.25,
+   "changePct": -5.69,
+   "changeText": "77.25 (-5.69%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 83.5,
-   "changePct": -7.41,
-   "changeText": "83.50 (-7.41%)"
+   "close": 83.31,
+   "changePct": -7.62,
+   "changeText": "83.31 (-7.62%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3757.3,
-   "changePct": 0.31,
-   "changeText": "3,757.30 (+0.31%)"
+   "close": 3760.1,
+   "changePct": 0.38,
+   "changeText": "3,760.10 (+0.38%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.55,
-   "changePct": 1.31,
-   "changeText": "5.55 (+1.31%)"
+   "close": 5.56,
+   "changePct": 1.54,
+   "changeText": "5.56 (+1.54%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 46848.22,
-   "changePct": -0.06,
-   "changeText": "46,848.22 (-0.06%)"
+   "close": 46860.92,
+   "changePct": -0.03,
+   "changeText": "46,860.92 (-0.03%)"
   },
   {
    "group": "원자재·기타",
@@ -1556,7 +1556,7 @@ window.DASH.usmarket = {
     "t": "NVDA",
     "n": "NVIDIA Corporation",
     "s": "기술",
-    "c": 3024.8,
+    "c": 3012.2,
     "p": -5.46
    },
    {
@@ -1668,7 +1668,7 @@ window.DASH.usmarket = {
     "t": "COST",
     "n": "Costco Wholesale Corporation",
     "s": "필수소비재",
-    "c": 472.9,
+    "c": 473.6,
     "p": -1.38
    },
    {
