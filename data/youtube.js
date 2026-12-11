@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-10 19:21",
+ "asOf": "2026-12-11 14:48",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "[#긴급시황]  브로드컴, 메모리 확보에 선급금까지! 삼성전자·SK하이닉스 반등은 이제 시작인가? 한국증시 강세장 기대해도 될까?  | 이주연 대표",
-     "publishedAt": "2026-12-10 18:30",
-     "url": "https://www.youtube.com/watch?v=yF4ZMreqNw0"
+     "title": "[#긴급시황] AI 데이터센터발 돌발 악재에 주가 급락하는 반도체주! 이제는 투자 전략을 바꿔야 할 때인가? | 김태성 본부장",
+     "publishedAt": "2026-12-11 14:30",
+     "url": "https://www.youtube.com/watch?v=XKIOsfaZx4I"
     },
     {
-     "title": "[#긴급인터뷰]  나스닥 선물 급락! 엔비디아 보고서 속 악재가 드러났다… 그런데 한국증시에 역헤드앤숄더가 떴다!ㅣ이진우 소장",
-     "publishedAt": "2026-12-10 17:00",
-     "url": "https://www.youtube.com/watch?v=7lRXuhjwbTw"
+     "title": "브로드컴 호실적에도 무너진 반도체주! AI 버블론보다 더 주목해야 할 바젤Ⅲ의 충격과 소프트뱅크 신용 불안! ㅣ이권희 대표",
+     "publishedAt": "2026-12-11 13:00",
+     "url": "https://www.youtube.com/watch?v=Zcs9_7vW9u8"
     },
     {
-     "title": "[#긴급시황]  매파적 FOMC에도 상승한 코스피!  글로벌 메모리 공매도 2년여 만에 최저치… 이번 상승장은 믿어도 될까? | 박근형 부장",
-     "publishedAt": "2026-12-10 15:38",
-     "url": "https://www.youtube.com/watch?v=QE9MkjL1WjA"
+     "title": "[12월11일 #장시작전] 물가·긴축 우려에 뉴욕증시 급락! 엔비디아 해외 AI칩 공급 방식 대전환, 반도체 산업에 미칠 영향은?",
+     "publishedAt": "2026-12-11 12:17",
+     "url": "https://www.youtube.com/watch?v=ryuMR-MMXu0"
     },
     {
-     "title": "[#긴급시황] 주가누르기방지법의 진짜 수혜주는 지주사가 아니다? 자본시장 대전환 시작! 철강주·이마트에 주목하는 이유 | 오현진 팀장",
-     "publishedAt": "2026-12-10 14:30",
-     "url": "https://www.youtube.com/watch?v=74NdHVlZgQg"
+     "title": "브로드컴 호재에도 삼성전자·SK하이닉스 급락! 도대체 왜 이러나? 코스피 5,100선 지켜낼 수 있을까?   | 이정호 대표",
+     "publishedAt": "2026-12-11 11:16",
+     "url": "https://www.youtube.com/watch?v=24F6vN4mNYo"
     },
     {
-     "title": "미국 반도체주 폭등, 흥분하지 마세요! 외국인 선물·옵션 전략을 보니 오후에 이렇게 (?) 됩니다ㅣ이권희 대표",
-     "publishedAt": "2026-12-10 13:00",
-     "url": "https://www.youtube.com/watch?v=_Z3kzzJ2WJw"
+     "title": "[#찐시황] 동시호가에 1조 원 비차익 매수 들어온 이유? / 증시 상승, 데드캣 바운스인가, 역헤드앤숄더인가? 결국 '여기'에 달렸다!ㅣ황유현 팀장",
+     "publishedAt": "2026-12-10 20:00",
+     "url": "https://www.youtube.com/watch?v=eriZD61N9K8"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석)  대세하락으로 장이 끝나나?",
+     "publishedAt": "2026-12-11 06:22",
+     "url": "https://www.youtube.com/watch?v=8hchsi3u2HI"
+    },
     {
      "title": "(엔비디아,브로드컴) 두거인의 다음 주가 방향은?",
      "publishedAt": "2026-12-10 15:55",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 내일 금리발표가 있겠지만 상승보다는 변동성이 큰장세가 계속된다",
      "publishedAt": "2026-12-09 06:20",
      "url": "https://www.youtube.com/watch?v=4bQjcBr6ccw"
-    },
-    {
-     "title": "(양자,사이버 보안) 어떠한 사이버 보안종목에 투자해야하나?",
-     "publishedAt": "2026-12-08 15:25",
-     "url": "https://www.youtube.com/watch?v=d8FmV9qZrRU"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "연준 금리 인상 이후, 벌어질 '주가 흐름' 전부 분석해 왔습니다",
-     "publishedAt": "2026-12-10 17:22",
-     "url": "https://www.youtube.com/watch?v=mdgDXicMN3Y"
+     "title": "SK최태원이 AI시대 경고한 충격적인 '대기업 미래'",
+     "publishedAt": "2026-12-11 14:00",
+     "url": "https://www.youtube.com/watch?v=uwrTWddYSI8"
     },
     {
-     "title": "외국인이 오늘도 코스피를 판 진짜 이유",
-     "publishedAt": "2026-12-10 16:20",
-     "url": "https://www.youtube.com/watch?v=Oj0B-rLZ8OQ"
+     "title": "현재 미국장이 역대급 폭락한 이유(+엔비디아)",
+     "publishedAt": "2026-12-11 11:47",
+     "url": "https://www.youtube.com/watch?v=AWVSFk1vNgA"
     },
     {
-     "title": "지금 한국정부가 준비중인 2027년 대규모 '장기 프로젝트'",
-     "publishedAt": "2026-12-10 14:07",
-     "url": "https://www.youtube.com/watch?v=o6eeSvyWbAo"
+     "title": "케빈 워시가 '제2의 파월'로 불리고 있는 이유",
+     "publishedAt": "2026-12-10 21:37",
+     "url": "https://www.youtube.com/watch?v=lhwb5H10yjA"
     },
     {
-     "title": "미국 '추가 금리 인상'에도 삼전·닉스가 급등한 이유",
-     "publishedAt": "2026-12-10 11:30",
-     "url": "https://www.youtube.com/watch?v=4EnB4On7V-s"
+     "title": "CES 2027에서 터질 '돈 되는 기술' 5가지, 미리 알려드립니다",
+     "publishedAt": "2026-12-10 21:00",
+     "url": "https://www.youtube.com/watch?v=JPz-ZMcwBhs"
     },
     {
-     "title": "요즘 반도체 못 오르는 대신, 다른 주식들이 오르기 시작한 진짜 이유",
-     "publishedAt": "2026-12-09 22:00",
-     "url": "https://www.youtube.com/watch?v=AUPYjO9joA0"
+     "title": "삼성전자 대신 '삼성SDS'에 돈이 몰리는 진짜 이유",
+     "publishedAt": "2026-12-10 19:22",
+     "url": "https://www.youtube.com/watch?v=3iwoLGqbGK4"
     }
    ]
   },
