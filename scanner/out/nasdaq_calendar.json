@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-10-12",
-  "time": "23:00",
-  "title": "미국 기존주택판매",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "-0.8%",
-  "actual": "1.5%",
-  "previous": "-3.2%"
- },
- {
   "date": "2026-10-13",
   "time": "",
   "title": "JP모건 실적 발표",
@@ -2779,7 +2769,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "9.9%"
+  "previous": "1.309M"
  },
  {
   "date": "2026-12-17",
@@ -2831,7 +2821,7 @@
   "kind": "econ",
   "consensus": "55.7",
   "actual": "",
-  "previous": "51.5"
+  "previous": "55.7"
  },
  {
   "date": "2026-12-22",
