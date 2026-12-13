@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-12 18:12",
+ "generatedAt": "2026-12-13 12:53",
  "events": [
   {
    "date": "2026-01-01",
@@ -1211,53 +1211,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-13",
-   "type": "earnings",
-   "market": "US",
-   "title": "JP모건 실적 발표",
-   "result": [
-    "EPS 실제 $5.75 (예상 $5.94) · 서프라이즈 -3.2%"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "type": "earnings",
-   "market": "US",
-   "title": "골드만삭스 실적 발표",
-   "result": [
-    "EPS 실제 $17.01 (예상 $12.90) · 서프라이즈 31.86%"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "type": "earnings",
-   "market": "US",
-   "title": "유나이티드헬스 실적 발표",
-   "result": [
-    "EPS 실제 $4.69 (예상 $4.12) · 서프라이즈 13.83%"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "type": "econ",
-   "market": "CN",
-   "title": "중국 CPI",
-   "time": "10:30",
-   "result": [
-    "실제 0.2% · 예상 0.3% · 이전 0.4%"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 기존주택판매",
-   "time": "23:00",
-   "result": [
-    "실제 1.5% · 예상 -0.8% · 이전 -3.2%"
-   ]
   },
   {
    "date": "2026-10-14",
@@ -3111,7 +3064,7 @@ window.DASH.calendar = {
    "title": "미국 PPI",
    "time": "21:30",
    "result": [
-    "이전 0.5%"
+    "예상 -0.2% · 이전 0.5%"
    ]
   },
   {
@@ -3121,7 +3074,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "이전 5.0%"
+    "예상 0.2% · 이전 5.0%"
    ]
   },
   {
@@ -3150,7 +3103,7 @@ window.DASH.calendar = {
    "title": "미국 소매판매",
    "time": "21:30",
    "result": [
-    "이전 0.5%"
+    "예상 0.0% · 이전 0.5%"
    ]
   },
   {
@@ -3160,7 +3113,7 @@ window.DASH.calendar = {
    "title": "미국 산업생산",
    "time": "22:15",
    "result": [
-    "이전 1.70%"
+    "예상 0.1% · 이전 1.70%"
    ]
   },
   {
@@ -3170,7 +3123,7 @@ window.DASH.calendar = {
    "title": "S&P글로벌 서비스업 PMI",
    "time": "22:45",
    "result": [
-    "이전 53.8"
+    "예상 54.4 · 이전 53.8"
    ]
   },
   {
@@ -3180,7 +3133,7 @@ window.DASH.calendar = {
    "title": "S&P글로벌 제조업 PMI",
    "time": "22:45",
    "result": [
-    "이전 53.8"
+    "예상 54.0 · 이전 53.8"
    ]
   },
   {
@@ -3199,7 +3152,7 @@ window.DASH.calendar = {
    "title": "미국 건축허가",
    "time": "21:30",
    "result": [
-    "이전 -7.2%"
+    "예상 1.310M · 이전 -7.2%"
    ]
   },
   {
@@ -3209,7 +3162,7 @@ window.DASH.calendar = {
    "title": "미국 수입물가",
    "time": "21:30",
    "result": [
-    "이전 1.1%"
+    "예상 -0.4% · 이전 1.1%"
    ]
   },
   {
@@ -3219,7 +3172,7 @@ window.DASH.calendar = {
    "title": "미국 신규 실업수당 청구",
    "time": "21:30",
    "result": [
-    "이전 193K"
+    "예상 195K · 이전 193K"
    ]
   },
   {
@@ -3229,7 +3182,7 @@ window.DASH.calendar = {
    "title": "미국 주택착공",
    "time": "21:30",
    "result": [
-    "이전 1.309M"
+    "예상 1.260M · 이전 1.309M"
    ]
   },
   {
@@ -3239,7 +3192,7 @@ window.DASH.calendar = {
    "title": "필라델피아 연은지수",
    "time": "21:30",
    "result": [
-    "이전 6.3"
+    "예상 11.8 · 이전 6.3"
    ]
   },
   {

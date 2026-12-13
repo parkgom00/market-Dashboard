@@ -1,58 +1,5 @@
 [
  {
-  "date": "2026-10-13",
-  "time": "",
-  "title": "JP모건 실적 발표",
-  "level": "earnings",
-  "kind": "earnings",
-  "note": "",
-  "epsForecast": "$5.94",
-  "eps": "$5.75",
-  "surprise": "-3.2"
- },
- {
-  "date": "2026-10-13",
-  "time": "",
-  "title": "골드만삭스 실적 발표",
-  "level": "earnings",
-  "kind": "earnings",
-  "note": "",
-  "epsForecast": "$12.90",
-  "eps": "$17.01",
-  "surprise": "31.86"
- },
- {
-  "date": "2026-10-13",
-  "time": "",
-  "title": "유나이티드헬스 실적 발표",
-  "level": "earnings",
-  "kind": "earnings",
-  "note": "",
-  "epsForecast": "$4.12",
-  "eps": "$4.69",
-  "surprise": "13.83"
- },
- {
-  "date": "2026-10-13",
-  "time": "10:30",
-  "title": "중국 CPI",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.3%",
-  "actual": "0.2%",
-  "previous": "0.4%"
- },
- {
-  "date": "2026-10-13",
-  "time": "23:00",
-  "title": "미국 기존주택판매",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "-0.8%",
-  "actual": "1.5%",
-  "previous": "-3.2%"
- },
- {
   "date": "2026-10-14",
   "time": "",
   "title": "ASML 실적 발표",
@@ -2645,7 +2592,7 @@
   "title": "미국 PPI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "-0.2%",
   "actual": "",
   "previous": "0.5%"
  },
@@ -2655,7 +2602,7 @@
   "title": "미국 근원 PPI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "0.2%",
   "actual": "",
   "previous": "5.0%"
  },
@@ -2686,7 +2633,7 @@
   "title": "미국 소매판매",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "0.0%",
   "actual": "",
   "previous": "0.5%"
  },
@@ -2696,7 +2643,7 @@
   "title": "미국 산업생산",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "0.1%",
   "actual": "",
   "previous": "1.70%"
  },
@@ -2706,7 +2653,7 @@
   "title": "S&P글로벌 서비스업 PMI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "54.4",
   "actual": "",
   "previous": "53.8"
  },
@@ -2716,7 +2663,7 @@
   "title": "S&P글로벌 제조업 PMI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "54.0",
   "actual": "",
   "previous": "53.8"
  },
@@ -2737,7 +2684,7 @@
   "title": "미국 건축허가",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "1.310M",
   "actual": "",
   "previous": "-7.2%"
  },
@@ -2747,7 +2694,7 @@
   "title": "미국 수입물가",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "-0.4%",
   "actual": "",
   "previous": "1.1%"
  },
@@ -2757,7 +2704,7 @@
   "title": "미국 신규 실업수당 청구",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "195K",
   "actual": "",
   "previous": "193K"
  },
@@ -2767,7 +2714,7 @@
   "title": "미국 주택착공",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "1.260M",
   "actual": "",
   "previous": "1.309M"
  },
@@ -2777,7 +2724,7 @@
   "title": "필라델피아 연은지수",
   "level": "macro",
   "kind": "econ",
-  "consensus": "",
+  "consensus": "11.8",
   "actual": "",
   "previous": "6.3"
  },
