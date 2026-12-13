@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-13 15:23",
+ "asOf": "2026-12-14 08:44",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월14일 #장시작전]  벼랑 끝에서 살아난 반도체주! 필라델피아 반도체지수 4.2% 급등, 오라클·마이크론 실적이 산타랠리 만들까?",
+     "publishedAt": "2026-12-14 06:22",
+     "url": "https://www.youtube.com/watch?v=_qxPpTTFpgI"
+    },
+    {
+     "title": "CES 이후 터진다! 2027년 한국증시의 새로운 주도주로 떠오를 '이 주식'에 주목하라!ㅣ이영훈 이사",
+     "publishedAt": "2026-12-13 18:00",
+     "url": "https://www.youtube.com/watch?v=rWSBrtQIERk"
+    },
+    {
+     "title": "[#글로벌 인사이트] 삼성전자·SK하이닉스, 이 정도로 급락할 일인가? 메모리 반도체 슈퍼사이클을 위협하는 두 가지 악재의 실체!ㅣ세미콘 리서치 랩 노근창 대표",
+     "publishedAt": "2026-12-13 16:30",
+     "url": "https://www.youtube.com/watch?v=KlVaa41IlSg"
+    },
     {
      "title": "외국인 3조 4천억 투매에도 급감한 대차잔고! 공매도 세력은 이미 하락장의 끝을 보고 있나?ㅣ오로라 투자자문 이지환 대표",
      "publishedAt": "2026-12-13 08:35",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "AI 신용위기 노이즈에 또다시 무너진 증시... 과도한 주가폭락, 다음 주 급반등의 이유가 될까?ㅣ iM증권 서울금융센터 이영훈 이사",
      "publishedAt": "2026-12-12 18:00",
      "url": "https://www.youtube.com/watch?v=4XBU0WXn3qM"
-    },
-    {
-     "title": "[#글로벌인사이트] 네오클라우드 신용 위기설로 폭락한 반도체주..  삼성전자·SK하이닉스에 진짜 위기가 닥친걸까?ㅣ 세미콘 리서치 랩 노근창 대표",
-     "publishedAt": "2026-12-12 16:30",
-     "url": "https://www.youtube.com/watch?v=eddIhJVdrZo"
-    },
-    {
-     "title": "대규모 숏커버링인가, 유동성 위기가 만든 추가 하락인가?  연말 한국증시는 어디로 갈까?  | 이진우 소장",
-     "publishedAt": "2026-12-12 10:30",
-     "url": "https://www.youtube.com/watch?v=gnau__oP07Y"
-    },
-    {
-     "title": "이해할 수 없는 폭락장! 하루 만에 3.4조 원 던진 외국인, 한국증시에 도대체 무슨 일이 생겼나?ㅣ오로라투자자문 이지환 대표",
-     "publishedAt": "2026-12-12 08:30",
-     "url": "https://www.youtube.com/watch?v=fI-8paComr8"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(주간시황) 과연 반도체는 바닥을 찍고 상승중인가?",
+     "publishedAt": "2026-12-13 20:51",
+     "url": "https://www.youtube.com/watch?v=wyV0xvlafAw"
+    },
     {
      "title": "(관심종목) 지금 pick해야 할 종목은?",
      "publishedAt": "2026-12-13 07:59",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(아이온큐,실스큐) 투자논리를 정립하고 장기투자하자!!!",
      "publishedAt": "2026-12-11 15:27",
      "url": "https://www.youtube.com/watch?v=e7mtW9G6Olo"
-    },
-    {
-     "title": "(시황분석)  대세하락으로 장이 끝나나?",
-     "publishedAt": "2026-12-11 06:22",
-     "url": "https://www.youtube.com/watch?v=8hchsi3u2HI"
     }
    ]
   },
