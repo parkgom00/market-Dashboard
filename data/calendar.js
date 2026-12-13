@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-13 12:53",
+ "generatedAt": "2026-12-14 05:55",
  "events": [
   {
    "date": "2026-01-01",
@@ -360,12 +360,7 @@ window.DASH.calendar = {
    "date": "2026-10-14",
    "type": "econ",
    "market": "US",
-   "title": "미국 소비자물가지수(CPI) 발표 · 9월분 (한국시간 저녁)",
-   "time": "21:30",
-   "result": [
-    "미국 CPI: 실제 0.59% · 예상 336.65 · 이전 0.32%",
-    "미국 근원 CPI: 실제 338.90 · 예상 0.2% · 이전 337.77"
-   ]
+   "title": "미국 소비자물가지수(CPI) 발표 · 9월분 (한국시간 저녁)"
   },
   {
    "date": "2026-10-29",
@@ -1211,72 +1206,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-14",
-   "type": "earnings",
-   "market": "US",
-   "title": "ASML 실적 발표",
-   "result": [
-    "EPS 실제 $14.89 (예상 $12.47) · 서프라이즈 19.41%"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "type": "econ",
-   "market": "CN",
-   "title": "중국 CPI",
-   "time": "10:30",
-   "result": [
-    "실제 0.2% · 예상 0.3% · 이전 0.4%"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 PPI",
-   "time": "21:30",
-   "result": [
-    "이전 4.7%"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 근원 PPI",
-   "time": "21:30",
-   "result": [
-    "이전 4.6%"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 소매판매",
-   "time": "21:30",
-   "result": [
-    "이전 1.2%"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 신규 실업수당 청구",
-   "time": "21:30"
-  },
-  {
-   "date": "2026-10-14",
-   "type": "econ",
-   "market": "US",
-   "title": "필라델피아 연은지수",
-   "time": "21:30",
-   "result": [
-    "이전 37.8"
-   ]
   },
   {
    "date": "2026-10-15",
