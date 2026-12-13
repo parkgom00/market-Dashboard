@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-12 23:43",
+ "asOf": "2026-12-13 15:23",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "외국인 3조 4천억 투매에도 급감한 대차잔고! 공매도 세력은 이미 하락장의 끝을 보고 있나?ㅣ오로라 투자자문 이지환 대표",
+     "publishedAt": "2026-12-13 08:35",
+     "url": "https://www.youtube.com/watch?v=WOdAVriYQUs"
+    },
     {
      "title": "AI 신용위기 노이즈에 또다시 무너진 증시... 과도한 주가폭락, 다음 주 급반등의 이유가 될까?ㅣ iM증권 서울금융센터 이영훈 이사",
      "publishedAt": "2026-12-12 18:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "이해할 수 없는 폭락장! 하루 만에 3.4조 원 던진 외국인, 한국증시에 도대체 무슨 일이 생겼나?ㅣ오로라투자자문 이지환 대표",
      "publishedAt": "2026-12-12 08:30",
      "url": "https://www.youtube.com/watch?v=fI-8paComr8"
-    },
-    {
-     "title": "[#찐시황] 금요일마다 급락장...  AI 신용위기 정말 터지나? / 현물 팔고 선물 사는 외국인, 대규모 숏커버링 나온다.ㅣ에스원투자연구소 김동엽 대표",
-     "publishedAt": "2026-12-11 20:00",
-     "url": "https://www.youtube.com/watch?v=kUtRywMRWfc"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(관심종목) 지금 pick해야 할 종목은?",
+     "publishedAt": "2026-12-13 07:59",
+     "url": "https://www.youtube.com/watch?v=lQOQhn8lLD4"
+    },
     {
      "title": "(메타,마이크론,오라클) 가장 강한 종목에 투자하자",
      "publishedAt": "2026-12-12 18:52",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석)  대세하락으로 장이 끝나나?",
      "publishedAt": "2026-12-11 06:22",
      "url": "https://www.youtube.com/watch?v=8hchsi3u2HI"
-    },
-    {
-     "title": "(엔비디아,브로드컴) 두거인의 다음 주가 방향은?",
-     "publishedAt": "2026-12-10 15:55",
-     "url": "https://www.youtube.com/watch?v=FvkQockdRa4"
     }
    ]
   },
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "AI 해킹 시대, 내 은행 계좌 지키는 방법 '4가지'",
+     "publishedAt": "2026-12-13 14:00",
+     "url": "https://www.youtube.com/watch?v=LfwcRU7wI3c"
+    },
+    {
+     "title": "정부가 새롭게 추진중인 '장기투자 법' 정체",
+     "publishedAt": "2026-12-13 12:00",
+     "url": "https://www.youtube.com/watch?v=k8UfRdJWs3w"
+    },
+    {
      "title": "투자자가 꼭 알아야 할 다음주 '투자' 포인트(12.14~12.18)",
      "publishedAt": "2026-12-12 16:53",
      "url": "https://www.youtube.com/watch?v=E5xUm4sagfc"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "12월 12일 지난밤 미국장 증시 어떻게 흘러갔을까?",
      "publishedAt": "2026-12-12 09:40",
      "url": "https://www.youtube.com/watch?v=lHOoqjXXWl0"
-    },
-    {
-     "title": "2027년 코스피 4000부터 9300까지, 증권사 전망 전부 모아왔습니다",
-     "publishedAt": "2026-12-12 08:00",
-     "url": "https://www.youtube.com/watch?v=BUwi3Rf1TDw"
-    },
-    {
-     "title": "앤트로픽, 나스닥100 편입되면 주가가 오를까?",
-     "publishedAt": "2026-12-11 22:00",
-     "url": "https://www.youtube.com/watch?v=k03CtDhjs0A"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "GPT 6.3 의 목표는 숏폼드라마, 유튜버, TV, 넷플릭스 ㄷㄷㄷ",
+     "publishedAt": "2026-12-13 01:10",
+     "url": "https://www.youtube.com/watch?v=_YaMGXBa8HQ"
+    },
     {
      "title": "OpenAI의 역대급 위기",
      "publishedAt": "2026-12-12 17:18",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "존재를 위협받는 비트코인. 역대급 폭락!",
      "publishedAt": "2026-12-05 14:22",
      "url": "https://www.youtube.com/watch?v=Q1ho87CcwVk"
-    },
-    {
-     "title": "나스닥 하락....오픈AI 매출 부진보다 더 큰 문제??",
-     "publishedAt": "2026-12-05 04:59",
-     "url": "https://www.youtube.com/watch?v=kJDeVJR4YQM"
     }
    ]
   },
