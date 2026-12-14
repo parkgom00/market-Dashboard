@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-14 08:44",
+ "asOf": "2026-12-14 22:56",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "[12월14일 #장시작전]  벼랑 끝에서 살아난 반도체주! 필라델피아 반도체지수 4.2% 급등, 오라클·마이크론 실적이 산타랠리 만들까?",
-     "publishedAt": "2026-12-14 06:22",
-     "url": "https://www.youtube.com/watch?v=_qxPpTTFpgI"
+     "title": "[#찐시황] 삼성전자 1조 팔아치운 외국인, 선물은 5,700억 매수! 엇갈린 포지션에 숨겨진 진짜 속셈은? | 이권희 대표",
+     "publishedAt": "2026-12-14 20:00",
+     "url": "https://www.youtube.com/watch?v=bePDtaZxERE"
     },
     {
-     "title": "CES 이후 터진다! 2027년 한국증시의 새로운 주도주로 떠오를 '이 주식'에 주목하라!ㅣ이영훈 이사",
-     "publishedAt": "2026-12-13 18:00",
-     "url": "https://www.youtube.com/watch?v=rWSBrtQIERk"
+     "title": "[#긴급인터뷰] 삼성전자를 팔며 지수를 누르는 외국인? 연말 수익률 게임이 시작됐다! 한국증시에 산타랠리는 올까? | 황유현 팀장",
+     "publishedAt": "2026-12-14 18:15",
+     "url": "https://www.youtube.com/watch?v=xPlaeFRv1zY"
     },
     {
-     "title": "[#글로벌 인사이트] 삼성전자·SK하이닉스, 이 정도로 급락할 일인가? 메모리 반도체 슈퍼사이클을 위협하는 두 가지 악재의 실체!ㅣ세미콘 리서치 랩 노근창 대표",
-     "publishedAt": "2026-12-13 16:30",
-     "url": "https://www.youtube.com/watch?v=KlVaa41IlSg"
+     "title": "[#긴급인터뷰] 삼성전자에 외국인 매도 폭탄! 우리가 모르는 악재가 있나? 그런데 코스닥은 3.7% 급등한 이유! | 유창희 대표",
+     "publishedAt": "2026-12-14 16:30",
+     "url": "https://www.youtube.com/watch?v=2CnAB0EdNCc"
     },
     {
-     "title": "외국인 3조 4천억 투매에도 급감한 대차잔고! 공매도 세력은 이미 하락장의 끝을 보고 있나?ㅣ오로라 투자자문 이지환 대표",
-     "publishedAt": "2026-12-13 08:35",
-     "url": "https://www.youtube.com/watch?v=WOdAVriYQUs"
+     "title": "[#긴급시황]  D램·낸드 수출 단가는 사상 최고인데 주가는 왜 이래? 반도체주 42.6% 급락에 숨겨진 진짜 의미! | 박근형 부장",
+     "publishedAt": "2026-12-14 15:30",
+     "url": "https://www.youtube.com/watch?v=dj52MyBn7TM"
     },
     {
-     "title": "AI 신용위기 노이즈에 또다시 무너진 증시... 과도한 주가폭락, 다음 주 급반등의 이유가 될까?ㅣ iM증권 서울금융센터 이영훈 이사",
-     "publishedAt": "2026-12-12 18:00",
-     "url": "https://www.youtube.com/watch?v=4XBU0WXn3qM"
+     "title": "[#긴급시황] 코스피에서 코스닥으로 돈의 대이동 시작됐나? 지금 투자 전략을 바꿔야 하는 이유! (급등장 ) 김태성 본부장",
+     "publishedAt": "2026-12-14 14:30",
+     "url": "https://www.youtube.com/watch?v=MaMArNjUmqY"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "[월간 안테나] 삼성 인사에서 반도체 주가 반등의 힌트를 찾는다면?",
+     "publishedAt": "2026-12-14 19:00",
+     "url": "https://www.youtube.com/watch?v=lIq9HFbloJ0"
+    },
+    {
      "title": "[몰아보기] 속절없이 밀리는 반도체 주식, 변곡점은?",
      "publishedAt": "2026-12-12 14:00",
      "url": "https://www.youtube.com/watch?v=XQau0iSrQvk"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[아테네] 반도체 사이클이 바뀐 이유? 내년 전망은?",
      "publishedAt": "2026-12-10 19:00",
      "url": "https://www.youtube.com/watch?v=UOiOGotBkrA"
-    },
-    {
-     "title": "[아테네] 무너지는 B2C 시장, AI 서버 메모리에 타격줄까?",
-     "publishedAt": "2026-12-09 19:00",
-     "url": "https://www.youtube.com/watch?v=jbqhgsd--94"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "AI 해킹 시대, 내 은행 계좌 지키는 방법 '4가지'",
-     "publishedAt": "2026-12-13 14:00",
-     "url": "https://www.youtube.com/watch?v=LfwcRU7wI3c"
+     "title": "2027년 1월 1일 오기 전, 꼭 봐야하는 '역대급 수혜주' 정체(+양자)",
+     "publishedAt": "2026-12-14 20:00",
+     "url": "https://www.youtube.com/watch?v=Zm7YPEpIFSI"
     },
     {
-     "title": "정부가 새롭게 추진중인 '장기투자 법' 정체",
-     "publishedAt": "2026-12-13 12:00",
-     "url": "https://www.youtube.com/watch?v=k8UfRdJWs3w"
+     "title": "AI비서 한국 출시 5일차, '온라인 시장' 뒤바뀌기 시작한 이유",
+     "publishedAt": "2026-12-14 19:04",
+     "url": "https://www.youtube.com/watch?v=xB1lWbF_7q8"
     },
     {
-     "title": "투자자가 꼭 알아야 할 다음주 '투자' 포인트(12.14~12.18)",
-     "publishedAt": "2026-12-12 16:53",
-     "url": "https://www.youtube.com/watch?v=E5xUm4sagfc"
+     "title": "\"다음주 미·이 전쟁끝?!\" 방산주 역대급 하락 올까?!",
+     "publishedAt": "2026-12-14 18:30",
+     "url": "https://www.youtube.com/watch?v=T2p96and6CI"
     },
     {
-     "title": "'좋은 산업'과 '좋은 투자'를 반드시 구분해야 하는 이유",
-     "publishedAt": "2026-12-12 13:00",
-     "url": "https://www.youtube.com/watch?v=E-T12aDAcvA"
+     "title": "SK최태원이 말한 반도체 '다음 큰 손님'의 정체",
+     "publishedAt": "2026-12-14 17:30",
+     "url": "https://www.youtube.com/watch?v=g0UT1eO0mUM"
     },
     {
-     "title": "12월 12일 지난밤 미국장 증시 어떻게 흘러갔을까?",
-     "publishedAt": "2026-12-12 09:40",
-     "url": "https://www.youtube.com/watch?v=lHOoqjXXWl0"
+     "title": "5% 폭락했던 코스피가 오늘 반등한 진짜 이유",
+     "publishedAt": "2026-12-14 16:21",
+     "url": "https://www.youtube.com/watch?v=AbcIh1JcFcs"
     }
    ]
   },
@@ -169,6 +169,11 @@ window.DASH.youtube = {
    "handle": "@sosumonkey",
    "videos": [
     {
+     "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
+     "publishedAt": "2026-12-14 22:18",
+     "url": "https://www.youtube.com/watch?v=j20BI5jMd7I"
+    },
+    {
      "title": "빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들",
      "publishedAt": "2026-12-08 20:31",
      "url": "https://www.youtube.com/watch?v=P_W08C0kiOc"
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
      "publishedAt": "2026-12-01 20:58",
      "url": "https://www.youtube.com/watch?v=QA44lGfgc1s"
-    },
-    {
-     "title": "최종 공포 테스트에 팔 사람은 다 팔았다? 조용한 산타랠리 시작될까",
-     "publishedAt": "2026-11-30 21:00",
-     "url": "https://www.youtube.com/watch?v=9L_pZIdg0B0"
     }
    ]
   }
