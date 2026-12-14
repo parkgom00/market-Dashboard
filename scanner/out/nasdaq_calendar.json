@@ -2501,7 +2501,7 @@
   "title": "미국 PPI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "-0.2%",
+  "consensus": "5.9%",
   "actual": "",
   "previous": "0.5%"
  },
@@ -2511,7 +2511,7 @@
   "title": "미국 근원 PPI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "0.2%",
+  "consensus": "5.1%",
   "actual": "",
   "previous": "5.0%"
  },
@@ -2595,7 +2595,7 @@
   "kind": "econ",
   "consensus": "1.310M",
   "actual": "",
-  "previous": "-7.2%"
+  "previous": "1.297M"
  },
  {
   "date": "2026-12-17",
@@ -2625,7 +2625,7 @@
   "kind": "econ",
   "consensus": "1.260M",
   "actual": "",
-  "previous": "1.309M"
+  "previous": "9.9%"
  },
  {
   "date": "2026-12-17",
@@ -2680,6 +2680,16 @@
   "previous": "55.7"
  },
  {
+  "date": "2026-12-19",
+  "time": "00:38",
+  "title": "BOJ 금리결정",
+  "level": "major",
+  "kind": "econ",
+  "consensus": "1.50%",
+  "actual": "",
+  "previous": "1.25%"
+ },
+ {
   "date": "2026-12-22",
   "time": "05:00",
   "title": "한국 PPI",
@@ -2708,6 +2718,16 @@
   "consensus": "",
   "actual": "",
   "previous": "103.3"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "21:00",
+  "title": "미국 건축허가",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "-7.2%"
  },
  {
   "date": "2026-12-23",
@@ -2758,6 +2778,16 @@
   "consensus": "",
   "actual": "",
   "previous": "103.1"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "21:30",
+  "title": "미국 신규 실업수당 청구",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": ""
  },
  {
   "date": "2026-12-28",
@@ -2838,6 +2868,26 @@
   "consensus": "",
   "actual": "",
   "previous": ""
+ },
+ {
+  "date": "2027-01-04",
+  "time": "08:30",
+  "title": "한국 제조업 PMI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "52.4"
+ },
+ {
+  "date": "2027-01-04",
+  "time": "09:45",
+  "title": "중국 제조업 PMI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "51.6"
  },
  {
   "date": "2027-01-12",

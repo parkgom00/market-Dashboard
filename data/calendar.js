@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-14 05:55",
+ "generatedAt": "2026-12-14 21:08",
  "events": [
   {
    "date": "2026-01-01",
@@ -2993,7 +2993,7 @@ window.DASH.calendar = {
    "title": "미국 PPI",
    "time": "21:30",
    "result": [
-    "예상 -0.2% · 이전 0.5%"
+    "예상 5.9% · 이전 0.5%"
    ]
   },
   {
@@ -3003,7 +3003,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "예상 0.2% · 이전 5.0%"
+    "예상 5.1% · 이전 5.0%"
    ]
   },
   {
@@ -3081,7 +3081,7 @@ window.DASH.calendar = {
    "title": "미국 건축허가",
    "time": "21:30",
    "result": [
-    "예상 1.310M · 이전 -7.2%"
+    "예상 1.310M · 이전 1.297M"
    ]
   },
   {
@@ -3111,7 +3111,7 @@ window.DASH.calendar = {
    "title": "미국 주택착공",
    "time": "21:30",
    "result": [
-    "예상 1.260M · 이전 1.309M"
+    "예상 1.260M · 이전 9.9%"
    ]
   },
   {
@@ -3143,6 +3143,17 @@ window.DASH.calendar = {
    "time": "23:00",
    "result": [
     "예상 55.7 · 이전 55.7"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "type": "econ",
+   "market": "JP",
+   "title": "BOJ 금리결정",
+   "time": "00:38",
+   "major": true,
+   "result": [
+    "예상 1.50% · 이전 1.25%"
    ]
   },
   {
@@ -3179,6 +3190,16 @@ window.DASH.calendar = {
    "date": "2026-12-23",
    "type": "econ",
    "market": "US",
+   "title": "미국 건축허가",
+   "time": "21:00",
+   "result": [
+    "이전 -7.2%"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "type": "econ",
+   "market": "US",
    "title": "미국 내구재 주문",
    "time": "21:30",
    "result": [
@@ -3204,6 +3225,13 @@ window.DASH.calendar = {
    "result": [
     "이전 103.1"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "type": "econ",
+   "market": "US",
+   "title": "미국 신규 실업수당 청구",
+   "time": "21:30"
   },
   {
    "date": "2026-12-28",
@@ -3276,6 +3304,26 @@ window.DASH.calendar = {
    "title": "한국 수출",
    "time": "08:00",
    "major": true
+  },
+  {
+   "date": "2027-01-04",
+   "type": "econ",
+   "market": "KR",
+   "title": "한국 제조업 PMI",
+   "time": "08:30",
+   "result": [
+    "이전 52.4"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "type": "econ",
+   "market": "CN",
+   "title": "중국 제조업 PMI",
+   "time": "09:45",
+   "result": [
+    "이전 51.6"
+   ]
   },
   {
    "date": "2027-01-12",
