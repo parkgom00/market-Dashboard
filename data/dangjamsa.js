@@ -42,5 +42,5 @@ window.DASH.dangjamsa = {
  "title": "[🔴12/14 #당잠사] 기술주 반발 매수 속 나스닥·필라델피아반도체 상승ㅣ트럼프, 임시예산안 서명ㅣ네오클라우드 이틀째 하락ㅣ국제유가, 4개월래 최저ㅣ#엔비디아 #구글 #앤트로픽",
  "url": "https://www.youtube.com/watch?v=qP1Sh3WOEg0",
  "length": 3039,
- "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: 네트워크: The read operation timed out | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 This model is currently experiencing h"
+ "status": "요약 실패 (다음 실행에 재시도 2/6): 시간 예산 소진: gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.8-flash: 네트워크: The read operation timed out"
 };
