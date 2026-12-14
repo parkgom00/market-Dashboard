@@ -1,11 +1,6 @@
 // 자동 생성 파일 (scanner/dangjamsa.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.dangjamsa = {
- "tryDate": "2026-12-11",
- "videoId": "RqCXUpZJNQA",
- "title": "[🔴12/11 #당잠사]엔스케일, 데이터센터 공사 중단…AI 인프라 자금 조달 우려 확산ㅣ美 11월 CPI 전년비3.7%↑ㅣ머스크“AI 부채 위기”ㅣ#엔비디아 #브로드컴 #엔스케일",
- "url": "https://www.youtube.com/watch?v=RqCXUpZJNQA",
- "length": 3248,
  "forDate": "2026-12-11",
  "headline": "뉴욕증시는 엔스케일의 데이터센터 공사 중단 소식 등으로 인한 AI 데이터센터 자금난 우려와 고금리 불안 속에 일제히 급락 마감했다.",
  "parts": [
@@ -39,9 +34,13 @@ window.DASH.dangjamsa = {
    ]
   }
  ],
+ "generatedAt": "2026-12-11 20:54",
  "sumTitle": "[🔴12/11 #당잠사]엔스케일, 데이터센터 공사 중단…AI 인프라 자금 조달 우려 확산ㅣ美 11월 CPI 전년비3.7%↑ㅣ머스크“AI 부채 위기”ㅣ#엔비디아 #브로드컴 #엔스케일",
  "sumUrl": "https://www.youtube.com/watch?v=RqCXUpZJNQA",
- "generatedAt": "2026-12-11 20:54",
- "model": "gemini-3.8-flash",
- "status": ""
+ "tryDate": "2026-12-14",
+ "videoId": "qP1Sh3WOEg0",
+ "title": "[🔴12/14 #당잠사] 기술주 반발 매수 속 나스닥·필라델피아반도체 상승ㅣ트럼프, 임시예산안 서명ㅣ네오클라우드 이틀째 하락ㅣ국제유가, 4개월래 최저ㅣ#엔비디아 #구글 #앤트로픽",
+ "url": "https://www.youtube.com/watch?v=qP1Sh3WOEg0",
+ "length": 3039,
+ "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: 네트워크: The read operation timed out | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 This model is currently experiencing h"
 };
