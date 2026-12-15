@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-14 21:08",
+ "generatedAt": "2026-12-15 19:02",
  "events": [
   {
    "date": "2026-01-01",
@@ -1206,126 +1206,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-15",
-   "type": "earnings",
-   "market": "US",
-   "title": "TSMC 실적 발표",
-   "result": [
-    "EPS 실제 $4.60 (예상 $4.45) · 서프라이즈 3.37%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 실업률",
-   "time": "08:00",
-   "result": [
-    "이전 2.7%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 무역수지",
-   "time": "09:00",
-   "result": [
-    "실제 49.97B · 예상 49.85B · 이전 34.79B"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 수입",
-   "time": "09:00",
-   "result": [
-    "실제 26.0% · 예상 26.0% · 이전 22.4%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 수출",
-   "time": "09:00",
-   "major": true,
-   "result": [
-    "실제 83.7% · 예상 83.5% · 이전 68.7%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 PPI",
-   "time": "21:30",
-   "result": [
-    "실제 0.5% · 예상 5.3% · 이전 0.3%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 근원 PPI",
-   "time": "21:30",
-   "result": [
-    "실제 5.0% · 예상 4.4% · 이전 4.8%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 소매판매",
-   "time": "21:30",
-   "result": [
-    "실제 0.2% · 예상 0.3% · 이전 1.1%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 수입물가",
-   "time": "21:30",
-   "result": [
-    "실제 8.1% · 예상 0.9% · 이전 7.0%"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 신규 실업수당 청구",
-   "time": "21:30",
-   "result": [
-    "실제 199K · 예상 199K · 이전 198K"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "필라델피아 연은지수",
-   "time": "21:30",
-   "result": [
-    "실제 20.9 · 예상 28.2 · 이전 37.8"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 산업생산",
-   "time": "22:15",
-   "result": [
-    "실제 2.25% · 예상 0.4% · 이전 1.62%"
-   ]
   },
   {
    "date": "2026-10-16",
@@ -2962,7 +2842,7 @@ window.DASH.calendar = {
    "title": "한국 무역수지",
    "time": "08:00",
    "result": [
-    "예상 48.61B · 이전 48.61B"
+    "실제 48.65B · 예상 48.61B · 이전 42.63B"
    ]
   },
   {
@@ -2972,7 +2852,7 @@ window.DASH.calendar = {
    "title": "한국 수입",
    "time": "08:00",
    "result": [
-    "예상 42.4% · 이전 42.4%"
+    "실제 42.4% · 예상 42.4% · 이전 36.0%"
    ]
   },
   {
@@ -2983,7 +2863,7 @@ window.DASH.calendar = {
    "time": "08:00",
    "major": true,
    "result": [
-    "예상 100.2% · 이전 100.2%"
+    "실제 100.3% · 예상 100.2% · 이전 93.9%"
    ]
   },
   {
@@ -3288,14 +3168,20 @@ window.DASH.calendar = {
    "type": "econ",
    "market": "KR",
    "title": "한국 무역수지",
-   "time": "08:00"
+   "time": "08:00",
+   "result": [
+    "이전 48.65B"
+   ]
   },
   {
    "date": "2027-01-01",
    "type": "econ",
    "market": "KR",
    "title": "한국 수입",
-   "time": "08:00"
+   "time": "08:00",
+   "result": [
+    "이전 42.4%"
+   ]
   },
   {
    "date": "2027-01-01",
@@ -3303,7 +3189,10 @@ window.DASH.calendar = {
    "market": "KR",
    "title": "한국 수출",
    "time": "08:00",
-   "major": true
+   "major": true,
+   "result": [
+    "이전 100.3%"
+   ]
   },
   {
    "date": "2027-01-04",
@@ -3323,6 +3212,16 @@ window.DASH.calendar = {
    "time": "09:45",
    "result": [
     "이전 51.6"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "type": "econ",
+   "market": "US",
+   "title": "S&P글로벌 제조업 PMI",
+   "time": "22:45",
+   "result": [
+    "이전 53.8"
    ]
   },
   {

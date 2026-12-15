@@ -1,126 +1,5 @@
 [
  {
-  "date": "2026-10-15",
-  "time": "",
-  "title": "TSMC 실적 발표",
-  "level": "earnings",
-  "kind": "earnings",
-  "note": "",
-  "epsForecast": "$4.45",
-  "eps": "$4.60",
-  "surprise": "3.37"
- },
- {
-  "date": "2026-10-15",
-  "time": "08:00",
-  "title": "한국 실업률",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "",
-  "previous": "2.7%"
- },
- {
-  "date": "2026-10-15",
-  "time": "09:00",
-  "title": "한국 무역수지",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "49.85B",
-  "actual": "49.97B",
-  "previous": "34.79B"
- },
- {
-  "date": "2026-10-15",
-  "time": "09:00",
-  "title": "한국 수입",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "26.0%",
-  "actual": "26.0%",
-  "previous": "22.4%"
- },
- {
-  "date": "2026-10-15",
-  "time": "09:00",
-  "title": "한국 수출",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "83.5%",
-  "actual": "83.7%",
-  "previous": "68.7%"
- },
- {
-  "date": "2026-10-15",
-  "time": "21:30",
-  "title": "미국 PPI",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "5.3%",
-  "actual": "0.5%",
-  "previous": "0.3%"
- },
- {
-  "date": "2026-10-15",
-  "time": "21:30",
-  "title": "미국 근원 PPI",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "4.4%",
-  "actual": "5.0%",
-  "previous": "4.8%"
- },
- {
-  "date": "2026-10-15",
-  "time": "21:30",
-  "title": "미국 소매판매",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.3%",
-  "actual": "0.2%",
-  "previous": "1.1%"
- },
- {
-  "date": "2026-10-15",
-  "time": "21:30",
-  "title": "미국 수입물가",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.9%",
-  "actual": "8.1%",
-  "previous": "7.0%"
- },
- {
-  "date": "2026-10-15",
-  "time": "21:30",
-  "title": "미국 신규 실업수당 청구",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "199K",
-  "actual": "199K",
-  "previous": "198K"
- },
- {
-  "date": "2026-10-15",
-  "time": "21:30",
-  "title": "필라델피아 연은지수",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "28.2",
-  "actual": "20.9",
-  "previous": "37.8"
- },
- {
-  "date": "2026-10-15",
-  "time": "22:15",
-  "title": "미국 산업생산",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.4%",
-  "actual": "2.25%",
-  "previous": "1.62%"
- },
- {
   "date": "2026-10-16",
   "time": "08:00",
   "title": "한국 실업률",
@@ -2452,7 +2331,7 @@
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
   "epsForecast": "$1.56",
-  "eps": "",
+  "eps": "$1.95",
   "surprise": ""
  },
  {
@@ -2472,8 +2351,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "48.61B",
-  "actual": "",
-  "previous": "48.61B"
+  "actual": "48.65B",
+  "previous": "42.63B"
  },
  {
   "date": "2026-12-15",
@@ -2482,8 +2361,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "42.4%",
-  "actual": "",
-  "previous": "42.4%"
+  "actual": "42.4%",
+  "previous": "36.0%"
  },
  {
   "date": "2026-12-15",
@@ -2492,8 +2371,8 @@
   "level": "major",
   "kind": "econ",
   "consensus": "100.2%",
-  "actual": "",
-  "previous": "100.2%"
+  "actual": "100.3%",
+  "previous": "93.9%"
  },
  {
   "date": "2026-12-15",
@@ -2847,7 +2726,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": ""
+  "previous": "48.65B"
  },
  {
   "date": "2027-01-01",
@@ -2857,7 +2736,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": ""
+  "previous": "42.4%"
  },
  {
   "date": "2027-01-01",
@@ -2867,7 +2746,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": ""
+  "previous": "100.3%"
  },
  {
   "date": "2027-01-04",
@@ -2888,6 +2767,16 @@
   "consensus": "",
   "actual": "",
   "previous": "51.6"
+ },
+ {
+  "date": "2027-01-04",
+  "time": "22:45",
+  "title": "S&P글로벌 제조업 PMI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "53.8"
  },
  {
   "date": "2027-01-12",
