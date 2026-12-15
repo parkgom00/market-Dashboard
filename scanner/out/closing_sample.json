@@ -92,11 +92,11 @@
   },
   {
    "localDateTime": "20261215151900",
-   "currentPrice": 171400.0,
+   "currentPrice": 171300.0,
    "openPrice": 171300.0,
    "highPrice": 171400.0,
-   "lowPrice": 171300.0,
-   "accumulatedTradingVolume": 385
+   "lowPrice": 171200.0,
+   "accumulatedTradingVolume": 53612
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "32543",
+    "rcnt": "32585",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "112522",
+    "rcnt": "112531",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "118164",
+    "rcnt": "118171",
     "wdt": "20261030"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,151,000",
-    "compareToPreviousClosePrice": "-40,000",
+    "closePrice": "1,150,000",
+    "compareToPreviousClosePrice": "-41,000",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-3.36",
+    "fluctuationsRatio": "-3.44",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "813,525,756",
+    "marketValue": "812,818,956",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
