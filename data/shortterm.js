@@ -1,9 +1,9 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-15 15:53",
+ "asOf": "2026-12-15 16:34",
  "window": "15:20~15:40",
- "status": "전 종목 2425개 중 후보 106개 점검 (기준 일봉 2026-12-09)",
+ "status": "전 종목 2424개 중 후보 109개 점검 (기준 일봉 2026-12-09)",
  "types": [
   {
    "id": "A",
@@ -39,13 +39,13 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "기계",
        "after": {
-        "price": 609000.0,
-        "pct": 7.98
+        "price": 612000.0,
+        "pct": 8.51
        },
-       "marcap": 118145,
+       "marcap": 118727,
        "prevClose": 564000.0,
        "changePct": 7.98,
-       "value": 1549,
+       "value": 1595,
        "note": "고가 마감권(고가 대비 0.16% 아래) · 막판 20분 거래량 비중 13% · 수급 자료 확인 전"
       },
       {
@@ -55,10 +55,10 @@ window.DASH.shortterm = {
        "market": "KOSPI",
        "sector": "조선",
        "after": {
-        "price": 209000.0,
-        "pct": 5.61
+        "price": 208500.0,
+        "pct": 5.36
        },
-       "marcap": 93702,
+       "marcap": 93478,
        "prevClose": 197900.0,
        "changePct": 5.61,
        "value": 251,
@@ -77,7 +77,7 @@ window.DASH.shortterm = {
        "marcap": 3782,
        "prevClose": 33550.0,
        "changePct": 6.71,
-       "value": 54,
+       "value": 55,
        "note": "고가 마감권(고가 대비 0.00% 아래) · 막판 20분 거래량 비중 10% · 수급 자료 확인 전"
       }
      ]
@@ -94,13 +94,13 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "전자장비와기기",
        "after": {
-        "price": 6780.0,
-        "pct": -1.02
+        "price": 6840.0,
+        "pct": -0.15
        },
-       "marcap": 2054,
+       "marcap": 2072,
        "prevClose": 6850.0,
        "changePct": -1.02,
-       "value": 78,
+       "value": 80,
        "note": "전일 +20.6% 급등 · 오늘 거래량 전일의 6% · 도지(몸통 19%) · 10일선 5,983 / 20일선 5,338 위 마감"
       }
      ]
@@ -117,14 +117,14 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "IT서비스",
        "after": {
-        "price": 35350.0,
-        "pct": 29.96
+        "price": 35250.0,
+        "pct": 29.6
        },
-       "marcap": 3567,
+       "marcap": 3557,
        "prevClose": 27200.0,
        "changePct": 29.96,
-       "value": 809,
-       "note": "바닥권(250일 범위 하단 34%) · 거래대금 809억(20일 평균의 53.0배) · 장대양봉(+25.8%) · 240일선 25,760, 480일선 26,852 돌파"
+       "value": 823,
+       "note": "바닥권(250일 범위 하단 34%) · 거래대금 823억(20일 평균의 53.9배) · 장대양봉(+25.8%) · 240일선 25,760, 480일선 26,852 돌파"
       }
      ]
     }
@@ -423,22 +423,23 @@ window.DASH.shortterm = {
   }
  ],
  "diag": {
-  "quotes": 2425,
-  "candidates": 106,
-  "bars": 106,
-  "naverBars": 106,
+  "quotes": 2424,
+  "candidates": 109,
+  "bars": 109,
+  "naverBars": 109,
   "kisBars": 0,
   "a1": {
-   "후보": 102,
+   "후보": 105,
    "분봉지연": 0,
    "사유": {
-    "고가에서 멂": 80,
+    "고가에서 멂": 75,
     "ok(수급 자료 없음)": 4,
-    "막판 거래량 비중 부족": 18
+    "등락률·거래대금 미달": 7,
+    "막판 거래량 비중 부족": 19
    },
    "수급자료": 0,
    "막판비중_중앙값": 0.041,
-   "막판비중_최대": 0.184
+   "막판비중_최대": 0.17
   }
  },
  "flowConfirmed": false,
