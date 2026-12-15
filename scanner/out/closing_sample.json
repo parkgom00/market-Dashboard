@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "33278",
+    "rcnt": "33917",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "112636",
+    "rcnt": "112722",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "118309",
+    "rcnt": "118409",
     "wdt": "20261030"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,162,000",
-    "compareToPreviousClosePrice": "-29,000",
+    "closePrice": "1,158,000",
+    "compareToPreviousClosePrice": "-33,000",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-2.43",
+    "fluctuationsRatio": "-2.77",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "821,300,546",
+    "marketValue": "818,473,349",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "679,000",
-    "compareToPreviousClosePrice": "-8,000",
+    "closePrice": "676,000",
+    "compareToPreviousClosePrice": "-11,000",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-1.16",
+    "fluctuationsRatio": "-1.60",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "89,576,394",
+    "marketValue": "89,180,622",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -298,17 +298,17 @@
     "reutersCode": "042700",
     "stockName": "한미반도체",
     "sosok": "0",
-    "closePrice": "162,700",
-    "compareToPreviousClosePrice": "-2,200",
+    "closePrice": "162,500",
+    "compareToPreviousClosePrice": "-2,400",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-1.33",
+    "fluctuationsRatio": "-1.46",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "15,507,294",
+    "marketValue": "15,488,232",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {

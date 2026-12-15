@@ -1,9 +1,9 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-15 16:34",
+ "asOf": "2026-12-15 17:54",
  "window": "15:20~15:40",
- "status": "전 종목 2424개 중 후보 109개 점검 (기준 일봉 2026-12-09)",
+ "status": "전 종목 2422개 중 후보 112개 점검 (기준 일봉 2026-12-09)",
  "types": [
   {
    "id": "A",
@@ -39,13 +39,13 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "기계",
        "after": {
-        "price": 612000.0,
-        "pct": 8.51
+        "price": 609000.0,
+        "pct": 7.98
        },
-       "marcap": 118727,
+       "marcap": 118145,
        "prevClose": 564000.0,
        "changePct": 7.98,
-       "value": 1595,
+       "value": 1638,
        "note": "고가 마감권(고가 대비 0.16% 아래) · 막판 20분 거래량 비중 13% · 수급 자료 확인 전"
       },
       {
@@ -55,13 +55,13 @@ window.DASH.shortterm = {
        "market": "KOSPI",
        "sector": "조선",
        "after": {
-        "price": 208500.0,
-        "pct": 5.36
+        "price": 209000.0,
+        "pct": 5.61
        },
-       "marcap": 93478,
+       "marcap": 93702,
        "prevClose": 197900.0,
        "changePct": 5.61,
-       "value": 251,
+       "value": 252,
        "note": "고가 마감권(고가 대비 0.48% 아래) · 막판 20분 거래량 비중 11% · 수급 자료 확인 전"
       },
       {
@@ -71,13 +71,13 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "반도체와반도체장비",
        "after": {
-        "price": 35800.0,
-        "pct": 6.71
+        "price": 35750.0,
+        "pct": 6.56
        },
-       "marcap": 3782,
+       "marcap": 3777,
        "prevClose": 33550.0,
        "changePct": 6.71,
-       "value": 55,
+       "value": 56,
        "note": "고가 마감권(고가 대비 0.00% 아래) · 막판 20분 거래량 비중 10% · 수급 자료 확인 전"
       }
      ]
@@ -94,14 +94,30 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "전자장비와기기",
        "after": {
-        "price": 6840.0,
-        "pct": -0.15
+        "price": 6860.0,
+        "pct": 0.15
        },
-       "marcap": 2072,
+       "marcap": 2078,
        "prevClose": 6850.0,
        "changePct": -1.02,
-       "value": 80,
-       "note": "전일 +20.6% 급등 · 오늘 거래량 전일의 6% · 도지(몸통 19%) · 10일선 5,983 / 20일선 5,338 위 마감"
+       "value": 84,
+       "note": "전일 +20.6% 급등 · 오늘 거래량 전일의 7% · 도지(몸통 19%) · 10일선 5,983 / 20일선 5,338 위 마감"
+      },
+      {
+       "code": "475400",
+       "name": "씨메스로보틱스",
+       "close": 27850.0,
+       "market": "KOSDAQ",
+       "sector": "기계",
+       "after": {
+        "price": 27900.0,
+        "pct": 1.82
+       },
+       "marcap": 3294,
+       "prevClose": 27400.0,
+       "changePct": 1.64,
+       "value": 51,
+       "note": "전일 +13.2% 급등 · 오늘 거래량 전일의 36% · 도지(몸통 11%) · 10일선 22,842 / 20일선 19,276 위 마감"
       }
      ]
     },
@@ -117,14 +133,14 @@ window.DASH.shortterm = {
        "market": "KOSDAQ",
        "sector": "IT서비스",
        "after": {
-        "price": 35250.0,
-        "pct": 29.6
+        "price": 35350.0,
+        "pct": 29.96
        },
-       "marcap": 3557,
+       "marcap": 3567,
        "prevClose": 27200.0,
        "changePct": 29.96,
-       "value": 823,
-       "note": "바닥권(250일 범위 하단 34%) · 거래대금 823억(20일 평균의 53.9배) · 장대양봉(+25.8%) · 240일선 25,760, 480일선 26,852 돌파"
+       "value": 861,
+       "note": "바닥권(250일 범위 하단 34%) · 거래대금 861억(20일 평균의 56.4배) · 장대양봉(+25.8%) · 240일선 25,760, 480일선 26,852 돌파"
       }
      ]
     }
@@ -423,23 +439,23 @@ window.DASH.shortterm = {
   }
  ],
  "diag": {
-  "quotes": 2424,
-  "candidates": 109,
-  "bars": 109,
-  "naverBars": 109,
+  "quotes": 2422,
+  "candidates": 112,
+  "bars": 112,
+  "naverBars": 112,
   "kisBars": 0,
   "a1": {
-   "후보": 105,
+   "후보": 107,
    "분봉지연": 0,
    "사유": {
-    "고가에서 멂": 75,
+    "고가에서 멂": 77,
     "ok(수급 자료 없음)": 4,
     "등락률·거래대금 미달": 7,
     "막판 거래량 비중 부족": 19
    },
    "수급자료": 0,
-   "막판비중_중앙값": 0.041,
-   "막판비중_최대": 0.17
+   "막판비중_중앙값": 0.04,
+   "막판비중_최대": 0.184
   }
  },
  "flowConfirmed": false,
