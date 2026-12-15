@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-15 15:40",
+ "asOf": "2026-12-15 15:45",
  "window": "15:20~15:40",
  "status": "전 종목 2425개 중 후보 106개 점검 (기준 일봉 2026-12-09)",
  "types": [
@@ -369,10 +369,10 @@ window.DASH.shortterm = {
    "막판비중_최대": 0.156
   },
   "kis": {
-   "calls": 316,
+   "calls": 315,
    "ok": 314,
    "err": {
-    "FHKST03010200:EGW00201": 2
+    "FHKST01010100:EGW00201": 1
    }
   }
  },
