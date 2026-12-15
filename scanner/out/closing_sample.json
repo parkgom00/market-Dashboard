@@ -67,15 +67,23 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261215154200",
+   "localDateTime": "20261215154500",
    "currentPrice": 171700.0,
    "openPrice": 171700.0,
    "highPrice": 171700.0,
    "lowPrice": 171700.0,
-   "accumulatedTradingVolume": 394
+   "accumulatedTradingVolume": 29
   },
   {
-   "localDateTime": "20261215154300",
+   "localDateTime": "20261215154600",
+   "currentPrice": 171700.0,
+   "openPrice": 171700.0,
+   "highPrice": 171700.0,
+   "lowPrice": 171700.0,
+   "accumulatedTradingVolume": 5
+  },
+  {
+   "localDateTime": "20261215154700",
    "currentPrice": 171700.0,
    "openPrice": 171700.0,
    "highPrice": 171700.0,
@@ -83,20 +91,12 @@
    "accumulatedTradingVolume": 1
   },
   {
-   "localDateTime": "20261215154400",
+   "localDateTime": "20261215154900",
    "currentPrice": 171700.0,
    "openPrice": 171700.0,
    "highPrice": 171700.0,
    "lowPrice": 171700.0,
-   "accumulatedTradingVolume": 2
-  },
-  {
-   "localDateTime": "20261215154500",
-   "currentPrice": 171700.0,
-   "openPrice": 171700.0,
-   "highPrice": 171700.0,
-   "lowPrice": 171700.0,
-   "accumulatedTradingVolume": 29
+   "accumulatedTradingVolume": 5776
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "32819",
+    "rcnt": "32858",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "112570",
+    "rcnt": "112575",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "118232",
+    "rcnt": "118236",
     "wdt": "20261030"
    }
   ],
