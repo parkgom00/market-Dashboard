@@ -67,36 +67,36 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261215151200",
-   "currentPrice": 171200.0,
-   "openPrice": 171000.0,
-   "highPrice": 171200.0,
-   "lowPrice": 170900.0,
-   "accumulatedTradingVolume": 60438
+   "localDateTime": "20261215151600",
+   "currentPrice": 171400.0,
+   "openPrice": 171300.0,
+   "highPrice": 171500.0,
+   "lowPrice": 171300.0,
+   "accumulatedTradingVolume": 61260
   },
   {
-   "localDateTime": "20261215151300",
-   "currentPrice": 171200.0,
-   "openPrice": 171100.0,
-   "highPrice": 171300.0,
-   "lowPrice": 171000.0,
-   "accumulatedTradingVolume": 64225
+   "localDateTime": "20261215151700",
+   "currentPrice": 171300.0,
+   "openPrice": 171350.0,
+   "highPrice": 171400.0,
+   "lowPrice": 171200.0,
+   "accumulatedTradingVolume": 58610
   },
   {
-   "localDateTime": "20261215151400",
-   "currentPrice": 171100.0,
-   "openPrice": 171200.0,
-   "highPrice": 171200.0,
-   "lowPrice": 171000.0,
-   "accumulatedTradingVolume": 52268
+   "localDateTime": "20261215151800",
+   "currentPrice": 171400.0,
+   "openPrice": 171300.0,
+   "highPrice": 171400.0,
+   "lowPrice": 171200.0,
+   "accumulatedTradingVolume": 46130
   },
   {
-   "localDateTime": "20261215151500",
-   "currentPrice": 171100.0,
-   "openPrice": 171100.0,
-   "highPrice": 171200.0,
-   "lowPrice": 171100.0,
-   "accumulatedTradingVolume": 880
+   "localDateTime": "20261215151900",
+   "currentPrice": 171400.0,
+   "openPrice": 171300.0,
+   "highPrice": 171400.0,
+   "lowPrice": 171300.0,
+   "accumulatedTradingVolume": 385
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "32495",
+    "rcnt": "32543",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "112515",
+    "rcnt": "112522",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "118160",
+    "rcnt": "118164",
     "wdt": "20261030"
    }
   ],
@@ -245,10 +245,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000660"
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "672,000",
-    "compareToPreviousClosePrice": "-15,000",
+    "closePrice": "673,000",
+    "compareToPreviousClosePrice": "-14,000",
     "compareToPreviousPrice": {
      "code": "5",
      "text": "하락",
      "name": "FALLING"
     },
-    "fluctuationsRatio": "-2.18",
+    "fluctuationsRatio": "-2.04",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "88,652,926",
+    "marketValue": "88,784,850",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -283,10 +283,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/402340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/402340"
@@ -321,10 +321,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/042700",
     "newPcUrl": "https://stock.naver.com/domestic/stock/042700"
