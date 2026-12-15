@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/shortterm_build.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.shortterm = {
- "asOf": "2026-12-15 15:48",
+ "asOf": "2026-12-15 15:53",
  "window": "15:20~15:40",
  "status": "전 종목 2425개 중 후보 106개 점검 (기준 일봉 2026-12-09)",
  "types": [
@@ -15,7 +15,72 @@ window.DASH.shortterm = {
      "id": "A1",
      "name": "장 마감 직전 대형수급 + 당일 고가 마감",
      "desc": "마감 직전 외국인·기관 순매수(거래대금의 3% 이상)가 몰리고, 고가 대비 0.5% 이내로 마감하는 종목",
-     "kr": []
+     "kr": [
+      {
+       "code": "042000",
+       "name": "카페24",
+       "close": 25500.0,
+       "market": "KOSDAQ",
+       "sector": "IT서비스",
+       "after": {
+        "price": 25500.0,
+        "pct": 3.24
+       },
+       "marcap": 6165,
+       "prevClose": 24700.0,
+       "changePct": 3.24,
+       "value": 156,
+       "note": "고가 마감권(고가 대비 0.39% 아래) · 막판 20분 거래량 비중 16% · 수급 자료 확인 전"
+      },
+      {
+       "code": "277810",
+       "name": "레인보우로보틱스",
+       "close": 609000.0,
+       "market": "KOSDAQ",
+       "sector": "기계",
+       "after": {
+        "price": 609000.0,
+        "pct": 7.98
+       },
+       "marcap": 118145,
+       "prevClose": 564000.0,
+       "changePct": 7.98,
+       "value": 1549,
+       "note": "고가 마감권(고가 대비 0.16% 아래) · 막판 20분 거래량 비중 13% · 수급 자료 확인 전"
+      },
+      {
+       "code": "443060",
+       "name": "HD현대마린솔루션",
+       "close": 209000.0,
+       "market": "KOSPI",
+       "sector": "조선",
+       "after": {
+        "price": 209000.0,
+        "pct": 5.61
+       },
+       "marcap": 93702,
+       "prevClose": 197900.0,
+       "changePct": 5.61,
+       "value": 251,
+       "note": "고가 마감권(고가 대비 0.48% 아래) · 막판 20분 거래량 비중 11% · 수급 자료 확인 전"
+      },
+      {
+       "code": "170920",
+       "name": "엘티씨",
+       "close": 35800.0,
+       "market": "KOSDAQ",
+       "sector": "반도체와반도체장비",
+       "after": {
+        "price": 35800.0,
+        "pct": 6.71
+       },
+       "marcap": 3782,
+       "prevClose": 33550.0,
+       "changePct": 6.71,
+       "value": 54,
+       "note": "고가 마감권(고가 대비 0.00% 아래) · 막판 20분 거래량 비중 10% · 수급 자료 확인 전"
+      }
+     ]
     },
     {
      "id": "A2",
@@ -28,7 +93,10 @@ window.DASH.shortterm = {
        "close": 6780.0,
        "market": "KOSDAQ",
        "sector": "전자장비와기기",
-       "after": null,
+       "after": {
+        "price": 6780.0,
+        "pct": -1.02
+       },
        "marcap": 2054,
        "prevClose": 6850.0,
        "changePct": -1.02,
@@ -48,12 +116,15 @@ window.DASH.shortterm = {
        "close": 35350.0,
        "market": "KOSDAQ",
        "sector": "IT서비스",
-       "after": null,
+       "after": {
+        "price": 35350.0,
+        "pct": 29.96
+       },
        "marcap": 3567,
        "prevClose": 27200.0,
        "changePct": 29.96,
-       "value": 808,
-       "note": "바닥권(250일 범위 하단 34%) · 거래대금 808억(20일 평균의 52.9배) · 장대양봉(+25.8%) · 240일선 25,760, 480일선 26,852 돌파"
+       "value": 809,
+       "note": "바닥권(250일 범위 하단 34%) · 거래대금 809억(20일 평균의 53.0배) · 장대양봉(+25.8%) · 240일선 25,760, 480일선 26,852 돌파"
       }
      ]
     }
@@ -355,28 +426,22 @@ window.DASH.shortterm = {
   "quotes": 2425,
   "candidates": 106,
   "bars": 106,
-  "naverBars": 0,
-  "kisBars": 106,
+  "naverBars": 106,
+  "kisBars": 0,
   "a1": {
    "후보": 102,
    "분봉지연": 0,
    "사유": {
     "고가에서 멂": 80,
-    "막판 거래량 비중 부족": 22
+    "ok(수급 자료 없음)": 4,
+    "막판 거래량 비중 부족": 18
    },
-   "수급자료": 102,
-   "막판비중_중앙값": 0.026,
-   "막판비중_최대": 0.156
-  },
-  "kis": {
-   "calls": 315,
-   "ok": 314,
-   "err": {
-    "FHKST03010200:EGW00201": 1
-   }
+   "수급자료": 0,
+   "막판비중_중앙값": 0.041,
+   "막판비중_최대": 0.184
   }
  },
  "flowConfirmed": false,
- "flowKind": "장중 추정",
- "phase": "장중 · 외국인·기관 장중 추정 가집계(한국투자) 반영 · 확정 수급은 마감 후 다시 반영"
+ "flowKind": "",
+ "phase": "장 마감 후 · 정규장 종가 기준 · 수급 자료는 아직 공개 전"
 };
