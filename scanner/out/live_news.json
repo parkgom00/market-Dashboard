@@ -1,18 +1,18 @@
 {
- "asOf": "2026-12-16 01:13",
+ "asOf": "2026-12-16 03:05",
  "items": [],
  "stock": {
-  "053580": {
+  "294570": {
    "title": "[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주...",
    "src": "서울신문",
    "time": "16:26",
    "url": "https://n.news.naver.com/mnews/article/081/0003709092"
   },
-  "002630": {
-   "title": "[마감시황]코스피 2.36% 급락해 5010.04 마감…장중 4899.99까지 밀려",
+  "053580": {
+   "title": "[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주...",
    "src": "서울신문",
    "time": "16:26",
-   "url": "https://n.news.naver.com/mnews/article/081/0003709093"
+   "url": "https://n.news.naver.com/mnews/article/081/0003709092"
   },
   "462860": {
    "title": "[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주...",
@@ -20,11 +20,17 @@
    "time": "16:26",
    "url": "https://n.news.naver.com/mnews/article/081/0003709092"
   },
-  "294570": {
-   "title": "[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주...",
+  "052400": {
+   "title": "이달 ETF 수익률 '쏠림' 없다…AI플랫폼·화학·우주 등 '쑥'(종합)",
+   "src": "연합뉴스",
+   "time": "16:27",
+   "url": "https://n.news.naver.com/mnews/article/001/0016500811"
+  },
+  "002630": {
+   "title": "[마감시황]코스피 2.36% 급락해 5010.04 마감…장중 4899.99까지 밀려",
    "src": "서울신문",
    "time": "16:26",
-   "url": "https://n.news.naver.com/mnews/article/081/0003709092"
+   "url": "https://n.news.naver.com/mnews/article/081/0003709093"
   },
   "004540": {
    "title": "[마감시황]코스피 2.36% 급락해 5010.04 마감…장중 4899.99까지 밀려",
@@ -32,23 +38,17 @@
    "time": "16:26",
    "url": "https://n.news.naver.com/mnews/article/081/0003709093"
   },
-  "060900": {
-   "title": "코스피 2.4% 내린 5010…막판 반등에 5000선 턱걸이",
-   "src": "강원도민일보",
-   "time": "16:06",
-   "url": "https://n.news.naver.com/mnews/article/654/0000217204"
+  "377300": {
+   "title": "증권사 6곳 중 5곳 소비자 보호 ‘미흡’",
+   "src": "조선일보",
+   "time": "00:36",
+   "url": "https://n.news.naver.com/mnews/article/023/0004015581"
   },
   "039980": {
    "title": "코스피 2.4% 내린 5010…막판 반등에 5000선 턱걸이",
    "src": "강원도민일보",
    "time": "16:06",
    "url": "https://n.news.naver.com/mnews/article/654/0000217204"
-  },
-  "273060": {
-   "title": "연말 증시 달구는 '소보로'…내년 주도주 바통 이어받나",
-   "src": "이데일리",
-   "time": "17:02",
-   "url": "https://n.news.naver.com/mnews/article/018/0006425854"
   },
   "000660": {
    "title": "바닥 대체 어디길래…삼전닉스 물린 개미들 반색할 파격 분석 [주식R]",
@@ -68,43 +68,55 @@
    "time": "00:00",
    "url": "https://n.news.naver.com/mnews/article/003/0014385577"
   },
-  "086790": {
-   "title": "20조원 ‘하이닉스 방파제’ 소진… ‘코스피 5000’ 살얼음판",
-   "src": "국민일보",
-   "time": "00:53",
-   "url": "https://n.news.naver.com/mnews/article/005/0001891499"
-  },
   "402340": {
    "title": "주가 빠져야 목표가 내리기 ‘뒷북’…시총 100대 기업 75% 한 달새 뚝",
    "src": "매일경제",
    "time": "19:09",
    "url": "https://n.news.naver.com/mnews/article/009/0005778364"
   },
+  "086790": {
+   "title": "20조원 ‘하이닉스 방파제’ 소진… ‘코스피 5000’ 살얼음판",
+   "src": "국민일보",
+   "time": "00:53",
+   "url": "https://n.news.naver.com/mnews/article/005/0001891499"
+  },
+  "105560": {
+   "title": "20조원 ‘하이닉스 방파제’ 소진… ‘코스피 5000’ 살얼음판",
+   "src": "국민일보",
+   "time": "00:53",
+   "url": "https://n.news.naver.com/mnews/article/005/0001891499"
+  },
   "006400": {
    "title": "‘통 큰 산타’ 이재용…크리스마스이브에 기본급 300% 쏜다",
    "src": "경기일보",
    "time": "21:56",
    "url": "https://n.news.naver.com/mnews/article/666/0000136846"
-  },
-  "053800": {
-   "title": "안철수 자산 1년 새 4000억 불어났다…비결은 바로 ‘안랩’",
-   "src": "문화일보",
-   "time": "00:13",
-   "url": "https://n.news.naver.com/mnews/article/021/0002840298"
   }
  },
  "feature": [
+  {
+   "title": "[글로벌 특징주] BofA \"투자심리, 약세장 신호와는 거리 멀어\"...추가 매도 여지 경고",
+   "src": "뉴스핌",
+   "ts": "2026-12-16 02:05",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HZHpMbjF3QXpxVzhieFNhYlhtLXZ3RnRuNFRsN0QxUnI3SE85ckFrQV9nb3lGRDJqRGZxekVFZUJzR29HVllScVhBenM1bWFQRVpWWHQwdENpRl8w?oc=5"
+  },
+  {
+   "title": "[글로벌 특징주] 中 전기차 시장에서 입지 좁아진 '아우디'…현지 경영진 교체",
+   "src": "뉴스핌",
+   "ts": "2026-12-16 01:50",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15MVJ0NVdISERwblduUDBwTkl6T1VGRFlvZVNUZDRxeldrQVhOZXVBcVdYbS1aZmRPZi04NUxUZXUzdGFVclhNUWh2X3R4ZmU1TXRUTkNodzZQejFQ?oc=5"
+  },
+  {
+   "title": "[글로벌 특징주] 글로벌 증시 랠리에도 월가 자금은 여전히 '미국 우선'",
+   "src": "뉴스핌",
+   "ts": "2026-12-16 01:39",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWFRFU0lhUWlTV21mYnRKZDR6OWF3UTY5ZWdfaFd6UjlBd3ZYZk1tM1g5MFpRYk9vMU5Va0wwMVNCOGtQM2hNUGhSQmJKWE11SS1GbXFobDVfcjdx?oc=5"
+  },
   {
    "title": "뉴욕증시 개장 전 특징주...오라클·화이자·테슬라↑ VS 에라스카↓",
    "src": "뉴스핌",
    "ts": "2026-12-15 22:33",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50a2FXdkZ2aGppam5mTGpqcmtsdmczTFM3OE1RWTBtSGFVb2dSSkxOLWpsZ00zYkFyU2RuUWU2UTNEVmdfR3d2TV9QZFZNbHpybGhsRG9QQ1JWRUU4?oc=5"
-  },
-  {
-   "title": "[개장전특징주]엔비디아, 오라클, 마이크로소프트",
-   "src": "이데일리",
-   "ts": "2026-12-15 22:03",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdEhNLXd6SGRud1hmV2FxTEJVN1haeFlPemtmcE5PbUhpZnpXSEw0cmswUW9oMzFORlhja29WbTBGY3ZKYW5TQWZ6Mzlpejg5RTMzWFg5Rlk2ZTJfdzFLYjg1RDNzN1VkNVI3ZHFfMXVBWVRCUkl3VDYzOFdsUWEyNQ?oc=5"
   },
   {
    "title": "[특징주] 위메이드맥스, 중국 매각 임박에 애프터마켓 26% 급등…中 인사 이사회 진입",
@@ -156,15 +168,9 @@
   },
   {
    "title": "[특징주] '모두의AI' 참여사 주가 혼조 마감…AI에이전트주↑(종합)",
-   "src": "매일경제 마켓",
+   "src": "연합뉴스",
    "ts": "2026-12-15 15:50",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00ZjhPaEVaWnNndGFFeEYyUnBMSzBmX0VFUnBTYVcydlNHa2IxRXV5RUJTanJIcnRoTG1Ia1hxMDdub3NvQTY1RTNmMm9SN0lKYlE?oc=5"
-  },
-  {
-   "title": "[특징주] 4대 금융지주, 규제·마진 우려에 줄급락…하나금융 7.77%↓",
-   "src": "https://www.moneystorm.kr/",
-   "ts": "2026-12-15 15:43",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1leXB1R1llUjFYcGlGT1htb3RyekZCUHpaQWR5bGlhSmtnSk52UnpzVGRWNGZ4R2pwVzE0YVQ0elRZWFJ2Nmp3NDV0dDgyM0lTSWl4ZHBOLThJN2dPT2kwVGlvY2NsYW1DdVE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45bnBTQzZuZnBpcTd0SFpzamZRSDVseXQ0TThYUC1BZFFxRmlBUUxILW5wVmlzQnZIVFphYVRYUkxhT0hhcm9DLXFzdHp0Y19lT3VRNE1DTVgtR2fSAWBBVV95cUxOMG1IMzl4a1lqcEdMd0hVTUlzb08zTVp1LVJrbWlxOVJkTlM4MkdldzJUdVpzajBBT0RvMXE5eGFBa2dYeV82c1FsTTZ5MXhhXzdtenJkUnRESXp6SlV6Uk4?oc=5"
   },
   {
    "title": "[특징주] 유수홀딩스, 스틱인베 경영권 인수에 이틀째 상한가(종합)",
@@ -177,12 +183,6 @@
    "src": "https://www.moneystorm.kr/",
    "ts": "2026-12-15 15:37",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MMWJLTVJhQkdaVFBTaFk1bUpuZW9vQkwyQUdhSFc0ZEhXcklqOWdUUk9UbENNR2V3YzJac0s5U2VNSl9RXzZFVlpweVk0Q2tEbEF2dmxUdHZTeWplcVJvUGNoYTRhcmZ2WXc?oc=5"
-  },
-  {
-   "title": "특징주, 핑거-스테이블코인 테마 상승세에 6.39% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-15 15:03",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0V1luVEJMS1Y1T2Y2aDNFN2YzMWh5SzFWZ002bkdHVW5QaDZidS12OGtwdWoyUzRYYS0yZ2wxaWJXMlZVNWNzMzNFcHpHYWpxRnc?oc=5"
   },
   {
    "title": "특징주, NHN-전자결제/전자화폐 테마 상승세에 5.08% ↑",
@@ -251,10 +251,10 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpVkw5SDhGX0VoY1htUkl3Zm01ZUMwbTEtQ0RHdzJHb2QtRmhLWHlzRHB4MjJ4OWtKaG5KYjRweVExUUdNdm02ZmpLUmttUG1sRXh1enljRHBrTUNPOTUyYlM2SWZ3OFUyR0xN0gFuQVVfeXFMUDhFSDNkb2hBREJmRFpMWWtFMEZjTk9EbXZLX0JYeERSbjJ4TlNtTnFvY0dtZFhjcjRaY3FPOFRlV1VuMjM1eTNYRldUVm1QOGZrZDRPX3VxOUxpWG1tUEgzSy02RURKYkE1bk9OcUE?oc=5"
   },
   {
-   "title": "[특징주] 아이오케이이엔엠, 이틀째 상한가…CB 53억원에 매각해 운영자금 확보",
-   "src": "https://www.moneystorm.kr/",
-   "ts": "2026-12-15 12:18",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DaWtLVWJRdjFLeUdNUEpTWWowLW9qb2FMN0FIcC04TEpON0xUY3JQTmdSRVJRRWJfWlhHemhfUUJjaTV2NjNpVS1ycVVURHlYcEt0ZUhNWkMzUUxkb0YySE5ZLXZSaW1Na1E?oc=5"
+   "title": "[특징주] 백화점 3사 급락… 4분기 실적 우려에 투자심리 위축",
+   "src": "비즈트리뷴",
+   "ts": "2026-12-15 12:10",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FV2FxTkVhc2FfcGFrUHlNZXBCak50clBHZk1jS1dTVUh5QnJkZHNXQVNaVGlBY01aeTlkNjRDbGpqc1lMbVExV1Q1YVMwWFBvU3VnY193dlhXWTlYdDdBS2pmVWd5NlVzUUVtaE1aSnc?oc=5"
   },
   {
    "title": "[특징주] 유수홀딩스 이틀째 상한가…공개매수가 밑돌아",
@@ -267,12 +267,6 @@
    "src": "https://www.theconnectmoney.com/",
    "ts": "2026-12-15 11:21",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vQWlaemhod1luckZQcV9tRDZYZ0g2Wlh4ZGtDV3duYnlKQnJoNXA5SXdiMm9JdTRkU05IaW55eWYwNmNROFVMdy11MldwemZFYU1xcXNMaW5tN1pXYmhYcA?oc=5"
-  },
-  {
-   "title": "[특징주] 신한지주·하나금융지주 7%대 급락…시장금리 하락",
-   "src": "자본시장뉴스",
-   "ts": "2026-12-15 11:19",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXFhUkp0THd6OGxad05MUzFnZGg0SC11SlJrZUFKZjh5dzlZd2lWZzdyeVVtUGFVLXJkODRyN005cmw1MEN3RDIzRzFqbXdVUkcwN2hIZU9hNUtiWlREYWRVOTFDMjZf?oc=5"
   },
   {
    "title": "[특징주] SK하이닉스, 20조 자사주 매입 종료 앞두고 4%대 하락",
@@ -297,24 +291,6 @@
    "src": "전자신문",
    "ts": "2026-12-15 10:53",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSzJPaTNZSEMxSGVRM21KWXJNTWlWVXI3R1RFRmxnQWFPc2IyN3ZZdENXTFNlRjlTbDhDQnRrZl9DclR1cTBkaEhSTUFrQQ?oc=5"
-  },
-  {
-   "title": "[특징주] 유수홀딩스, 스틱인베 경영권 인수 소식 +29.91% 上 기록",
-   "src": "전국매일신문",
-   "ts": "2026-12-15 10:50",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lYzk5SHhrcFV5UklxbnhCYUgzVWV6TVRibHQ2Ymo0ZlJiS1JSM2ZQa3JKVzZOeVljX2FtcUMxdnRhemtzVzJXRnJDMGpaZ29wc0xyWXl5blI0VmcxU3VDYk1aQkVVNHhHOFlfZy1n?oc=5"
-  },
-  {
-   "title": "[특징주] 'AI 에이전트주' 코난테크놀로지, 모두의 AI 개시 영향 +6%대 상승",
-   "src": "전국매일신문",
-   "ts": "2026-12-15 10:45",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NVi1UUHlfM2prMXpKQ3BHMWl3azlYQXdnNUpMWmFPSTROcXVlc3Z2U3FKZ1FjQm5qZFhGYkpubzdBNDNjWVVsRHRyV3JCd21Vcm5ER1VRTThTMVpDUDVZLUxqUnYtak5Md29rR1dB?oc=5"
-  },
-  {
-   "title": "[특징주] SK텔레콤 '모두의 AI' 참여사 주가 혼조 속 '하락'",
-   "src": "전국매일신문",
-   "ts": "2026-12-15 10:42",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNFJpVm5UeW8xWFZCblRkR0ZDd2phZUhhbTM5VDJ2M1RSd1RCcjRjamZwSDVjdE02MmRlSnh3Y0twT2pKV2tHdUo3UXZ4Y1NhbUtZdGVoSjFpcnR6RW1rYktzRTA0U2U2ZGtjd0hn?oc=5"
   },
   {
    "title": "[특징주] 네오사피엔스, 타입캐스트 챗GPT 플러그인 출시.. '상한가'",
@@ -421,17 +397,16 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsZDFxQ1FkTTFUU0w0V01ycEtEN2Jjc3IzamsxVm1SY2U4R3VyZjBHQ0kxbW52c1FuTDZoRHhWNUdyUFIyUjhsak5XSGhQcHV5MV81Z1lzdkxOcy1HNUdjTm0ySlZtbVBZaDZkcjJ3WFBGMmcxMV80?oc=5"
   },
   {
-   "title": "외국인 12조 매도보다 무섭다…증시서 포착된 '위험 신호'",
+   "title": "외국인 12조 매도보다 더 무섭다…증시서 포착된 '위험 신호'",
    "src": "한국경제",
    "ts": "2026-12-15 17:50",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByNzI1SmVOZHVCWXVqeHNiZm04SU5tbkNjbko5OFIzdUF6YkxuZmtmdkpZWUpkVGdURlN0TjRFS0VhRUFoWm8wcnc5Y3d6LVZJSmFkbDQ0NDZXUQ?oc=5"
   }
  ],
  "diag": {
-  "stockSample": "[{\"total\": 1, \"items\": [{\"id\": \"0810003709092\", \"officeId\": \"081\", \"articleId\": \"0003709092\", \"officeName\": \"서울신문\", \"datetime\": \"202612151626\", \"type\": 1, \"title\": \"[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주...\", \"body\": \"코스닥지수가 외국인 순매도에도 기관과 개인 매수세에 힘입어 반등 마감했다. 시가총액 상위 종목은 혼조세를 보였지만 로봇주와 일부 반도체 장비, 제약주 강세가 지수 상승을 이끌었다. 15일 오후 3시 30분 기준, 한국거래소에... \", \"photoType\": 1, \"imageOriginLink\": \"https://imgnews.pstatic.net/image/origin/081/2026/12/15/3709092.jpg?type=nf220_150\", \"titleFull\": \"[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주...\", \"mobileNewsUrl\": \"https://n.news.naver.com/mnews/article/081/",
   "movers": "15/40",
   "rss:특징주 when:1d": 100,
-  "rss:(코스피 OR 코스닥 OR 증시) (마감 OR 속보 OR 급락 OR 급등) when:1d": 98,
+  "rss:(코스피 OR 코스닥 OR 증시) (마감 OR 속보 OR 급락 OR 급등) when:1d": 97,
   "dart": "키 없음"
  }
 }
