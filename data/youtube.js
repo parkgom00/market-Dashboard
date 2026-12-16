@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-16 14:53",
+ "asOf": "2026-12-17 02:05",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "“돈의 흐름이 완전히 달라졌다!” 외국인은 반도체를 팔고 개별주는 강세… 2027년 한국증시 주도주는?ㅣ오현진 팀장",
-     "publishedAt": "2026-12-16 14:30",
-     "url": "https://www.youtube.com/watch?v=3SCkYuOZG2s"
+     "title": "[#찐시황] 반도체주 함부로 갈아타지 마세요! 계좌가 순식간에 녹습니다 / 소부장이냐 삼성전자·SK하이닉스냐? 연말에 해야할 선택은? | 이지환 대표",
+     "publishedAt": "2026-12-16 20:00",
+     "url": "https://www.youtube.com/watch?v=hL3fkn-qhPA"
     },
     {
-     "title": "외국인 투매로 급락한 증시, 이제는 공포보다 용기가 필요한 때! 삼성전자·SK하이닉스를 담아야 하는 이유 ㅣ 위즈웨이브 이권희 대표",
-     "publishedAt": "2026-12-16 13:53",
-     "url": "https://www.youtube.com/watch?v=sRPw8TKE7R8"
+     "title": "바닥인 줄 알았는데 지하실이 나왔다! 한국 증시 왜 이렇게 불안한가? 삼성전자·SK하이닉스 지금이라도 팔아야 하나?ㅣ김민수 대표",
+     "publishedAt": "2026-12-16 19:00",
+     "url": "https://www.youtube.com/watch?v=5Ih8lirMp9A"
     },
     {
-     "title": "[12월16일 #장시작전] AI 산업의 새로운 주도주는 앤트로픽? 장중 극심한 변동성에 결국 하락한 뉴욕증시, 오늘 한국증시는?",
-     "publishedAt": "2026-12-16 12:53",
-     "url": "https://www.youtube.com/watch?v=U7k8ZdmPfu0"
+     "title": "[#긴급인터뷰] 급락 후 극적으로 반등한 코스피, 드디어 바닥 신호인가? 장단기 금리 역전이 보내는 위기의 경고!  | 유창희 대표",
+     "publishedAt": "2026-12-16 18:30",
+     "url": "https://www.youtube.com/watch?v=PhwEu1B0qHA"
     },
     {
-     "title": "엔비디아, GPU 외상 판매·매출채권 급증… AI 투자 붐의 숨겨진 위험! 삼성전자·SK하이닉스에도 위험 신호?ㅣ이주연 대표",
-     "publishedAt": "2026-12-16 11:53",
-     "url": "https://www.youtube.com/watch?v=HoVLDYkhTfA"
+     "title": "[#긴급시황] 반도체주 차익 실현 권했던 모건스탠리, 6개월 만에 시각 바꾼 이유는? / 반도체 반등을 예고하는 4가지 신호 | 이주연 대표",
+     "publishedAt": "2026-12-16 17:30",
+     "url": "https://www.youtube.com/watch?v=xbFVJLwLZcQ"
     },
     {
-     "title": "[#찐시황]  외인의 끝없는 투매에 무너진 증시.. 지금 손절해야 할까, 버텨야 할까? 폭락장에서 살아남는 법 ㅣ주머니투자자문 박현상 이사",
-     "publishedAt": "2026-12-15 20:00",
-     "url": "https://www.youtube.com/watch?v=sjSrfkVTaLU"
+     "title": "[#긴급인터뷰] 반도체 피크아웃 공포, 주가는 이미 최악까지 반영했나? 삼성전자·SK하이닉스 급락은 기회인가, 함정인가? ㅣ유니스토리 자산운용 김장열 센터장",
+     "publishedAt": "2026-12-16 16:30",
+     "url": "https://www.youtube.com/watch?v=bjoTN3bPIGQ"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "[월간 안테나] 이 회사도 진출 선언? 유리기판 시장 판이 흔들린다!!",
+     "publishedAt": "2026-12-16 19:00",
+     "url": "https://www.youtube.com/watch?v=rL1G3PIlz4w"
+    },
+    {
      "title": "다들 반도체에 대해 잘못 생각하고 있어요!! 오라클이 설명한 AI 수요에 대한 오해",
      "publishedAt": "2026-12-15 19:00",
      "url": "https://www.youtube.com/watch?v=FiTXOkbvRPo"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "2027년 두 차례 가격 인상 준비 TSMC, AI 수요 우려 맞나?",
      "publishedAt": "2026-12-11 19:00",
      "url": "https://www.youtube.com/watch?v=CBT4_lFf7mQ"
-    },
-    {
-     "title": "[실전 투자 스터디] 업사이클로 접어들 때 이런 악재가?!",
-     "publishedAt": "2026-12-11 16:30",
-     "url": "https://www.youtube.com/watch?v=7jTCKPOMku0"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "요즘 반도체가 못 오르는 날, 코스피에서 대신 오르는 종목들 정체",
-     "publishedAt": "2026-12-15 21:53",
-     "url": "https://www.youtube.com/watch?v=ynTEMgvCtAM"
+     "title": "바닥인 줄 알고 샀는데, 왜 또 바닥이 나올까?",
+     "publishedAt": "2026-12-16 21:00",
+     "url": "https://www.youtube.com/watch?v=tEfAt916tT0"
     },
     {
-     "title": "투자자들이 반드시 알아야 하는 현시점 '거시경제' 흐름",
-     "publishedAt": "2026-12-15 17:58",
-     "url": "https://www.youtube.com/watch?v=BMNXKY9-Wdg"
+     "title": "삼전·닉스 물린 사람, 18일 마이크론 실적에서 먼저 볼 숫자",
+     "publishedAt": "2026-12-16 19:46",
+     "url": "https://www.youtube.com/watch?v=eJ3JBSZv7n0"
     },
     {
-     "title": "SK하이닉스는 왜 한국 아닌 일본을 골랐을까?",
-     "publishedAt": "2026-12-15 15:13",
-     "url": "https://www.youtube.com/watch?v=tKR4a07i2Yc"
+     "title": "오늘 코스피 반등 이유가 '트럼프' 때문이라는 이유",
+     "publishedAt": "2026-12-16 17:27",
+     "url": "https://www.youtube.com/watch?v=xe9qYuQM-ro"
     },
     {
-     "title": "AI비서 한국 출시 5일차, '온라인 시장' 뒤바뀌기 시작한 이유",
-     "publishedAt": "2026-12-15",
-     "url": "https://www.youtube.com/watch?v=xB1lWbF_7q8"
+     "title": "세금 2500억 들어간 '모두의AI' 역대급 반응 안좋은 이유",
+     "publishedAt": "2026-12-16 16:16",
+     "url": "https://www.youtube.com/watch?v=wmPKq0sCGy4"
     },
     {
-     "title": "'충성고객' 스스로 버린 네이버, 진짜 큰일 났다는 이유",
-     "publishedAt": "2026-12-15",
-     "url": "https://www.youtube.com/watch?v=EqeX56WiXlc"
+     "title": "폭락장에서 '외국인'과 '개인'이 매번 정반대로 움직이는 진짜 이유",
+     "publishedAt": "2026-12-16 12:01",
+     "url": "https://www.youtube.com/watch?v=AaQf9vfOk1o"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "코스피 대반전의 이유 #코스피 #트럼프 #젠슨황",
+     "publishedAt": "2026-12-16 16:35",
+     "url": "https://www.youtube.com/watch?v=INUEN09wiik"
+    },
     {
      "title": "오라클이 문제인 이유 #코스피 #하이닉스 #오라클",
      "publishedAt": "2026-12-15 12:20",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "비트코인 반등의 진짜 이유",
      "publishedAt": "2026-12-10 02:20",
      "url": "https://www.youtube.com/watch?v=hor31r4QTkw"
-    },
-    {
-     "title": "GPU가 남아돈다? 중국정부 도왔다? 절제절명에 빠진 젠슨황과 엔비디아",
-     "publishedAt": "2026-12-08 04:03",
-     "url": "https://www.youtube.com/watch?v=jHPBjQDakZA"
     }
    ]
   },
@@ -168,6 +168,11 @@ window.DASH.youtube = {
    "channelId": "UCC3yfxS5qC6PCwDzetUuEWg",
    "handle": "@sosumonkey",
    "videos": [
+    {
+     "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
+     "publishedAt": "2026-12-16 21:46",
+     "url": "https://www.youtube.com/watch?v=UeNAZmuubQ8"
+    },
     {
      "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
      "publishedAt": "2026-12-15 20:53",
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
      "publishedAt": "2026-12-07 19:55",
      "url": "https://www.youtube.com/watch?v=DiU9UPPbcgE"
-    },
-    {
-     "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
-     "publishedAt": "2026-12-04 17:31",
-     "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ"
     }
    ]
   }
