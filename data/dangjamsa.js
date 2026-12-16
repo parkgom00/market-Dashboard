@@ -42,5 +42,5 @@ window.DASH.dangjamsa = {
  "title": "[🔴12/16 #당잠사] 다우, 올해 상승분 모두 반납 | 유가 내려도 안 떨어진 근원 PPI 충격 | 트럼프 “AI 안전장치 중국과 논의” | #엔비디아 #테슬라 #마이크론",
  "url": "https://www.youtube.com/watch?v=315gJks9H6E",
  "length": 3287,
- "status": "요약 실패 (다음 실행에 재시도 1/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
+ "status": "요약 실패 (다음 실행에 재시도 2/6): gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.7-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.6-flash: HTTP 503 This model is currently experiencing high demand. Spikes in  | gemini-3.5-flash: HTTP 503 Thi"
 };
