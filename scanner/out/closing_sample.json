@@ -67,36 +67,36 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261216150400",
-   "currentPrice": 174000.0,
-   "openPrice": 173900.0,
-   "highPrice": 174000.0,
-   "lowPrice": 173800.0,
-   "accumulatedTradingVolume": 27720
-  },
-  {
-   "localDateTime": "20261216150500",
-   "currentPrice": 174200.0,
-   "openPrice": 173900.0,
-   "highPrice": 174300.0,
-   "lowPrice": 173900.0,
-   "accumulatedTradingVolume": 21002
-  },
-  {
-   "localDateTime": "20261216150600",
-   "currentPrice": 174100.0,
-   "openPrice": 174200.0,
-   "highPrice": 174300.0,
-   "lowPrice": 174100.0,
-   "accumulatedTradingVolume": 37438
-  },
-  {
    "localDateTime": "20261216150700",
+   "currentPrice": 174000.0,
+   "openPrice": 174100.0,
+   "highPrice": 174200.0,
+   "lowPrice": 173900.0,
+   "accumulatedTradingVolume": 32233
+  },
+  {
+   "localDateTime": "20261216150800",
    "currentPrice": 174100.0,
+   "openPrice": 174000.0,
+   "highPrice": 174200.0,
+   "lowPrice": 174000.0,
+   "accumulatedTradingVolume": 23098
+  },
+  {
+   "localDateTime": "20261216150900",
+   "currentPrice": 174000.0,
+   "openPrice": 174100.0,
+   "highPrice": 174200.0,
+   "lowPrice": 173900.0,
+   "accumulatedTradingVolume": 19083
+  },
+  {
+   "localDateTime": "20261216151000",
+   "currentPrice": 174000.0,
    "openPrice": 174100.0,
    "highPrice": 174100.0,
-   "lowPrice": 174100.0,
-   "accumulatedTradingVolume": 32
+   "lowPrice": 174000.0,
+   "accumulatedTradingVolume": 26
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "41390",
+    "rcnt": "41414",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "113774",
+    "rcnt": "113777",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "120055",
+    "rcnt": "120065",
     "wdt": "20261030"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,180,000",
-    "compareToPreviousClosePrice": "25,000",
+    "closePrice": "1,182,000",
+    "compareToPreviousClosePrice": "27,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.16",
+    "fluctuationsRatio": "2.34",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "834,022,929",
+    "marketValue": "835,436,527",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -245,10 +245,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000660"
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "702,000",
-    "compareToPreviousClosePrice": "24,000",
+    "closePrice": "700,000",
+    "compareToPreviousClosePrice": "22,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.54",
+    "fluctuationsRatio": "3.24",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "92,610,646",
+    "marketValue": "92,346,798",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -283,10 +283,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/402340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/402340"
@@ -298,17 +298,17 @@
     "reutersCode": "042700",
     "stockName": "한미반도체",
     "sosok": "0",
-    "closePrice": "171,300",
-    "compareToPreviousClosePrice": "8,400",
+    "closePrice": "171,000",
+    "compareToPreviousClosePrice": "8,100",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "5.16",
+    "fluctuationsRatio": "4.97",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "16,326,979",
+    "marketValue": "16,298,386",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -321,10 +321,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/042700",
     "newPcUrl": "https://stock.naver.com/domestic/stock/042700"
