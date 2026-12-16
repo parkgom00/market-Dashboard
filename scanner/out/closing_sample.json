@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "41500",
+    "rcnt": "41521",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "113789",
+    "rcnt": "113790",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "120084",
+    "rcnt": "120088",
     "wdt": "20261030"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,185,000",
-    "compareToPreviousClosePrice": "30,000",
+    "closePrice": "1,176,000",
+    "compareToPreviousClosePrice": "21,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "2.60",
+    "fluctuationsRatio": "1.82",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "837,556,925",
+    "marketValue": "831,195,733",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -245,10 +245,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000660"
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "704,000",
-    "compareToPreviousClosePrice": "26,000",
+    "closePrice": "703,000",
+    "compareToPreviousClosePrice": "25,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "3.83",
+    "fluctuationsRatio": "3.69",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "92,874,494",
+    "marketValue": "92,742,570",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -283,10 +283,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/402340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/402340"
@@ -321,10 +321,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
+     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국",
-     "name": "KOSPI"
+     "nationName": "대한민국"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/042700",
     "newPcUrl": "https://stock.naver.com/domestic/stock/042700"
