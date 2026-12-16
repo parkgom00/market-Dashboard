@@ -67,14 +67,6 @@
  ],
  "minute": [
   {
-   "localDateTime": "20261216151600",
-   "currentPrice": 174300.0,
-   "openPrice": 174200.0,
-   "highPrice": 174400.0,
-   "lowPrice": 174200.0,
-   "accumulatedTradingVolume": 36367
-  },
-  {
    "localDateTime": "20261216151700",
    "currentPrice": 174300.0,
    "openPrice": 174200.0,
@@ -97,6 +89,14 @@
    "highPrice": 174700.0,
    "lowPrice": 174300.0,
    "accumulatedTradingVolume": 49983
+  },
+  {
+   "localDateTime": "20261216153000",
+   "currentPrice": 174000.0,
+   "openPrice": 174000.0,
+   "highPrice": 174000.0,
+   "lowPrice": 174000.0,
+   "accumulatedTradingVolume": 1846989
   }
  ],
  "integration": {
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "키움증권",
     "tit": "4Q26 실적 기대치 하회 예상",
-    "rcnt": "41521",
+    "rcnt": "41550",
     "wdt": "20261214"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "iM증권",
     "tit": "STRESS TEST",
-    "rcnt": "113790",
+    "rcnt": "113795",
     "wdt": "20261104"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "미래에셋증권",
     "tit": "초우량 고성장 파격 세일 중",
-    "rcnt": "120088",
+    "rcnt": "120095",
     "wdt": "20261030"
    }
   ],
@@ -245,10 +245,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
     "newPcUrl": "https://stock.naver.com/domestic/stock/000660"
@@ -283,10 +283,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/402340",
     "newPcUrl": "https://stock.naver.com/domestic/stock/402340"
@@ -321,10 +321,10 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/042700",
     "newPcUrl": "https://stock.naver.com/domestic/stock/042700"
