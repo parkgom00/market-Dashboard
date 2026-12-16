@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-17 01:42",
+ "generatedAt": "2026-12-17 08:51",
  "events": [
   {
    "date": "2026-01-01",
@@ -2929,7 +2929,7 @@ window.DASH.calendar = {
    "title": "미국 건축허가",
    "time": "21:30",
    "result": [
-    "예상 1.310M · 이전 1.297M"
+    "예상 1.310M · 이전 -7.2%"
    ]
   },
   {
