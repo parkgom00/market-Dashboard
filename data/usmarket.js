@@ -47,9 +47,9 @@ window.DASH.usmarket = {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 24.19,
-   "changePct": -1.71,
-   "changeText": "24.19 (-1.71%)"
+   "close": 24.24,
+   "changePct": -1.5,
+   "changeText": "24.24 (-1.50%)"
   },
   {
    "group": "주가지수",
@@ -89,57 +89,57 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1356.38,
-   "changePct": 2.5,
-   "changeText": "1,356.38 (+2.50%)"
+   "close": 1356.83,
+   "changePct": 2.54,
+   "changeText": "1,356.83 (+2.54%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.05,
+   "close": 162.06,
    "changePct": 0.18,
-   "changeText": "162.05 (+0.18%)"
+   "changeText": "162.06 (+0.18%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 76.35,
-   "changePct": 0.35,
-   "changeText": "76.35 (+0.35%)"
+   "close": 76.36,
+   "changePct": 0.37,
+   "changeText": "76.36 (+0.37%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 82.16,
-   "changePct": -1.21,
-   "changeText": "82.16 (-1.21%)"
+   "close": 82.21,
+   "changePct": -1.15,
+   "changeText": "82.21 (-1.15%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3679.3,
-   "changePct": -1.57,
-   "changeText": "3,679.30 (-1.57%)"
+   "close": 3679.0,
+   "changePct": -1.58,
+   "changeText": "3,679.00 (-1.58%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.3,
-   "changePct": 1.13,
-   "changeText": "5.30 (+1.13%)"
+   "close": 5.31,
+   "changePct": 1.18,
+   "changeText": "5.31 (+1.18%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 43812.85,
-   "changePct": -0.95,
-   "changeText": "43,812.85 (-0.95%)"
+   "close": 43759.42,
+   "changePct": -1.07,
+   "changeText": "43,759.42 (-1.07%)"
   },
   {
    "group": "원자재·기타",
