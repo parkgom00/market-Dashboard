@@ -2393,8 +2393,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "0.0%",
-  "actual": "",
-  "previous": "0.5%"
+  "actual": "0.7%",
+  "previous": "0.4%"
  },
  {
   "date": "2026-12-16",
@@ -2403,8 +2403,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "0.1%",
-  "actual": "",
-  "previous": "1.70%"
+  "actual": "1.84%",
+  "previous": "1.83%"
  },
  {
   "date": "2026-12-16",
@@ -2413,7 +2413,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "54.5",
-  "actual": "",
+  "actual": "51.7",
   "previous": "53.8"
  },
  {
@@ -2423,7 +2423,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "54.0",
-  "actual": "",
+  "actual": "52.2",
   "previous": "53.8"
  },
  {
@@ -2747,7 +2747,17 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "53.8"
+  "previous": "52.2"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "23:00",
+  "title": "ISM 제조업",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "55.4"
  },
  {
   "date": "2027-01-05",
@@ -2758,6 +2768,36 @@
   "consensus": "",
   "actual": "",
   "previous": "7.739M"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "21:15",
+  "title": "ADP 민간고용",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "76K"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "22:45",
+  "title": "S&P글로벌 서비스업 PMI",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "53.8"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "23:00",
+  "title": "ISM 서비스업",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "55.8"
  },
  {
   "date": "2027-01-12",

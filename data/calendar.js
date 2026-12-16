@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-16 14:34",
+ "generatedAt": "2026-12-17 01:42",
  "events": [
   {
    "date": "2026-01-01",
@@ -2880,7 +2880,7 @@ window.DASH.calendar = {
    "title": "미국 소매판매",
    "time": "21:30",
    "result": [
-    "예상 0.0% · 이전 0.5%"
+    "실제 0.7% · 예상 0.0% · 이전 0.4%"
    ]
   },
   {
@@ -2890,7 +2890,7 @@ window.DASH.calendar = {
    "title": "미국 산업생산",
    "time": "22:15",
    "result": [
-    "예상 0.1% · 이전 1.70%"
+    "실제 1.84% · 예상 0.1% · 이전 1.83%"
    ]
   },
   {
@@ -2900,7 +2900,7 @@ window.DASH.calendar = {
    "title": "S&P글로벌 서비스업 PMI",
    "time": "22:45",
    "result": [
-    "예상 54.5 · 이전 53.8"
+    "실제 51.7 · 예상 54.5 · 이전 53.8"
    ]
   },
   {
@@ -2910,7 +2910,7 @@ window.DASH.calendar = {
    "title": "S&P글로벌 제조업 PMI",
    "time": "22:45",
    "result": [
-    "예상 54.0 · 이전 53.8"
+    "실제 52.2 · 예상 54.0 · 이전 53.8"
    ]
   },
   {
@@ -3189,7 +3189,17 @@ window.DASH.calendar = {
    "title": "S&P글로벌 제조업 PMI",
    "time": "22:45",
    "result": [
-    "이전 53.8"
+    "이전 52.2"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "type": "econ",
+   "market": "US",
+   "title": "ISM 제조업",
+   "time": "23:00",
+   "result": [
+    "이전 55.4"
    ]
   },
   {
@@ -3200,6 +3210,36 @@ window.DASH.calendar = {
    "time": "23:00",
    "result": [
     "이전 7.739M"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "type": "econ",
+   "market": "US",
+   "title": "ADP 민간고용",
+   "time": "21:15",
+   "result": [
+    "이전 76K"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "type": "econ",
+   "market": "US",
+   "title": "S&P글로벌 서비스업 PMI",
+   "time": "22:45",
+   "result": [
+    "이전 53.8"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "type": "econ",
+   "market": "US",
+   "title": "ISM 서비스업",
+   "time": "23:00",
+   "result": [
+    "이전 55.8"
    ]
   },
   {
