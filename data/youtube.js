@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-15 20:23",
+ "asOf": "2026-12-16 14:53",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "“돈의 흐름이 완전히 달라졌다!” 외국인은 반도체를 팔고 개별주는 강세… 2027년 한국증시 주도주는?ㅣ오현진 팀장",
+     "publishedAt": "2026-12-16 14:30",
+     "url": "https://www.youtube.com/watch?v=3SCkYuOZG2s"
+    },
+    {
+     "title": "외국인 투매로 급락한 증시, 이제는 공포보다 용기가 필요한 때! 삼성전자·SK하이닉스를 담아야 하는 이유 ㅣ 위즈웨이브 이권희 대표",
+     "publishedAt": "2026-12-16 13:53",
+     "url": "https://www.youtube.com/watch?v=sRPw8TKE7R8"
+    },
+    {
+     "title": "[12월16일 #장시작전] AI 산업의 새로운 주도주는 앤트로픽? 장중 극심한 변동성에 결국 하락한 뉴욕증시, 오늘 한국증시는?",
+     "publishedAt": "2026-12-16 12:53",
+     "url": "https://www.youtube.com/watch?v=U7k8ZdmPfu0"
+    },
+    {
+     "title": "엔비디아, GPU 외상 판매·매출채권 급증… AI 투자 붐의 숨겨진 위험! 삼성전자·SK하이닉스에도 위험 신호?ㅣ이주연 대표",
+     "publishedAt": "2026-12-16 11:53",
+     "url": "https://www.youtube.com/watch?v=HoVLDYkhTfA"
+    },
+    {
      "title": "[#찐시황]  외인의 끝없는 투매에 무너진 증시.. 지금 손절해야 할까, 버텨야 할까? 폭락장에서 살아남는 법 ㅣ주머니투자자문 박현상 이사",
      "publishedAt": "2026-12-15 20:00",
      "url": "https://www.youtube.com/watch?v=sjSrfkVTaLU"
-    },
-    {
-     "title": "[#긴급인터뷰]  한국증시를 탈출하는 외국인? 3조 원 투매에 무너진 코스피… 우리가 모르는 악재가 있나?ㅣ레몬리서치 김민수 대표",
-     "publishedAt": "2026-12-15 18:30",
-     "url": "https://www.youtube.com/watch?v=OwpWgX3d9k4"
-    },
-    {
-     "title": "급락장에서도 신고가 경신하는 주식들의 공통점!  2027년 새로운 주도주가 움직이기 시작했나?ㅣ황유현 팀장",
-     "publishedAt": "2026-12-15 17:00",
-     "url": "https://www.youtube.com/watch?v=3lyFO4_b5f0"
-    },
-    {
-     "title": "[#긴급시황]  외국인 3조  매도 폭탄! 왜 유독 한국 증시만 폭락하나? / 외국인 선물 사후 증거금 제도를 개편해야 하는 이유!ㅣ이건희 대표",
-     "publishedAt": "2026-12-15 16:00",
-     "url": "https://www.youtube.com/watch?v=XQmnX_pJPZ0"
-    },
-    {
-     "title": "[#긴급시황]  코스피 5,000 붕괴! 반도체주부터 금융주까지 무너뜨린 네 가지 원인, 진짜 위기가 시작됐나?   | 박근형 부장",
-     "publishedAt": "2026-12-15 15:30",
-     "url": "https://www.youtube.com/watch?v=QCouToPeVo0"
     }
    ]
   },
@@ -40,6 +40,16 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(엔비디아) 지금이 기회? 아직은 기다리자?",
+     "publishedAt": "2026-12-16 14:07",
+     "url": "https://www.youtube.com/watch?v=UijBPkEptDI"
+    },
+    {
+     "title": "(시황분석) 전강후약의 약세,그러면 다 던져야 하나?",
+     "publishedAt": "2026-12-16 06:24",
+     "url": "https://www.youtube.com/watch?v=TUKdwFfjaGI"
+    },
     {
      "title": "(아이온큐) 단기와 장기전략은?",
      "publishedAt": "2026-12-15 17:38",
@@ -54,16 +64,6 @@ window.DASH.youtube = {
      "title": "(주간시황) 과연 반도체는 바닥을 찍고 상승중인가?",
      "publishedAt": "2026-12-13 20:51",
      "url": "https://www.youtube.com/watch?v=wyV0xvlafAw"
-    },
-    {
-     "title": "(관심종목) 지금 pick해야 할 종목은?",
-     "publishedAt": "2026-12-13 07:59",
-     "url": "https://www.youtube.com/watch?v=lQOQhn8lLD4"
-    },
-    {
-     "title": "(메타,마이크론,오라클) 가장 강한 종목에 투자하자",
-     "publishedAt": "2026-12-12 18:52",
-     "url": "https://www.youtube.com/watch?v=wE6-Y8NlfKk"
     }
    ]
   },
@@ -105,9 +105,9 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "\"100엔당 700원대까지?\" 엔화, 지금 사도 될까?",
-     "publishedAt": "2026-12-15 18:00",
-     "url": "https://www.youtube.com/watch?v=J2DBg1b2g8A"
+     "title": "요즘 반도체가 못 오르는 날, 코스피에서 대신 오르는 종목들 정체",
+     "publishedAt": "2026-12-15 21:53",
+     "url": "https://www.youtube.com/watch?v=ynTEMgvCtAM"
     },
     {
      "title": "투자자들이 반드시 알아야 하는 현시점 '거시경제' 흐름",
@@ -115,19 +115,19 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=BMNXKY9-Wdg"
     },
     {
-     "title": "오라클 호실적에도 코스피가 급락한 진짜 이유",
-     "publishedAt": "2026-12-15 16:14",
-     "url": "https://www.youtube.com/watch?v=PJxNaERLw2s"
-    },
-    {
-     "title": "'8일 연속' 코스피 판 외국인, 지금 대체 뭘 사고 있을까?",
-     "publishedAt": "2026-12-15 15:30",
-     "url": "https://www.youtube.com/watch?v=GTAUDimmZN8"
-    },
-    {
      "title": "SK하이닉스는 왜 한국 아닌 일본을 골랐을까?",
      "publishedAt": "2026-12-15 15:13",
      "url": "https://www.youtube.com/watch?v=tKR4a07i2Yc"
+    },
+    {
+     "title": "AI비서 한국 출시 5일차, '온라인 시장' 뒤바뀌기 시작한 이유",
+     "publishedAt": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=xB1lWbF_7q8"
+    },
+    {
+     "title": "'충성고객' 스스로 버린 네이버, 진짜 큰일 났다는 이유",
+     "publishedAt": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=EqeX56WiXlc"
     }
    ]
   },
@@ -169,6 +169,11 @@ window.DASH.youtube = {
    "handle": "@sosumonkey",
    "videos": [
     {
+     "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
+     "publishedAt": "2026-12-15 20:53",
+     "url": "https://www.youtube.com/watch?v=qrFvVRiT7BY"
+    },
+    {
      "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
      "publishedAt": "2026-12-14 22:18",
      "url": "https://www.youtube.com/watch?v=j20BI5jMd7I"
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
      "publishedAt": "2026-12-04 17:31",
      "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ"
-    },
-    {
-     "title": "AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
-     "publishedAt": "2026-12-01 20:58",
-     "url": "https://www.youtube.com/watch?v=QA44lGfgc1s"
     }
    ]
   }
