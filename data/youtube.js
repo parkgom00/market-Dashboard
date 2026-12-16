@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-17 02:05",
+ "asOf": "2026-12-17 08:58",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월17일 #장시작전] 공포에 짓눌렸던 반도체주, 대반격 시작되나? 필라델피아 반도체지수 6% 폭등! / 삼성전자·SK하이닉스도 날아오를까?",
+     "publishedAt": "2026-12-17 06:15",
+     "url": "https://www.youtube.com/watch?v=AmO0c5ojzX8"
+    },
     {
      "title": "[#찐시황] 반도체주 함부로 갈아타지 마세요! 계좌가 순식간에 녹습니다 / 소부장이냐 삼성전자·SK하이닉스냐? 연말에 해야할 선택은? | 이지환 대표",
      "publishedAt": "2026-12-16 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황] 반도체주 차익 실현 권했던 모건스탠리, 6개월 만에 시각 바꾼 이유는? / 반도체 반등을 예고하는 4가지 신호 | 이주연 대표",
      "publishedAt": "2026-12-16 17:30",
      "url": "https://www.youtube.com/watch?v=xbFVJLwLZcQ"
-    },
-    {
-     "title": "[#긴급인터뷰] 반도체 피크아웃 공포, 주가는 이미 최악까지 반영했나? 삼성전자·SK하이닉스 급락은 기회인가, 함정인가? ㅣ유니스토리 자산운용 김장열 센터장",
-     "publishedAt": "2026-12-16 16:30",
-     "url": "https://www.youtube.com/watch?v=bjoTN3bPIGQ"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 여전히 울퉁불퉁한 변동성 장세가 계속된다",
+     "publishedAt": "2026-12-17 06:18",
+     "url": "https://www.youtube.com/watch?v=FUqfvFPR1cc"
+    },
     {
      "title": "(엔비디아) 지금이 기회? 아직은 기다리자?",
      "publishedAt": "2026-12-16 14:07",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 매수세가 없이 관망하는 장세",
      "publishedAt": "2026-12-15 06:41",
      "url": "https://www.youtube.com/watch?v=ZZ0eJ8fPmSE"
-    },
-    {
-     "title": "(주간시황) 과연 반도체는 바닥을 찍고 상승중인가?",
-     "publishedAt": "2026-12-13 20:51",
-     "url": "https://www.youtube.com/watch?v=wyV0xvlafAw"
     }
    ]
   },
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "하이닉스 '추가 10조 자사주 매입' 할 수 있다는 이유(+삼전)",
+     "publishedAt": "2026-12-17 08:12",
+     "url": "https://www.youtube.com/watch?v=wdvJv3Tq91o"
+    },
+    {
+     "title": "12월 17일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-17 06:35",
+     "url": "https://www.youtube.com/watch?v=wHn8PE92TII"
+    },
+    {
      "title": "바닥인 줄 알고 샀는데, 왜 또 바닥이 나올까?",
      "publishedAt": "2026-12-16 21:00",
      "url": "https://www.youtube.com/watch?v=tEfAt916tT0"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "오늘 코스피 반등 이유가 '트럼프' 때문이라는 이유",
      "publishedAt": "2026-12-16 17:27",
      "url": "https://www.youtube.com/watch?v=xe9qYuQM-ro"
-    },
-    {
-     "title": "세금 2500억 들어간 '모두의AI' 역대급 반응 안좋은 이유",
-     "publishedAt": "2026-12-16 16:16",
-     "url": "https://www.youtube.com/watch?v=wmPKq0sCGy4"
-    },
-    {
-     "title": "폭락장에서 '외국인'과 '개인'이 매번 정반대로 움직이는 진짜 이유",
-     "publishedAt": "2026-12-16 12:01",
-     "url": "https://www.youtube.com/watch?v=AaQf9vfOk1o"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "역대급 위기의 엔비디아를 마이클 버리가 샀다??? #마이클버리 #엔비디아 #젠슨황",
+     "publishedAt": "2026-12-17 03:31",
+     "url": "https://www.youtube.com/watch?v=x8W1R60Wl7Q"
+    },
     {
      "title": "코스피 대반전의 이유 #코스피 #트럼프 #젠슨황",
      "publishedAt": "2026-12-16 16:35",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "OpenAI의 역대급 위기",
      "publishedAt": "2026-12-12 17:18",
      "url": "https://www.youtube.com/watch?v=HiAmrG6nek0"
-    },
-    {
-     "title": "비트코인 반등의 진짜 이유",
-     "publishedAt": "2026-12-10 02:20",
-     "url": "https://www.youtube.com/watch?v=hor31r4QTkw"
     }
    ]
   },
