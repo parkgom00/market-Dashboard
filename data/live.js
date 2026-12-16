@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-17 02:54",
+ "asOf": "2026-12-17 03:29",
  "kr": {
   "news": [],
   "stockNews": {
@@ -445,6 +445,12 @@ window.DASH.live = {
   "newsAsOf": "2026-12-17 02:54",
   "gainers": [
    {
+    "code": "396270",
+    "name": "넥스트칩",
+    "price": 1937,
+    "changePct": 30.0
+   },
+   {
     "code": "424960",
     "name": "스마트레이더시스템",
     "price": 3705,
@@ -454,12 +460,6 @@ window.DASH.live = {
     "code": "448710",
     "name": "코츠테크놀로지",
     "price": 11570,
-    "changePct": 30.0
-   },
-   {
-    "code": "396270",
-    "name": "넥스트칩",
-    "price": 1937,
     "changePct": 30.0
    },
    {
@@ -489,14 +489,8 @@ window.DASH.live = {
    {
     "code": "000700",
     "name": "유수홀딩스",
-    "price": 12840,
-    "changePct": 20.68
-   },
-   {
-    "code": "438700",
-    "name": "버넥트",
-    "price": 2050,
-    "changePct": 20.31
+    "price": 12830,
+    "changePct": 20.58
    },
    {
     "code": "039610",
@@ -505,16 +499,22 @@ window.DASH.live = {
     "changePct": 19.09
    },
    {
-    "code": "025560",
-    "name": "미래산업",
-    "price": 6210,
-    "changePct": 17.61
-   },
-   {
     "code": "036540",
     "name": "SFA반도체",
-    "price": 9820,
-    "changePct": 17.6
+    "price": 9850,
+    "changePct": 17.96
+   },
+   {
+    "code": "438700",
+    "name": "버넥트",
+    "price": 2005,
+    "changePct": 17.66
+   },
+   {
+    "code": "025560",
+    "name": "미래산업",
+    "price": 6200,
+    "changePct": 17.42
    },
    {
     "code": "077500",
@@ -525,14 +525,14 @@ window.DASH.live = {
    {
     "code": "002710",
     "name": "TCC스틸",
-    "price": 11710,
-    "changePct": 15.83
+    "price": 11750,
+    "changePct": 16.22
    },
    {
     "code": "032620",
     "name": "GC메디아이",
-    "price": 3635,
-    "changePct": 15.76
+    "price": 3630,
+    "changePct": 15.61
    },
    {
     "code": "054450",
@@ -541,44 +541,44 @@ window.DASH.live = {
     "changePct": 15.5
    },
    {
-    "code": "033340",
-    "name": "좋은사람들",
-    "price": 2425,
-    "changePct": 15.2
+    "code": "950200",
+    "name": "소마젠",
+    "price": 2730,
+    "changePct": 14.71
    },
    {
     "code": "053580",
     "name": "웹케시",
-    "price": 9740,
-    "changePct": 15.13
+    "price": 9680,
+    "changePct": 14.42
    },
    {
-    "code": "448900",
-    "name": "한국피아이엠",
-    "price": 97900,
-    "changePct": 14.5
+    "code": "101730",
+    "name": "위메이드맥스",
+    "price": 4895,
+    "changePct": 14.37
    },
    {
-    "code": "118990",
-    "name": "모트렉스",
-    "price": 6610,
-    "changePct": 14.16
+    "code": "033340",
+    "name": "좋은사람들",
+    "price": 2405,
+    "changePct": 14.25
    }
   ],
   "value": [
    {
     "code": "000660",
     "name": "SK하이닉스",
-    "price": 1176000,
-    "changePct": 1.82,
-    "valueEok": 38844
+    "price": 1179000,
+    "changePct": 2.08,
+    "valueEok": 38925
    },
    {
     "code": "005930",
     "name": "삼성전자",
-    "price": 174300,
-    "changePct": 1.51,
-    "valueEok": 27209
+    "price": 174800,
+    "changePct": 1.81,
+    "valueEok": 27270
    },
    {
     "code": "114800",
@@ -618,9 +618,9 @@ window.DASH.live = {
    {
     "code": "009150",
     "name": "삼성전기",
-    "price": 950000,
-    "changePct": 4.51,
-    "valueEok": 6101
+    "price": 954000,
+    "changePct": 4.95,
+    "valueEok": 6119
    },
    {
     "code": "133690",
@@ -667,9 +667,9 @@ window.DASH.live = {
    {
     "code": "402340",
     "name": "SK스퀘어",
-    "price": 705000,
-    "changePct": 3.98,
-    "valueEok": 3785
+    "price": 706000,
+    "changePct": 4.13,
+    "valueEok": 3789
    },
    {
     "code": "053800",
@@ -702,33 +702,33 @@ window.DASH.live = {
    {
     "code": "277810",
     "name": "레인보우로보틱스",
-    "price": 560000,
-    "changePct": -8.05,
-    "valueEok": 2254
+    "price": 561000,
+    "changePct": -7.88,
+    "valueEok": 2258
    }
   ],
   "themes": [
    {
     "name": "지역화폐",
-    "rate": 9.2,
+    "rate": 9.03,
     "rise": 4,
     "total": 5,
     "stocks": [
      {
       "name": "웹케시",
-      "changePct": 15.13
+      "changePct": 14.42
      },
      {
       "name": "코나아이",
-      "changePct": 2.02
+      "changePct": 1.3
      },
      {
       "name": "쿠콘",
-      "changePct": 0.85
+      "changePct": 1.84
      },
      {
       "name": "갤럭시아머니트리",
-      "changePct": -2.53
+      "changePct": -2.36
      },
      {
       "name": "유라클",
@@ -738,7 +738,7 @@ window.DASH.live = {
    },
    {
     "name": "남-북-러 가스관사업",
-    "rate": 5.47,
+    "rate": 5.67,
     "rise": 10,
     "total": 13,
     "stocks": [
@@ -752,41 +752,41 @@ window.DASH.live = {
      },
      {
       "name": "하이스틸",
-      "changePct": 10.79
+      "changePct": 10.27
      },
      {
       "name": "디케이락",
-      "changePct": 4.49
+      "changePct": 4.68
      },
      {
       "name": "휴스틸",
-      "changePct": 2.46
+      "changePct": 2.63
      },
      {
       "name": "SK오션플랜트",
-      "changePct": -2.46
+      "changePct": -2.25
      },
      {
       "name": "세아제강",
-      "changePct": 0.44
+      "changePct": 0.79
      },
      {
       "name": "삼현철강",
       "changePct": -0.23
      },
      {
-      "name": "대동스틸",
-      "changePct": 4.95
+      "name": "부국철강",
+      "changePct": 0.78
      },
      {
-      "name": "부국철강",
-      "changePct": 0.5
+      "name": "대동스틸",
+      "changePct": 6.31
      }
     ]
    },
    {
     "name": "강관업체(Steel pipe)",
-    "rate": 5.29,
+    "rate": 5.36,
     "rise": 10,
     "total": 11,
     "stocks": [
@@ -796,11 +796,11 @@ window.DASH.live = {
      },
      {
       "name": "하이스틸",
-      "changePct": 10.79
+      "changePct": 10.27
      },
      {
       "name": "넥스틸",
-      "changePct": 4.75
+      "changePct": 4.51
      },
      {
       "name": "이렘",
@@ -808,19 +808,19 @@ window.DASH.live = {
      },
      {
       "name": "휴스틸",
-      "changePct": 2.46
+      "changePct": 2.63
      },
      {
       "name": "SK오션플랜트",
-      "changePct": -2.46
+      "changePct": -2.25
      },
      {
       "name": "세아제강",
-      "changePct": 0.44
+      "changePct": 0.79
      },
      {
       "name": "금강공업",
-      "changePct": 1.22
+      "changePct": 1.95
      },
      {
       "name": "한국주철관",
@@ -834,21 +834,21 @@ window.DASH.live = {
    },
    {
     "name": "소캠(SOCAMM)",
-    "rate": 4.05,
+    "rate": 4.36,
     "rise": 11,
     "total": 11,
     "stocks": [
      {
       "name": "SK하이닉스",
-      "changePct": 1.82
+      "changePct": 2.08
      },
      {
       "name": "삼성전자",
-      "changePct": 1.51
+      "changePct": 1.81
      },
      {
       "name": "심텍",
-      "changePct": 8.53
+      "changePct": 8.74
      },
      {
       "name": "대덕전자",
@@ -856,19 +856,19 @@ window.DASH.live = {
      },
      {
       "name": "티엘비",
-      "changePct": 10.74
+      "changePct": 11.11
      },
      {
       "name": "코리아써키트",
-      "changePct": 1.47
+      "changePct": 2.0
      },
      {
       "name": "ISC",
-      "changePct": 2.95
+      "changePct": 3.04
      },
      {
       "name": "티에프이",
-      "changePct": 9.04
+      "changePct": 9.59
      },
      {
       "name": "엠케이전자",
@@ -876,23 +876,23 @@ window.DASH.live = {
      },
      {
       "name": "펨트론",
-      "changePct": 2.1
+      "changePct": 2.6
      }
     ]
    },
    {
     "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
-    "rate": 3.94,
+    "rate": 4.18,
     "rise": 13,
     "total": 14,
     "stocks": [
      {
       "name": "삼성전기",
-      "changePct": 4.51
+      "changePct": 4.95
      },
      {
       "name": "심텍",
-      "changePct": 8.53
+      "changePct": 8.74
      },
      {
       "name": "대덕전자",
@@ -900,27 +900,27 @@ window.DASH.live = {
      },
      {
       "name": "LG이노텍",
-      "changePct": -0.16
+      "changePct": -0.32
      },
      {
       "name": "티엘비",
-      "changePct": 10.74
+      "changePct": 11.11
      },
      {
       "name": "이수페타시스",
-      "changePct": 1.18
+      "changePct": 1.58
      },
      {
       "name": "코리아써키트",
-      "changePct": 1.47
+      "changePct": 2.0
      },
      {
       "name": "기가비스",
-      "changePct": 11.46
+      "changePct": 11.71
      },
      {
       "name": "태성",
-      "changePct": 0.4
+      "changePct": 0.6
      },
      {
       "name": "인텍플러스",
@@ -930,29 +930,29 @@ window.DASH.live = {
    },
    {
     "name": "CXL(컴퓨트익스프레스링크)",
-    "rate": 3.67,
+    "rate": 3.83,
     "rise": 11,
     "total": 13,
     "stocks": [
      {
       "name": "SK하이닉스",
-      "changePct": 1.82
+      "changePct": 2.08
      },
      {
       "name": "삼성전자",
-      "changePct": 1.51
+      "changePct": 1.81
      },
      {
       "name": "티엘비",
-      "changePct": 10.74
+      "changePct": 11.11
      },
      {
       "name": "엑시콘",
-      "changePct": 11.28
+      "changePct": 10.59
      },
      {
       "name": "코리아써키트",
-      "changePct": 1.47
+      "changePct": 2.0
      },
      {
       "name": "네오셈",
@@ -968,17 +968,65 @@ window.DASH.live = {
      },
      {
       "name": "오픈엣지테크놀로지",
-      "changePct": -2.41
+      "changePct": -1.81
      },
      {
       "name": "퀄리타스반도체",
-      "changePct": 3.68
+      "changePct": 4.22
+     }
+    ]
+   },
+   {
+    "name": "온디바이스 AI",
+    "rate": 3.28,
+    "rise": 19,
+    "total": 24,
+    "stocks": [
+     {
+      "name": "SK하이닉스",
+      "changePct": 2.08
+     },
+     {
+      "name": "삼성전자",
+      "changePct": 1.81
+     },
+     {
+      "name": "삼성전기",
+      "changePct": 4.95
+     },
+     {
+      "name": "심텍",
+      "changePct": 8.74
+     },
+     {
+      "name": "대덕전자",
+      "changePct": 3.57
+     },
+     {
+      "name": "HPSP",
+      "changePct": 1.69
+     },
+     {
+      "name": "텔레칩스",
+      "changePct": 15.5
+     },
+     {
+      "name": "제주반도체",
+      "changePct": 3.54
+     },
+     {
+      "name": "리노공업",
+      "changePct": 0.95
+     },
+     {
+      "name": "유니퀘스트",
+      "changePct": 16.91
      }
     ]
    },
    {
     "name": "피팅(관이음쇠)/밸브",
-    "rate": 3.16,
+    "rate": 3.26,
     "rise": 7,
     "total": 9,
     "stocks": [
@@ -988,7 +1036,7 @@ window.DASH.live = {
      },
      {
       "name": "디케이락",
-      "changePct": 4.49
+      "changePct": 4.68
      },
      {
       "name": "한선엔지니어링",
@@ -996,11 +1044,11 @@ window.DASH.live = {
      },
      {
       "name": "태광",
-      "changePct": 0.2
+      "changePct": 0.61
      },
      {
       "name": "성광벤드",
-      "changePct": 2.35
+      "changePct": 3.52
      },
      {
       "name": "하이록코리아",
@@ -1008,11 +1056,11 @@ window.DASH.live = {
      },
      {
       "name": "한국선재",
-      "changePct": -0.21
+      "changePct": -0.42
      },
      {
       "name": "비엠티",
-      "changePct": 0.34
+      "changePct": 0.28
      },
      {
       "name": "케이에스피",
@@ -1021,114 +1069,30 @@ window.DASH.live = {
     ]
    },
    {
-    "name": "온디바이스 AI",
-    "rate": 3.11,
-    "rise": 19,
-    "total": 24,
-    "stocks": [
-     {
-      "name": "SK하이닉스",
-      "changePct": 1.82
-     },
-     {
-      "name": "삼성전자",
-      "changePct": 1.51
-     },
-     {
-      "name": "삼성전기",
-      "changePct": 4.51
-     },
-     {
-      "name": "심텍",
-      "changePct": 8.53
-     },
-     {
-      "name": "대덕전자",
-      "changePct": 3.57
-     },
-     {
-      "name": "HPSP",
-      "changePct": 1.33
-     },
-     {
-      "name": "텔레칩스",
-      "changePct": 15.5
-     },
-     {
-      "name": "제주반도체",
-      "changePct": 3.34
-     },
-     {
-      "name": "리노공업",
-      "changePct": 0.76
-     },
-     {
-      "name": "유니퀘스트",
-      "changePct": 16.91
-     }
-    ]
-   },
-   {
-    "name": "뉴로모픽 반도체",
-    "rate": 2.96,
-    "rise": 5,
-    "total": 7,
-    "stocks": [
-     {
-      "name": "삼성전자",
-      "changePct": 1.51
-     },
-     {
-      "name": "네패스",
-      "changePct": 3.01
-     },
-     {
-      "name": "오픈엣지테크놀로지",
-      "changePct": -2.41
-     },
-     {
-      "name": "네패스아크",
-      "changePct": 3.86
-     },
-     {
-      "name": "에이직랜드",
-      "changePct": 1.82
-     },
-     {
-      "name": "앤씨앤",
-      "changePct": 14.01
-     },
-     {
-      "name": "자람테크놀로지",
-      "changePct": -1.21
-     }
-    ]
-   },
-   {
     "name": "마이크로 LED",
-    "rate": 2.88,
+    "rate": 3.02,
     "rise": 6,
     "total": 10,
     "stocks": [
      {
       "name": "삼성전자",
-      "changePct": 1.51
-     },
-     {
-      "name": "LG전자",
-      "changePct": -0.26
-     },
-     {
-      "name": "코세스",
       "changePct": 1.81
      },
      {
+      "name": "LG전자",
+      "changePct": -0.2
+     },
+     {
+      "name": "코세스",
+      "changePct": 1.98
+     },
+     {
       "name": "사피엔반도체",
-      "changePct": -3.9
+      "changePct": -3.53
      },
      {
       "name": "광전자",
-      "changePct": -0.58
+      "changePct": -0.44
      },
      {
       "name": "서울반도체",
@@ -1153,14 +1117,50 @@ window.DASH.live = {
     ]
    },
    {
+    "name": "뉴로모픽 반도체",
+    "rate": 2.99,
+    "rise": 5,
+    "total": 7,
+    "stocks": [
+     {
+      "name": "삼성전자",
+      "changePct": 1.81
+     },
+     {
+      "name": "네패스",
+      "changePct": 2.95
+     },
+     {
+      "name": "오픈엣지테크놀로지",
+      "changePct": -1.81
+     },
+     {
+      "name": "네패스아크",
+      "changePct": 3.8
+     },
+     {
+      "name": "에이직랜드",
+      "changePct": 1.46
+     },
+     {
+      "name": "앤씨앤",
+      "changePct": 14.01
+     },
+     {
+      "name": "자람테크놀로지",
+      "changePct": -1.3
+     }
+    ]
+   },
+   {
     "name": "자율주행차",
-    "rate": 2.72,
+    "rate": 2.76,
     "rise": 34,
     "total": 58,
     "stocks": [
      {
       "name": "삼성전기",
-      "changePct": 4.51
+      "changePct": 4.95
      },
      {
       "name": "텔레칩스",
@@ -1168,11 +1168,11 @@ window.DASH.live = {
      },
      {
       "name": "모트렉스",
-      "changePct": 14.16
+      "changePct": 12.95
      },
      {
       "name": "스트라드비젼",
-      "changePct": 7.17
+      "changePct": 7.55
      },
      {
       "name": "유니퀘스트",
@@ -1184,7 +1184,7 @@ window.DASH.live = {
      },
      {
       "name": "팅크웨어",
-      "changePct": 5.69
+      "changePct": 6.45
      },
      {
       "name": "퓨런티어",
@@ -1192,35 +1192,35 @@ window.DASH.live = {
      },
      {
       "name": "칩스앤미디어",
-      "changePct": 4.17
+      "changePct": 4.51
      },
      {
       "name": "퀄리타스반도체",
-      "changePct": 3.68
+      "changePct": 4.22
      }
     ]
    },
    {
     "name": "시스템반도체",
-    "rate": 2.67,
+    "rate": 2.75,
     "rise": 43,
     "total": 59,
     "stocks": [
      {
       "name": "한미반도체",
-      "changePct": 5.4
+      "changePct": 5.52
      },
      {
       "name": "SFA반도체",
-      "changePct": 17.6
+      "changePct": 17.96
      },
      {
       "name": "세미파이브",
-      "changePct": 11.34
+      "changePct": 10.95
      },
      {
       "name": "디아이",
-      "changePct": 12.5
+      "changePct": 12.68
      },
      {
       "name": "텔레칩스",
@@ -1244,31 +1244,31 @@ window.DASH.live = {
      },
      {
       "name": "두산테스나",
-      "changePct": 4.96
+      "changePct": 5.12
      }
     ]
    },
    {
     "name": "고체산화물 연료전지(SOFC)",
-    "rate": 2.59,
+    "rate": 2.71,
     "rise": 13,
     "total": 16,
     "stocks": [
      {
       "name": "서진시스템",
-      "changePct": -1.85
+      "changePct": -1.69
      },
      {
       "name": "엘티씨",
-      "changePct": 10.47
+      "changePct": 10.61
      },
      {
       "name": "미코",
-      "changePct": 13.48
+      "changePct": 13.74
      },
      {
       "name": "비나텍",
-      "changePct": 0.67
+      "changePct": 0.86
      },
      {
       "name": "두산퓨얼셀",
@@ -1276,7 +1276,7 @@ window.DASH.live = {
      },
      {
       "name": "코세스",
-      "changePct": 1.81
+      "changePct": 1.98
      },
      {
       "name": "SK이터닉스",
@@ -1284,21 +1284,21 @@ window.DASH.live = {
      },
      {
       "name": "비에이치아이",
-      "changePct": 1.18
+      "changePct": 1.45
      },
      {
       "name": "LS머트리얼즈",
-      "changePct": 0.48
+      "changePct": 0.67
      },
      {
       "name": "금양그린파워",
-      "changePct": 1.72
+      "changePct": 1.61
      }
     ]
    },
    {
     "name": "철강 중소형",
-    "rate": 2.54,
+    "rate": 2.62,
     "rise": 23,
     "total": 36,
     "stocks": [
@@ -1308,27 +1308,27 @@ window.DASH.live = {
      },
      {
       "name": "하이스틸",
-      "changePct": 10.79
+      "changePct": 10.27
      },
      {
       "name": "넥스틸",
-      "changePct": 4.75
+      "changePct": 4.51
      },
      {
       "name": "금강철강",
-      "changePct": 7.06
+      "changePct": 6.57
      },
      {
       "name": "TCC스틸",
-      "changePct": 15.83
+      "changePct": 16.22
      },
      {
       "name": "동일스틸럭스",
-      "changePct": 9.45
+      "changePct": 9.31
      },
      {
       "name": "휴스틸",
-      "changePct": 2.46
+      "changePct": 2.63
      },
      {
       "name": "코메론",
@@ -1336,7 +1336,7 @@ window.DASH.live = {
      },
      {
       "name": "금강공업",
-      "changePct": 1.22
+      "changePct": 1.95
      },
      {
       "name": "신스틸",
@@ -1345,94 +1345,86 @@ window.DASH.live = {
     ]
    },
    {
-    "name": "반도체 재료/부품",
-    "rate": 2.41,
-    "rise": 55,
-    "total": 73,
+    "name": "전선",
+    "rate": 2.62,
+    "rise": 8,
+    "total": 8,
     "stocks": [
      {
-      "name": "영광와이케이엠씨",
-      "changePct": 29.92
+      "name": "대원전선",
+      "changePct": 4.63
      },
      {
-      "name": "레이크머티리얼즈",
-      "changePct": 7.99
+      "name": "LS",
+      "changePct": 0.45
      },
      {
-      "name": "하나마이크론",
-      "changePct": 5.38
+      "name": "대한전선",
+      "changePct": 1.23
      },
      {
-      "name": "엘티씨",
-      "changePct": 10.47
+      "name": "일진전기",
+      "changePct": 7.48
      },
      {
-      "name": "미코",
-      "changePct": 13.48
+      "name": "가온전선",
+      "changePct": 3.7
      },
      {
-      "name": "샘씨엔에스",
-      "changePct": 6.85
+      "name": "KBI메탈",
+      "changePct": 2.42
      },
      {
-      "name": "후성",
-      "changePct": 3.75
+      "name": "LS에코에너지",
+      "changePct": 0.86
      },
      {
-      "name": "오킨스전자",
-      "changePct": 8.18
-     },
-     {
-      "name": "한양디지텍",
-      "changePct": 12.28
-     },
-     {
-      "name": "마이크로컨텍솔",
-      "changePct": 10.75
+      "name": "LS마린솔루션",
+      "changePct": 0.22
      }
     ]
    },
    {
     "name": "HBM(고대역폭메모리)",
-    "rate": 2.35,
+    "rate": 2.53,
     "rise": 29,
     "total": 35,
     "stocks": [
      {
       "name": "한미반도체",
-      "changePct": 5.4
+      "changePct": 5.52
      },
      {
       "name": "와이씨",
-      "changePct": 9.77
+      "changePct": 10.04
      },
      {
       "name": "디아이",
-      "changePct": 12.5
+      "changePct": 12.68
      },
      {
       "name": "이오테크닉스",
-      "changePct": 2.59
+      "changePct": 2.76
      },
      {
       "name": "피에스케이홀딩스",
-      "changePct": 7.01
+      "changePct": 7.09
      },
      {
       "name": "ISC",
-      "changePct": 2.95
+      "changePct": 3.04
      },
      {
       "name": "테크윙",
-      "changePct": 2.07
+      "changePct": 2.23
      },
      {
       "name": "한화비전",
-      "changePct": 3.6
+      "changePct": 3.84
      },
      {
       "name": "예스티",
-      "changePct": 5.45
+      "changePct": 5.66
      },
      {
       "name": "엠케이전자",
@@ -1441,70 +1433,78 @@ window.DASH.live = {
     ]
    },
    {
-    "name": "전선",
-    "rate": 2.33,
-    "rise": 7,
-    "total": 8,
+    "name": "반도체 재료/부품",
+    "rate": 2.47,
+    "rise": 54,
+    "total": 73,
     "stocks": [
      {
-      "name": "대원전선",
-      "changePct": 4.15
+      "name": "영광와이케이엠씨",
+      "changePct": 29.92
      },
      {
-      "name": "LS",
-      "changePct": 0.23
+      "name": "레이크머티리얼즈",
+      "changePct": 8.06
      },
      {
-      "name": "대한전선",
-      "changePct": 0.49
+      "name": "하나마이크론",
+      "changePct": 5.38
      },
      {
-      "name": "일진전기",
-      "changePct": 7.31
+      "name": "엘티씨",
+      "changePct": 10.61
      },
      {
-      "name": "가온전선",
-      "changePct": 3.27
+      "name": "ISC",
+      "changePct": 3.04
      },
      {
-      "name": "KBI메탈",
-      "changePct": 2.2
+      "name": "미코",
+      "changePct": 13.74
      },
      {
-      "name": "LS에코에너지",
-      "changePct": 0.73
+      "name": "샘씨엔에스",
+      "changePct": 6.93
      },
      {
-      "name": "LS마린솔루션",
-      "changePct": 0.0
+      "name": "후성",
+      "changePct": 3.86
+     },
+     {
+      "name": "오킨스전자",
+      "changePct": 8.18
+     },
+     {
+      "name": "한양디지텍",
+      "changePct": 12.28
      }
     ]
    },
    {
     "name": "반도체 장비",
-    "rate": 2.3,
-    "rise": 70,
+    "rate": 2.38,
+    "rise": 71,
     "total": 97,
     "stocks": [
      {
       "name": "한미반도체",
-      "changePct": 5.4
+      "changePct": 5.52
      },
      {
       "name": "SFA반도체",
-      "changePct": 17.6
+      "changePct": 17.96
      },
      {
       "name": "엑시콘",
-      "changePct": 11.28
+      "changePct": 10.59
      },
      {
       "name": "와이씨",
-      "changePct": 9.77
+      "changePct": 10.04
      },
      {
       "name": "디아이",
-      "changePct": 12.5
+      "changePct": 12.68
      },
      {
       "name": "원익IPS",
@@ -1515,12 +1515,12 @@ window.DASH.live = {
       "changePct": 4.93
      },
      {
-      "name": "피에스케이홀딩스",
-      "changePct": 7.01
-     },
-     {
       "name": "하나마이크론",
       "changePct": 5.38
+     },
+     {
+      "name": "피에스케이홀딩스",
+      "changePct": 7.09
      },
      {
       "name": "피에스케이",
@@ -1529,18 +1529,50 @@ window.DASH.live = {
     ]
    },
    {
+    "name": "S7(삼성전자/SK하이닉스 등)",
+    "rate": 2.3,
+    "rise": 7,
+    "total": 7,
+    "stocks": [
+     {
+      "name": "SK하이닉스",
+      "changePct": 2.08
+     },
+     {
+      "name": "삼성전자",
+      "changePct": 1.81
+     },
+     {
+      "name": "삼성전기",
+      "changePct": 4.95
+     },
+     {
+      "name": "SK스퀘어",
+      "changePct": 4.13
+     },
+     {
+      "name": "삼성물산",
+      "changePct": 0.35
+     },
+     {
+      "name": "삼성생명",
+      "changePct": 1.43
+     }
+    ]
+   },
+   {
     "name": "석유화학",
-    "rate": 2.28,
+    "rate": 2.2,
     "rise": 11,
     "total": 19,
     "stocks": [
      {
       "name": "LG화학",
-      "changePct": 4.7
+      "changePct": 4.5
      },
      {
       "name": "SK이노베이션",
-      "changePct": -1.73
+      "changePct": -1.51
      },
      {
       "name": "한화솔루션",
@@ -1548,19 +1580,19 @@ window.DASH.live = {
      },
      {
       "name": "롯데케미칼",
-      "changePct": 7.12
+      "changePct": 7.31
      },
      {
       "name": "금호석유화학",
-      "changePct": 3.17
+      "changePct": 3.57
      },
      {
       "name": "SKC",
-      "changePct": 0.88
+      "changePct": 1.02
      },
      {
       "name": "대한유화",
-      "changePct": 5.54
+      "changePct": 5.42
      },
      {
       "name": "코오롱인더",
@@ -1568,7 +1600,7 @@ window.DASH.live = {
      },
      {
       "name": "SK케미칼",
-      "changePct": 3.19
+      "changePct": 2.97
      },
      {
       "name": "태광산업",
@@ -1577,46 +1609,14 @@ window.DASH.live = {
     ]
    },
    {
-    "name": "S7(삼성전자/SK하이닉스 등)",
-    "rate": 2.18,
-    "rise": 7,
-    "total": 7,
-    "stocks": [
-     {
-      "name": "SK하이닉스",
-      "changePct": 1.82
-     },
-     {
-      "name": "삼성전자",
-      "changePct": 1.51
-     },
-     {
-      "name": "삼성전기",
-      "changePct": 4.51
-     },
-     {
-      "name": "SK스퀘어",
-      "changePct": 3.98
-     },
-     {
-      "name": "삼성물산",
-      "changePct": 0.35
-     },
-     {
-      "name": "삼성생명",
-      "changePct": 1.23
-     }
-    ]
-   },
-   {
     "name": "전자결제(전자화폐)",
-    "rate": -3.92,
+    "rate": -3.75,
     "rise": 5,
     "total": 13,
     "stocks": [
      {
       "name": "카카오페이",
-      "changePct": -8.71
+      "changePct": -8.58
      },
      {
       "name": "NHN KCP",
@@ -1624,11 +1624,11 @@ window.DASH.live = {
      },
      {
       "name": "쿠콘",
-      "changePct": 0.85
+      "changePct": 1.84
      },
      {
       "name": "헥토파이낸셜",
-      "changePct": -9.27
+      "changePct": -8.68
      },
      {
       "name": "카페24",
@@ -1636,35 +1636,131 @@ window.DASH.live = {
      },
      {
       "name": "갤럭시아머니트리",
-      "changePct": -2.53
+      "changePct": -2.36
      },
      {
       "name": "다날",
-      "changePct": -6.87
+      "changePct": -7.09
      },
      {
       "name": "한국정보통신",
-      "changePct": -13.13
+      "changePct": -12.88
      },
      {
       "name": "NHN",
-      "changePct": -3.59
+      "changePct": -3.43
      },
      {
       "name": "KG이니시스",
-      "changePct": 2.64
+      "changePct": 2.54
+     }
+    ]
+   },
+   {
+    "name": "스테이블코인",
+    "rate": -4.04,
+    "rise": 5,
+    "total": 24,
+    "stocks": [
+     {
+      "name": "NAVER",
+      "changePct": -4.49
+     },
+     {
+      "name": "카카오페이",
+      "changePct": -8.58
+     },
+     {
+      "name": "LG씨엔에스",
+      "changePct": -1.6
+     },
+     {
+      "name": "더즌",
+      "changePct": 2.41
+     },
+     {
+      "name": "한컴위드",
+      "changePct": -5.06
+     },
+     {
+      "name": "NHN KCP",
+      "changePct": -2.91
+     },
+     {
+      "name": "쿠콘",
+      "changePct": 1.84
+     },
+     {
+      "name": "다날",
+      "changePct": -7.09
+     },
+     {
+      "name": "한국정보인증",
+      "changePct": -2.5
+     },
+     {
+      "name": "위메이드",
+      "changePct": -3.34
+     }
+    ]
+   },
+   {
+    "name": "양자암호/양자컴퓨팅",
+    "rate": -4.36,
+    "rise": 2,
+    "total": 27,
+    "stocks": [
+     {
+      "name": "엑스게이트",
+      "changePct": -7.72
+     },
+     {
+      "name": "한컴위드",
+      "changePct": -5.06
+     },
+     {
+      "name": "SK텔레콤",
+      "changePct": -0.82
+     },
+     {
+      "name": "아이씨티케이",
+      "changePct": -5.21
+     },
+     {
+      "name": "KT",
+      "changePct": -1.91
+     },
+     {
+      "name": "한국정보인증",
+      "changePct": -2.5
+     },
+     {
+      "name": "우리넷",
+      "changePct": 0.0
+     },
+     {
+      "name": "LG유플러스",
+      "changePct": -1.34
+     },
+     {
+      "name": "쏠리드",
+      "changePct": -2.17
+     },
+     {
+      "name": "코위버",
+      "changePct": -5.19
      }
     ]
    },
    {
     "name": "아스콘(아스팔트 콘크리트)",
-    "rate": -4.12,
+    "rate": -4.4,
     "rise": 1,
     "total": 9,
     "stocks": [
      {
       "name": "SG",
-      "changePct": -5.6
+      "changePct": -5.79
      },
      {
       "name": "스페코",
@@ -1676,7 +1772,7 @@ window.DASH.live = {
      },
      {
       "name": "한국석유",
-      "changePct": -1.19
+      "changePct": -1.08
      },
      {
       "name": "유진기업",
@@ -1696,67 +1792,67 @@ window.DASH.live = {
      },
      {
       "name": "HC홈센타",
-      "changePct": -2.09
+      "changePct": -4.82
      }
     ]
    },
    {
-    "name": "스테이블코인",
-    "rate": -4.14,
-    "rise": 5,
-    "total": 24,
+    "name": "마이데이터",
+    "rate": -4.43,
+    "rise": 4,
+    "total": 12,
     "stocks": [
      {
       "name": "NAVER",
-      "changePct": -4.62
-     },
-     {
-      "name": "카카오페이",
-      "changePct": -8.71
-     },
-     {
-      "name": "LG씨엔에스",
-      "changePct": -1.81
-     },
-     {
-      "name": "더즌",
-      "changePct": 1.72
-     },
-     {
-      "name": "한컴위드",
-      "changePct": -5.69
-     },
-     {
-      "name": "NHN KCP",
-      "changePct": -2.91
+      "changePct": -4.49
      },
      {
       "name": "쿠콘",
-      "changePct": 0.85
+      "changePct": 1.84
      },
      {
-      "name": "다날",
-      "changePct": -6.87
+      "name": "아톤",
+      "changePct": -11.51
      },
      {
-      "name": "한국정보인증",
-      "changePct": -2.5
+      "name": "파수AI",
+      "changePct": -13.79
      },
      {
-      "name": "위메이드",
-      "changePct": -3.28
+      "name": "파이오링크",
+      "changePct": -18.62
+     },
+     {
+      "name": "유비벨록스",
+      "changePct": -8.89
+     },
+     {
+      "name": "헥토이노베이션",
+      "changePct": -3.99
+     },
+     {
+      "name": "아이지넷",
+      "changePct": 5.82
+     },
+     {
+      "name": "핑거",
+      "changePct": -4.61
+     },
+     {
+      "name": "NICE평가정보",
+      "changePct": -0.34
      }
     ]
    },
    {
     "name": "재택근무/스마트워크",
-    "rate": -4.41,
+    "rate": -4.5,
     "rise": 3,
     "total": 15,
     "stocks": [
      {
       "name": "NHN",
-      "changePct": -3.59
+      "changePct": -3.43
      },
      {
       "name": "파수AI",
@@ -1768,7 +1864,7 @@ window.DASH.live = {
      },
      {
       "name": "폴라리스오피스",
-      "changePct": -5.54
+      "changePct": -5.7
      },
      {
       "name": "오파스넷",
@@ -1776,7 +1872,7 @@ window.DASH.live = {
      },
      {
       "name": "링네트",
-      "changePct": -6.1
+      "changePct": -6.82
      },
      {
       "name": "에스넷",
@@ -1797,104 +1893,8 @@ window.DASH.live = {
     ]
    },
    {
-    "name": "양자암호/양자컴퓨팅",
-    "rate": -4.44,
-    "rise": 2,
-    "total": 27,
-    "stocks": [
-     {
-      "name": "한컴위드",
-      "changePct": -5.69
-     },
-     {
-      "name": "SK텔레콤",
-      "changePct": -1.37
-     },
-     {
-      "name": "아이씨티케이",
-      "changePct": -5.21
-     },
-     {
-      "name": "KT",
-      "changePct": -1.91
-     },
-     {
-      "name": "한국정보인증",
-      "changePct": -2.5
-     },
-     {
-      "name": "우리넷",
-      "changePct": -0.35
-     },
-     {
-      "name": "LG유플러스",
-      "changePct": -1.48
-     },
-     {
-      "name": "쏠리드",
-      "changePct": -2.36
-     },
-     {
-      "name": "코위버",
-      "changePct": -5.59
-     },
-     {
-      "name": "우리로",
-      "changePct": -1.66
-     }
-    ]
-   },
-   {
-    "name": "마이데이터",
-    "rate": -4.52,
-    "rise": 5,
-    "total": 12,
-    "stocks": [
-     {
-      "name": "NAVER",
-      "changePct": -4.62
-     },
-     {
-      "name": "쿠콘",
-      "changePct": 0.85
-     },
-     {
-      "name": "아톤",
-      "changePct": -11.51
-     },
-     {
-      "name": "파수AI",
-      "changePct": -13.79
-     },
-     {
-      "name": "파이오링크",
-      "changePct": -18.62
-     },
-     {
-      "name": "유비벨록스",
-      "changePct": -9.0
-     },
-     {
-      "name": "헥토이노베이션",
-      "changePct": -4.16
-     },
-     {
-      "name": "아이지넷",
-      "changePct": 3.91
-     },
-     {
-      "name": "핑거",
-      "changePct": -4.51
-     },
-     {
-      "name": "NICE평가정보",
-      "changePct": 1.18
-     }
-    ]
-   },
-   {
     "name": "딥페이크(deepfake)",
-    "rate": -5.22,
+    "rate": -5.26,
     "rise": 2,
     "total": 13,
     "stocks": [
@@ -1912,7 +1912,7 @@ window.DASH.live = {
      },
      {
       "name": "샌즈랩",
-      "changePct": -13.64
+      "changePct": -13.74
      },
      {
       "name": "파수AI",
@@ -1920,11 +1920,11 @@ window.DASH.live = {
      },
      {
       "name": "스톤브릿지벤처스",
-      "changePct": -7.61
+      "changePct": -7.99
      },
      {
       "name": "이스트소프트",
-      "changePct": -6.91
+      "changePct": -6.68
      },
      {
       "name": "M83",
@@ -1936,13 +1936,13 @@ window.DASH.live = {
      },
      {
       "name": "알체라",
-      "changePct": -2.29
+      "changePct": -2.59
      }
     ]
    },
    {
     "name": "보안주(정보)",
-    "rate": -6.59,
+    "rate": -6.51,
     "rise": 5,
     "total": 53,
     "stocks": [
@@ -1952,7 +1952,7 @@ window.DASH.live = {
      },
      {
       "name": "오픈베이스",
-      "changePct": -5.14
+      "changePct": -4.55
      },
      {
       "name": "한국전자인증",
@@ -1964,15 +1964,15 @@ window.DASH.live = {
      },
      {
       "name": "헥토이노베이션",
-      "changePct": -4.16
+      "changePct": -3.99
      },
      {
       "name": "다우데이타",
-      "changePct": 2.15
+      "changePct": 1.93
      },
      {
       "name": "이노테나",
-      "changePct": 0.15
+      "changePct": 0.0
      },
      {
       "name": "이니텍",
@@ -1984,7 +1984,7 @@ window.DASH.live = {
      },
      {
       "name": "벨로크",
-      "changePct": -3.38
+      "changePct": -4.15
      }
     ]
    }
