@@ -47,9 +47,9 @@ window.DASH.usmarket = {
    "group": "주가지수",
    "name": "VIX 공포지수",
    "kind": "plain",
-   "close": 24.24,
-   "changePct": -1.5,
-   "changeText": "24.24 (-1.50%)"
+   "close": 24.46,
+   "changePct": -0.61,
+   "changeText": "24.46 (-0.61%)"
   },
   {
    "group": "주가지수",
@@ -81,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 106.21,
-   "changePct": 0.28,
-   "changeText": "106.21 (+0.28%)"
+   "close": 106.19,
+   "changePct": 0.26,
+   "changeText": "106.19 (+0.26%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1356.83,
-   "changePct": 2.54,
-   "changeText": "1,356.83 (+2.54%)"
+   "close": 1356.78,
+   "changePct": 2.53,
+   "changeText": "1,356.78 (+2.53%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.06,
-   "changePct": 0.18,
-   "changeText": "162.06 (+0.18%)"
+   "close": 162.07,
+   "changePct": 0.19,
+   "changeText": "162.07 (+0.19%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 76.36,
-   "changePct": 0.37,
-   "changeText": "76.36 (+0.37%)"
+   "close": 76.49,
+   "changePct": 0.54,
+   "changeText": "76.49 (+0.54%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 82.21,
-   "changePct": -1.15,
-   "changeText": "82.21 (-1.15%)"
+   "close": 82.31,
+   "changePct": -1.03,
+   "changeText": "82.31 (-1.03%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3679.0,
-   "changePct": -1.58,
-   "changeText": "3,679.00 (-1.58%)"
+   "close": 3686.2,
+   "changePct": -1.39,
+   "changeText": "3,686.20 (-1.39%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
    "close": 5.31,
-   "changePct": 1.18,
-   "changeText": "5.31 (+1.18%)"
+   "changePct": 1.29,
+   "changeText": "5.31 (+1.29%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 43759.42,
-   "changePct": -1.07,
-   "changeText": "43,759.42 (-1.07%)"
+   "close": 44000.14,
+   "changePct": -0.53,
+   "changeText": "44,000.14 (-0.53%)"
   },
   {
    "group": "원자재·기타",
@@ -148,7 +148,7 @@ window.DASH.usmarket = {
    "close": 52.5,
    "changePct": -1.32,
    "changeText": "$52.500 (-1.32%)",
-   "note": "현물 평균가 · Dec.16 2026 14:40 대만시간"
+   "note": "현물 평균가 · Dec.16 2026 18:10 대만시간"
   },
   {
    "group": "원자재·기타",
@@ -157,16 +157,16 @@ window.DASH.usmarket = {
    "close": 68.5,
    "changePct": -0.73,
    "changeText": "$68.500 (-0.73%)",
-   "note": "현물 평균가 · Dec.16 2026 14:40 대만시간"
+   "note": "현물 평균가 · Dec.16 2026 18:10 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 8Gb",
    "kind": "usd",
-   "close": 39.786,
-   "changePct": -0.89,
-   "changeText": "$39.786 (-0.89%)",
-   "note": "현물 평균가 · Dec.16 2026 14:40 대만시간"
+   "close": 39.8,
+   "changePct": -0.85,
+   "changeText": "$39.800 (-0.85%)",
+   "note": "현물 평균가 · Dec.16 2026 18:10 대만시간"
   }
  ],
  "sectors": [
