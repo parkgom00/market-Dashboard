@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-10-16",
-  "time": "08:00",
-  "title": "한국 실업률",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "2.6%",
-  "previous": "2.7%"
- },
- {
-  "date": "2026-10-16",
-  "time": "12:30",
-  "title": "연준 의장 연설",
-  "level": "major",
-  "kind": "econ",
-  "consensus": "",
-  "actual": "",
-  "previous": ""
- },
- {
-  "date": "2026-10-16",
-  "time": "21:30",
-  "title": "미국 수입물가",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.9%",
-  "actual": "8.1%",
-  "previous": "7.0%"
- },
- {
-  "date": "2026-10-16",
-  "time": "22:15",
-  "title": "미국 산업생산",
-  "level": "macro",
-  "kind": "econ",
-  "consensus": "0.4%",
-  "actual": "2.25%",
-  "previous": "1.62%"
- },
- {
   "date": "2026-10-20",
   "time": "",
   "title": "넷플릭스 실적 발표",
@@ -2305,6 +2265,17 @@
  },
  {
   "date": "2026-12-14",
+  "time": "",
+  "title": "오라클 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "",
+  "epsForecast": "$1.56",
+  "eps": "$1.68",
+  "surprise": "7.69"
+ },
+ {
+  "date": "2026-12-14",
   "time": "21:30",
   "title": "미국 PPI",
   "level": "macro",
@@ -2380,9 +2351,9 @@
   "title": "미국 PPI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "5.9%",
-  "actual": "",
-  "previous": "0.5%"
+  "consensus": "5.0%",
+  "actual": "0.4%",
+  "previous": "0.4%"
  },
  {
   "date": "2026-12-15",
@@ -2391,8 +2362,8 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "5.1%",
-  "actual": "",
-  "previous": "5.0%"
+  "actual": "4.9%",
+  "previous": "4.7%"
  },
  {
   "date": "2026-12-16",
@@ -2412,7 +2383,7 @@
   "level": "macro",
   "kind": "econ",
   "consensus": "",
-  "actual": "",
+  "actual": "2.6%",
   "previous": "2.5%"
  },
  {
@@ -2441,7 +2412,7 @@
   "title": "S&P글로벌 서비스업 PMI",
   "level": "macro",
   "kind": "econ",
-  "consensus": "54.4",
+  "consensus": "54.5",
   "actual": "",
   "previous": "53.8"
  },
@@ -2512,7 +2483,7 @@
   "title": "필라델피아 연은지수",
   "level": "macro",
   "kind": "econ",
-  "consensus": "11.8",
+  "consensus": "12.3",
   "actual": "",
   "previous": "6.3"
  },
@@ -2534,7 +2505,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "장마감 후(한국 다음 날 새벽)",
-  "epsForecast": "$38.01",
+  "epsForecast": "$38.22",
   "eps": "",
   "surprise": ""
  },
@@ -2556,7 +2527,7 @@
   "kind": "econ",
   "consensus": "55.7",
   "actual": "",
-  "previous": "55.7"
+  "previous": "51.5"
  },
  {
   "date": "2026-12-19",
@@ -2616,7 +2587,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "3.8%"
+  "previous": "0.3%"
  },
  {
   "date": "2026-12-23",
@@ -2626,7 +2597,7 @@
   "kind": "econ",
   "consensus": "",
   "actual": "",
-  "previous": "3.3%"
+  "previous": "0.3%"
  },
  {
   "date": "2026-12-23",
@@ -2779,6 +2750,16 @@
   "previous": "53.8"
  },
  {
+  "date": "2027-01-05",
+  "time": "23:00",
+  "title": "JOLTS 구인",
+  "level": "macro",
+  "kind": "econ",
+  "consensus": "",
+  "actual": "",
+  "previous": "7.739M"
+ },
+ {
   "date": "2027-01-12",
   "time": "",
   "title": "JP모건 실적 발표",
@@ -2834,6 +2815,17 @@
   "surprise": ""
  },
  {
+  "date": "2027-01-22",
+  "time": "",
+  "title": "넷플릭스 실적 발표",
+  "level": "earnings",
+  "kind": "earnings",
+  "note": "장마감 후(한국 다음 날 새벽)",
+  "epsForecast": "$0.67",
+  "eps": "",
+  "surprise": ""
+ },
+ {
   "date": "2027-01-26",
   "time": "",
   "title": "보잉 실적 발표",
@@ -2862,7 +2854,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$17.08",
+  "epsForecast": "$16.98",
   "eps": "",
   "surprise": ""
  },
@@ -2959,7 +2951,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$4.29",
+  "epsForecast": "$4.19",
   "eps": "",
   "surprise": ""
  },
@@ -3025,7 +3017,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$11.16",
+  "epsForecast": "$11.17",
   "eps": "",
   "surprise": ""
  },

@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-15 19:02",
+ "generatedAt": "2026-12-16 14:34",
  "events": [
   {
    "date": "2026-01-01",
@@ -572,8 +572,8 @@ window.DASH.calendar = {
    "title": "미국 PCE 물가지수 발표 · 11월분 (한국시간 저녁)",
    "time": "21:30",
    "result": [
-    "미국 PCE: 이전 3.8%",
-    "미국 근원 PCE: 이전 3.3%"
+    "미국 PCE: 이전 0.3%",
+    "미국 근원 PCE: 이전 0.3%"
    ]
   },
   {
@@ -762,6 +762,12 @@ window.DASH.calendar = {
    "type": "earnings",
    "market": "US",
    "title": "어도비 실적 발표 (예정)"
+  },
+  {
+   "date": "2027-03-12",
+   "type": "earnings",
+   "market": "US",
+   "title": "오라클 실적 발표 (예정)"
   },
   {
    "date": "2027-03-18",
@@ -1206,44 +1212,6 @@ window.DASH.calendar = {
    "type": "event",
    "market": "US",
    "title": "미국 쿼드러플 위칭 (한국시간 토요일 새벽 마감)"
-  },
-  {
-   "date": "2026-10-16",
-   "type": "econ",
-   "market": "KR",
-   "title": "한국 실업률",
-   "time": "08:00",
-   "result": [
-    "실제 2.6% · 이전 2.7%"
-   ]
-  },
-  {
-   "date": "2026-10-16",
-   "type": "econ",
-   "market": "US",
-   "title": "연준 의장 연설",
-   "time": "12:30",
-   "major": true
-  },
-  {
-   "date": "2026-10-16",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 수입물가",
-   "time": "21:30",
-   "result": [
-    "실제 8.1% · 예상 0.9% · 이전 7.0%"
-   ]
-  },
-  {
-   "date": "2026-10-16",
-   "type": "econ",
-   "market": "US",
-   "title": "미국 산업생산",
-   "time": "22:15",
-   "result": [
-    "실제 2.25% · 예상 0.4% · 이전 1.62%"
-   ]
   },
   {
    "date": "2026-10-20",
@@ -2873,7 +2841,7 @@ window.DASH.calendar = {
    "title": "미국 PPI",
    "time": "21:30",
    "result": [
-    "예상 5.9% · 이전 0.5%"
+    "실제 0.4% · 예상 5.0% · 이전 0.4%"
    ]
   },
   {
@@ -2883,7 +2851,7 @@ window.DASH.calendar = {
    "title": "미국 근원 PPI",
    "time": "21:30",
    "result": [
-    "예상 5.1% · 이전 5.0%"
+    "실제 4.9% · 예상 5.1% · 이전 4.7%"
    ]
   },
   {
@@ -2902,7 +2870,7 @@ window.DASH.calendar = {
    "title": "한국 실업률",
    "time": "07:00",
    "result": [
-    "이전 2.5%"
+    "실제 2.6% · 이전 2.5%"
    ]
   },
   {
@@ -2932,7 +2900,7 @@ window.DASH.calendar = {
    "title": "S&P글로벌 서비스업 PMI",
    "time": "22:45",
    "result": [
-    "예상 54.4 · 이전 53.8"
+    "예상 54.5 · 이전 53.8"
    ]
   },
   {
@@ -3001,7 +2969,7 @@ window.DASH.calendar = {
    "title": "필라델피아 연은지수",
    "time": "21:30",
    "result": [
-    "예상 11.8 · 이전 6.3"
+    "예상 12.3 · 이전 6.3"
    ]
   },
   {
@@ -3022,7 +2990,7 @@ window.DASH.calendar = {
    "title": "미시간 소비심리",
    "time": "23:00",
    "result": [
-    "예상 55.7 · 이전 55.7"
+    "예상 55.7 · 이전 51.5"
    ]
   },
   {
@@ -3225,6 +3193,16 @@ window.DASH.calendar = {
    ]
   },
   {
+   "date": "2027-01-05",
+   "type": "econ",
+   "market": "US",
+   "title": "JOLTS 구인",
+   "time": "23:00",
+   "result": [
+    "이전 7.739M"
+   ]
+  },
+  {
    "date": "2027-01-12",
    "type": "earnings",
    "market": "US",
@@ -3284,7 +3262,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "ASML 실적 발표",
    "result": [
-    "EPS 예상 $17.08"
+    "EPS 예상 $16.98"
    ]
   },
   {
@@ -3355,7 +3333,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "엑슨모빌 실적 발표",
    "result": [
-    "EPS 예상 $4.29"
+    "EPS 예상 $4.19"
    ]
   },
   {
@@ -3409,7 +3387,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "일라이릴리 실적 발표",
    "result": [
-    "EPS 예상 $11.16"
+    "EPS 예상 $11.17"
    ]
   },
   {
