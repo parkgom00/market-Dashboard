@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-17 08:58",
+ "asOf": "2026-12-17 14:43",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "[#긴급시황] 삼전·하이닉스보다 더 강한 소부장주 등장! / 외국인과 기관의 선택이 갈린 반도체주 5가지 집중분석 | 김태성 본부장",
+     "publishedAt": "2026-12-17 14:15",
+     "url": "https://www.youtube.com/watch?v=OBVg6pij3Vk"
+    },
+    {
      "title": "[12월17일 #장시작전] 공포에 짓눌렸던 반도체주, 대반격 시작되나? 필라델피아 반도체지수 6% 폭등! / 삼성전자·SK하이닉스도 날아오를까?",
-     "publishedAt": "2026-12-17 06:15",
+     "publishedAt": "2026-12-17 12:18",
      "url": "https://www.youtube.com/watch?v=AmO0c5ojzX8"
+    },
+    {
+     "title": "HBM 가격 2배 인상 전망?! 반도체 피크아웃론 완전히 틀렸다… 그러나 삼성전자·SK하이닉스 급등이 쉽지 않은 이유 | 이권희 대표",
+     "publishedAt": "2026-12-17 12:06",
+     "url": "https://www.youtube.com/watch?v=tr0hZKkuLkY"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 바닥 신호 나왔다? 이번 반등이 기대되는 이유와 다음 주도주는?ㅣ이주현 대표",
+     "publishedAt": "2026-12-17 11:23",
+     "url": "https://www.youtube.com/watch?v=OmfbzI3K9kw"
     },
     {
      "title": "[#찐시황] 반도체주 함부로 갈아타지 마세요! 계좌가 순식간에 녹습니다 / 소부장이냐 삼성전자·SK하이닉스냐? 연말에 해야할 선택은? | 이지환 대표",
      "publishedAt": "2026-12-16 20:00",
      "url": "https://www.youtube.com/watch?v=hL3fkn-qhPA"
-    },
-    {
-     "title": "바닥인 줄 알았는데 지하실이 나왔다! 한국 증시 왜 이렇게 불안한가? 삼성전자·SK하이닉스 지금이라도 팔아야 하나?ㅣ김민수 대표",
-     "publishedAt": "2026-12-16 19:00",
-     "url": "https://www.youtube.com/watch?v=5Ih8lirMp9A"
-    },
-    {
-     "title": "[#긴급인터뷰] 급락 후 극적으로 반등한 코스피, 드디어 바닥 신호인가? 장단기 금리 역전이 보내는 위기의 경고!  | 유창희 대표",
-     "publishedAt": "2026-12-16 18:30",
-     "url": "https://www.youtube.com/watch?v=PhwEu1B0qHA"
-    },
-    {
-     "title": "[#긴급시황] 반도체주 차익 실현 권했던 모건스탠리, 6개월 만에 시각 바꾼 이유는? / 반도체 반등을 예고하는 4가지 신호 | 이주연 대표",
-     "publishedAt": "2026-12-16 17:30",
-     "url": "https://www.youtube.com/watch?v=xbFVJLwLZcQ"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "[실전 투자 스터디] 지금은 매크로가 근본 문제다?",
+     "publishedAt": "2026-12-17 14:00",
+     "url": "https://www.youtube.com/watch?v=8d3gU-gnypE"
+    },
+    {
      "title": "[월간 안테나] 이 회사도 진출 선언? 유리기판 시장 판이 흔들린다!!",
      "publishedAt": "2026-12-16 19:00",
      "url": "https://www.youtube.com/watch?v=rL1G3PIlz4w"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[몰아보기] 속절없이 밀리는 반도체 주식, 변곡점은?",
      "publishedAt": "2026-12-12 14:00",
      "url": "https://www.youtube.com/watch?v=XQau0iSrQvk"
-    },
-    {
-     "title": "2027년 두 차례 가격 인상 준비 TSMC, AI 수요 우려 맞나?",
-     "publishedAt": "2026-12-11 19:00",
-     "url": "https://www.youtube.com/watch?v=CBT4_lFf7mQ"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "하이닉스 '추가 10조 자사주 매입' 할 수 있다는 이유(+삼전)",
-     "publishedAt": "2026-12-17 08:12",
-     "url": "https://www.youtube.com/watch?v=wdvJv3Tq91o"
+     "title": "요즘 반도체가 못 오르는 날, 코스피에서 대신 오르는 종목들 정체",
+     "publishedAt": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=ynTEMgvCtAM"
     },
     {
-     "title": "12월 17일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-17 06:35",
-     "url": "https://www.youtube.com/watch?v=wHn8PE92TII"
+     "title": "투자자들이 반드시 알아야 하는 현시점 '거시경제' 흐름",
+     "publishedAt": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=BMNXKY9-Wdg"
     },
     {
-     "title": "바닥인 줄 알고 샀는데, 왜 또 바닥이 나올까?",
-     "publishedAt": "2026-12-16 21:00",
-     "url": "https://www.youtube.com/watch?v=tEfAt916tT0"
+     "title": "SK하이닉스는 왜 한국 아닌 일본을 골랐을까?",
+     "publishedAt": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=tKR4a07i2Yc"
     },
     {
-     "title": "삼전·닉스 물린 사람, 18일 마이크론 실적에서 먼저 볼 숫자",
-     "publishedAt": "2026-12-16 19:46",
-     "url": "https://www.youtube.com/watch?v=eJ3JBSZv7n0"
+     "title": "AI비서 한국 출시 5일차, '온라인 시장' 뒤바뀌기 시작한 이유",
+     "publishedAt": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=xB1lWbF_7q8"
     },
     {
-     "title": "오늘 코스피 반등 이유가 '트럼프' 때문이라는 이유",
-     "publishedAt": "2026-12-16 17:27",
-     "url": "https://www.youtube.com/watch?v=xe9qYuQM-ro"
+     "title": "'충성고객' 스스로 버린 네이버, 진짜 큰일 났다는 이유",
+     "publishedAt": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=EqeX56WiXlc"
     }
    ]
   },
