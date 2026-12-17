@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-17 21:54",
+ "asOf": "2026-12-18 03:58",
  "channels": [
   {
    "name": "815머니톡",
@@ -137,6 +137,11 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
+     "title": "나스닥 떡상의 5가지 이유 #나스닥 #젠슨황 #구글",
+     "publishedAt": "2026-12-18 02:31",
+     "url": "https://www.youtube.com/watch?v=CahdDumv2qc"
+    },
+    {
      "title": "역대급 위기의 엔비디아를 마이클 버리가 샀다??? #마이클버리 #엔비디아 #젠슨황",
      "publishedAt": "2026-12-17 03:31",
      "url": "https://www.youtube.com/watch?v=x8W1R60Wl7Q"
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "GPT 6.3 의 목표는 숏폼드라마, 유튜버, TV, 넷플릭스 ㄷㄷㄷ",
      "publishedAt": "2026-12-13 01:10",
      "url": "https://www.youtube.com/watch?v=_YaMGXBa8HQ"
-    },
-    {
-     "title": "OpenAI의 역대급 위기",
-     "publishedAt": "2026-12-12 17:18",
-     "url": "https://www.youtube.com/watch?v=HiAmrG6nek0"
     }
    ]
   },
