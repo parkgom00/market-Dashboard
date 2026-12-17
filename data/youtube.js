@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-18 03:58",
+ "asOf": "2026-12-18 08:35",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월18일 #장시작전] 루트닉 청문회 이후 엔비디아 폭등! 젠슨 황 사임 가능성 낮아졌다. 나스닥 4%·필반도체 8.6% 폭등. 마이크론 가이던스 실망감, 시간외 급락",
+     "publishedAt": "2026-12-18 06:20",
+     "url": "https://www.youtube.com/watch?v=m8l4vDZgg7c"
+    },
     {
      "title": "[#찐시황]  지루하고 답답한 증시, 조금만 더 버티면 됩니다! 이제 끝이 보이기 시작합니다ㅣ황유현 팀장",
      "publishedAt": "2026-12-17 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황] 한국 증시만 도대체 왜 이래? 글로벌 증시가 오르는데 유독 한국만 힘 못 쓰는 진짜 이유는? ㅣ 주식황금돼지 이건희 대표",
      "publishedAt": "2026-12-17 16:30",
      "url": "https://www.youtube.com/watch?v=Dx3JL5Wa8eg"
-    },
-    {
-     "title": "[#긴급시황]  美 반도체지수 6% 급등! 엔비디아 상승에 베팅한 마이클 버리, AI 반도체 대반등 신호인가?  ㅣ박근형 부장",
-     "publishedAt": "2026-12-17 15:30",
-     "url": "https://www.youtube.com/watch?v=FlCiL2XL23k"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 조정장 후에 산타랠리 나오나?",
+     "publishedAt": "2026-12-18 06:40",
+     "url": "https://www.youtube.com/watch?v=G1Yt12S7Cu4"
+    },
     {
      "title": "(마이크론) 이번 실적 발표시 확인해야 할 사항들은?",
      "publishedAt": "2026-12-17 14:34",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 전강후약의 약세,그러면 다 던져야 하나?",
      "publishedAt": "2026-12-16 06:24",
      "url": "https://www.youtube.com/watch?v=TUKdwFfjaGI"
-    },
-    {
-     "title": "(아이온큐) 단기와 장기전략은?",
-     "publishedAt": "2026-12-15 17:38",
-     "url": "https://www.youtube.com/watch?v=GYEpJ-ulcRs"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 18일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-18 06:43",
+     "url": "https://www.youtube.com/watch?v=mR7KxJ5vqTo"
+    },
+    {
      "title": "AI 수혜주라던 '원전주·전력주'가 반토막 난 진짜 이유",
      "publishedAt": "2026-12-17 20:03",
      "url": "https://www.youtube.com/watch?v=870XcKaTwfc"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "미국이 '삼성 지분 15%' 요구하는 진짜 이유(+주가)",
      "publishedAt": "2026-12-17 12:01",
      "url": "https://www.youtube.com/watch?v=Ova0_LWkEfQ"
-    },
-    {
-     "title": "하이닉스 '추가 10조 자사주 매입' 할 수 있다는 이유(+삼전)",
-     "publishedAt": "2026-12-17 08:12",
-     "url": "https://www.youtube.com/watch?v=wdvJv3Tq91o"
     }
    ]
   },
