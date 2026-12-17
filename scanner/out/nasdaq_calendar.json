@@ -2475,7 +2475,7 @@
   "kind": "econ",
   "consensus": "1.260M",
   "actual": "",
-  "previous": "9.9%"
+  "previous": "1.309M"
  },
  {
   "date": "2026-12-17",
@@ -3057,7 +3057,7 @@
   "level": "earnings",
   "kind": "earnings",
   "note": "",
-  "epsForecast": "$11.17",
+  "epsForecast": "$11.11",
   "eps": "",
   "surprise": ""
  },

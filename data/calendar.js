@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_calendar.py). 직접 고치지 마세요. 일정을 더하려면 scanner/calendar_manual.json 을 수정하세요.
 window.DASH = window.DASH || {};
 window.DASH.calendar = {
- "generatedAt": "2026-12-17 13:28",
+ "generatedAt": "2026-12-17 21:23",
  "events": [
   {
    "date": "2026-01-01",
@@ -2959,7 +2959,7 @@ window.DASH.calendar = {
    "title": "미국 주택착공",
    "time": "21:30",
    "result": [
-    "예상 1.260M · 이전 9.9%"
+    "예상 1.260M · 이전 1.309M"
    ]
   },
   {
@@ -3427,7 +3427,7 @@ window.DASH.calendar = {
    "market": "US",
    "title": "일라이릴리 실적 발표",
    "result": [
-    "EPS 예상 $11.17"
+    "EPS 예상 $11.11"
    ]
   },
   {
