@@ -81,65 +81,65 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 106.47,
-   "changePct": 0.71,
-   "changeText": "106.47 (+0.71%)"
+   "close": 106.46,
+   "changePct": 0.7,
+   "changeText": "106.46 (+0.70%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1347.98,
-   "changePct": 0.53,
-   "changeText": "1,347.98 (+0.53%)"
+   "close": 1347.88,
+   "changePct": 0.52,
+   "changeText": "1,347.88 (+0.52%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.13,
-   "changePct": 0.21,
-   "changeText": "162.13 (+0.21%)"
+   "close": 162.1,
+   "changePct": 0.19,
+   "changeText": "162.10 (+0.19%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 79.45,
-   "changePct": 4.43,
-   "changeText": "79.45 (+4.43%)"
+   "close": 79.63,
+   "changePct": 4.67,
+   "changeText": "79.63 (+4.67%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 85.76,
-   "changePct": 3.11,
-   "changeText": "85.76 (+3.11%)"
+   "close": 85.95,
+   "changePct": 3.34,
+   "changeText": "85.95 (+3.34%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3700.4,
-   "changePct": -1.01,
-   "changeText": "3,700.40 (-1.01%)"
+   "close": 3702.2,
+   "changePct": -0.96,
+   "changeText": "3,702.20 (-0.96%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.42,
-   "changePct": 3.28,
-   "changeText": "5.42 (+3.28%)"
+   "close": 5.43,
+   "changePct": 3.57,
+   "changeText": "5.43 (+3.57%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 44881.2,
-   "changePct": 1.46,
-   "changeText": "44,881.20 (+1.46%)"
+   "close": 44665.54,
+   "changePct": 0.97,
+   "changeText": "44,665.54 (+0.97%)"
   },
   {
    "group": "원자재·기타",
@@ -1602,7 +1602,7 @@ window.DASH.usmarket = {
     "name": "Ohmyhome Limited",
     "usd": 4718543,
     "etf": false,
-    "changePct": null
+    "changePct": -42.61
    },
    {
     "rank": 45,
