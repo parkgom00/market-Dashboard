@@ -81,92 +81,92 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 106.46,
-   "changePct": 0.7,
-   "changeText": "106.46 (+0.70%)"
+   "close": 106.5,
+   "changePct": 0.74,
+   "changeText": "106.50 (+0.74%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1347.88,
-   "changePct": 0.52,
-   "changeText": "1,347.88 (+0.52%)"
+   "close": 1349.1,
+   "changePct": 0.61,
+   "changeText": "1,349.10 (+0.61%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.1,
-   "changePct": 0.19,
-   "changeText": "162.10 (+0.19%)"
+   "close": 162.11,
+   "changePct": 0.2,
+   "changeText": "162.11 (+0.20%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 79.63,
-   "changePct": 4.67,
-   "changeText": "79.63 (+4.67%)"
+   "close": 79.7,
+   "changePct": 4.76,
+   "changeText": "79.70 (+4.76%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 85.95,
-   "changePct": 3.34,
-   "changeText": "85.95 (+3.34%)"
+   "close": 86.08,
+   "changePct": 3.5,
+   "changeText": "86.08 (+3.50%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3702.2,
-   "changePct": -0.96,
-   "changeText": "3,702.20 (-0.96%)"
+   "close": 3694.0,
+   "changePct": -1.18,
+   "changeText": "3,694.00 (-1.18%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.43,
-   "changePct": 3.57,
-   "changeText": "5.43 (+3.57%)"
+   "close": 5.41,
+   "changePct": 3.16,
+   "changeText": "5.41 (+3.16%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 44665.54,
-   "changePct": 0.97,
-   "changeText": "44,665.54 (+0.97%)"
+   "close": 44774.31,
+   "changePct": 1.22,
+   "changeText": "44,774.31 (+1.22%)"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR5 16Gb",
    "kind": "usd",
-   "close": 52.5,
-   "changePct": -1.32,
-   "changeText": "$52.500 (-1.32%)",
-   "note": "현물 평균가 · Dec.16 2026 18:10 대만시간"
+   "close": 52.0,
+   "changePct": -0.95,
+   "changeText": "$52.000 (-0.95%)",
+   "note": "현물 평균가 · Dec.17 2026 11:00 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 16Gb",
    "kind": "usd",
-   "close": 68.5,
+   "close": 68.0,
    "changePct": -0.73,
-   "changeText": "$68.500 (-0.73%)",
-   "note": "현물 평균가 · Dec.16 2026 18:10 대만시간"
+   "changeText": "$68.000 (-0.73%)",
+   "note": "현물 평균가 · Dec.17 2026 11:00 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 8Gb",
    "kind": "usd",
-   "close": 39.8,
-   "changePct": -0.85,
-   "changeText": "$39.800 (-0.85%)",
-   "note": "현물 평균가 · Dec.16 2026 18:10 대만시간"
+   "close": 39.36,
+   "changePct": -1.11,
+   "changeText": "$39.360 (-1.11%)",
+   "note": "현물 평균가 · Dec.17 2026 11:00 대만시간"
   }
  ],
  "sectors": [

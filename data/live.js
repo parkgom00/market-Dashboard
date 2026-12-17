@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-17 11:55",
+ "asOf": "2026-12-17 12:21",
  "kr": {
   "news": [],
   "stockNews": {
