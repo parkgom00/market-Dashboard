@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-19 03:50",
+ "asOf": "2026-12-19 08:39",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "기술주 하락 베팅 청산, 반등의 시작인가? / 삼성전자 주주환원, 이번엔 통 큰 주주환원 나올까? ㅣ 오로라투자자문 이지환 대표",
+     "publishedAt": "2026-12-19 08:30",
+     "url": "https://www.youtube.com/watch?v=4XXMYfeP-fA"
+    },
     {
      "title": "[#찐시황]  짜증나는 한국 증시, 올해 남은 7거래일 어떻게 대응할까? 앞으로 증시는 이렇게 흘러갑니다 ㅣ 에스원투자연구소 김동엽 대표",
      "publishedAt": "2026-12-18 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황]  코스피 5,000선 방어 성공! 바닥 다지기에 들어갔나? / 삼성전자·SK하이닉스보다 더 잘나갈 주식들! 앞으로 뜰 새로운 주도주는? | 이코노보이스 이주호 대표",
      "publishedAt": "2026-12-18 14:30",
      "url": "https://www.youtube.com/watch?v=ykSrmkAWKQU"
-    },
-    {
-     "title": "저점 대비 46% 급등한 마이크론, 7% 오른 삼성전자, 20%밖에 못 오른 SK하이닉스! 외국인은 왜 주가를 누르나?  | 이권희 대표",
-     "publishedAt": "2026-12-18 13:00",
-     "url": "https://www.youtube.com/watch?v=iyCt1NMQV6o"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 기술주 반등은 숏커버링 때문이 아니고 밸류가 너무 낮아서 매수세가 들어온 것이다",
+     "publishedAt": "2026-12-19 06:30",
+     "url": "https://www.youtube.com/watch?v=5Z9sBype0i0"
+    },
     {
      "title": "(반도체) 마이크론을 통해 반도체 전망을 알아보고 릭리더의 투자전략은?",
      "publishedAt": "2026-12-18 14:31",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 여전히 울퉁불퉁한 변동성 장세가 계속된다",
      "publishedAt": "2026-12-17 06:18",
      "url": "https://www.youtube.com/watch?v=FUqfvFPR1cc"
-    },
-    {
-     "title": "(엔비디아) 지금이 기회? 아직은 기다리자?",
-     "publishedAt": "2026-12-16 14:07",
-     "url": "https://www.youtube.com/watch?v=UijBPkEptDI"
     }
    ]
   },
