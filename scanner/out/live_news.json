@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18 19:06",
+ "asOf": "2026-12-18 22:46",
  "items": [],
  "stock": {
   "371950": {
@@ -75,16 +75,16 @@
    "url": "https://n.news.naver.com/mnews/article/003/0014391634"
   },
   "000660": {
-   "title": "\"20조원 쏟아부어 버텼는데 이제 끝났다\"…하이닉스 개미들 어쩌나 [머...",
-   "src": "파이낸셜뉴스",
-   "time": "19:01",
-   "url": "https://n.news.naver.com/mnews/article/014/0005621578"
+   "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉...",
+   "src": "전자신문",
+   "time": "22:09",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498686"
   },
   "005930": {
-   "title": "\"20조원 쏟아부어 버텼는데 이제 끝났다\"…하이닉스 개미들 어쩌나 [머...",
-   "src": "파이낸셜뉴스",
-   "time": "19:01",
-   "url": "https://n.news.naver.com/mnews/article/014/0005621578"
+   "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉...",
+   "src": "전자신문",
+   "time": "22:09",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498686"
   },
   "069500": {
    "title": "연금개미의 변심…반도체 혼합 ETF 던진다",
@@ -99,10 +99,10 @@
    "url": "https://n.news.naver.com/mnews/article/018/0006427386"
   },
   "009150": {
-   "title": "삼성전기·엔비디아, 세종 신공장 현장 점검…차세대 GPU 기판 공급 시...",
-   "src": "매일경제",
-   "time": "18:40",
-   "url": "https://n.news.naver.com/mnews/article/009/0005779993"
+   "title": "삼성전기 신공장 찾은 엔비디아…패지지기판 샘플 투입식",
+   "src": "아시아경제",
+   "time": "20:09",
+   "url": "https://n.news.naver.com/mnews/article/277/0005858517"
   },
   "233740": {
    "title": "'주식 안 하는 이유 있었네'...6억에 산 집 24억, 빚투 개미들은?",
@@ -129,10 +129,10 @@
    "url": "https://n.news.naver.com/mnews/article/366/0001212670"
   },
   "012330": {
-   "title": "외국인 연일 '팔자'…되돌아간 美 반도체 훈풍 [마켓인사이트]",
-   "src": "한국경제TV",
-   "time": "18:10",
-   "url": "https://n.news.naver.com/mnews/article/215/0001276739"
+   "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+   "src": "지디넷코리아",
+   "time": "19:26",
+   "url": "https://n.news.naver.com/mnews/article/092/0002450238"
   },
   "494310": {
    "title": "13조 던진 외국인, 반도체 팔고 2차전지·바이오·손보주 담았다",
@@ -142,6 +142,30 @@
   }
  },
  "feature": [
+  {
+   "title": "뉴욕증시 개장 전 특징주...마이크론 실적 호조에도 6%대 급락·메모리주 동반 약세",
+   "src": "뉴스핌",
+   "ts": "2026-12-18 22:35",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoUS1EbFVzSU1MWXp0UE1tcmk1RGxTeVhrbWZUTkFOQzVxTGxCU0lsNGhaM1pBU3NzVlhsSmJkNkVKRmtjeWFlZkczX3AzaUNiSzJ3TDZEV1dzQU9V?oc=5"
+  },
+  {
+   "title": "[개장전특징주]마이크론, 엔비디아, 마이크로소프트",
+   "src": "이데일리",
+   "ts": "2026-12-18 22:23",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0tEWTQyUlhlT2dzLUM5Z09SMkVtM2JhTFMya3h3YWlzU1o0c3pjakRjckk4VmRmMTN1NWNEbDNWOXFtay1sbV9TZlo3WGhuWXl5cUo2LWlFdWwyWE5zVjBTelZlX3F5VUp2NE1qbk12ejVKY3hLNVpTTUJfb0JSdw?oc=5"
+  },
+  {
+   "title": "[특징주] 페루·마스가 호재…HD현대중공업 6.18% 상승",
+   "src": "자본시장뉴스",
+   "ts": "2026-12-18 21:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBSGdSMDVyQmZuRTdyM1F2Ynd4Tm5pZGRsSmRjRUlHa2ppX0VSMjNOSEtoNlNrQ284S0RzMy12eDVPSm5UOGQ2S21fcDAwYnNxTk8yZ0s3RDZPQjh4U3Y0Tjc0c3pvLXVm?oc=5"
+  },
+  {
+   "title": "[특징주] 펩트론 11.61% 급등…비만치료제 수출 기대",
+   "src": "자본시장뉴스",
+   "ts": "2026-12-18 20:55",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIVl8yVHlwdWNjQnZTWnhPYUZPT01jdEVNQVVwRWt6ZmlsVGJFQ2pndlo0cE9YeW1xOEtYRzN3QUFBbDdiaHZrc0w2SnF3akc0NjlUY2hEOE91OW83dlkwMUYzRFAtTFRP?oc=5"
+  },
   {
    "title": "'특징주 선행매매'로 7억원 챙긴 전직 기자 징역 2년",
    "src": "MTN 머니투데이방송",
@@ -153,12 +177,6 @@
    "src": "바이오타임즈",
    "ts": "2026-12-18 16:29",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDa3ptdUtyb01UckllLTR2VDhGNVdRQm5NZTJfaGl5RVRsa185ZU1KZ0dsdVh2M1RISGFFRzlwNWRyZHdFdEtXWmJmSFh5TzVROTdyR043N1hyaGdFZ1I3THktVE51Zno5SFRHYQ?oc=5"
-  },
-  {
-   "title": "[ETF 특징주] QQQ, 118달러에 담은 코어위브 60% 손실에 팔아야",
-   "src": "뉴스핌",
-   "ts": "2026-12-18 16:22",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52WDJnYkNlckZUdTNIV1pVTkp3Wm95MUZlM005aUN6SFJtLWlSUFhRV1hOcXVQTW56bjQtdUZ2MDhyaUtyaGc0TlUwakl3U202N19WT24tY09jRUZ1?oc=5"
   },
   {
    "title": "12월 18일 특징테마 특징주 및 신고가",
@@ -245,6 +263,18 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83RWw3Vm5fZmdDMjY1YWloazRlX0lhXzNsUW1Fa25oaUFxdnZMd0ZhX2QtS0lSNkJfcjJFZDFEVDVVZ1NDbmtBUjQzbU1ScWpFSlRfMjZSNzFEZlFN?oc=5"
   },
   {
+   "title": "[특징주] 증권주, 코스피·코스닥 반등에 장 초반 상승",
+   "src": "매일경제 마켓",
+   "ts": "2026-12-18 14:02",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92VGxzaXlSYlg5Y3JDNktka2NWMGVxVFlrNVRfNWJnbEcyMU52aWxxZTBPd1ZPN0xQcVcxdFVySzU4bWI4cXZmcUZZb1Zpd1FEMVE?oc=5"
+  },
+  {
+   "title": "[특징주] 키움증권 배당 확대·중앙일보 인수 추진에…다우기술 6%↑",
+   "src": "뉴스웍스",
+   "ts": "2026-12-18 13:49",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50c1l4MjA4MnJiek54bGdtT09GM3RQQ0FpZlRjaWJpSjQtU2NRSnhjSlJqc2dmckJLcHZNaTlNcXFndnNDN0hSeDNUYzBZa1A3SHYzNVNlVGowYXhZcktJdjVRWHVIbzZpWllERFo5WdIBc0FVX3lxTE1faEhpTXNBUXNBcnBoNWpyd2dVemE3OHpxS3VfckkyQWpBbk83UzZoQk5DMV82MDNTeWYtbFVZNzZvOV81eGZGbm1iaVJoMm55T3RlbEt4VWFoa0dLRkt6bXp1OGJxYmdJVVVwdEVSY3BmM28?oc=5"
+  },
+  {
    "title": "[ET특징주] 현대모비스, 1.6조원 주식매수청구에 주주환원 확대 기대…6%대 강세",
    "src": "전자신문",
    "ts": "2026-12-18 13:47",
@@ -261,12 +291,6 @@
    "src": "글로벌이코노믹",
    "ts": "2026-12-18 13:40",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0lJSWp1T1hxNkUyWjZVX3BsT2pSWUo0ZnpOQTdZTEo4Wm10SjUtenBtNWRsOUtNaG42ck9TdUNXbXdxN0VjV08xMkprUzdkUDliOG1YSE9kZDNWcHJNMmRqeTk2OGZtdGo1NnpDMzFIclk1YjViOC1CUGV3S2ttdnhaZVE?oc=5"
-  },
-  {
-   "title": "[글로벌 특징주] 폴란드, 폭스콘과 전기차 합작…2029년 연 12만대",
-   "src": "뉴스핌",
-   "ts": "2026-12-18 13:35",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUR3ZzLUxUSlZ1WjkxSVplRWI0OTI3Z0UyX3NmYzFTeTYxWVZmdnJZSkJvN3B1aXVPSlFHZFhwbzVseTMzNDEwSDNSX2RXT3pHdWhnOWZZUTQ5eGt0?oc=5"
   },
   {
    "title": "[특징주] 현대해상, 목표가 줄상향에 10%대 급등…52주 신고가",
@@ -299,12 +323,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JSER5RDJoQTRMMmJUcE93d3RsbmVTd0hNTFlZSWxiVUE1MXZKb3R4NU54ZWt3V3pOZ2VnUnB5TVUySDFON1FWOXlhLURmS2tGc0ExdjcxT2dWRFdD?oc=5"
   },
   {
-   "title": "‘특징주 기사’로 7억 챙긴 전 경제지 기자 1심 징역 2년",
-   "src": "아시아투데이",
-   "ts": "2026-12-18 11:18",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFMTBZYnZFS3VubUg5TlBFVDk0T0xSMVBlWjhFOXNlUEc0NUo2WF9zS1N5VXpCZkhZRlItUXpBN2UyYXhVODFRNl9PWDlkSkc5MTQ1RTRNRmt0MXFKTTBacWpmcU5YN0RNMVlsSXp3?oc=5"
-  },
-  {
    "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세",
    "src": "매일경제 마켓",
    "ts": "2026-12-18 11:16",
@@ -321,6 +339,12 @@
    "src": "매일경제 마켓",
    "ts": "2026-12-18 10:23",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RTW92aGZtNkJpcUFnU00wNUNQeTQ0RWwzOXBpMDU3NEszNnRRa1NtNmMwbXNrYVlTYnJCbV9TUWZha0VjWk1jVzUwaEdlVG14UGc?oc=5"
+  },
+  {
+   "title": "특징주, 에이비엘바이오-면역항암제 테마 상승세에 8.06% ↑",
+   "src": "매일경제 마켓",
+   "ts": "2026-12-18 10:23",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aV0NyMndSTnY2ZllrZko2NlVpRkFLcGZVR2NBaThndzA3VGxXa08zVWJmNVRiaHRVR1IteGl2TGhZYkE3TWJTNjA5bzk4LVNlc2c?oc=5"
   },
   {
    "title": "특징주, 아이엠바이오로직스-면역항암제 테마 상승세에 7.08% ↑",
@@ -347,12 +371,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSjg2VmZoQkJnRmZiZHc3WDhUTmtVQlZPbGljTzJ1dXkyT1g1WW40NjExR3VVa1MxOHFsR3ZXd1JTWWFrQmlqeTM1ZUtkNzVaMkE?oc=5"
   },
   {
-   "title": "특징주, 에이비엘바이오-면역항암제 테마 상승세에 8.06% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-18 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aV0NyMndSTnY2ZllrZko2NlVpRkFLcGZVR2NBaThndzA3VGxXa08zVWJmNVRiaHRVR1IteGl2TGhZYkE3TWJTNjA5bzk4LVNlc2c?oc=5"
-  },
-  {
    "title": "특징주, 지니너스-유전자 치료제/분석 테마 상승세에 17.0% ↑",
    "src": "매일경제 마켓",
    "ts": "2026-12-18 10:23",
@@ -363,27 +381,45 @@
    "src": "매일경제 마켓",
    "ts": "2026-12-18 10:23",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JbVQwbThzMXl5cmZpdVlEdUplUjlyeVBWX0RUZDZSTlJ3eTJwczNOaXpkSGx4YS1RYzNZWWZqaW0wSkZ5alZJVWdmMGpjZFNsSFE?oc=5"
-  },
-  {
-   "title": "특징주, 이엔셀-유전자 치료제/분석 테마 상승세에 7.54% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-18 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPOEdaaGNOV21OMXktX2FCNlhpaW03ME9tRFlqRjdHdFJZak1TUjhURUdmdGw1ZENRZTkzNnVqblNJUG1OblRMWG1ISnNrSWxKTlE?oc=5"
-  },
-  {
-   "title": "특징주, 아이엠비디엑스-유전자 치료제/분석 테마 상승세에 29.86% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-18 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TOF9WVnN6S1paeU5ZQXN2QWJUbkxiT3I4eFVFazJvRENUWXo5ZTVyQ1JQVlU2TjBnREVCa1NGMjZiMnFEUTFYOWVjTmtfS0FIYkE?oc=5"
-  },
-  {
-   "title": "특징주, 지놈앤컴퍼니-유전자 치료제/분석 테마 상승세에 8.35% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-18 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yMHZOS0ZpVjR4TTIwN2NwUjFYcXByX25nbjdwVVdzZDB4ZHpoLWZTc3BGUHMzQnAwcDNUN09TRTF4NDkyXzdwWWtpRWV6Zldhemc?oc=5"
   }
  ],
  "market": [
+  {
+   "title": "뉴욕증시 프리뷰, 마이크론 6%대 급락에 지수 선물 혼조…'네 마녀의 날' 경계감",
+   "src": "뉴스핌",
+   "ts": "2026-12-18 22:17",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8waXQ1VTdzRFJRZ2pzV0hCNUpNWkxNbUIxNjVMSFJ0MjQ3Nmx1ZUxnV2hEOHZhNVNpbE1RQnRHbG85WmJna2dlcnlLZE11aDUwRG9YU04wSTBhUG9R?oc=5"
+  },
+  {
+   "title": "[마감시황] 마이크론에 반도체 주춤…코스피 0.06% 하락",
+   "src": "자본시장뉴스",
+   "ts": "2026-12-18 20:48",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52UGlZNG9HWFItdkRJYU1GZWc2N2JqeFdSSU1nRXFSaVhrdEpiWll2cHVsQmE2clBDY2NkLXVxN1VZZ0JyT1VSVElsY1U3cENSQUJtNzdhdHJDbGZDaGozOVpPMkN3RVZX?oc=5"
+  },
+  {
+   "title": "코스피, 개인 외인 순매도세에 약보합 마감",
+   "src": "베타뉴스",
+   "ts": "2026-12-18 20:10",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsaXRLZTUwaW1TejkyRXpHV1o5OTlodjZhUUpOQ0tUQm9lampHVUxPRmt0MWpJZXBFeWE3TkxLZXF4VFlrOG90MGZRdldVQ2tUWFVRRDVoV2NnR0tUUjFMMFRYeGE?oc=5"
+  },
+  {
+   "title": "[인도증시] 유가 급등·AI주 반등 부담 속 강보합 마감...태양광·인디고 약세 뚜렷",
+   "src": "뉴스핌",
+   "ts": "2026-12-18 19:45",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wbjlDN0lXRjZmOGFJMkhqVElKTVVFNEpybWd6bGtET1lESWdkNjRJcE9QMTBfdkFWUU5mY09fR044MVBUZ0gycDhxNFBfWUtHYnR4MHh5NFcxT3Nx?oc=5"
+  },
+  {
+   "title": "뉴욕증시 프리마켓, 마이크론 급락에 반도체株 흔들…엔비디아·AMD 약세 전환",
+   "src": "제민일보",
+   "ts": "2026-12-18 19:44",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Qb2x3TkRlTDVXaFJjRmFnMHFYTmtMaHZaNFZiR1pQSy1DemhBRDd5UmV1dWF5a1hGd2VYeEU4bnVWZUhaN3NraTljQ3ZmSGVRNllpa2FBY0c1aVdvNE9ud3FMaW81SkE?oc=5"
+  },
+  {
+   "title": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조",
+   "src": "연합인포맥스",
+   "ts": "2026-12-18 19:30",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zLTJMaWlQUXNUN2gzRUg3cTdXUjl6WnptaDZQZ2dtRkdRaWliSHVBN1QtMFNMUVlTcmhRSWF3c0xPbWF0VUw1Rk5yX2kzT29yaUdRb1A2Mll3YS1jSTFxLXlJM3F5WXJlUW00cGctRjI?oc=5"
+  },
   {
    "title": "[위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락",
    "src": "위클리오늘",
@@ -415,28 +451,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QTjNBQ0NBQzdWQTJ2SVNtUmJDNnJrbmtyS1lwbEE5MlF1dEJING9ZcEgyZWNJQm1EUlUxWlNTcG5BNExSaUVYa0lsZHUyZS1zb2plMGdFUGdhaF9KX3A1cnJLLU5wdEJKOTFxRF8tcTM?oc=5"
   },
   {
-   "title": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조",
-   "src": "KB Think",
-   "ts": "2026-12-18 17:30",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHVm1Sam9CUjNUb2tmRDl0UU1NNTd1NjB5c1dFYTBaN3R0emY0dnNvRUtfajZzT0U5OGtJRktaWjA1TU15WnA1bUJjUV95TkhrWFJOWktPRW1fVnl1R3JXTWtpbWxYajVFX1psT1FSVnhfUQ?oc=5"
-  },
-  {
    "title": "코스피, 소폭 하락해 5,150선 마감",
    "src": "데일리굿뉴스",
    "ts": "2026-12-18 17:20",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wWVBZVVp0WVQxMkp5VVRnT3JHSzVpZHNGYmU5ZERiZHBMcndVUGtfWHRnVE9kUks2X0Y0NmhUNjVyWjlzOXhnSHp6Y2tESE5MV3BKOEEzMWNvZ2xPS2dUQktxRnZxekZ4eE8zNdIBcEFVX3lxTFB1ckhCUTE0TjV1X09nZERhTzZfNE5YRkZ6ZHRwal9DNFVXV19ZbkRIZXFVcVpnX3RnMkNmbnFmeXplQ1FwUXA4d0M2dGFzTXhiMEdlbDZkRnJtMURXZFF6UXJRQzBERzJEazhkOW1qeHo?oc=5"
   },
   {
-   "title": "미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나",
+   "title": "[증시분석] 미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나",
    "src": "강릉뉴스",
    "ts": "2026-12-18 17:19",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yemdSc1NWbkNtNFk1dThrcHNaUTI2RXlQNVVvZ2ZVUlJUYnppVnVaUlJ4WG9MT2ZkZjBpejdmbGxvVjhlcEV0aGloVFFGcnBuNXdUYV94NWtWaDdHMHN4T0FXSExTV1JKalBwOHZMMA?oc=5"
-  },
-  {
-   "title": "코스피, 외국인 11거래일째 매도에 하락…5,150선 방어",
-   "src": "산경투데이",
-   "ts": "2026-12-18 17:14",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05eUF5QVJnbjduNVFSWGRBNVFWbjVfMnF0MDdacEJuSnFaWHpXOVlxR0FLVXc5aDVaUTZhTjVQTEVjVjVuX3lTdlpmWE81eWlFSXFHT0V1WFpqblJValloWWFCRjJyNjBobkVKZnZ5TDbSAXRBVV95cUxQdHlvdFVoWHZXWm5LZ0pjeEdreGkxM0FvR0hMMVpESGtJdjNJUDVQX0hORUNrZzUtVnlVZ3NxMkxHYTJYcHlseEM0Yms0VERpUmN6M21SRDhEVUVrOHVGRHBvZ20xMEszZElMWjBtNHk1ZEpSQw?oc=5"
   },
   {
    "title": "[1218마감체크] 코스피, 마이크론 악재·日 금리 인상에 약보합... 5150선 마감",
@@ -445,37 +469,14 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUGdoWWNLdXlwUGJGVmltbXh1ZEExM0JkTmVzaWdWSUZYdDItNW56ZDRNdWcwLTYxY0lybjlEZUxaQmY5cmdPTm55WHRVeHNmQnZOVzdaVHkxMHB0WkxSMElrbzFkUVBNdjRkTXlBTDZXdnVTbVE?oc=5"
   },
   {
-   "title": "[마감] 코스피, 마이크론 시간외 급락에 0.06% 약보합…5150선 마감 By 알파경제 alphabiz",
-   "src": "Investing.com 한국어",
-   "ts": "2026-12-18 17:03",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQU3R4dURVek1XaHhlY1dwcF9aUHQxWVhWQ1c2MnlZQmFOb2FLcllOdTRiVGZfRHliWDZZa1BfcURjTjhSci1EVHMxMnRjOXNlQVVhcmJ1YzAzVjZzNjhxNGFpSTZHOUJjbXJHejhCMXA?oc=5"
-  },
-  {
    "title": "코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 ‘팔자’",
    "src": "더나은미래",
    "ts": "2026-12-18 16:59",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oa0J2bWN3dHYwNjhhM01YUFZ2MnNWdEZUVHJubEoydXpTWl91Rzgxb05qOE5WbEJpa2hhV3ZGRFh2aHJyTHNCZnJVSTJkQnBFVlE?oc=5"
-  },
-  {
-   "title": "코스피 등진 외국인, 11거래일 '팔자'… 하이닉스 자사주 매입도 종료",
-   "src": "한국일보",
-   "ts": "2026-12-18 16:58",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zdGIzVWhBcDlOLUF3eGlrTDhHc2F1OW1ZNVdfX1pPblZTdTgwcXhZcXBqZ1QyWVI5c3FhWXpveGpxSGt2bkF1RTJfdXBFd1B0T3VFYTFuX2NseVBZZXVRczJ0Q2JaZzlFRVFDdHNB0gFzQVVfeXFMT3lMSmVXRndnZ1ZFYXhNUGxBVVdTNW5vbVVpZXpFQnBMY3pIODEzVnlfNVZlNVN6MmstOVp6bVBxM2NiQV9NR3FMZ2hDR1RFS3ZNUEZTQzJjeUhjUXBYQ2hJRXVYTnJCYnhuUFBveGItbno2Zw?oc=5"
-  },
-  {
-   "title": "미 반도체주 훈풍에도 흔들린 코스피…하락 마감",
-   "src": "연합뉴스TV",
-   "ts": "2026-12-18 16:47",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQ21yekx6eGd5SG5XUlcya2VTMElOd1o0QzNHc1RjQW5BbTRnSjFJZkFabnU2M05LOVRhR1ZySjBFaEdjdDN1ZXZYZW1EM2hhQ1hlTFpudlMtOE13SzZVaUxKZ1FLZGc?oc=5"
-  },
-  {
-   "title": "“美 증시 폭등에도 코스피 뒷걸음”…외국인 11일째 순매도",
-   "src": "디지털데일리",
-   "ts": "2026-12-18 16:47",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzcHN2OVN4My1PSmxMRHlxV0t5NmQ4ZXlRUlFfWVozZ05xVnNQMnhZX0x4UHVwUEx4UHB3YV83QjAzdkV3Q2p3aElTNXAydDdRUmR0MVpiRWpXUzQ1TFc4RGVIa1M?oc=5"
   }
  ],
  "diag": {
+  "stockSample": "[]",
   "movers": "23/40",
   "rss:특징주 when:1d": 99,
   "rss:(코스피 OR 코스닥 OR 증시) (마감 OR 속보 OR 급락 OR 급등) when:1d": 97,
