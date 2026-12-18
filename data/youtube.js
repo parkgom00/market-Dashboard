@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-18 08:35",
+ "asOf": "2026-12-18 14:11",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,9 +9,19 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "저점 대비 46% 급등한 마이크론, 7% 오른 삼성전자, 20%밖에 못 오른 SK하이닉스! 외국인은 왜 주가를 누르나?  | 이권희 대표",
+     "publishedAt": "2026-12-18 13:00",
+     "url": "https://www.youtube.com/watch?v=iyCt1NMQV6o"
+    },
+    {
      "title": "[12월18일 #장시작전] 루트닉 청문회 이후 엔비디아 폭등! 젠슨 황 사임 가능성 낮아졌다. 나스닥 4%·필반도체 8.6% 폭등. 마이크론 가이던스 실망감, 시간외 급락",
-     "publishedAt": "2026-12-18 06:20",
+     "publishedAt": "2026-12-18 12:32",
      "url": "https://www.youtube.com/watch?v=m8l4vDZgg7c"
+    },
+    {
+     "title": "美 반도체주는 폭등했는데 삼성전자·SK하이닉스는 왜 하락할까? 마이크론 실적이 오히려 악재인가?  ㅣ이화진 차장",
+     "publishedAt": "2026-12-18 10:45",
+     "url": "https://www.youtube.com/watch?v=YdaJwq9Qqy8"
     },
     {
      "title": "[#찐시황]  지루하고 답답한 증시, 조금만 더 버티면 됩니다! 이제 끝이 보이기 시작합니다ㅣ황유현 팀장",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급인터뷰] 로봇주,보안주 빠지고 삼성전자·SK하이닉스에 돈 몰린 이유. 반도체, 마지막 상승 기회가 온다.ㅣ유스탁 유창희 대표",
      "publishedAt": "2026-12-17 19:00",
      "url": "https://www.youtube.com/watch?v=akl3GrLGcZ8"
-    },
-    {
-     "title": "[#긴급시황]  장단기 금리 역전… 주가 폭락을 부르는 경제위기 신호인가? 이번에도 과거의 공식이 통할까? ㅣ 이주연 대표",
-     "publishedAt": "2026-12-17 17:30",
-     "url": "https://www.youtube.com/watch?v=bx1_AIhsGFw"
-    },
-    {
-     "title": "[#긴급시황] 한국 증시만 도대체 왜 이래? 글로벌 증시가 오르는데 유독 한국만 힘 못 쓰는 진짜 이유는? ㅣ 주식황금돼지 이건희 대표",
-     "publishedAt": "2026-12-17 16:30",
-     "url": "https://www.youtube.com/watch?v=Dx3JL5Wa8eg"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "역대급 실적에도, 지금 마이크론이 '폭락'중인 진짜 이유",
+     "publishedAt": "2026-12-18 11:46",
+     "url": "https://www.youtube.com/watch?v=c_hOUHGlGr0"
+    },
+    {
      "title": "12월 18일 오늘 코스피 어떻게 흘러갈까?",
      "publishedAt": "2026-12-18 06:43",
      "url": "https://www.youtube.com/watch?v=mR7KxJ5vqTo"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "외국인이 10일째 팔아도 코스피가 오른 진짜 이유",
      "publishedAt": "2026-12-17 15:55",
      "url": "https://www.youtube.com/watch?v=X7i0xcwUjME"
-    },
-    {
-     "title": "미국이 '삼성 지분 15%' 요구하는 진짜 이유(+주가)",
-     "publishedAt": "2026-12-17 12:01",
-     "url": "https://www.youtube.com/watch?v=Ova0_LWkEfQ"
     }
    ]
   },
