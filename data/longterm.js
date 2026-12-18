@@ -4489,7 +4489,7 @@ window.DASH.longterm = {
   },
   "us": {
    "asOf": "2026-12-16",
-   "scanned": 560
+   "scanned": 551
   }
  },
  "kr": [
