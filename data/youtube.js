@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-18 21:34",
+ "asOf": "2026-12-19 03:50",
  "channels": [
   {
    "name": "815머니톡",
@@ -137,6 +137,11 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
+     "title": "“감당이 안 된다” 앤트로픽 생물학팀에서 지금 벌어지는 일 #앤트로픽 #생물학 #나스닥",
+     "publishedAt": "2026-12-19 02:50",
+     "url": "https://www.youtube.com/watch?v=FXXl3o1s_H0"
+    },
+    {
      "title": "나스닥 떡상의 5가지 이유 #나스닥 #젠슨황 #구글",
      "publishedAt": "2026-12-18 02:31",
      "url": "https://www.youtube.com/watch?v=CahdDumv2qc"
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "오라클이 문제인 이유 #코스피 #하이닉스 #오라클",
      "publishedAt": "2026-12-15 12:20",
      "url": "https://www.youtube.com/watch?v=cWP3XpJ8Sag"
-    },
-    {
-     "title": "GPT 6.3 의 목표는 숏폼드라마, 유튜버, TV, 넷플릭스 ㄷㄷㄷ",
-     "publishedAt": "2026-12-13 01:10",
-     "url": "https://www.youtube.com/watch?v=_YaMGXBa8HQ"
     }
    ]
   },
