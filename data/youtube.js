@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-18 14:11",
+ "asOf": "2026-12-18 21:34",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "[#찐시황]  짜증나는 한국 증시, 올해 남은 7거래일 어떻게 대응할까? 앞으로 증시는 이렇게 흘러갑니다 ㅣ 에스원투자연구소 김동엽 대표",
+     "publishedAt": "2026-12-18 20:00",
+     "url": "https://www.youtube.com/watch?v=lmffYWpWfa0"
+    },
+    {
+     "title": "[#긴급시황] 반도체주를 다시 날아오르게 할 새로운 모멘텀은? 삼성전자·SK하이닉스 상승의 결정적 변수ㅣ이주연 대표",
+     "publishedAt": "2026-12-18 17:45",
+     "url": "https://www.youtube.com/watch?v=6RHlcH8JLeE"
+    },
+    {
+     "title": "[#긴급시황]  아! 시장이 미처 생각하지 못했다… 마이크론이 급락한 이유 3가지 / 한국 증시가 못 오르는 진짜 이유 | 박근형 부장",
+     "publishedAt": "2026-12-18 15:30",
+     "url": "https://www.youtube.com/watch?v=vmsknQiBYkE"
+    },
+    {
+     "title": "[#긴급시황]  코스피 5,000선 방어 성공! 바닥 다지기에 들어갔나? / 삼성전자·SK하이닉스보다 더 잘나갈 주식들! 앞으로 뜰 새로운 주도주는? | 이코노보이스 이주호 대표",
+     "publishedAt": "2026-12-18 14:30",
+     "url": "https://www.youtube.com/watch?v=ykSrmkAWKQU"
+    },
+    {
      "title": "저점 대비 46% 급등한 마이크론, 7% 오른 삼성전자, 20%밖에 못 오른 SK하이닉스! 외국인은 왜 주가를 누르나?  | 이권희 대표",
      "publishedAt": "2026-12-18 13:00",
      "url": "https://www.youtube.com/watch?v=iyCt1NMQV6o"
-    },
-    {
-     "title": "[12월18일 #장시작전] 루트닉 청문회 이후 엔비디아 폭등! 젠슨 황 사임 가능성 낮아졌다. 나스닥 4%·필반도체 8.6% 폭등. 마이크론 가이던스 실망감, 시간외 급락",
-     "publishedAt": "2026-12-18 12:32",
-     "url": "https://www.youtube.com/watch?v=m8l4vDZgg7c"
-    },
-    {
-     "title": "美 반도체주는 폭등했는데 삼성전자·SK하이닉스는 왜 하락할까? 마이크론 실적이 오히려 악재인가?  ㅣ이화진 차장",
-     "publishedAt": "2026-12-18 10:45",
-     "url": "https://www.youtube.com/watch?v=YdaJwq9Qqy8"
-    },
-    {
-     "title": "[#찐시황]  지루하고 답답한 증시, 조금만 더 버티면 됩니다! 이제 끝이 보이기 시작합니다ㅣ황유현 팀장",
-     "publishedAt": "2026-12-17 20:00",
-     "url": "https://www.youtube.com/watch?v=vhOOXWT51hc"
-    },
-    {
-     "title": "[#긴급인터뷰] 로봇주,보안주 빠지고 삼성전자·SK하이닉스에 돈 몰린 이유. 반도체, 마지막 상승 기회가 온다.ㅣ유스탁 유창희 대표",
-     "publishedAt": "2026-12-17 19:00",
-     "url": "https://www.youtube.com/watch?v=akl3GrLGcZ8"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(반도체) 마이크론을 통해 반도체 전망을 알아보고 릭리더의 투자전략은?",
+     "publishedAt": "2026-12-18 14:31",
+     "url": "https://www.youtube.com/watch?v=GzYwS-tvJuc"
+    },
     {
      "title": "(시황분석) 조정장 후에 산타랠리 나오나?",
      "publishedAt": "2026-12-18 06:40",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(엔비디아) 지금이 기회? 아직은 기다리자?",
      "publishedAt": "2026-12-16 14:07",
      "url": "https://www.youtube.com/watch?v=UijBPkEptDI"
-    },
-    {
-     "title": "(시황분석) 전강후약의 약세,그러면 다 던져야 하나?",
-     "publishedAt": "2026-12-16 06:24",
-     "url": "https://www.youtube.com/watch?v=TUKdwFfjaGI"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "답답한 반도체 주식, 27년 반등 재료 한 방에 싹 정리!!",
+     "publishedAt": "2026-12-18 19:00",
+     "url": "https://www.youtube.com/watch?v=uZ9x665eUs8"
+    },
     {
      "title": "[월간 안테나] 삼성의 온 디바이스 AI 전략, 엄청 무서워 집니다!!",
      "publishedAt": "2026-12-17 19:00",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "다들 반도체에 대해 잘못 생각하고 있어요!! 오라클이 설명한 AI 수요에 대한 오해",
      "publishedAt": "2026-12-15 19:00",
      "url": "https://www.youtube.com/watch?v=FiTXOkbvRPo"
-    },
-    {
-     "title": "[월간 안테나] 삼성 인사에서 반도체 주가 반등의 힌트를 찾는다면?",
-     "publishedAt": "2026-12-14 19:00",
-     "url": "https://www.youtube.com/watch?v=lIq9HFbloJ0"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "투자자가 미리 체크해야 할 다음주 '투자' 포인트(12.21~12.25)",
+     "publishedAt": "2026-12-18 21:00",
+     "url": "https://www.youtube.com/watch?v=_Byu8Q3ES2w"
+    },
+    {
+     "title": "올해 '산타랠리 상승장'은 크리스마스 전일까, 후일까?",
+     "publishedAt": "2026-12-18 19:00",
+     "url": "https://www.youtube.com/watch?v=yFOqht51NvE"
+    },
+    {
+     "title": "미국 반도체 폭등에도 코스피가 힘 못 쓴 진짜 이유",
+     "publishedAt": "2026-12-18 16:14",
+     "url": "https://www.youtube.com/watch?v=dEPe4yYfLpU"
+    },
+    {
+     "title": "외국인이 하이닉스 대신, '삼성전자만' 팔고있는 진짜 이유",
+     "publishedAt": "2026-12-18 15:07",
+     "url": "https://www.youtube.com/watch?v=aQn1Zq4lDEY"
+    },
+    {
      "title": "역대급 실적에도, 지금 마이크론이 '폭락'중인 진짜 이유",
      "publishedAt": "2026-12-18 11:46",
      "url": "https://www.youtube.com/watch?v=c_hOUHGlGr0"
-    },
-    {
-     "title": "12월 18일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-18 06:43",
-     "url": "https://www.youtube.com/watch?v=mR7KxJ5vqTo"
-    },
-    {
-     "title": "AI 수혜주라던 '원전주·전력주'가 반토막 난 진짜 이유",
-     "publishedAt": "2026-12-17 20:03",
-     "url": "https://www.youtube.com/watch?v=870XcKaTwfc"
-    },
-    {
-     "title": "반도체 '2차 상승장' 오기 전 나타나는 신호 3가지",
-     "publishedAt": "2026-12-17 17:35",
-     "url": "https://www.youtube.com/watch?v=9gLY-bwIcew"
-    },
-    {
-     "title": "외국인이 10일째 팔아도 코스피가 오른 진짜 이유",
-     "publishedAt": "2026-12-17 15:55",
-     "url": "https://www.youtube.com/watch?v=X7i0xcwUjME"
     }
    ]
   },
