@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-19 08:39",
+ "asOf": "2026-12-19 14:00",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "외국인 매도 줄자 코스피 5,150선 급반등! 장 막판 대반전의 이유 / 반도체·바이오 다음으로 돈이 몰릴 종목은?ㅣ 이주연 대표",
+     "publishedAt": "2026-12-19 10:00",
+     "url": "https://www.youtube.com/watch?v=rLmRhNsyIDQ"
+    },
     {
      "title": "기술주 하락 베팅 청산, 반등의 시작인가? / 삼성전자 주주환원, 이번엔 통 큰 주주환원 나올까? ㅣ 오로라투자자문 이지환 대표",
      "publishedAt": "2026-12-19 08:30",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황]  아! 시장이 미처 생각하지 못했다… 마이크론이 급락한 이유 3가지 / 한국 증시가 못 오르는 진짜 이유 | 박근형 부장",
      "publishedAt": "2026-12-18 15:30",
      "url": "https://www.youtube.com/watch?v=vmsknQiBYkE"
-    },
-    {
-     "title": "[#긴급시황]  코스피 5,000선 방어 성공! 바닥 다지기에 들어갔나? / 삼성전자·SK하이닉스보다 더 잘나갈 주식들! 앞으로 뜰 새로운 주도주는? | 이코노보이스 이주호 대표",
-     "publishedAt": "2026-12-18 14:30",
-     "url": "https://www.youtube.com/watch?v=ykSrmkAWKQU"
     }
    ]
   },
