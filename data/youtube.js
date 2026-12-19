@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-19 20:55",
+ "asOf": "2026-12-20 01:57",
  "channels": [
   {
    "name": "815머니톡",
@@ -41,6 +41,11 @@ window.DASH.youtube = {
    "handle": "@orlandocampus",
    "videos": [
     {
+     "title": "(산타랠리) 먼저 지금 장의 주도주와 지수를 비교해보자",
+     "publishedAt": "2026-12-19 22:56",
+     "url": "https://www.youtube.com/watch?v=xkJQWGHbNqs"
+    },
+    {
      "title": "(시황분석) 기술주 반등은 숏커버링 때문이 아니고 밸류가 너무 낮아서 매수세가 들어온 것이다",
      "publishedAt": "2026-12-19 06:30",
      "url": "https://www.youtube.com/watch?v=5Z9sBype0i0"
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(마이크론) 이번 실적 발표시 확인해야 할 사항들은?",
      "publishedAt": "2026-12-17 14:34",
      "url": "https://www.youtube.com/watch?v=WxZTdj_0hZo"
-    },
-    {
-     "title": "(시황분석) 여전히 울퉁불퉁한 변동성 장세가 계속된다",
-     "publishedAt": "2026-12-17 06:18",
-     "url": "https://www.youtube.com/watch?v=FUqfvFPR1cc"
     }
    ]
   },
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "월가에서 2년안에 돈 쓸어 담는다는 '섹터' 정체",
+     "publishedAt": "2026-12-19 23:00",
+     "url": "https://www.youtube.com/watch?v=_QaMw8sPdcQ"
+    },
+    {
+     "title": "미국 반도체 오른 다음 날, 삼전·닉스 바로 매수 할까?",
+     "publishedAt": "2026-12-19 21:00",
+     "url": "https://www.youtube.com/watch?v=ycQMuKxY4cw"
+    },
+    {
      "title": "경제사냥꾼의 'AI 종목추천기'를 소개합니다!",
      "publishedAt": "2026-12-19 16:49",
      "url": "https://www.youtube.com/watch?v=ekG5TiMMQ58"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "투자자가 미리 체크해야 할 다음주 '투자' 포인트(12.21~12.25)",
      "publishedAt": "2026-12-18 21:00",
      "url": "https://www.youtube.com/watch?v=_Byu8Q3ES2w"
-    },
-    {
-     "title": "올해 '산타랠리 상승장'은 크리스마스 전일까, 후일까?",
-     "publishedAt": "2026-12-18 19:00",
-     "url": "https://www.youtube.com/watch?v=yFOqht51NvE"
-    },
-    {
-     "title": "미국 반도체 폭등에도 코스피가 힘 못 쓴 진짜 이유",
-     "publishedAt": "2026-12-18 16:14",
-     "url": "https://www.youtube.com/watch?v=dEPe4yYfLpU"
     }
    ]
   },
