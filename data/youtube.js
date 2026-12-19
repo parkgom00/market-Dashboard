@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-19 14:00",
+ "asOf": "2026-12-19 20:55",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황]  나스닥 3거래일 연속 상승! 다음 주 한국 증시도 드디어 반등할까? 상승을 결정할 핵심 변수는? | 이주연 대표",
+     "publishedAt": "2026-12-19 20:00",
+     "url": "https://www.youtube.com/watch?v=IYGOfXlj5RA"
+    },
+    {
+     "title": "삼성전자·SK하이닉스를 폭풍 매도하는 외국인! 언제 다시 매수에 나설까? 결국 '여기'에 달렸다ㅣ이영훈 이사",
+     "publishedAt": "2026-12-19 18:00",
+     "url": "https://www.youtube.com/watch?v=OQani9PJ6zA"
+    },
+    {
+     "title": "[#글로벌 인사이트] 마이크론 호실적이 오히려 독이 됐다? 빅테크의 탈엔비디아 본격화, 삼성전자·SK하이닉스에는 더 큰 기회가 온다?ㅣ세미콘 리서치 랩 노근창 대표",
+     "publishedAt": "2026-12-19 16:30",
+     "url": "https://www.youtube.com/watch?v=kIAWmt-rYQw"
+    },
     {
      "title": "외국인 매도 줄자 코스피 5,150선 급반등! 장 막판 대반전의 이유 / 반도체·바이오 다음으로 돈이 몰릴 종목은?ㅣ 이주연 대표",
      "publishedAt": "2026-12-19 10:00",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "기술주 하락 베팅 청산, 반등의 시작인가? / 삼성전자 주주환원, 이번엔 통 큰 주주환원 나올까? ㅣ 오로라투자자문 이지환 대표",
      "publishedAt": "2026-12-19 08:30",
      "url": "https://www.youtube.com/watch?v=4XXMYfeP-fA"
-    },
-    {
-     "title": "[#찐시황]  짜증나는 한국 증시, 올해 남은 7거래일 어떻게 대응할까? 앞으로 증시는 이렇게 흘러갑니다 ㅣ 에스원투자연구소 김동엽 대표",
-     "publishedAt": "2026-12-18 20:00",
-     "url": "https://www.youtube.com/watch?v=lmffYWpWfa0"
-    },
-    {
-     "title": "[#긴급시황] 반도체주를 다시 날아오르게 할 새로운 모멘텀은? 삼성전자·SK하이닉스 상승의 결정적 변수ㅣ이주연 대표",
-     "publishedAt": "2026-12-18 17:45",
-     "url": "https://www.youtube.com/watch?v=6RHlcH8JLeE"
-    },
-    {
-     "title": "[#긴급시황]  아! 시장이 미처 생각하지 못했다… 마이크론이 급락한 이유 3가지 / 한국 증시가 못 오르는 진짜 이유 | 박근형 부장",
-     "publishedAt": "2026-12-18 15:30",
-     "url": "https://www.youtube.com/watch?v=vmsknQiBYkE"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "[몰아보기] 반도체 반등의 재료가 쌓이고 있어요. 여기를 주목!!",
+     "publishedAt": "2026-12-19 14:00",
+     "url": "https://www.youtube.com/watch?v=GiRCMKyNLow"
+    },
+    {
      "title": "답답한 반도체 주식, 27년 반등 재료 한 방에 싹 정리!!",
      "publishedAt": "2026-12-18 19:00",
      "url": "https://www.youtube.com/watch?v=uZ9x665eUs8"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[월간 안테나] 이 회사도 진출 선언? 유리기판 시장 판이 흔들린다!!",
      "publishedAt": "2026-12-16 19:00",
      "url": "https://www.youtube.com/watch?v=rL1G3PIlz4w"
-    },
-    {
-     "title": "다들 반도체에 대해 잘못 생각하고 있어요!! 오라클이 설명한 AI 수요에 대한 오해",
-     "publishedAt": "2026-12-15 19:00",
-     "url": "https://www.youtube.com/watch?v=FiTXOkbvRPo"
     }
    ]
   },
@@ -104,6 +104,16 @@ window.DASH.youtube = {
    "channelId": "UC7usMJDHmtbs_oegmzQKKMA",
    "handle": "@경제사냥꾼",
    "videos": [
+    {
+     "title": "경제사냥꾼의 'AI 종목추천기'를 소개합니다!",
+     "publishedAt": "2026-12-19 16:49",
+     "url": "https://www.youtube.com/watch?v=ekG5TiMMQ58"
+    },
+    {
+     "title": "경제사냥꾼의 종목 'AI추천기'를 소개합니다!!",
+     "publishedAt": "2026-12-19 16:30",
+     "url": "https://www.youtube.com/watch?v=zQhUwoSalWM"
+    },
     {
      "title": "투자자가 미리 체크해야 할 다음주 '투자' 포인트(12.21~12.25)",
      "publishedAt": "2026-12-18 21:00",
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "미국 반도체 폭등에도 코스피가 힘 못 쓴 진짜 이유",
      "publishedAt": "2026-12-18 16:14",
      "url": "https://www.youtube.com/watch?v=dEPe4yYfLpU"
-    },
-    {
-     "title": "외국인이 하이닉스 대신, '삼성전자만' 팔고있는 진짜 이유",
-     "publishedAt": "2026-12-18 15:07",
-     "url": "https://www.youtube.com/watch?v=aQn1Zq4lDEY"
-    },
-    {
-     "title": "역대급 실적에도, 지금 마이크론이 '폭락'중인 진짜 이유",
-     "publishedAt": "2026-12-18 11:46",
-     "url": "https://www.youtube.com/watch?v=c_hOUHGlGr0"
     }
    ]
   },
