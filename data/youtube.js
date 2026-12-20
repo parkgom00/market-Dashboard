@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-21 04:59",
+ "asOf": "2026-12-21 08:28",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월21일 #장시작전] 뉴욕증시 3일 연속 급반등! 코스피 산타 랠리 오나? / 캐나다 75조 구축함 사업, HD현대에 기회 왔다!",
+     "publishedAt": "2026-12-21 06:11",
+     "url": "https://www.youtube.com/watch?v=UyQ7kqzjJjs"
+    },
     {
      "title": "[#찐시황] 삼성전자·SK하이닉스 팔아치운 외국인, 뒤에서는 선물 3만계약 순매수! 외국인 매도 폭탄의 진짜 이유와 다음 주 증시 전망 | 미래에셋자산운용 최창규 이사",
      "publishedAt": "2026-12-20 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "2027년 한국증시 대반전! 상반기와 하반기 주도주가 확 달라진다. 지금 준비해야 할 섹터 '3가지'ㅣ이지환 대표",
      "publishedAt": "2026-12-20 08:30",
      "url": "https://www.youtube.com/watch?v=b_hhJC6sYBI"
-    },
-    {
-     "title": "[#찐시황]  나스닥 3거래일 연속 상승! 다음 주 한국 증시도 드디어 반등할까? 상승을 결정할 핵심 변수는? | 이주연 대표",
-     "publishedAt": "2026-12-19 20:00",
-     "url": "https://www.youtube.com/watch?v=IYGOfXlj5RA"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 21일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-21 06:43",
+     "url": "https://www.youtube.com/watch?v=BK6Pu545Kss"
+    },
+    {
      "title": "SK 최태원이, 5년안에 하이닉스 주가 '폭등' 시킨다는 이유",
      "publishedAt": "2026-12-20 20:00",
      "url": "https://www.youtube.com/watch?v=IV-GLnHyCbk"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "월가에서 2년안에 돈 쓸어 담는다는 '섹터' 정체",
      "publishedAt": "2026-12-19 23:00",
      "url": "https://www.youtube.com/watch?v=_QaMw8sPdcQ"
-    },
-    {
-     "title": "미국 반도체 오른 다음 날, 삼전·닉스 바로 매수 할까?",
-     "publishedAt": "2026-12-19 21:00",
-     "url": "https://www.youtube.com/watch?v=ycQMuKxY4cw"
     }
    ]
   },
