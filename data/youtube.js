@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-20 06:13",
+ "asOf": "2026-12-20 09:53",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "2027년 한국증시 대반전! 상반기와 하반기 주도주가 확 달라진다. 지금 준비해야 할 섹터 '3가지'ㅣ이지환 대표",
+     "publishedAt": "2026-12-20 08:30",
+     "url": "https://www.youtube.com/watch?v=b_hhJC6sYBI"
+    },
     {
      "title": "[#찐시황]  나스닥 3거래일 연속 상승! 다음 주 한국 증시도 드디어 반등할까? 상승을 결정할 핵심 변수는? | 이주연 대표",
      "publishedAt": "2026-12-19 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "외국인 매도 줄자 코스피 5,150선 급반등! 장 막판 대반전의 이유 / 반도체·바이오 다음으로 돈이 몰릴 종목은?ㅣ 이주연 대표",
      "publishedAt": "2026-12-19 10:00",
      "url": "https://www.youtube.com/watch?v=rLmRhNsyIDQ"
-    },
-    {
-     "title": "기술주 하락 베팅 청산, 반등의 시작인가? / 삼성전자 주주환원, 이번엔 통 큰 주주환원 나올까? ㅣ 오로라투자자문 이지환 대표",
-     "publishedAt": "2026-12-19 08:30",
-     "url": "https://www.youtube.com/watch?v=4XXMYfeP-fA"
     }
    ]
   },
