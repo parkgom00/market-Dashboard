@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-20 16:59",
+ "asOf": "2026-12-20 23:26",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황] 삼성전자·SK하이닉스 팔아치운 외국인, 뒤에서는 선물 3만계약 순매수! 외국인 매도 폭탄의 진짜 이유와 다음 주 증시 전망 | 미래에셋자산운용 최창규 이사",
+     "publishedAt": "2026-12-20 20:00",
+     "url": "https://www.youtube.com/watch?v=6h2cwvTJHfU"
+    },
+    {
+     "title": "한미정상회담, 조선주·원전주 운명 뒤집을까? MASGA·잠수함·미국 LNG 프로젝트까지… 2027년 대반전 시작되나?ㅣ이영훈 이사",
+     "publishedAt": "2026-12-20 18:00",
+     "url": "https://www.youtube.com/watch?v=hDULeO2uzog"
+    },
     {
      "title": "[#글로벌인사이트] 서버 D램 현물가격 10% 넘게 급락… 일시적 조정인가? 호황의 끝인가? / 삼성전자·SK하이닉스 투자자가 반드시 확인할 변수 | 노근창 대표",
      "publishedAt": "2026-12-20 16:30",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "[#찐시황]  나스닥 3거래일 연속 상승! 다음 주 한국 증시도 드디어 반등할까? 상승을 결정할 핵심 변수는? | 이주연 대표",
      "publishedAt": "2026-12-19 20:00",
      "url": "https://www.youtube.com/watch?v=IYGOfXlj5RA"
-    },
-    {
-     "title": "삼성전자·SK하이닉스를 폭풍 매도하는 외국인! 언제 다시 매수에 나설까? 결국 '여기'에 달렸다ㅣ이영훈 이사",
-     "publishedAt": "2026-12-19 18:00",
-     "url": "https://www.youtube.com/watch?v=OQani9PJ6zA"
-    },
-    {
-     "title": "[#글로벌 인사이트] 마이크론 호실적이 오히려 독이 됐다? 빅테크의 탈엔비디아 본격화, 삼성전자·SK하이닉스에는 더 큰 기회가 온다?ㅣ세미콘 리서치 랩 노근창 대표",
-     "publishedAt": "2026-12-19 16:30",
-     "url": "https://www.youtube.com/watch?v=kIAWmt-rYQw"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(관심종목) 회사 분석시 봐야 할 5가지 목록은?",
+     "publishedAt": "2026-12-20 21:07",
+     "url": "https://www.youtube.com/watch?v=DJ0j1JtwoU8"
+    },
     {
      "title": "(산타랠리) 먼저 지금 장의 주도주와 지수를 비교해보자",
      "publishedAt": "2026-12-19 22:56",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 조정장 후에 산타랠리 나오나?",
      "publishedAt": "2026-12-18 06:40",
      "url": "https://www.youtube.com/watch?v=G1Yt12S7Cu4"
-    },
-    {
-     "title": "(마이크론) 이번 실적 발표시 확인해야 할 사항들은?",
-     "publishedAt": "2026-12-17 14:34",
-     "url": "https://www.youtube.com/watch?v=WxZTdj_0hZo"
     }
    ]
   },
@@ -88,14 +88,14 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=b_z-k3AmAWY"
     },
     {
+     "title": "[실전 투자 스터디] 지금은 매크로가 근본 문제다?",
+     "publishedAt": "2026-12-17 14:00",
+     "url": "https://www.youtube.com/watch?v=8d3gU-gnypE"
+    },
+    {
      "title": "[월간 안테나] 이 회사도 진출 선언? 유리기판 시장 판이 흔들린다!!",
      "publishedAt": "2026-12-16 19:00",
      "url": "https://www.youtube.com/watch?v=rL1G3PIlz4w"
-    },
-    {
-     "title": "다들 반도체에 대해 잘못 생각하고 있어요!! 오라클이 설명한 AI 수요에 대한 오해",
-     "publishedAt": "2026-12-16",
-     "url": "https://www.youtube.com/watch?v=FiTXOkbvRPo"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "경제사냥꾼의 종목 'AI추천기'를 소개합니다!!",
-     "publishedAt": "2026-12-19 16:30",
-     "url": "https://www.youtube.com/watch?v=zQhUwoSalWM"
+     "title": "SK 최태원이, 5년안에 하이닉스 주가 '폭등' 시킨다는 이유",
+     "publishedAt": "2026-12-20 20:00",
+     "url": "https://www.youtube.com/watch?v=IV-GLnHyCbk"
     },
     {
-     "title": "요즘 반도체가 못 오르는 날, 코스피에서 대신 오르는 종목들 정체",
-     "publishedAt": "2026-12-16",
-     "url": "https://www.youtube.com/watch?v=ynTEMgvCtAM"
+     "title": "주가가 떨어졌을 때, 진짜 저평가 종목 찾는 법",
+     "publishedAt": "2026-12-20 16:00",
+     "url": "https://www.youtube.com/watch?v=YNxPeO8aGIE"
     },
     {
-     "title": "투자자들이 반드시 알아야 하는 현시점 '거시경제' 흐름",
-     "publishedAt": "2026-12-16",
-     "url": "https://www.youtube.com/watch?v=BMNXKY9-Wdg"
+     "title": "월가에서 '2027년 미국 증시'가 뒤집힐 거라는 이유",
+     "publishedAt": "2026-12-20 10:00",
+     "url": "https://www.youtube.com/watch?v=Ri1pXKFfhG8"
     },
     {
-     "title": "SK하이닉스는 왜 한국 아닌 일본을 골랐을까?",
-     "publishedAt": "2026-12-15",
-     "url": "https://www.youtube.com/watch?v=tKR4a07i2Yc"
+     "title": "월가에서 2년안에 돈 쓸어 담는다는 '섹터' 정체",
+     "publishedAt": "2026-12-19 23:00",
+     "url": "https://www.youtube.com/watch?v=_QaMw8sPdcQ"
     },
     {
-     "title": "AI비서 한국 출시 5일차, '온라인 시장' 뒤바뀌기 시작한 이유",
-     "publishedAt": "2026-12-15",
-     "url": "https://www.youtube.com/watch?v=xB1lWbF_7q8"
+     "title": "미국 반도체 오른 다음 날, 삼전·닉스 바로 매수 할까?",
+     "publishedAt": "2026-12-19 21:00",
+     "url": "https://www.youtube.com/watch?v=ycQMuKxY4cw"
     }
    ]
   },
