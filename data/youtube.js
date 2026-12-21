@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-21 14:26",
+ "asOf": "2026-12-21 23:59",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "미국 증시는 이미 시작했다! 한국 증시에도 산타 랠리가 찾아올까? 연말 상승을 결정할 핵심 변수ㅣ위즈웨이브 이권희 대표",
-     "publishedAt": "2026-12-21 13:00",
-     "url": "https://www.youtube.com/watch?v=-Rnd4nnvbjI"
+     "title": "[#찐시황] 현대차에 무슨 호재가 있길래? 연기금과 사모펀드가 싹쓸이한 이유! 한국 증시 추세 전환의 신호인가?ㅣ이권희 대표",
+     "publishedAt": "2026-12-21 20:00",
+     "url": "https://www.youtube.com/watch?v=fFXSr2XB_Xg"
     },
     {
-     "title": "[12월21일 #장시작전] 뉴욕증시 3일 연속 급반등! 코스피 산타 랠리 오나? / 캐나다 75조 구축함 사업, HD현대에 기회 왔다!",
-     "publishedAt": "2026-12-21 12:21",
-     "url": "https://www.youtube.com/watch?v=UyQ7kqzjJjs"
+     "title": "[#긴급인터뷰]  오전 11시 30분, 주가 급락이 시작된 안랩과 튀어 오른 삼성전자! 시장의 돈 흐름이 달라지기 시작했다ㅣ황유현 팀장",
+     "publishedAt": "2026-12-21 18:30",
+     "url": "https://www.youtube.com/watch?v=c_-_zMkBrgw"
     },
     {
-     "title": "반도체에서 빠져나가는 돈, 어디로 향하고 있나? 삼성전자·SK하이닉스 없이도 한국 증시 연말 랠리 가능할까? ㅣ 이코노미리서치 이슬이 대표",
-     "publishedAt": "2026-12-21 10:45",
-     "url": "https://www.youtube.com/watch?v=zuR_KF_6Vew"
+     "title": "[#긴급시황] 현대차 하루 만에 15% 주가 급등, 기업가치 재평가의 시작인가? 로봇으로 몰리는 돈 / 삼성전자는 왜 갑자기 튀어 올랐나?ㅣ유창희 대표",
+     "publishedAt": "2026-12-21 17:30",
+     "url": "https://www.youtube.com/watch?v=nooXWaqQn0I"
     },
     {
-     "title": "[#찐시황] 삼성전자·SK하이닉스 팔아치운 외국인, 뒤에서는 선물 3만계약 순매수! 외국인 매도 폭탄의 진짜 이유와 다음 주 증시 전망 | 미래에셋자산운용 최창규 이사",
-     "publishedAt": "2026-12-20 20:00",
-     "url": "https://www.youtube.com/watch?v=6h2cwvTJHfU"
+     "title": "[#긴급시황] 갑자기 튀어 오른 코스피! 삼성전자·SK하이닉스 바닥 신호인가? / 현대차가 급등한 진짜 이유ㅣIBK투자증권 영업부 박근형 부장",
+     "publishedAt": "2026-12-21 16:30",
+     "url": "https://www.youtube.com/watch?v=RpPQJcUr--k"
     },
     {
-     "title": "한미정상회담, 조선주·원전주 운명 뒤집을까? MASGA·잠수함·미국 LNG 프로젝트까지… 2027년 대반전 시작되나?ㅣ이영훈 이사",
-     "publishedAt": "2026-12-20 18:00",
-     "url": "https://www.youtube.com/watch?v=hDULeO2uzog"
+     "title": "[#긴급시황]  5거래일째 이어지는 순환매, 코스피 5,200선 돌파의 신호탄인가? / 현대모비스·LG전자 급등한 진짜 이유 | 김태성 본부장",
+     "publishedAt": "2026-12-21 15:30",
+     "url": "https://www.youtube.com/watch?v=AysOkC_djmw"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "월가가 이번주 '수요일'만 기다리는 진짜 이유",
-     "publishedAt": "2026-12-21 11:55",
-     "url": "https://www.youtube.com/watch?v=FTQLa_hLu1A"
+     "title": "AI 거품 경고했던 시타델이, 곧 '역대급 상승장' 온다는 진짜 이유",
+     "publishedAt": "2026-12-21 21:00",
+     "url": "https://www.youtube.com/watch?v=YL5BJv5P_qM"
     },
     {
-     "title": "12월 21일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-21 06:43",
-     "url": "https://www.youtube.com/watch?v=BK6Pu545Kss"
+     "title": "지금 12배 상승 패턴 떴다는 코스피 근황",
+     "publishedAt": "2026-12-21 20:00",
+     "url": "https://www.youtube.com/watch?v=B39X5cV2nLI"
     },
     {
-     "title": "SK 최태원이, 5년안에 하이닉스 주가 '폭등' 시킨다는 이유",
-     "publishedAt": "2026-12-20 20:00",
-     "url": "https://www.youtube.com/watch?v=IV-GLnHyCbk"
+     "title": "LG전자·메타 '반도체 동맹', 삼전·닉스엔 악재일까?",
+     "publishedAt": "2026-12-21 18:51",
+     "url": "https://www.youtube.com/watch?v=brzroRse3u4"
     },
     {
-     "title": "주가가 떨어졌을 때, 진짜 저평가 종목 찾는 법",
-     "publishedAt": "2026-12-20 16:00",
-     "url": "https://www.youtube.com/watch?v=YNxPeO8aGIE"
+     "title": "연말 마지막 주, 내 돈을 지키는 계좌 정리법",
+     "publishedAt": "2026-12-21 17:09",
+     "url": "https://www.youtube.com/watch?v=N-5SbG8RmFc"
     },
     {
-     "title": "월가에서 '2027년 미국 증시'가 뒤집힐 거라는 이유",
-     "publishedAt": "2026-12-20 10:00",
-     "url": "https://www.youtube.com/watch?v=Ri1pXKFfhG8"
+     "title": "외국인이 12일째 팔았는데도 코스피가 급등한 진짜 이유",
+     "publishedAt": "2026-12-21 16:14",
+     "url": "https://www.youtube.com/watch?v=7TtiwKey7k4"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "코스피 상승 3가지 이유 #코스피 #앤트로픽 #현대자동차",
+     "publishedAt": "2026-12-21 17:39",
+     "url": "https://www.youtube.com/watch?v=yjpWHW4HVNg"
+    },
     {
      "title": "“감당이 안 된다” 앤트로픽 생물학팀에서 지금 벌어지는 일 #앤트로픽 #생물학 #나스닥",
      "publishedAt": "2026-12-19 02:50",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "코스피 대반전의 이유 #코스피 #트럼프 #젠슨황",
      "publishedAt": "2026-12-16 16:35",
      "url": "https://www.youtube.com/watch?v=INUEN09wiik"
-    },
-    {
-     "title": "오라클이 문제인 이유 #코스피 #하이닉스 #오라클",
-     "publishedAt": "2026-12-15 12:20",
-     "url": "https://www.youtube.com/watch?v=cWP3XpJ8Sag"
     }
    ]
   },
@@ -168,6 +168,11 @@ window.DASH.youtube = {
    "channelId": "UCC3yfxS5qC6PCwDzetUuEWg",
    "handle": "@sosumonkey",
    "videos": [
+    {
+     "title": "증시 최대 비관론자조차 강세론 전환, 쏟아지는 역발상 신호들이 연말 랠리 만들까",
+     "publishedAt": "2026-12-21 20:45",
+     "url": "https://www.youtube.com/watch?v=Fmzo43ttsqE"
+    },
     {
      "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
      "publishedAt": "2026-12-16 21:46",
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들",
      "publishedAt": "2026-12-08 20:31",
      "url": "https://www.youtube.com/watch?v=P_W08C0kiOc"
-    },
-    {
-     "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
-     "publishedAt": "2026-12-07 19:55",
-     "url": "https://www.youtube.com/watch?v=DiU9UPPbcgE"
     }
    ]
   }
