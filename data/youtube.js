@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-21 08:28",
+ "asOf": "2026-12-21 14:26",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,9 +9,19 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "미국 증시는 이미 시작했다! 한국 증시에도 산타 랠리가 찾아올까? 연말 상승을 결정할 핵심 변수ㅣ위즈웨이브 이권희 대표",
+     "publishedAt": "2026-12-21 13:00",
+     "url": "https://www.youtube.com/watch?v=-Rnd4nnvbjI"
+    },
+    {
      "title": "[12월21일 #장시작전] 뉴욕증시 3일 연속 급반등! 코스피 산타 랠리 오나? / 캐나다 75조 구축함 사업, HD현대에 기회 왔다!",
-     "publishedAt": "2026-12-21 06:11",
+     "publishedAt": "2026-12-21 12:21",
      "url": "https://www.youtube.com/watch?v=UyQ7kqzjJjs"
+    },
+    {
+     "title": "반도체에서 빠져나가는 돈, 어디로 향하고 있나? 삼성전자·SK하이닉스 없이도 한국 증시 연말 랠리 가능할까? ㅣ 이코노미리서치 이슬이 대표",
+     "publishedAt": "2026-12-21 10:45",
+     "url": "https://www.youtube.com/watch?v=zuR_KF_6Vew"
     },
     {
      "title": "[#찐시황] 삼성전자·SK하이닉스 팔아치운 외국인, 뒤에서는 선물 3만계약 순매수! 외국인 매도 폭탄의 진짜 이유와 다음 주 증시 전망 | 미래에셋자산운용 최창규 이사",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "한미정상회담, 조선주·원전주 운명 뒤집을까? MASGA·잠수함·미국 LNG 프로젝트까지… 2027년 대반전 시작되나?ㅣ이영훈 이사",
      "publishedAt": "2026-12-20 18:00",
      "url": "https://www.youtube.com/watch?v=hDULeO2uzog"
-    },
-    {
-     "title": "[#글로벌인사이트] 서버 D램 현물가격 10% 넘게 급락… 일시적 조정인가? 호황의 끝인가? / 삼성전자·SK하이닉스 투자자가 반드시 확인할 변수 | 노근창 대표",
-     "publishedAt": "2026-12-20 16:30",
-     "url": "https://www.youtube.com/watch?v=4VzWzSE-YxI"
-    },
-    {
-     "title": "2027년 한국증시 대반전! 상반기와 하반기 주도주가 확 달라진다. 지금 준비해야 할 섹터 '3가지'ㅣ이지환 대표",
-     "publishedAt": "2026-12-20 08:30",
-     "url": "https://www.youtube.com/watch?v=b_hhJC6sYBI"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(아이온큐,실스큐) 두 종목 매매전략은 어떻게?",
+     "publishedAt": "2026-12-21 10:28",
+     "url": "https://www.youtube.com/watch?v=bOMw1I1uuOw"
+    },
     {
      "title": "(관심종목) 회사 분석시 봐야 할 5가지 목록은?",
      "publishedAt": "2026-12-20 21:07",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(반도체) 마이크론을 통해 반도체 전망을 알아보고 릭리더의 투자전략은?",
      "publishedAt": "2026-12-18 14:31",
      "url": "https://www.youtube.com/watch?v=GzYwS-tvJuc"
-    },
-    {
-     "title": "(시황분석) 조정장 후에 산타랠리 나오나?",
-     "publishedAt": "2026-12-18 06:40",
-     "url": "https://www.youtube.com/watch?v=G1Yt12S7Cu4"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "월가가 이번주 '수요일'만 기다리는 진짜 이유",
+     "publishedAt": "2026-12-21 11:55",
+     "url": "https://www.youtube.com/watch?v=FTQLa_hLu1A"
+    },
+    {
      "title": "12월 21일 오늘 코스피 어떻게 흘러갈까?",
      "publishedAt": "2026-12-21 06:43",
      "url": "https://www.youtube.com/watch?v=BK6Pu545Kss"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "월가에서 '2027년 미국 증시'가 뒤집힐 거라는 이유",
      "publishedAt": "2026-12-20 10:00",
      "url": "https://www.youtube.com/watch?v=Ri1pXKFfhG8"
-    },
-    {
-     "title": "월가에서 2년안에 돈 쓸어 담는다는 '섹터' 정체",
-     "publishedAt": "2026-12-19 23:00",
-     "url": "https://www.youtube.com/watch?v=_QaMw8sPdcQ"
     }
    ]
   },
