@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-21 23:59",
+ "asOf": "2026-12-22 07:59",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월22일 #장시작전] 빅테크 반등에 뉴욕증시 4거래일 연속 상승! 나스닥100 편입에도 앤트로픽이 급락한 이유와 연말 증시 전망 / 美 하원, 반도체 수출통제법 가결",
+     "publishedAt": "2026-12-22 06:18",
+     "url": "https://www.youtube.com/watch?v=5VYLk9a7NVo"
+    },
     {
      "title": "[#찐시황] 현대차에 무슨 호재가 있길래? 연기금과 사모펀드가 싹쓸이한 이유! 한국 증시 추세 전환의 신호인가?ㅣ이권희 대표",
      "publishedAt": "2026-12-21 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황] 갑자기 튀어 오른 코스피! 삼성전자·SK하이닉스 바닥 신호인가? / 현대차가 급등한 진짜 이유ㅣIBK투자증권 영업부 박근형 부장",
      "publishedAt": "2026-12-21 16:30",
      "url": "https://www.youtube.com/watch?v=RpPQJcUr--k"
-    },
-    {
-     "title": "[#긴급시황]  5거래일째 이어지는 순환매, 코스피 5,200선 돌파의 신호탄인가? / 현대모비스·LG전자 급등한 진짜 이유 | 김태성 본부장",
-     "publishedAt": "2026-12-21 15:30",
-     "url": "https://www.youtube.com/watch?v=AysOkC_djmw"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 산타랠리 변곡되는 날은 수요일이다!!!",
+     "publishedAt": "2026-12-22 06:30",
+     "url": "https://www.youtube.com/watch?v=Lz0zaGKDlj4"
+    },
     {
      "title": "(아이온큐,실스큐) 두 종목 매매전략은 어떻게?",
      "publishedAt": "2026-12-21 10:28",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 기술주 반등은 숏커버링 때문이 아니고 밸류가 너무 낮아서 매수세가 들어온 것이다",
      "publishedAt": "2026-12-19 06:30",
      "url": "https://www.youtube.com/watch?v=5Z9sBype0i0"
-    },
-    {
-     "title": "(반도체) 마이크론을 통해 반도체 전망을 알아보고 릭리더의 투자전략은?",
-     "publishedAt": "2026-12-18 14:31",
-     "url": "https://www.youtube.com/watch?v=GzYwS-tvJuc"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 22일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-22 06:41",
+     "url": "https://www.youtube.com/watch?v=5zwP3tSSBU0"
+    },
+    {
      "title": "AI 거품 경고했던 시타델이, 곧 '역대급 상승장' 온다는 진짜 이유",
      "publishedAt": "2026-12-21 21:00",
      "url": "https://www.youtube.com/watch?v=YL5BJv5P_qM"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "연말 마지막 주, 내 돈을 지키는 계좌 정리법",
      "publishedAt": "2026-12-21 17:09",
      "url": "https://www.youtube.com/watch?v=N-5SbG8RmFc"
-    },
-    {
-     "title": "외국인이 12일째 팔았는데도 코스피가 급등한 진짜 이유",
-     "publishedAt": "2026-12-21 16:14",
-     "url": "https://www.youtube.com/watch?v=7TtiwKey7k4"
     }
    ]
   },
@@ -136,6 +136,11 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "사이버 보안의 코로나 시작 #사이버보안 #사이버공격 #해킹",
+     "publishedAt": "2026-12-22 02:27",
+     "url": "https://www.youtube.com/watch?v=3yGgf4cMaJM"
+    },
     {
      "title": "코스피 상승 3가지 이유 #코스피 #앤트로픽 #현대자동차",
      "publishedAt": "2026-12-21 17:39",
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "역대급 위기의 엔비디아를 마이클 버리가 샀다??? #마이클버리 #엔비디아 #젠슨황",
      "publishedAt": "2026-12-17 03:31",
      "url": "https://www.youtube.com/watch?v=x8W1R60Wl7Q"
-    },
-    {
-     "title": "코스피 대반전의 이유 #코스피 #트럼프 #젠슨황",
-     "publishedAt": "2026-12-16 16:35",
-     "url": "https://www.youtube.com/watch?v=INUEN09wiik"
     }
    ]
   },
