@@ -18,7 +18,7 @@
    "accumulatedTradingVolume": "19,796,450",
    "accumulatedTradingValue": "3,613,696",
    "accumulatedTradingValueKrwHangeul": "3조 6,137억원",
-   "localTradedAt": "2026-12-21T20:15:20+09:00",
+   "localTradedAt": "2026-12-21T20:20:24+09:00",
    "marketValue": "10,885,771",
    "marketValueHangeul": "1,088조 5,771억원",
    "nav": "N/A",
@@ -72,11 +72,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
+   "closePriceRaw": "186200",
+   "compareToPreviousClosePriceRaw": "8100",
    "accumulatedTradingVolumeRaw": "19796450",
    "accumulatedTradingValueRaw": "3613696000000",
-   "marketValueRaw": "1088577076809600",
-   "compareToPreviousClosePriceRaw": "8100",
-   "closePriceRaw": "186200"
+   "marketValueRaw": "1088577076809600"
   },
   {
    "stockType": "domestic",
@@ -96,7 +96,7 @@
    "accumulatedTradingVolume": "2,269,960",
    "accumulatedTradingValue": "2,801,835",
    "accumulatedTradingValueKrwHangeul": "2조 8,018억원",
-   "localTradedAt": "2026-12-21T20:15:20+09:00",
+   "localTradedAt": "2026-12-21T20:20:25+09:00",
    "marketValue": "8,813,785",
    "marketValueHangeul": "881조 3,785억원",
    "nav": "N/A",
@@ -150,11 +150,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock000660.png",
+   "closePriceRaw": "1247000",
+   "compareToPreviousClosePriceRaw": "22000",
    "accumulatedTradingVolumeRaw": "2269960",
    "accumulatedTradingValueRaw": "2801835000000",
-   "marketValueRaw": "881378468971000",
-   "compareToPreviousClosePriceRaw": "22000",
-   "closePriceRaw": "1247000"
+   "marketValueRaw": "881378468971000"
   },
   {
    "stockType": "domestic",
@@ -174,7 +174,7 @@
    "accumulatedTradingVolume": "4,994,216",
    "accumulatedTradingValue": "786,643",
    "accumulatedTradingValueKrwHangeul": "7,866억원",
-   "localTradedAt": "2026-12-21T20:15:23+09:00",
+   "localTradedAt": "2026-12-21T20:20:23+09:00",
    "marketValue": "1,301,446",
    "marketValueHangeul": "130조 1,446억원",
    "nav": "N/A",
@@ -208,11 +208,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005935_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005935.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005935.png",
+   "closePriceRaw": "162200",
+   "compareToPreviousClosePriceRaw": "9700",
    "accumulatedTradingVolumeRaw": "4994216",
    "accumulatedTradingValueRaw": "786643000000",
-   "marketValueRaw": "130144609126600",
-   "compareToPreviousClosePriceRaw": "9700",
-   "closePriceRaw": "162200"
+   "marketValueRaw": "130144609126600"
   }
  ],
  "KOSDAQ": [
@@ -234,7 +234,7 @@
    "accumulatedTradingVolume": "264,027",
    "accumulatedTradingValue": "48,324",
    "accumulatedTradingValueKrwHangeul": "483억원",
-   "localTradedAt": "2026-12-21T20:15:21+09:00",
+   "localTradedAt": "2026-12-21T20:20:19+09:00",
    "marketValue": "127,636",
    "marketValueHangeul": "12조 7,636억원",
    "nav": "N/A",
@@ -289,10 +289,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
    "accumulatedTradingVolumeRaw": "264027",
-   "accumulatedTradingValueRaw": "48324000000",
-   "marketValueRaw": "12763559205600",
    "compareToPreviousClosePriceRaw": "800",
-   "closePriceRaw": "183200"
+   "closePriceRaw": "183200",
+   "accumulatedTradingValueRaw": "48324000000",
+   "marketValueRaw": "12763559205600"
   },
   {
    "stockType": "domestic",
@@ -312,7 +312,7 @@
    "accumulatedTradingVolume": "241,874",
    "accumulatedTradingValue": "24,319",
    "accumulatedTradingValueKrwHangeul": "243억원",
-   "localTradedAt": "2026-12-21T20:15:22+09:00",
+   "localTradedAt": "2026-12-21T20:20:23+09:00",
    "marketValue": "108,270",
    "marketValueHangeul": "10조 8,270억원",
    "nav": "N/A",
@@ -367,10 +367,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
    "accumulatedTradingVolumeRaw": "241874",
-   "accumulatedTradingValueRaw": "24319000000",
-   "marketValueRaw": "10827008112000",
    "compareToPreviousClosePriceRaw": "1300",
-   "closePriceRaw": "100500"
+   "closePriceRaw": "100500",
+   "accumulatedTradingValueRaw": "24319000000",
+   "marketValueRaw": "10827008112000"
   },
   {
    "stockType": "domestic",
@@ -390,7 +390,7 @@
    "accumulatedTradingVolume": "173,707",
    "accumulatedTradingValue": "94,819",
    "accumulatedTradingValueKrwHangeul": "948억원",
-   "localTradedAt": "2026-12-21T20:15:23+09:00",
+   "localTradedAt": "2026-12-21T20:20:23+09:00",
    "marketValue": "106,699",
    "marketValueHangeul": "10조 6,699억원",
    "nav": "N/A",
@@ -445,10 +445,30 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
    "accumulatedTradingVolumeRaw": "173707",
-   "accumulatedTradingValueRaw": "94819000000",
-   "marketValueRaw": "10669921900000",
    "compareToPreviousClosePriceRaw": "23000",
-   "closePriceRaw": "550000"
+   "closePriceRaw": "550000",
+   "accumulatedTradingValueRaw": "94819000000",
+   "marketValueRaw": "10669921900000"
+  }
+ ],
+ "industryGroups": [
+  {
+   "no": 273,
+   "name": "자동차",
+   "totalCount": 13,
+   "changeRate": "13.37",
+   "riseCount": 10,
+   "fallCount": 2,
+   "steadyCount": 1
+  },
+  {
+   "no": 262,
+   "name": "생명과학도구및서비스",
+   "totalCount": 45,
+   "changeRate": "11.03",
+   "riseCount": 36,
+   "fallCount": 5,
+   "steadyCount": 4
   }
  ]
 }
