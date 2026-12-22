@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-22 21:54",
+ "asOf": "2026-12-22 23:56",
  "kr": {
   "news": [],
   "stockNews": {
@@ -90,16 +90,16 @@ window.DASH.live = {
     "url": "https://n.news.naver.com/mnews/article/293/0000095255"
    },
    "005930": {
-    "title": "병오년 빛낸 ‘올해의 CEO’ 50인",
-    "src": "매경이코노미",
-    "time": "21:01",
-    "url": "https://n.news.naver.com/mnews/article/024/0000110526"
+    "title": "美 반도체 '매치법' 통과에 韓·日·유럽 비상…EU \"모든 선택지 열어...",
+    "src": "파이낸셜뉴스",
+    "time": "23:27",
+    "url": "https://n.news.naver.com/mnews/article/014/0005623340"
    },
    "000660": {
-    "title": "수출 1조달러 시대 연 반도체 투톱",
-    "src": "매경이코노미",
-    "time": "21:01",
-    "url": "https://n.news.naver.com/mnews/article/024/0000110525"
+    "title": "美 반도체 '매치법' 통과에 韓·日·유럽 비상…EU \"모든 선택지 열어...",
+    "src": "파이낸셜뉴스",
+    "time": "23:27",
+    "url": "https://n.news.naver.com/mnews/article/014/0005623340"
    },
    "069500": {
     "title": "삼성운용, KODEX 코스닥150커버드콜액티브",
@@ -138,16 +138,16 @@ window.DASH.live = {
     "url": "https://n.news.naver.com/mnews/article/024/0000110496"
    },
    "009150": {
-    "title": "AI 열풍에 전력 인프라 新강자 ‘우뚝’",
-    "src": "매경이코노미",
-    "time": "21:01",
-    "url": "https://n.news.naver.com/mnews/article/024/0000110523"
+    "title": "\"누군 400만원, 누군 50만원\"…산타보다 반가운 '연말 성과급'에 벌어...",
+    "src": "한국경제TV",
+    "time": "21:53",
+    "url": "https://n.news.naver.com/mnews/article/215/0001277181"
    },
    "006400": {
-    "title": "병오년 빛낸 ‘올해의 CEO’ 50인",
-    "src": "매경이코노미",
-    "time": "21:01",
-    "url": "https://n.news.naver.com/mnews/article/024/0000110526"
+    "title": "\"누군 400만원, 누군 50만원\"…산타보다 반가운 '연말 성과급'에 벌어...",
+    "src": "한국경제TV",
+    "time": "21:53",
+    "url": "https://n.news.naver.com/mnews/article/215/0001277181"
    },
    "402340": {
     "title": "병오년 빛낸 ‘올해의 CEO’ 50인",
@@ -170,16 +170,40 @@ window.DASH.live = {
   },
   "feature": [
    {
+    "title": "뉴욕증시 개장 전 특징주...대중 반도체 수출 규제 강화에 엔비디아·AMD 급락…희토류株 강세",
+    "src": "뉴스핌",
+    "ts": "2026-12-22 23:28",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZDJCQnl2RE9obkoxRTJvRERnY1J3SGM2YWc5WHJMUlA3bmJGd3R3a0lRdTJzT3BERHZHMGN0NjZqWXNqRGRyMEgzbUR2anVhWU1JaGZHejgyQUZW?oc=5"
+   },
+   {
+    "title": "[영국 특징주] 英 증시, 2년 연속 월가 앞질러…AI·크루즈주 '웃고' 건설주 '울고'",
+    "src": "뉴스핌",
+    "ts": "2026-12-22 23:10",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZcEpsaUhYMWtJUzRnc2RJLTcwM2hCVG1pVjhfdklTU2ZEMVkxWVplV3ZqRDg1T0Z0V2xDOEs3S3VmWGY1WndXTHp0WFlvd0FjR2o4WjItOWpaTzlO?oc=5"
+   },
+   {
+    "title": "[특징주] 한컴위드 낙폭 딛고 급반등…양자내성암호 특허",
+    "src": "자본시장뉴스",
+    "ts": "2026-12-22 22:55",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbW5JdDJVNTZWS0dnOEp3dmVaZDdseGJvOHZPc0E4cDNFT2F0akdOYWZWMU4tLVNNU2Y2a3hSNUdaaTk0ZF9FTTZIcTJlTmtvREw0TlZtREl4WDNBYUFNSEdiYmpyV2NR?oc=5"
+   },
+   {
+    "title": "[특징주] 데스틴파워 상장일 널뛰기…44.5% 올라 마감",
+    "src": "자본시장뉴스",
+    "ts": "2026-12-22 22:44",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVYmFHU3I2TDcyZDBWbHk2Yi10Ui1fOW13ZThWTzlCMFQzUEpaVmFGVzRIVkJsRU5PV1Yxb0pWempqS05GRHJ6ZUlhdXllQU9hMkdFVTdxTXE3VU5CU1lPQ20tQ0RWY0dj?oc=5"
+   },
+   {
+    "title": "[개장전특징주]엔비디아, 인텔, 길리어드 사이언스 外",
+    "src": "이데일리",
+    "ts": "2026-12-22 22:34",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3VYSDFYUEg1YWZSLWFNVEhYLURYZ2RBLVROR3o1NFAycExHR0FjRkgwRUJEdUJxbWFBajBxcVZ2dWNVZWlpaFNsRkJhOEpCVHpyUHplR1lrdGwyT3NqbnItRnhYLXpaM0p4aGNHbENsTU9OOTRPXzhEdTBQeVllNg?oc=5"
+   },
+   {
     "title": "[특징주] 한컴위드, 양자내성암호 웹 보안 특허에 25.86% 급등",
     "src": "https://www.moneystorm.kr/",
     "ts": "2026-12-22 17:15",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KZklqZk9nYzJ1LXc3Y3YxaXJDaWc3alZUMTFEU1dvQjFwYy04eXNQVXpVTl9aZUY3UmRaSWJkTEhXQ2JrOTNMUEZReDJCT1JQSXZHYk5fTkloQzJEUjVNTi1FbGVFclViVlE?oc=5"
-   },
-   {
-    "title": "[특징주] 현대차그룹주 연일 강세… 기아 3.68% 상승, 피지컬 AI 기대 반영",
-    "src": "한국면세뉴스",
-    "ts": "2026-12-22 17:08",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wdWNQQkk2SXMwTVR1aU10ejVoOFFqdkU2c211dl80NTVDamNuajN4akZIdmg1S0owemxsS0F6LWl2N1htR0J4b2JLYlJfSVB6Q1pyVnYxRVd0ejJaZzFnNUYzdFQ3VWpZeFE?oc=5"
    },
    {
     "title": "[특징주] AP위성, 초고해상도 위성 데이터 처리장치 개발 계약에 상한가",
@@ -260,12 +284,6 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DMS1ESnM1SGtWd2hPbkZ6akdWYjdSWk5OZmh6SkNmalVaR1pmQm5EVFF4VTg5Q0NZNVpqYXE3RndRQkZQMk1WakxaVnFTNUhEa1E?oc=5"
    },
    {
-    "title": "[특징주] 대동기어, 모회사 회생절차 신청 여파에 12%대 급락",
-    "src": "아주경제",
-    "ts": "2026-12-22 14:01",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yLWhzNnlvcEowNUR1TG16b3EweXdHMEZYNVZtMkdLTW1pWGp0ZzN1UEVpNTdYWmpJSElrSVVCNDJFWng1U1RrRDcyNGpvN2x6ekQ0Zk9vVjZJZw?oc=5"
-   },
-   {
     "title": "[특징주] 다비오, 상장 첫날 급등 후 약세 지속…이틀째 10%대 하락",
     "src": "아주경제",
     "ts": "2026-12-22 13:50",
@@ -288,12 +306,6 @@ window.DASH.live = {
     "src": "전자신문",
     "ts": "2026-12-22 11:03",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50MVRTX3NUVnBkeVdBSm1Wa3d4Zl9aa29BU2ZnNUtOc1QzaXA5UEF6NTRpekR4ZlpIcU1BUldzWTBxZTNTNHd6aWVLM0JBdw?oc=5"
-   },
-   {
-    "title": "[특징주] 현대차, 장중 2%대 상승…CES 앞두고 피지컬 AI 기대 확산",
-    "src": "아주경제",
-    "ts": "2026-12-22 10:59",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sdmthSFpXU01UTTZjc1lMWlM4LWp2ejRCdjBxTzd0bTl6dExLU1RvTGs1cExVRXJlWURQVUVLNGRVWUxtTE9Obl9xWjdUcmNQZlRseE1TYmNJdw?oc=5"
    },
    {
     "title": "[특징주] 韓·페루 협력에 조선주 동반 강세⋯HD한국조선해양 4%↑",
@@ -392,117 +404,13 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53bUlLeXd6OXhBaDlJU3B1eHcxQ2gwMldGckF3ajhXM0lCOGxmTC00NWdSZTFSOHlZWGhzZi10MzJkRlJ1OWhqSUlqOUJIR2txQ0E?oc=5"
    },
    {
-    "title": "특징주, 유니온머티리얼-요소수 테마 상승세에 13.77% ↑",
+    "title": "특징주, LK삼양-우주항공산업(누리호/인공위성 등) 테마 상승세에 5.44% ↑",
     "src": "매일경제 마켓",
     "ts": "2026-12-22 10:23",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56aURCdEdPTG9tZ1hxd2FYMDl4Sk1QSzM2aWZaMkV2Z29wSWtIM1JKOGhmNXdaNFZhc3ZSRy1jaURVbW9QSGVKTHV4dW1zSXRNUFE?oc=5"
-   },
-   {
-    "title": "특징주, AP위성-우주항공산업(누리호/인공위성 등) 테마 상승세에 17.87% ↑",
-    "src": "매일경제 마켓",
-    "ts": "2026-12-22 10:23",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05c29Oem1veVdNWlllbGxONXRscTF5ZEVUY1YwRU5QalViaVlUU0s0TnFPdnV3SjI1eW14VHdGdElCdklfVzdoQlNSWlc3MXJCM2c?oc=5"
-   },
-   {
-    "title": "특징주, LIG디펜스앤에어로스페이스-우주항공산업(누리호/인공위성 등) 테마 상승세에 10.51% ↑",
-    "src": "매일경제 마켓",
-    "ts": "2026-12-22 10:23",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnalQtdTlTTkdMUTBhbXhUUDdKM20yZDZHclFMUVltR0ZlNjhqMVdCbW8zTGhYRUhiR2N5Wmo4U0pEUHZNU1ZYQXJmc3oyWWhGNFE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ubHBGVzZUcXBJMTZiVmY2RlFUUWNhNF8tTHNiSnIySmNDNXJvZzRDSzlxSUFWNWRNdTVHRVpPVElfTVhrUjNFZU5uRlB1S0llaGc?oc=5"
    }
   ],
-  "market": [
-   {
-    "title": "코스피, 2%대 하락 마감…반도체주 일제히 약세",
-    "src": "연합뉴스TV",
-    "ts": "2026-12-22 20:24",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02VXFtWEpOc3FoZnFUUWRzb2RIdFJIdGxaSnhPOEJNd3ByY3VpTmJxX19OYVJWMmpGRmttcUo4YWdVWm1zeWpoNmdrSWVGbGE4VVBta1NvOUl0MGVKVERkQkNwVXBYLXM?oc=5"
-   },
-   {
-    "title": "코스피, 美 반도체 규제 강화 여파 2%대 하락 5170선 마감",
-    "src": "한국증권신문",
-    "ts": "2026-12-22 18:56",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43SDNlTTlOQXA4dW1nc015OXhRWGZRbDdSbWRyMVhBdEJmbW9oazQwY3ZOTXJyTmd0c3FUUm0yOGZUZWxKdTBDbEZGenNWYktueGZJbDdqVDFHeWhRM2h2MVcwZVlHWlMycVpjWA?oc=5"
-   },
-   {
-    "title": "코스피, 5,170선 마감…코스닥 동반 하락",
-    "src": "연합뉴스TV",
-    "ts": "2026-12-22 18:32",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzZnFTdWlncHRVck5aZmhSMXllWkdDb0lBSDFDZjR6eUpmZVIzeVhHdU9qcmdYdFQwb3R2Ykg2SmhBQzVMOHhCSXVmX1NOd0FVNVNKVXBQZXotUmQ4eTIwUjRuc0FXbFU?oc=5"
-   },
-   {
-    "title": "[올댓차이나] 中 증시, 미중 반도체 갈등 나흘 만에 반락 마감…창업판 3.4%↓",
-    "src": "뉴시스",
-    "ts": "2026-12-22 18:26",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ndDFRczdPdmhreVFobUdwM3BBOUVCODVsSHNHbXlCZXB5cF9kMnRCOVVzZG9BQkhSYTdmaXk4X00wdGVtVVhob05kOXFwbzZoNzRoODdFSDhEVHFLMHVjS9IBeEFVX3lxTFBrM2lUY2VHT3dBemM0NTNib01hazJfRF8yZmd4WlFEQzB5bHdleTNYdE9WNzhjblZxTXFOSFg0Mm1heVU5UVVYb0Rock1jaHZieEotR3E0U0hKY29ndEdKdGdQZlc1SmhrWktveHAweEg4OGROeVAwcw?oc=5"
-   },
-   {
-    "title": "[중국증시-마감] 美 대중국 AI 반도체 수출 규제 강화에 하락",
-    "src": "연합인포맥스",
-    "ts": "2026-12-22 18:12",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZWlCS2FydFRfclZad1M0TlNwOW0tcFd3MUNBTFNqcmM2ZXpZRU16bjMyMjNzVXBzZVBMUTZPVnBXb1UxaFZFZ2p6eEctRUx1OTloRk80dEc2aVlPWUlMYWFCS3NGUXNGU19JNjI2cnU?oc=5"
-   },
-   {
-    "title": "[증시분석] 미국 반도체 규제 충격에 코스피 2.21% 급락…한국 반도체 위기인가 기회인가",
-    "src": "강릉뉴스",
-    "ts": "2026-12-22 18:03",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fODhZd2ZIbklkWmFxeVFWMlFicXBId2JLSWR1MkVzWUIwUmkydkJTeExYVlBzTU14Q1liRnh3d3BuVk1mY0dCUVd0SlZUWGx4dGI3RHNYbFMzUXVlZVdZVFNRQUVkWFlsWXhRU3JmYw?oc=5"
-   },
-   {
-    "title": "美 반도체 수출통제법 통과에 삼성전자·SK하이닉스 급락…코스피 5200선 붕괴",
-    "src": "https://www.theconnectmoney.com/",
-    "ts": "2026-12-22 17:55",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HMWZLd2pOMkZ0YmhSSWR1cHVkQm1ULXdKd2s4Ulptd0g2V0xnT2ctNFNKNFVnWDFJNG9KS0wzQkVYdklKeFdoTnh0aVZscWxDbFNKQjhYeW1aTTZhZTJrdA?oc=5"
-   },
-   {
-    "title": "코스피 급락에 국고채 금리 일제히 하락…3년물 3.5% 하회",
-    "src": "산경투데이",
-    "ts": "2026-12-22 17:43",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sTDVtMVFBOTJrNWpCLUIteEpseFJ0Wmpka0N3X1h2VEMtSUduaDdURXMxWWhhZ2NVaVRJNGhvWnhSNExpbTNHNlE0c0g3MVlLNHVFOFlZUXJ6M2JIdzZtVkxsbTNObjd6ME52VThRc07SAXRBVV95cUxOZWFleS1lUEpTcTVDX205NVlCaGlobWd6SGxVMXpEVWZMZmtaZEJud29GMUppZHc3SnowSWZMQ2o0eHljc1JCbWxUb2hrRGdiS3N6VXhFdGppdWk4YjBCVkhUZUNHUk9KU1czYl85UG1KZEs4MA?oc=5"
-   },
-   {
-    "title": "원·달러 환율, 코스피 급락에 반등해 1339.3원 마감...6.9원↑",
-    "src": "베타뉴스",
-    "ts": "2026-12-22 17:42",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLUNEdVNvS3RJOUlQdUVHSW9udk5acDNRTkVpWkgtRTJCMTV4X203QjcwUmhZSXhmQ1RBenc3SXFnVU9LVGhkUlVuN2N6a2JqdV9ZNmo1cFQxMXFla0RlX1RwTnE?oc=5"
-   },
-   {
-    "title": "한때 14% 급락했는데…외국인이 23조 쓸어담은 '이 나라'",
-    "src": "한국경제",
-    "ts": "2026-12-22 17:34",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EUjhvcXB2dWl4WkpxY2NLN1R2ejJJakZFeHI2aUV6RVlDWldsZ1NraWdjNUJRSGVISGVpN1JPVENWcllucDUtUkpTc0o5WXotVDBxV3RyTVFFdw?oc=5"
-   },
-   {
-    "title": "[채권마감] 통안2년금리 7개월만 최저, 증시 급락에 안전선호",
-    "src": "이투데이",
-    "ts": "2026-12-22 17:27",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51SFVwRjktWWFXM3JheVN0cGVZOF9NcmpRZG1qaHN0enJEVkJ3MmNzd0hjN1ZPcnVaSUxXN0JadzlvQ0lUTWhReXNrN2g1X1ZvZzQtRQ?oc=5"
-   },
-   {
-    "title": "美 반도체 규제에 코스피 2.21% 급락…5200선 붕괴",
-    "src": "애드뉴스인천",
-    "ts": "2026-12-22 17:27",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80YnFwTXc3bi00VmJHSVNOYnF2SHZBQWtjY1NkMXFzQ0FjVmliaGVtR3llZ1VwNnAxWC1DMXBBWGd1ZDBTZTZYOTUxVExfR3lwSTlaRlNYakpHN2c1VkFKcVRoUWRweGhieGFv?oc=5"
-   },
-   {
-    "title": "코스피 2.21% 급락…외국인 13거래일간 13.7조원 순매도",
-    "src": "센머니",
-    "ts": "2026-12-22 17:25",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01bzV1dUNTemJGZHFvUXRIZXkwSllRSEE4Wjd3MWxHb1JxX3VTdXVvbUF1R3hwNkp4dlFKMF9XRWRRZHlfNFhCOHMyNUFGb1RTSlVKN2RPUUxna09ieEZDYUFzUE9LRDZaeGtZbQ?oc=5"
-   },
-   {
-    "title": "[1222마감체크] 코스피, 美 반도체 수출통제 우려에 2.21% 급락... 5200선 붕괴",
-    "src": "인포스탁데일리",
-    "ts": "2026-12-22 17:10",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BV0NlY0tQVlNZM2dNM1FJSVRSSXE3TEVGV1hsZHl6aV85QXljbW13eG5aVjRJS1ZoMzhvOEtYZU5hQWtONVM0Z3BJZmtOT3ItQnRHZXBnaktIQjBvdkk4QWttYlRCZXVyUE9ScGczS1dvVkw0VEE?oc=5"
-   },
-   {
-    "title": "[마감] 코스피, 美 반도체 수출통제법에 2.21% 하락…5170선 후퇴 By 알파경제 alphabiz",
-    "src": "Investing.com 한국어",
-    "ts": "2026-12-22 17:10",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rbnBXRnBhMmhISl9BWG9kUDRqdlpSb1hKM2dJUzg4Wkg3bUxHNTcwODUxQVhZX1NSQ0Z5dktfZ1NGbWN3NElmb0NfSFlITDIyMXk4QlRyeEswWXRLWGJBYkYtRzN4UHBkLUJSZTItTjY?oc=5"
-   }
-  ],
-  "newsAsOf": "2026-12-22 21:54",
+  "newsAsOf": "2026-12-22 23:56",
   "gainers": [
    {
     "code": "273940",
