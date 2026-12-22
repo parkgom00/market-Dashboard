@@ -89,17 +89,17 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1338.28,
-   "changePct": -0.31,
-   "changeText": "1,338.28 (-0.31%)"
+   "close": 1339.48,
+   "changePct": -0.22,
+   "changeText": "1,339.48 (-0.22%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 161.71,
-   "changePct": 0.01,
-   "changeText": "161.71 (+0.01%)"
+   "close": 161.73,
+   "changePct": 0.02,
+   "changeText": "161.73 (+0.02%)"
   },
   {
    "group": "원자재·기타",
@@ -113,33 +113,33 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 88.39,
-   "changePct": -1.81,
-   "changeText": "88.39 (-1.81%)"
+   "close": 88.4,
+   "changePct": -1.8,
+   "changeText": "88.40 (-1.80%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3634.4,
-   "changePct": -1.18,
-   "changeText": "3,634.40 (-1.18%)"
+   "close": 3641.8,
+   "changePct": -0.98,
+   "changeText": "3,641.80 (-0.98%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
-   "close": 5.49,
-   "changePct": 2.06,
-   "changeText": "5.49 (+2.06%)"
+   "close": 5.5,
+   "changePct": 2.12,
+   "changeText": "5.50 (+2.12%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 45573.86,
+   "close": 45577.97,
    "changePct": -1.79,
-   "changeText": "45,573.86 (-1.79%)"
+   "changeText": "45,577.97 (-1.79%)"
   },
   {
    "group": "원자재·기타",
