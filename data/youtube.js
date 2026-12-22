@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-22 07:59",
+ "asOf": "2026-12-22 15:37",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "[#긴급시황] 삼성전자·SK하이닉스 폭풍 매도하는 외국인, 선물 시장에서는 왜 정반대로 움직일까? / 외국인 수급의 실체와 연말 증시 전망 ㅣIBK투자증권 영업부 박근형 부장",
+     "publishedAt": "2026-12-22 14:31",
+     "url": "https://www.youtube.com/watch?v=sdMq91rY2XU"
+    },
+    {
+     "title": "美 의회, 대중 반도체 규제 강화안 통과! 삼성전자·SK하이닉스에 미칠 영향과 한국 증시 향후 전망 | 이권희 대표",
+     "publishedAt": "2026-12-22 13:00",
+     "url": "https://www.youtube.com/watch?v=mrt4DI2FKos"
+    },
+    {
      "title": "[12월22일 #장시작전] 빅테크 반등에 뉴욕증시 4거래일 연속 상승! 나스닥100 편입에도 앤트로픽이 급락한 이유와 연말 증시 전망 / 美 하원, 반도체 수출통제법 가결",
-     "publishedAt": "2026-12-22 06:18",
+     "publishedAt": "2026-12-22 12:16",
      "url": "https://www.youtube.com/watch?v=5VYLk9a7NVo"
+    },
+    {
+     "title": "美 반도체 장비주 급락! 그런데 삼전·SK하이닉스엔 대형 호재?! 중국 반도체 봉쇄의 진짜 의미 | 이주연 대표",
+     "publishedAt": "2026-12-22 10:01",
+     "url": "https://www.youtube.com/watch?v=O3Ohi2KBeg4"
     },
     {
      "title": "[#찐시황] 현대차에 무슨 호재가 있길래? 연기금과 사모펀드가 싹쓸이한 이유! 한국 증시 추세 전환의 신호인가?ㅣ이권희 대표",
      "publishedAt": "2026-12-21 20:00",
      "url": "https://www.youtube.com/watch?v=fFXSr2XB_Xg"
-    },
-    {
-     "title": "[#긴급인터뷰]  오전 11시 30분, 주가 급락이 시작된 안랩과 튀어 오른 삼성전자! 시장의 돈 흐름이 달라지기 시작했다ㅣ황유현 팀장",
-     "publishedAt": "2026-12-21 18:30",
-     "url": "https://www.youtube.com/watch?v=c_-_zMkBrgw"
-    },
-    {
-     "title": "[#긴급시황] 현대차 하루 만에 15% 주가 급등, 기업가치 재평가의 시작인가? 로봇으로 몰리는 돈 / 삼성전자는 왜 갑자기 튀어 올랐나?ㅣ유창희 대표",
-     "publishedAt": "2026-12-21 17:30",
-     "url": "https://www.youtube.com/watch?v=nooXWaqQn0I"
-    },
-    {
-     "title": "[#긴급시황] 갑자기 튀어 오른 코스피! 삼성전자·SK하이닉스 바닥 신호인가? / 현대차가 급등한 진짜 이유ㅣIBK투자증권 영업부 박근형 부장",
-     "publishedAt": "2026-12-21 16:30",
-     "url": "https://www.youtube.com/watch?v=RpPQJcUr--k"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "12월 22일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-22 06:41",
-     "url": "https://www.youtube.com/watch?v=5zwP3tSSBU0"
-    },
-    {
-     "title": "AI 거품 경고했던 시타델이, 곧 '역대급 상승장' 온다는 진짜 이유",
-     "publishedAt": "2026-12-21 21:00",
-     "url": "https://www.youtube.com/watch?v=YL5BJv5P_qM"
-    },
-    {
      "title": "지금 12배 상승 패턴 떴다는 코스피 근황",
      "publishedAt": "2026-12-21 20:00",
      "url": "https://www.youtube.com/watch?v=B39X5cV2nLI"
     },
     {
-     "title": "LG전자·메타 '반도체 동맹', 삼전·닉스엔 악재일까?",
-     "publishedAt": "2026-12-21 18:51",
-     "url": "https://www.youtube.com/watch?v=brzroRse3u4"
-    },
-    {
      "title": "연말 마지막 주, 내 돈을 지키는 계좌 정리법",
      "publishedAt": "2026-12-21 17:09",
      "url": "https://www.youtube.com/watch?v=N-5SbG8RmFc"
+    },
+    {
+     "title": "경제사냥꾼의 종목 'AI추천기'를 소개합니다!!",
+     "publishedAt": "2026-12-20",
+     "url": "https://www.youtube.com/watch?v=zQhUwoSalWM"
+    },
+    {
+     "title": "요즘 반도체가 못 오르는 날, 코스피에서 대신 오르는 종목들 정체",
+     "publishedAt": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=ynTEMgvCtAM"
+    },
+    {
+     "title": "투자자들이 반드시 알아야 하는 현시점 '거시경제' 흐름",
+     "publishedAt": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=BMNXKY9-Wdg"
     }
    ]
   },
