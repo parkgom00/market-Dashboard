@@ -72,11 +72,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
-   "accumulatedTradingVolumeRaw": "14124846",
    "closePriceRaw": "177600",
    "compareToPreviousClosePriceRaw": "-8000",
    "accumulatedTradingValueRaw": "2545932000000",
-   "marketValueRaw": "1038299080780800"
+   "marketValueRaw": "1038299080780800",
+   "accumulatedTradingVolumeRaw": "14124846"
   },
   {
    "stockType": "domestic",
@@ -150,11 +150,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock000660.png",
-   "accumulatedTradingVolumeRaw": "1761304",
    "closePriceRaw": "1170000",
    "compareToPreviousClosePriceRaw": "-77000",
    "accumulatedTradingValueRaw": "2102245000000",
-   "marketValueRaw": "826954938810000"
+   "marketValueRaw": "826954938810000",
+   "accumulatedTradingVolumeRaw": "1761304"
   },
   {
    "stockType": "domestic",
@@ -208,11 +208,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005935_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005935.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005935.png",
-   "accumulatedTradingVolumeRaw": "4725196",
    "closePriceRaw": "154100",
    "compareToPreviousClosePriceRaw": "-7300",
    "accumulatedTradingValueRaw": "738638000000",
-   "marketValueRaw": "123645402382300"
+   "marketValueRaw": "123645402382300",
+   "accumulatedTradingVolumeRaw": "4725196"
   }
  ],
  "KOSDAQ": [
@@ -258,10 +258,10 @@
     "closePriceSendTime": "1630",
     "nameKor": "코스닥",
     "nameEng": "KOSDAQ",
-    "name": "KOSDAQ",
     "stockType": "domestic",
     "nationCode": "KOR",
-    "nationName": "대한민국"
+    "nationName": "대한민국",
+    "name": "KOSDAQ"
    },
    "endUrl": "https://m.stock.naver.com/domestic/stock/196170",
    "newPcUrl": "https://stock.naver.com/domestic/stock/196170",
@@ -288,8 +288,8 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/196170_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
-   "compareToPreviousClosePriceRaw": "-2200",
    "closePriceRaw": "180100",
+   "compareToPreviousClosePriceRaw": "-2200",
    "accumulatedTradingValueRaw": "43342000000",
    "marketValueRaw": "12547581948300",
    "accumulatedTradingVolumeRaw": "240705"
@@ -336,10 +336,10 @@
     "closePriceSendTime": "1630",
     "nameKor": "코스닥",
     "nameEng": "KOSDAQ",
-    "name": "KOSDAQ",
     "stockType": "domestic",
     "nationCode": "KOR",
-    "nationName": "대한민국"
+    "nationName": "대한민국",
+    "name": "KOSDAQ"
    },
    "endUrl": "https://m.stock.naver.com/domestic/stock/247540",
    "newPcUrl": "https://stock.naver.com/domestic/stock/247540",
@@ -366,8 +366,8 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/247540_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
-   "compareToPreviousClosePriceRaw": "-4300",
    "closePriceRaw": "95700",
+   "compareToPreviousClosePriceRaw": "-4300",
    "accumulatedTradingValueRaw": "22178000000",
    "marketValueRaw": "10309897276800",
    "accumulatedTradingVolumeRaw": "229411"
@@ -414,10 +414,10 @@
     "closePriceSendTime": "1630",
     "nameKor": "코스닥",
     "nameEng": "KOSDAQ",
-    "name": "KOSDAQ",
     "stockType": "domestic",
     "nationCode": "KOR",
-    "nationName": "대한민국"
+    "nationName": "대한민국",
+    "name": "KOSDAQ"
    },
    "endUrl": "https://m.stock.naver.com/domestic/stock/277810",
    "newPcUrl": "https://stock.naver.com/domestic/stock/277810",
@@ -444,11 +444,31 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/277810_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
-   "compareToPreviousClosePriceRaw": "-30000",
    "closePriceRaw": "518000",
+   "compareToPreviousClosePriceRaw": "-30000",
    "accumulatedTradingValueRaw": "75114000000",
    "marketValueRaw": "10049126444000",
    "accumulatedTradingVolumeRaw": "143856"
+  }
+ ],
+ "industryGroups": [
+  {
+   "no": 303,
+   "name": "가구",
+   "totalCount": 11,
+   "changeRate": "3.09",
+   "riseCount": 7,
+   "fallCount": 3,
+   "steadyCount": 1
+  },
+  {
+   "no": 284,
+   "name": "우주항공과국방",
+   "totalCount": 38,
+   "changeRate": "2.99",
+   "riseCount": 24,
+   "fallCount": 14,
+   "steadyCount": 0
   }
  ]
 }
