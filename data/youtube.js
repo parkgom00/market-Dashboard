@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-23 00:50",
+ "asOf": "2026-12-23 06:25",
  "channels": [
   {
    "name": "815머니톡",
@@ -41,6 +41,11 @@ window.DASH.youtube = {
    "handle": "@orlandocampus",
    "videos": [
     {
+     "title": "(시황분석) 유가상승이 시장의 복병이다!!!",
+     "publishedAt": "2026-12-23 06:25",
+     "url": "https://www.youtube.com/watch?v=JldKrbi5dXE"
+    },
+    {
      "title": "(관심종목) 27년에도 들고가야 할 종목과 네오클라우드 종목분석",
      "publishedAt": "2026-12-22 16:14",
      "url": "https://www.youtube.com/watch?v=SfbihIKeBmU"
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(관심종목) 회사 분석시 봐야 할 5가지 목록은?",
      "publishedAt": "2026-12-20 21:07",
      "url": "https://www.youtube.com/watch?v=DJ0j1JtwoU8"
-    },
-    {
-     "title": "(산타랠리) 먼저 지금 장의 주도주와 지수를 비교해보자",
-     "publishedAt": "2026-12-19 22:56",
-     "url": "https://www.youtube.com/watch?v=xkJQWGHbNqs"
     }
    ]
   },
@@ -137,6 +137,11 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
+     "title": "트럼프 손에 달린 나스닥 ㄷㄷㄷ #트럼프 #나스닥 #반도체",
+     "publishedAt": "2026-12-23 03:21",
+     "url": "https://www.youtube.com/watch?v=8_zQ5wL14o8"
+    },
+    {
      "title": "AI 시대의 생존법 (성신여대 취업특강)",
      "publishedAt": "2026-12-22 18:22",
      "url": "https://www.youtube.com/watch?v=ZLVa4q1PEMg"
@@ -155,11 +160,6 @@ window.DASH.youtube = {
      "title": "“감당이 안 된다” 앤트로픽 생물학팀에서 지금 벌어지는 일 #앤트로픽 #생물학 #나스닥",
      "publishedAt": "2026-12-19 02:50",
      "url": "https://www.youtube.com/watch?v=FXXl3o1s_H0"
-    },
-    {
-     "title": "나스닥 떡상의 5가지 이유 #나스닥 #젠슨황 #구글",
-     "publishedAt": "2026-12-18 02:31",
-     "url": "https://www.youtube.com/watch?v=CahdDumv2qc"
     }
    ]
   },
