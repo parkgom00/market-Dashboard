@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-23 11:15",
+ "asOf": "2026-12-23 20:24",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "美 반도체주 급락에도 삼성전자·SK하이닉스엔 오히려 기회?! / 13 거래일 연속 매도한 외국인, 언제 돌아오나?ㅣ이코노미리서치 이슬이 대표",
-     "publishedAt": "2026-12-23 10:00",
-     "url": "https://www.youtube.com/watch?v=5gJLB7Ef4eI"
+     "title": "[#찐시황] 삼성전자 배당을 노린 외국인의 베팅이 시작됐다? 비정상적인 한국 증시, 1월에는 정상화될까?ㅣ이지환 대표",
+     "publishedAt": "2026-12-23 20:00",
+     "url": "https://www.youtube.com/watch?v=mHZHwtHjJ14"
     },
     {
-     "title": "[12월23일 #장시작전] 美 대중 AI 반도체 수출 통제 강화에 필반도체 -4.6% 급락! 엔비디아 신용등급 강등 / 베트남 50조 원전 수주 가능성 커졌다",
-     "publishedAt": "2026-12-23 06:17",
-     "url": "https://www.youtube.com/watch?v=GHizBOmMEH4"
+     "title": "미국의 중국 반도체 규제, 악재인 줄 알았는데 오히려 호재?!  결국 삼성전자·SK하이닉스에 더 큰 기회가 되는 이유 | 상지대 국가안보융합학과 소현철 교수",
+     "publishedAt": "2026-12-23 18:30",
+     "url": "https://www.youtube.com/watch?v=bcm1YyhyiZg"
     },
     {
-     "title": "[#찐시황]  하락장이 끝날 때 나타나는 결정적인 신호가 떴다! 한국 증시 추세 전환을 기대하는 이유ㅣ박현상 이사",
-     "publishedAt": "2026-12-22 20:00",
-     "url": "https://www.youtube.com/watch?v=WM38XUiFGR8"
+     "title": "“미국은 반도체, 중국은 희토류로 맞불!” 미중 기술 전쟁 다시 격화. 다음 상승 주인공은 '이것'ㅣ이주연 대표",
+     "publishedAt": "2026-12-23 17:30",
+     "url": "https://www.youtube.com/watch?v=MehH29PJwdQ"
     },
     {
-     "title": "[#긴급인터뷰]  반도체가 멈추자 달라진 돈의 흐름! 지금 증시는 추세 하락의 시작인가, 새로운 주도주가 탄생하는 과정인가?ㅣ레몬리서치 김민수 대표",
-     "publishedAt": "2026-12-22 18:00",
-     "url": "https://www.youtube.com/watch?v=8iVQdO4qhLM"
+     "title": "[#긴급인터뷰] 제미나이 토큰 40% 감소 충격! AI 반도체 수요 둔화 우려 속 SK하이닉스 적정주가를 다시 계산해보니 놀라운 결과가 나왔다.ㅣ유니스토리 자산운용 김장열 센터장",
+     "publishedAt": "2026-12-23 16:30",
+     "url": "https://www.youtube.com/watch?v=A-Mia5n7TFA"
     },
     {
-     "title": "美 대중 반도체 규제로 수요 둔화 우려! 메모리 가격은 버틸 수 있을까? / 선물을 사들이는 외국인의 진짜 의도는?ㅣ황유현 팀장",
-     "publishedAt": "2026-12-22 16:01",
-     "url": "https://www.youtube.com/watch?v=R9QTRr_8CyM"
+     "title": "삼성전자·SK하이닉스, 이미 고점인가? 외국인이 한국 반도체주를 외면하는 진짜 이유ㅣ레몬리서치 김민수 대표",
+     "publishedAt": "2026-12-23 15:30",
+     "url": "https://www.youtube.com/watch?v=mD2b02CgWbc"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(엔비디아) 언제까지 하락후 반등하나?",
+     "publishedAt": "2026-12-23 15:03",
+     "url": "https://www.youtube.com/watch?v=luN7QSwrZis"
+    },
     {
      "title": "(시황분석) 유가상승이 시장의 복병이다!!!",
      "publishedAt": "2026-12-23 06:25",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(아이온큐,실스큐) 두 종목 매매전략은 어떻게?",
      "publishedAt": "2026-12-21 10:28",
      "url": "https://www.youtube.com/watch?v=bOMw1I1uuOw"
-    },
-    {
-     "title": "(관심종목) 회사 분석시 봐야 할 5가지 목록은?",
-     "publishedAt": "2026-12-20 21:07",
-     "url": "https://www.youtube.com/watch?v=DJ0j1JtwoU8"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
+     "publishedAt": "2026-12-23 17:00",
+     "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
+    },
     {
      "title": "앤트로픽 주도로 AI 판이 재편, 메모리 시장도 직격탄?",
      "publishedAt": "2026-12-22 20:26",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[월간 안테나] 삼성의 온 디바이스 AI 전략, 엄청 무서워 집니다!!",
      "publishedAt": "2026-12-17 19:00",
      "url": "https://www.youtube.com/watch?v=b_z-k3AmAWY"
-    },
-    {
-     "title": "[실전 투자 스터디] 지금은 매크로가 근본 문제다?",
-     "publishedAt": "2026-12-17 14:00",
-     "url": "https://www.youtube.com/watch?v=8d3gU-gnypE"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "12월 23일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-23 08:20",
-     "url": "https://www.youtube.com/watch?v=PY8Ff-MTwDA"
+     "title": "미국이 작정하고 만든 '반도체 규제법' 정체(+삼전·닉스)",
+     "publishedAt": "2026-12-23 18:30",
+     "url": "https://www.youtube.com/watch?v=qNGT1EaA7ok"
     },
     {
-     "title": "AI가 바꿔놓은 앞으로의 경제 트렌드",
-     "publishedAt": "2026-12-22 21:00",
-     "url": "https://www.youtube.com/watch?v=DbnKvJmcgXI"
+     "title": "삼전 주가는 '반토막'인데, 노조 성과급은 ‘100%’인 진짜 이유",
+     "publishedAt": "2026-12-23 17:30",
+     "url": "https://www.youtube.com/watch?v=4-1cCT3EsWo"
     },
     {
-     "title": "월가에서 요즘 '한국 원룸'을 사 모으는 이유",
-     "publishedAt": "2026-12-22 19:30",
-     "url": "https://www.youtube.com/watch?v=2DonVWg3B8w"
+     "title": "미국 반도체 급락에도 코스피가 반등한 진짜 이유",
+     "publishedAt": "2026-12-23 16:13",
+     "url": "https://www.youtube.com/watch?v=Vn6oupB7W7c"
     },
     {
-     "title": "AI에게 현금 50만 원을 주면 얼마를 벌어올까?",
-     "publishedAt": "2026-12-22 18:00",
-     "url": "https://www.youtube.com/watch?v=gJ_9UiUXUgg"
+     "title": "한국은행 이전 확정, 정부의 '진짜 의도'는 뭘까?",
+     "publishedAt": "2026-12-23 14:54",
+     "url": "https://www.youtube.com/watch?v=C4G7ne29a7c"
     },
     {
-     "title": "월가 5대 수장이 입모아 말하는 '2027년 대세 상승 시기'",
-     "publishedAt": "2026-12-22 16:54",
-     "url": "https://www.youtube.com/watch?v=A2zo8bRyMWY"
+     "title": "드디어 공개된 'GTX 2기' 철도망 발표로 난리 난 지역 3곳",
+     "publishedAt": "2026-12-23 11:17",
+     "url": "https://www.youtube.com/watch?v=n5g5tBLkC6U"
     }
    ]
   },
