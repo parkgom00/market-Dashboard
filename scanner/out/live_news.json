@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23 20:49",
+ "asOf": "2026-12-23 23:49",
  "items": [],
  "stock": {
   "047400": {
@@ -9,10 +9,10 @@
    "url": "https://n.news.naver.com/mnews/article/001/0016517385"
   },
   "480200": {
-   "title": "‘샐러드미인’ 엠디에스코리아, 상장 데뷔전 100%대 불기둥 [이런국...",
-   "src": "서울경제",
-   "time": "10:01",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695770"
+   "title": "“창업의 산실, 유니스트”…올해 2곳 코스닥 상장",
+   "src": "KBS",
+   "time": "21:45",
+   "url": "https://n.news.naver.com/mnews/article/056/0012319266"
   },
   "069920": {
    "title": "[마감시황]코스닥 744.27 마감, 반도체주 약세에 1.97% 하락",
@@ -93,16 +93,16 @@
    "url": "https://n.news.naver.com/mnews/article/032/0003490921"
   },
   "005930": {
-   "title": "“외국인 대체 왜 이래?” 코스피 팔아도 이 정도일 줄…무려 ‘13거래...",
-   "src": "헤럴드경제",
-   "time": "20:41",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741126"
+   "title": "태어났을 뿐인데 ‘떼부자’ 됐다…주식재산 3세에 145억, 13세에 308억...",
+   "src": "서울경제",
+   "time": "23:13",
+   "url": "https://n.news.naver.com/mnews/article/011/0004696111"
   },
   "000660": {
-   "title": "“외국인 대체 왜 이래?” 코스피 팔아도 이 정도일 줄…무려 ‘13거래...",
-   "src": "헤럴드경제",
-   "time": "20:41",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741126"
+   "title": "부실징후기업 308곳, 17년 만에 최다…기업 워크아웃 4년 연장",
+   "src": "문화일보",
+   "time": "23:11",
+   "url": "https://n.news.naver.com/mnews/article/021/0002842225"
   },
   "069500": {
    "title": "'옵션 비중 자유자재로' 커버드콜 액티브 ETF 뜬다",
@@ -153,10 +153,10 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005623968"
   },
   "009150": {
-   "title": "증시 한파 언제까지… 실적 기대감에도 주가 3.5% 떨어져",
-   "src": "파이낸셜뉴스",
-   "time": "19:21",
-   "url": "https://n.news.naver.com/mnews/article/014/0005623996"
+   "title": "\"내년 '만스피' 간다\" 반전 전망에…\"숫자 장사\" 개미들 분통 [분석+]",
+   "src": "한국경제",
+   "time": "22:01",
+   "url": "https://n.news.naver.com/mnews/article/015/0005369218"
   },
   "252670": {
    "title": "국장 약세에 미장으로 몰려가는 개미들...변동성 피해 ‘파킹형 ETF’...",
@@ -201,13 +201,25 @@
    "url": "https://n.news.naver.com/mnews/article/023/0004017053"
   },
   "053800": {
-   "title": "100만원 넣었더니 483만원 됐다…3개월 새 383% 뛴 종목",
+   "title": "신한금융, 자본시장 강화에 KB 출신 영입…신임 경영진 전원 '70년대생...",
    "src": "한국경제TV",
-   "time": "20:37",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277311"
+   "time": "23:30",
+   "url": "https://n.news.naver.com/mnews/article/215/0001277325"
   }
  },
  "feature": [
+  {
+   "title": "뉴욕증시 개장 전 특징주...中 희토류 수출 규제 검토에 관련주 급등·반도체주 혼조",
+   "src": "뉴스핌",
+   "ts": "2026-12-23 22:25",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EV2FCcUpDeU5yRG9tZjhiTTB2T3IxZ1ZLdW5nLUlxSnBCVi1sbXRZT3pGSW9YQnBTbGJZcW9BWXdXOGRVcWhPUnJHMHBsX1MxZFAwcXB2MUE3ZWZv?oc=5"
+  },
+  {
+   "title": "[개장전특징주]엔비디아, 브로드컴, 애플",
+   "src": "이데일리",
+   "ts": "2026-12-23 22:15",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXZQdnVqbEFadGlXM096SV9wdEVVUExDOTIxcDc3d29WX1RUbVJpMjJOOXhvZkJxc1hrOFR4U3JyN3dDTmJlUjV3UWZlQU4yeTNrak9LVGJxRG14WjVwRnBXcTF6X25LOEcxMFVrUThlN0pZLVduQUFmYmtONk1WRQ?oc=5"
+  },
   {
    "title": "[특징주] 아이빔테크놀로지, AI 생체영상 플랫폼 개발 호재로 급등",
    "src": "바이오타임즈",
@@ -251,22 +263,10 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzAtU2UwcG5fZU9NMFRtem11UTI0bTV5WGJ6b21LbXdTR0JWbmk4anROUVMwWTNWbk51Nl8tVURzLUxLclpzTEdGYUpXeEZZQzR2N0w1Y1cwR05wemcwMXJ0UENoUmZZMFBHYzMzUkw0S01xS2xnS1BBUXVUVkR3NGdsdTNBYWFGckMw?oc=5"
   },
   {
-   "title": "[특징주] 공공기관 174곳 지방 이전에 건설주 강세…계룡건설 11%↑",
-   "src": "https://www.moneystorm.kr/",
-   "ts": "2026-12-23 16:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wRUJ4eUhLMERfTG5FU1MyOGJsTzFfZjdmdHZLTVBIV0FzTWhPZ1Zyd0h2UmtiZi1kLTFtcE9pZUlmRWw2ZjFfMlZrOWZJSjhZcWkwSlZ1bVhQNG51VDIzd3BYdDZSYi12cHc?oc=5"
-  },
-  {
    "title": "[ETF 특징주] 연말 앞두고 신흥국 증시 하락 베팅 4월 이후 최저",
    "src": "뉴스핌",
    "ts": "2026-12-23 15:58",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TQjFxQnBjd2VtcEFoR2dwaF9nbWNQRl9XbjFRd21tbEJGejZsbWF1VU1kb25rUlVHTTRqTmZHQlFpWmxEWVJzaVV1NjZaRUJMbXFOZGxrM09HU3c5?oc=5"
-  },
-  {
-   "title": "[특징주] 中 희토류 보복 우려에 대체 공급망株 급등…LS에코에너지 상한가",
-   "src": "https://www.moneystorm.kr/",
-   "ts": "2026-12-23 15:53",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2bFBqVEpMc3FSTVdLcG1obEhta19Lcy1UbE1ld2FwNHJkbXJHTThVU3NCNDBZTXgxa0F5VE9pSElNNVRhYjFLYjNWVnMzS1ItRXoxaEtRdmVEUjlROTRheFI0VmNqcTZoMlE?oc=5"
   },
   {
    "title": "[특징주] 美 반도체 수출통제법에 중국 보복 우려…희토류 관련주 강세(종합)",
@@ -371,6 +371,12 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LOEJncWlYak01RWlJUWhQa0tNaUg5Z0xoc3J1QnZMdHE0YWpKSWRPTW4ybXRleW5JZTY1S3FTaldPT1lVQlcycjlUUzYxaFp6RFg4RzViamZTNzFoYks4NQ?oc=5"
   },
   {
+   "title": "[특징주] 그린광학, 美 국방부 사이버보안 요건 충족에 23% 급등",
+   "src": "뉴스핌",
+   "ts": "2026-12-23 10:07",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PaDIwRjFwVGI1c1pGWWswWkRXM0pJcTVRZFJYVkd6Mzc3MG5vTlFieTZQa0JuVnRKNDlnRFBMLWhNLXdySmtDckhkdU9fS0JxM25lMURNWDUtdUVW?oc=5"
+  },
+  {
    "title": "[특징주] LS에코에너지, AI 데이터센터·희토류 사업 기대.. '급등'",
    "src": "글로벌이코노믹",
    "ts": "2026-12-23 10:03",
@@ -441,15 +447,27 @@
    "src": "매일경제 마켓",
    "ts": "2026-12-23 09:43",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qazI1cW9GZGxBbUY4aHRaTExlNG9ROS1TWkZmczYyQmdrMk03TGhxRF9Dem83NHJSbHRRbHdfVmRHMU41dFVmNm9XTmRMZGhwOHc?oc=5"
-  },
-  {
-   "title": "특징주, 에너토크-원자력발전 테마 상승세에 5.97% ↑",
-   "src": "매일경제 마켓",
-   "ts": "2026-12-23 09:43",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaU9yMkpmYkx2REltR2NKNnJkTDNyYjJZVFNOWkFPS3A4bk9ZNzhkU0JvZ3I2LWIybW0telptXzB3a0JKYUdzM2xCbjl0RHVXcWc?oc=5"
   }
  ],
  "market": [
+  {
+   "title": "미래기금 투자 개시…코스피 5,220선 안착",
+   "src": "연합뉴스TV",
+   "ts": "2026-12-23 23:04",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRXhXWXlaSWpRbXZGcnRVbURxVU9Lb2Vidjc4MnBPNkpXZ3lvMnpNeHh3M0h0LUhmbG15dFU1NlBzMGI1ck1FWE1IM25FWWxXTnE4MUY5QUlFZnNnM1dWc0haNmlyTmc?oc=5"
+  },
+  {
+   "title": "코스피, 0.97% 오른 5천223.44 마감…기관·외국인 쌍끌이에 5천200 사수",
+   "src": "공감신문",
+   "ts": "2026-12-23 21:38",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wYmFNZ1Y0MTBpSW50Sm5hRDlFNGpvVk1UbERyd3Brd3dLaWdjZFVvb2FyYS0xY3JmYlV3b1lnamptaW1sbFZ2WlpUNkw4TkdTZ05aMUZWQ2VTS1YxNlB3czVQV3QtT1o1?oc=5"
+  },
+  {
+   "title": "[올댓차이나] 대만 증시, 엔비디아 신용등급 격하에 대폭 속락 마감…3.61%↓",
+   "src": "뉴시스",
+   "ts": "2026-12-23 20:20",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sUnFDMVFWb2VlUEhTQm1CZndPNk1wSVpXTkRuQjV2Smx4ZXNJWU1oaHh3cDVzbEFXeWk5N3B3M1FBWnM1X1lUZlh2TFM3UkVkc3hpa2RqSlczRUIwNDhxdThTU05sLTBjQ1BubElmUHhhQjhyRnQyddIBeEFVX3lxTE5sUnFDMVFWb2VlUEhTQm1CZndPNk1wSVpXTkRuQjV2Smx4ZXNJWU1oaHh3cDVzbEFXeWk5N3B3M1FBWnM1X1lUZlh2TFM3UkVkc3hpa2RqSlczRUIwNDhxdThTU05sLTBjQ1BubElmUHhhQjhyRnQydQ?oc=5"
+  },
   {
    "title": "[인도증시] 브렌트유 3%대 급락에 투자심리 회복…사흘 만에 반등 성공",
    "src": "뉴스핌",
@@ -467,12 +485,6 @@
    "src": "연합인포맥스",
    "ts": "2026-12-23 18:48",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RVW9TX1gtVldQd3hqYUMzVEYtN3ZOVVEzS2lhZ0tpaUR6NFY2VVhGcXhKdVpIXzUzSFpBTWg0Z29jMURnODY5eXl2ZEY1dXNtTU42ZVh0TkY0UGZMVXBZLXRMdmtvZENrVTdUWW9tOHg?oc=5"
-  },
-  {
-   "title": "[마감시황] 코스피 5220선 반등…희토류·원전주 급등",
-   "src": "자본시장뉴스",
-   "ts": "2026-12-23 18:31",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13aWVYeS13MWZfSGdkbGdHN1JhLXE4UzBlWThrVVd3ZFVYSjZzbmM4YTdtbnctRXg4U2VpQmR4OEJjOS10SENFcW45eE1yM3BlLWlfQ1ROYnFxb2QzX2Z1aVdqUXpIeVpa?oc=5"
   },
   {
    "title": "[중국증시-마감] 美 반도체 규제 우려에 약세",
@@ -505,6 +517,12 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2Zqb1JGMzgxc0ZlbVZaY09XLVdlVmY0SW5td2c4VGo0QUl3MHlaNGY3MjJzTXpRejVBOV9EVm9TYmczcjFNemNJTnRoa2czSm5xS0JzaGpLUjZLOHpGa1c3MmpESzFFTnlHN3RvclA0NTk0ZW5rM2dUWmRNMnB1bzRfdVBocnRvSGQ3dnpFQWw?oc=5"
   },
   {
+   "title": "[마감시황] 코스피 0.97% 상승, 5223.44 마감…미래기금 투자 개시에 기관 매수세",
+   "src": "폴리뉴스 Polinews",
+   "ts": "2026-12-23 17:44",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yNlhSTGZmY1h2YXFVSV9RZkg5OWpJeHJTR1RDUjJSLThwOENMZlZ2WDhuRDJkT2VvRllaWWtNUXVfdEp1SHRmNWt4R2xqejVudmFKM3pYSmNZc1ZtMy1lVThVbk9wR1hlQVA2dHVB?oc=5"
+  },
+  {
    "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
    "src": "전자신문",
    "ts": "2026-12-23 17:42",
@@ -521,27 +539,10 @@
    "src": "알파경제",
    "ts": "2026-12-23 17:25",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kMUtmY2N6NlZiRUVkMzhZajBMbGRPWkdpbi1yM3hxckhwTGF4dGgyTWMtOEZIb3lBMk1wOS1LRnM3VmRlQ0V0RWZkQ1RiYXB0aThSZ0J0ZE1PQmk5TWh6TDhLb09NUDRqMWg0MlBn?oc=5"
-  },
-  {
-   "title": "[e마켓클로징] 기관 홀로 9592억 매수···코스피 5200선 회복",
-   "src": "시사저널e",
-   "ts": "2026-12-23 17:07",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FblA4NTA1NlVLR3hfc0hmSEVBSnlLeEtDX2VGUVFuRWlGTjRQQmF1TGIwVkNUV2tVV2JZam96MFlXUjJSZlp3a1FEeS1ReFNSMWx2b1JXU2dJcFhRc2FWRGZsU0UweVZFTlpES0tNaUhHUQ?oc=5"
-  },
-  {
-   "title": "마감｜개인 팔고 기관 담았다…코스피, 하루 만에 5220선 반등",
-   "src": "OBC 뉴스",
-   "ts": "2026-12-23 16:53",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pV3N2QnlkZU1PNVBXTFpDUkZobWVfNVE3aUpBTWtUYXhmYWZGbXVtOU83aE02LUFoenBfTm05WFcyYlJ6dDdUeGh3ZDJjSXFUZEVITHVQbTZpMFFHTkdXVWRzQzRCS3RXd0E?oc=5"
-  },
-  {
-   "title": "[마감시황] 삼전·닉스 힘 빠졌지만…기관 매수에 코스피 5200선 회복",
-   "src": "신아일보",
-   "ts": "2026-12-23 16:45",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xWmVxelBqblJoOHpEbkhVRTFfYkFlM0FZaWpHVUhPLVB1OHRBRlJ3aDFHaGlzcEZGbUFVU2tQNUZZRG1tVVd1M2RkbnYwLTdzZmt4RmFDSTRkandKWkRIalJyLWx5NjhKRnVoZldUTEo?oc=5"
   }
  ],
  "diag": {
+  "stockSample": "[{\"total\": 1, \"items\": [{\"id\": \"2150001277296\", \"officeId\": \"215\", \"articleId\": \"0001277296\", \"officeName\": \"한국경제TV\", \"datetime\": \"202612231820\", \"type\": 1, \"title\": \"외국인 14거래일 만에 '사자'…희토류·원전 강세 [마켓인사이트]\", \"body\": \"외국인이 14거래일 만에 순매수로 돌아서고 기관도 1조원 넘게 사들이며 코스피가 하루 만에 반등했다. 간밤 뉴욕증시에서 엔비디아 신용등급 강등에 반도체주가 급락했지만, 대중국 수출통제 법안의 영향이 전날 상당 부분... \", \"photoType\": 1, \"imageOriginLink\": \"https://imgnews.pstatic.net/image/origin/215/2026/12/23/1277296.jpg?type=nf220_150\", \"titleFull\": \"외국인 14거래일 만에 '사자'…희토류·원전 강세 [마켓인사이트]\", \"mobileNewsUrl\": \"https://n.news.naver.com/mnews/article/215/0001277296\"}]}, {\"total\"",
   "movers": "34/40",
   "rss:특징주 when:1d": 100,
   "rss:(코스피 OR 코스닥 OR 증시) (마감 OR 속보 OR 급락 OR 급등) when:1d": 99,
