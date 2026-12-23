@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-23 20:24",
+ "asOf": "2026-12-24 03:57",
  "channels": [
   {
    "name": "815머니톡",
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "4050이 지금 가장 위험한 세대가 된 이유",
+     "publishedAt": "2026-12-23 22:30",
+     "url": "https://www.youtube.com/watch?v=nt6xJtjZBFc"
+    },
+    {
+     "title": "공공기관 174곳 지방 이전, 2027년 정부가 진짜 바꾸려는 건 따로 있습니다",
+     "publishedAt": "2026-12-23 20:45",
+     "url": "https://www.youtube.com/watch?v=xsKxxscgUGI"
+    },
+    {
      "title": "미국이 작정하고 만든 '반도체 규제법' 정체(+삼전·닉스)",
      "publishedAt": "2026-12-23 18:30",
      "url": "https://www.youtube.com/watch?v=qNGT1EaA7ok"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "미국 반도체 급락에도 코스피가 반등한 진짜 이유",
      "publishedAt": "2026-12-23 16:13",
      "url": "https://www.youtube.com/watch?v=Vn6oupB7W7c"
-    },
-    {
-     "title": "한국은행 이전 확정, 정부의 '진짜 의도'는 뭘까?",
-     "publishedAt": "2026-12-23 14:54",
-     "url": "https://www.youtube.com/watch?v=C4G7ne29a7c"
-    },
-    {
-     "title": "드디어 공개된 'GTX 2기' 철도망 발표로 난리 난 지역 3곳",
-     "publishedAt": "2026-12-23 11:17",
-     "url": "https://www.youtube.com/watch?v=n5g5tBLkC6U"
     }
    ]
   },
