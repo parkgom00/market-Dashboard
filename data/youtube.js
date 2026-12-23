@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-23 06:25",
+ "asOf": "2026-12-23 11:15",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "美 반도체주 급락에도 삼성전자·SK하이닉스엔 오히려 기회?! / 13 거래일 연속 매도한 외국인, 언제 돌아오나?ㅣ이코노미리서치 이슬이 대표",
+     "publishedAt": "2026-12-23 10:00",
+     "url": "https://www.youtube.com/watch?v=5gJLB7Ef4eI"
+    },
+    {
+     "title": "[12월23일 #장시작전] 美 대중 AI 반도체 수출 통제 강화에 필반도체 -4.6% 급락! 엔비디아 신용등급 강등 / 베트남 50조 원전 수주 가능성 커졌다",
+     "publishedAt": "2026-12-23 06:17",
+     "url": "https://www.youtube.com/watch?v=GHizBOmMEH4"
+    },
     {
      "title": "[#찐시황]  하락장이 끝날 때 나타나는 결정적인 신호가 떴다! 한국 증시 추세 전환을 기대하는 이유ㅣ박현상 이사",
      "publishedAt": "2026-12-22 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "美 대중 반도체 규제로 수요 둔화 우려! 메모리 가격은 버틸 수 있을까? / 선물을 사들이는 외국인의 진짜 의도는?ㅣ황유현 팀장",
      "publishedAt": "2026-12-22 16:01",
      "url": "https://www.youtube.com/watch?v=R9QTRr_8CyM"
-    },
-    {
-     "title": "[#긴급시황] 삼성전자·SK하이닉스 폭풍 매도하는 외국인, 선물 시장에서는 왜 정반대로 움직일까? / 외국인 수급의 실체와 연말 증시 전망 ㅣIBK투자증권 영업부 박근형 부장",
-     "publishedAt": "2026-12-22 14:31",
-     "url": "https://www.youtube.com/watch?v=sdMq91rY2XU"
-    },
-    {
-     "title": "美 의회, 대중 반도체 규제 강화안 통과! 삼성전자·SK하이닉스에 미칠 영향과 한국 증시 향후 전망 | 이권희 대표",
-     "publishedAt": "2026-12-22 13:00",
-     "url": "https://www.youtube.com/watch?v=mrt4DI2FKos"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 23일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-23 08:20",
+     "url": "https://www.youtube.com/watch?v=PY8Ff-MTwDA"
+    },
+    {
      "title": "AI가 바꿔놓은 앞으로의 경제 트렌드",
      "publishedAt": "2026-12-22 21:00",
      "url": "https://www.youtube.com/watch?v=DbnKvJmcgXI"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "월가 5대 수장이 입모아 말하는 '2027년 대세 상승 시기'",
      "publishedAt": "2026-12-22 16:54",
      "url": "https://www.youtube.com/watch?v=A2zo8bRyMWY"
-    },
-    {
-     "title": "어제 급등한 코스피가 하루 만에 급락한 진짜 이유",
-     "publishedAt": "2026-12-22 16:03",
-     "url": "https://www.youtube.com/watch?v=12hxFRotXDk"
     }
    ]
   },
