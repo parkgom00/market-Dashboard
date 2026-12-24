@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-25 02:13",
+ "asOf": "2026-12-25 07:50",
  "channels": [
   {
    "name": "815머니톡",
@@ -41,6 +41,11 @@ window.DASH.youtube = {
    "handle": "@orlandocampus",
    "videos": [
     {
+     "title": "(시황분석) 트럼프 싸인 결정으로 인해 반도체만 하락",
+     "publishedAt": "2026-12-25 06:56",
+     "url": "https://www.youtube.com/watch?v=wkGv9Zf3IYA"
+    },
+    {
      "title": "(테슬라,로켓랩) 장기투자 하는 이유는?",
      "publishedAt": "2026-12-24 15:02",
      "url": "https://www.youtube.com/watch?v=JScY-Wi4EDE"
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 유가상승이 시장의 복병이다!!!",
      "publishedAt": "2026-12-23 06:25",
      "url": "https://www.youtube.com/watch?v=JldKrbi5dXE"
-    },
-    {
-     "title": "(관심종목) 27년에도 들고가야 할 종목과 네오클라우드 종목분석",
-     "publishedAt": "2026-12-22 16:14",
-     "url": "https://www.youtube.com/watch?v=SfbihIKeBmU"
     }
    ]
   },
