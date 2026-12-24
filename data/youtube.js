@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-24 03:57",
+ "asOf": "2026-12-24 09:14",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월24일 #장시작전] 美 PCE 물가 3.8% 예상치 상회에도 앤트로픽 10% 폭등! 스페이스X 엔비디아 칩 2,500억 달러 구매설/ 삼성·SK메모리 LTA 7년 확대 보도",
+     "publishedAt": "2026-12-24 06:25",
+     "url": "https://www.youtube.com/watch?v=jj51r3cf9Gw"
+    },
+    {
+     "title": "삼성전자·SK하이닉스가 주춤하는 사이 판이 바뀐다! 미중 충돌 속에서도 살아남을 섹터 '4가지'ㅣ이주호 대표",
+     "publishedAt": "2026-12-24 06:50",
+     "url": "https://www.youtube.com/watch?v=SnLp33x9Ebo"
+    },
     {
      "title": "[#찐시황] 삼성전자 배당을 노린 외국인의 베팅이 시작됐다? 비정상적인 한국 증시, 1월에는 정상화될까?ㅣ이지환 대표",
      "publishedAt": "2026-12-23 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "“미국은 반도체, 중국은 희토류로 맞불!” 미중 기술 전쟁 다시 격화. 다음 상승 주인공은 '이것'ㅣ이주연 대표",
      "publishedAt": "2026-12-23 17:30",
      "url": "https://www.youtube.com/watch?v=MehH29PJwdQ"
-    },
-    {
-     "title": "[#긴급인터뷰] 제미나이 토큰 40% 감소 충격! AI 반도체 수요 둔화 우려 속 SK하이닉스 적정주가를 다시 계산해보니 놀라운 결과가 나왔다.ㅣ유니스토리 자산운용 김장열 센터장",
-     "publishedAt": "2026-12-23 16:30",
-     "url": "https://www.youtube.com/watch?v=A-Mia5n7TFA"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 이미 고점인가? 외국인이 한국 반도체주를 외면하는 진짜 이유ㅣ레몬리서치 김민수 대표",
-     "publishedAt": "2026-12-23 15:30",
-     "url": "https://www.youtube.com/watch?v=mD2b02CgWbc"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 아직 상승추세가 꺽이지 않았다!!!",
+     "publishedAt": "2026-12-24 06:24",
+     "url": "https://www.youtube.com/watch?v=TzJdoOi9Kvg"
+    },
     {
      "title": "(엔비디아) 언제까지 하락후 반등하나?",
      "publishedAt": "2026-12-23 15:03",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 산타랠리 변곡되는 날은 수요일이다!!!",
      "publishedAt": "2026-12-22 06:30",
      "url": "https://www.youtube.com/watch?v=Lz0zaGKDlj4"
-    },
-    {
-     "title": "(아이온큐,실스큐) 두 종목 매매전략은 어떻게?",
-     "publishedAt": "2026-12-21 10:28",
-     "url": "https://www.youtube.com/watch?v=bOMw1I1uuOw"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 24일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-24 06:39",
+     "url": "https://www.youtube.com/watch?v=XJEG6G5Mzoo"
+    },
+    {
      "title": "4050이 지금 가장 위험한 세대가 된 이유",
      "publishedAt": "2026-12-23 22:30",
      "url": "https://www.youtube.com/watch?v=nt6xJtjZBFc"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "삼전 주가는 '반토막'인데, 노조 성과급은 ‘100%’인 진짜 이유",
      "publishedAt": "2026-12-23 17:30",
      "url": "https://www.youtube.com/watch?v=4-1cCT3EsWo"
-    },
-    {
-     "title": "미국 반도체 급락에도 코스피가 반등한 진짜 이유",
-     "publishedAt": "2026-12-23 16:13",
-     "url": "https://www.youtube.com/watch?v=Vn6oupB7W7c"
     }
    ]
   },
