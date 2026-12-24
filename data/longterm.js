@@ -4845,7 +4845,123 @@ window.DASH.longterm = {
     "new": false
    }
   ],
-  "us": []
+  "us": [
+   {
+    "code": "CIEN",
+    "name": "Ciena",
+    "market": "",
+    "sector": "",
+    "marcap": 0,
+    "themes": [],
+    "krRank": "",
+    "prevClose": 271.96,
+    "changePct": 0.89,
+    "value": null,
+    "close": 274.38,
+    "ma10": 268.29,
+    "ma20": 270.8,
+    "ma60": 308.19,
+    "ma240": 381.93,
+    "ma480": 249.71,
+    "matched": [
+     "S3"
+    ],
+    "note": "급등 +40.7% 후 52일째 조정(-39.0%), 10일선 대비 +2.3%",
+    "new": true
+   },
+   {
+    "code": "CSGP",
+    "name": "CoStar Group",
+    "market": "",
+    "sector": "",
+    "marcap": 0,
+    "themes": [],
+    "krRank": "",
+    "prevClose": 32.15,
+    "changePct": -2.46,
+    "value": null,
+    "close": 31.36,
+    "ma10": 31.33,
+    "ma20": 32.39,
+    "ma60": 31.15,
+    "ma240": 36.21,
+    "ma480": 57.29,
+    "matched": [
+     "S3"
+    ],
+    "note": "급등 +31.5% 후 43일째 조정(-11.5%), 10일선 대비 +0.1%",
+    "new": true
+   },
+   {
+    "code": "INTU",
+    "name": "Intuit",
+    "market": "",
+    "sector": "",
+    "marcap": 0,
+    "themes": [],
+    "krRank": "",
+    "prevClose": 278.02,
+    "changePct": 0.35,
+    "value": null,
+    "close": 279.0,
+    "ma10": 276.1,
+    "ma20": 275.79,
+    "ma60": 305.51,
+    "ma240": 351.63,
+    "ma480": 504.67,
+    "matched": [
+     "S3"
+    ],
+    "note": "급등 +33.0% 후 34일째 조정(-21.8%), 10일선 대비 +1.0%",
+    "new": true
+   },
+   {
+    "code": "SWK",
+    "name": "Stanley Black & Decker",
+    "market": "",
+    "sector": "",
+    "marcap": 0,
+    "themes": [],
+    "krRank": "",
+    "prevClose": 100.36,
+    "changePct": 0.96,
+    "value": null,
+    "close": 101.32,
+    "ma10": 99.06,
+    "ma20": 104.24,
+    "ma60": 101.87,
+    "ma240": 87.34,
+    "ma480": 77.76,
+    "matched": [
+     "S3"
+    ],
+    "note": "급등 +34.0% 후 34일째 조정(-13.7%), 10일선 대비 +2.3%",
+    "new": true
+   },
+   {
+    "code": "TYL",
+    "name": "Tyler Technologies",
+    "market": "",
+    "sector": "",
+    "marcap": 0,
+    "themes": [],
+    "krRank": "",
+    "prevClose": 408.41,
+    "changePct": -0.81,
+    "value": null,
+    "close": 405.11,
+    "ma10": 407.03,
+    "ma20": 413.76,
+    "ma60": 391.99,
+    "ma240": 349.73,
+    "ma480": 446.92,
+    "matched": [
+     "S3"
+    ],
+    "note": "급등 +30.6% 후 33일째 조정(-5.9%), 10일선 대비 -0.5%",
+    "new": true
+   }
+  ]
  },
  "rules": [
   {
@@ -4880,7 +4996,7 @@ window.DASH.longterm = {
    "scanned": 2720
   },
   "us": {
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "scanned": 551
   }
  },
@@ -6828,10 +6944,566 @@ window.DASH.longterm = {
    "new": true
   }
  ],
- "us": [],
+ "us": [
+  {
+   "code": "AMZN",
+   "name": "아마존",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "서학개미 보관 19위",
+   "prevClose": 272.83,
+   "changePct": 0.15,
+   "value": null,
+   "close": 273.24,
+   "ma10": 259.62,
+   "ma20": 258.2,
+   "ma60": 256.93,
+   "ma240": 245.77,
+   "ma480": 231.72,
+   "matched": [
+    "L1",
+    "L4"
+   ],
+   "note": "정배열 상승 중, 최근 20일선·60일선 지지 확인 / 08/03 3년 내 최고가 후 -20.1% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -4.9%)",
+   "new": true
+  },
+  {
+   "code": "CSGP",
+   "name": "CoStar Group",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 32.15,
+   "changePct": -2.46,
+   "value": null,
+   "close": 31.36,
+   "ma10": 31.33,
+   "ma20": 32.39,
+   "ma60": 31.15,
+   "ma240": 36.21,
+   "ma480": 57.29,
+   "matched": [
+    "L2"
+   ],
+   "note": "급등 +31.5% 후 고점 대비 -11.5% 조정, 60일선 대비 +0.7%",
+   "new": true
+  },
+  {
+   "code": "DHR",
+   "name": "Danaher Corporation",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 237.03,
+   "changePct": -0.16,
+   "value": null,
+   "close": 236.64,
+   "ma10": 229.77,
+   "ma20": 229.65,
+   "ma60": 227.77,
+   "ma240": 205.12,
+   "ma480": 204.54,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선·60일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "DG",
+   "name": "Dollar General",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 140.48,
+   "changePct": 0.12,
+   "value": null,
+   "close": 140.65,
+   "ma10": 138.85,
+   "ma20": 137.77,
+   "ma60": 133.2,
+   "ma240": 126.79,
+   "ma480": 113.23,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선·60일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "EFX",
+   "name": "Equifax",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 170.31,
+   "changePct": 0.18,
+   "value": null,
+   "close": 170.62,
+   "ma10": 169.89,
+   "ma20": 175.33,
+   "ma60": 172.1,
+   "ma240": 176.8,
+   "ma480": 207.53,
+   "matched": [
+    "L2"
+   ],
+   "note": "급등 +36.4% 후 고점 대비 -11.7% 조정, 60일선 대비 -0.9%",
+   "new": true
+  },
+  {
+   "code": "EQIX",
+   "name": "Equinix",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 1054.42,
+   "changePct": 0.71,
+   "value": null,
+   "close": 1061.93,
+   "ma10": 1027.24,
+   "ma20": 1014.36,
+   "ma60": 1011.24,
+   "ma240": 999.67,
+   "ma480": 896.75,
+   "matched": [
+    "L4"
+   ],
+   "note": "06/23 3년 내 최고가 후 -16.8% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -4.6%)",
+   "new": true
+  },
+  {
+   "code": "GM",
+   "name": "GM",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [
+    "자동차"
+   ],
+   "krRank": "",
+   "prevClose": 89.3,
+   "changePct": 1.47,
+   "value": null,
+   "close": 90.61,
+   "ma10": 85.23,
+   "ma20": 84.47,
+   "ma60": 83.39,
+   "ma240": 80.92,
+   "ma480": 68.5,
+   "matched": [
+    "L4"
+   ],
+   "note": "11/04 3년 내 최고가 후 -16.4% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -3.1%)",
+   "new": true
+  },
+  {
+   "code": "HUM",
+   "name": "Humana",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 422.9,
+   "changePct": 2.8,
+   "value": null,
+   "close": 434.76,
+   "ma10": 425.02,
+   "ma20": 422.6,
+   "ma60": 417.65,
+   "ma240": 324.32,
+   "ma480": 290.11,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선·60일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "LH",
+   "name": "Labcorp",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 378.95,
+   "changePct": 0.2,
+   "value": null,
+   "close": 379.71,
+   "ma10": 378.65,
+   "ma20": 378.11,
+   "ma60": 354.04,
+   "ma240": 299.13,
+   "ma480": 275.92,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "MPWR",
+   "name": "Monolithic Power Systems",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 1418.26,
+   "changePct": 2.21,
+   "value": null,
+   "close": 1449.62,
+   "ma10": 1408.0,
+   "ma20": 1370.75,
+   "ma60": 1320.95,
+   "ma240": 1312.58,
+   "ma480": 1041.55,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선·60일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "MNST",
+   "name": "Monster Beverage",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 44.52,
+   "changePct": -0.27,
+   "value": null,
+   "close": 44.4,
+   "ma10": 43.64,
+   "ma20": 43.61,
+   "ma60": 44.61,
+   "ma240": 43.25,
+   "ma480": 37.41,
+   "matched": [
+    "L4"
+   ],
+   "note": "07/17 3년 내 최고가 후 -18.2% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -11.5%)",
+   "new": true
+  },
+  {
+   "code": "MSI",
+   "name": "Motorola Solutions",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 566.35,
+   "changePct": -0.31,
+   "value": null,
+   "close": 564.58,
+   "ma10": 553.11,
+   "ma20": 552.39,
+   "ma60": 508.19,
+   "ma240": 451.49,
+   "ma480": 435.01,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "NTAP",
+   "name": "NetApp",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 200.26,
+   "changePct": 1.28,
+   "value": null,
+   "close": 202.83,
+   "ma10": 183.94,
+   "ma20": 178.54,
+   "ma60": 193.96,
+   "ma240": 153.18,
+   "ma480": 128.98,
+   "matched": [
+    "L4"
+   ],
+   "note": "10/13 3년 내 최고가 후 -35.9% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -15.8%)",
+   "new": true
+  },
+  {
+   "code": "OKE",
+   "name": "Oneok",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 92.38,
+   "changePct": 0.93,
+   "value": null,
+   "close": 93.24,
+   "ma10": 89.41,
+   "ma20": 89.95,
+   "ma60": 89.66,
+   "ma240": 86.78,
+   "ma480": 80.82,
+   "matched": [
+    "L4"
+   ],
+   "note": "09/01 52주 신고가 후 -16.4% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -5.6%)",
+   "new": true
+  },
+  {
+   "code": "PNR",
+   "name": "Pentair",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 65.65,
+   "changePct": 0.2,
+   "value": null,
+   "close": 65.78,
+   "ma10": 66.17,
+   "ma20": 68.61,
+   "ma60": 63.58,
+   "ma240": 74.8,
+   "ma480": 86.84,
+   "matched": [
+    "L2"
+   ],
+   "note": "급등 +38.9% 후 고점 대비 -10.4% 조정, 60일선 대비 +3.5%",
+   "new": true
+  },
+  {
+   "code": "DGX",
+   "name": "Quest Diagnostics",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 269.47,
+   "changePct": 0.38,
+   "value": null,
+   "close": 270.49,
+   "ma10": 267.57,
+   "ma20": 267.4,
+   "ma60": 252.97,
+   "ma240": 218.4,
+   "ma480": 195.24,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 1032.19,
+   "changePct": 1.08,
+   "value": null,
+   "close": 1043.34,
+   "ma10": 1030.32,
+   "ma20": 1019.56,
+   "ma60": 906.15,
+   "ma240": 774.03,
+   "ma480": 695.22,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "SWK",
+   "name": "Stanley Black & Decker",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 100.36,
+   "changePct": 0.96,
+   "value": null,
+   "close": 101.32,
+   "ma10": 99.06,
+   "ma20": 104.24,
+   "ma60": 101.87,
+   "ma240": 87.34,
+   "ma480": 77.76,
+   "matched": [
+    "L2"
+   ],
+   "note": "급등 +34.0% 후 고점 대비 -13.7% 조정, 60일선 대비 -0.5%",
+   "new": true
+  },
+  {
+   "code": "TXN",
+   "name": "Texas Instruments",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 291.86,
+   "changePct": 0.63,
+   "value": null,
+   "close": 293.7,
+   "ma10": 281.52,
+   "ma20": 282.17,
+   "ma60": 287.42,
+   "ma240": 260.85,
+   "ma480": 218.45,
+   "matched": [
+    "L4"
+   ],
+   "note": "06/22 3년 내 최고가 후 -26.0% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -11.2%)",
+   "new": true
+  },
+  {
+   "code": "TMO",
+   "name": "Thermo Fisher Scientific",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 718.05,
+   "changePct": 0.24,
+   "value": null,
+   "close": 719.78,
+   "ma10": 696.12,
+   "ma20": 695.63,
+   "ma60": 688.24,
+   "ma240": 573.45,
+   "ma480": 533.72,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선·60일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "URI",
+   "name": "United Rentals",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 1104.27,
+   "changePct": 2.46,
+   "value": null,
+   "close": 1131.42,
+   "ma10": 1071.27,
+   "ma20": 1091.75,
+   "ma60": 1086.49,
+   "ma240": 985.8,
+   "ma480": 882.15,
+   "matched": [
+    "L4"
+   ],
+   "note": "10/30 3년 내 최고가 후 -19.5% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -5.7%)",
+   "new": true
+  },
+  {
+   "code": "VRSN",
+   "name": "Verisign",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 337.92,
+   "changePct": 0.04,
+   "value": null,
+   "close": 338.05,
+   "ma10": 329.02,
+   "ma20": 328.2,
+   "ma60": 312.15,
+   "ma240": 277.36,
+   "ma480": 266.71,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "WELL",
+   "name": "Welltower",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 258.65,
+   "changePct": 1.61,
+   "value": null,
+   "close": 262.81,
+   "ma10": 254.54,
+   "ma20": 252.0,
+   "ma60": 241.39,
+   "ma240": 221.28,
+   "ma480": 190.89,
+   "matched": [
+    "L1"
+   ],
+   "note": "정배열 상승 중, 최근 20일선 지지 확인",
+   "new": true
+  },
+  {
+   "code": "ZBRA",
+   "name": "Zebra Technologies",
+   "market": "",
+   "sector": "",
+   "marcap": 0,
+   "themes": [],
+   "krRank": "",
+   "prevClose": 322.39,
+   "changePct": 0.71,
+   "value": null,
+   "close": 324.69,
+   "ma10": 315.66,
+   "ma20": 321.64,
+   "ma60": 344.47,
+   "ma240": 286.32,
+   "ma480": 289.0,
+   "matched": [
+    "L4"
+   ],
+   "note": "10/21 52주 신고가 후 -24.2% 조정, 240일선 지지 → 20일선 위에서 반등 중 (전고점까지 -17.3%)",
+   "new": true
+  }
+ ],
  "prevAsOf": {
   "kr": "2026-12-22",
-  "us": "2026-12-21"
+  "us": "2026-12-22"
  },
  "ruleStats": {
   "excess20": {
