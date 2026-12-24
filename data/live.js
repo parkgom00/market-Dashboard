@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-24 20:59",
+ "asOf": "2026-12-24 23:47",
  "kr": {
   "news": [],
   "stockNews": {
@@ -78,16 +78,16 @@ window.DASH.live = {
     "url": "https://n.news.naver.com/mnews/article/014/0005624325"
    },
    "005930": {
-    "title": "'가만히 있을걸'…1년에 8번 주식 갈아치운 개미들, 수익률 보니",
+    "title": "삼전닉스 쓸어담는 외국인…'27조 잭팟' 터진 월가 '함박웃음'",
     "src": "한국경제TV",
-    "time": "20:46",
-    "url": "https://n.news.naver.com/mnews/article/215/0001277457"
+    "time": "23:02",
+    "url": "https://n.news.naver.com/mnews/article/215/0001277469"
    },
    "000660": {
-    "title": "'가만히 있을걸'…1년에 8번 주식 갈아치운 개미들, 수익률 보니",
-    "src": "한국경제TV",
-    "time": "20:46",
-    "url": "https://n.news.naver.com/mnews/article/215/0001277457"
+    "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…산업 성장 도모",
+    "src": "노컷뉴스",
+    "time": "23:06",
+    "url": "https://n.news.naver.com/mnews/article/079/0004223906"
    },
    "122630": {
     "title": "레버리지 밀리고 파킹형 부상… ETF '1조 클럽' 대거 물갈이",
@@ -164,6 +164,18 @@ window.DASH.live = {
   },
   "feature": [
    {
+    "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락",
+    "src": "뉴스핌",
+    "ts": "2026-12-24 23:12",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnktYU9rOUZBa0dZUUlYdjFPZno4Si1uenZ2OXF2S3ZYNnVpZml5Y0hpVWNod2FyUzQ3N3poa1c5ck9pTUhKRVJodktMYUlLc1pINURxT2dBekFi?oc=5"
+   },
+   {
+    "title": "[개장전특징주]스페이스X, 엔비디아, 메타, 바이오젠 外",
+    "src": "이데일리",
+    "ts": "2026-12-24 22:11",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ25RRUdpYXBxRGxWXzdEUmoxM2NESHY4S3UyM2J5RHpoMVdsRVdUbXNReWx4NDI0elNoRm9MNnhya2FZN0JIMkxOa3hTSENxMm1PNjZxQ1UzWkdudXJrdG4yVDk4a1lmMWExdnhINERHWTY1YmZSNENpNk91TkdXcA?oc=5"
+   },
+   {
     "title": "[특징주] 제논 185.63% 급등…올해 마지막 신규 상장",
     "src": "자본시장뉴스",
     "ts": "2026-12-24 20:36",
@@ -192,6 +204,12 @@ window.DASH.live = {
     "src": "https://www.moneystorm.kr/",
     "ts": "2026-12-24 17:18",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ub1dPMXRibG9HNVpINWpoeHlEQTBIRnlMSVk3V0V1Umk3a2dmanZTa3BpenVZMVZLbW1LdEpkeElVdVltVlg1bFp0UkhrSjNaOF8tRmRLWjZQZWxLdlBYQ29YUlRibzZJQi1z?oc=5"
+   },
+   {
+    "title": "[오늘의 특징주] LG씨엔에스·아주IB투자·지니언스",
+    "src": "빅터뉴스",
+    "ts": "2026-12-24 17:06",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wcUwya1NyQ1B2d0hGNEZ5WHdsVDJsX0dwckQ1SXZ3MkhvVGF1dExNZ2JZNmtTV2NETzJLbzZIUlJXR0NoSG10MlRYSC1sdkUzNjIwTDU2bVNXLTRadUpQU2ZXbDJIT0U?oc=5"
    },
    {
     "title": "[특징주] 제논, 코스닥 상장 첫날 185% 급등… 장중 공모가 3배 근접하기도",
@@ -384,27 +402,33 @@ window.DASH.live = {
     "src": "매일경제 마켓",
     "ts": "2026-12-24 10:53",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44U2NxWEdIXzd0eVZhQXh1TGNtVlUyVzdBOWdjN1V5MjZwT3JYdER3TDR4SkU4TllwVkp4X2xySlRybWlIaEtDSjViV3lZQk9VUmc?oc=5"
-   },
-   {
-    "title": "특징주, 아주IB투자-야놀자(Yanolja) 테마 상승세에 12.74% ↑",
-    "src": "매일경제",
-    "ts": "2026-12-24 10:53",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVbzkzWUk2eG45dUtZcGxib09kVVZsd0EwVW5TeEh6aUl5a25pck5oaTdtbEZiMlBqcnVjNWlWU05xd0ZxZWNfdnFEX2JWUUllZGc?oc=5"
-   },
-   {
-    "title": "[특징주] 스페이스X 관련주 강세⋯아주IB 18%·미래에셋벤처 6%↑",
-    "src": "이투데이",
-    "ts": "2026-12-24 10:21",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSmN2UjZEZGEzVWlyYkREMDVNa2lhNk1VNUgzLXZEWm1EOUV4U0ttSU5ZMDNKZ1lsdnlJMW5JRVBDSWxvZFBrS1ZXMjN0TXpJYzhrQg?oc=5"
-   },
-   {
-    "title": "[특징주] 새만금 AI 데이터센터 건축허가에…현대오토에버·현대차 '강세'",
-    "src": "뉴스웍스",
-    "ts": "2026-12-24 10:20",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VelBLaEZ4a19VM3FYV2JvTVdvNDdpWmNEc0dSYVVLcE5RVEJEVjlBUW0zbGo2Sm9iR1FURjV6U19DdlZBaU9WbHdEd2oxWWJ3NUlOSi1DZU8wYWdQVUNLMkZoUVUzZjkyX1hNNlNaUdIBc0FVX3lxTE5PU0ZaWmRIZ2dPUHI2OEs5U1o0X25pVFBvR01OcGhidk9aVV9NZ0JhQmNWQ2tuRFBNa2RCbTNud0ZDTDZleGtYQ1dYZnZTMVFrVll2TzhSTDFBSzVfOE85bk1WSjlBaUFrb3MzWHpsS21ETTA?oc=5"
    }
   ],
   "market": [
+   {
+    "title": "[속보] 뉴욕증시 일제히 상승 출발… 다우 0.33%↑·S&P500 0.24%↑·나스닥 0.33%↑",
+    "src": "천지일보",
+    "ts": "2026-12-24 23:36",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FMU94NkVKRklQUm1sMlV0U0wtYlpOS1BvTmUwT190Q3N6YVBtVUZkRGtFZm9xUURENnJSNzZrdGhPd3l4VzBoTDM4WmxoVWwySG1zUWQ0cUVvaDZkTTZRZ0kyNTlsRU5McFE?oc=5"
+   },
+   {
+    "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+    "src": "한국경제",
+    "ts": "2026-12-24 22:37",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MZVQ3amg3MXlMTXpQeDF1VkNLRFZaLTFXYTBiMFp1X2dHc2VQa09maVVZN3kyRHZKZWxsdXBWbVdfVnR5Tzh3YzRhZTlWSzFPNEk0bEptSzN1QQ?oc=5"
+   },
+   {
+    "title": "국민연금, 국내주식 한도 낮춘다",
+    "src": "한국경제",
+    "ts": "2026-12-24 22:36",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5"
+   },
+   {
+    "title": "[‘클릭’ 증시] 크리스마스이브 차분한 마감...코스피 소폭 상승",
+    "src": "공공뉴스",
+    "ts": "2026-12-24 21:05",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kQnZMR3hFckpUSjl6UUdqcWpLLWljbkV5c0w5UmQ4SjFVeG1ta0N5blh4X2lFemtfTXNxUDIzLUdwS3FoN0VQcjc0dlBmdkJEelhQd0QtTHlQeGgxQ0x4T3BPUVZRWV9ITXlF0gFuQVVfeXFMTmN4Qks2UVlwbWxIbVF1VlN3bnd3ZW9XdTBPcmlyanJYSU9wWmN3Qi1KTXlfSWxTNzJ2eVJRdmE2QWdoRkp6Q3Rqd0ROZ1d2bVBFQ2thSE92c3Zxdm5EaWE0cjc4QnZkdEVNWVAyaEE?oc=5"
+   },
    {
     "title": "[마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세",
     "src": "자본시장뉴스",
@@ -460,12 +484,6 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtZXBKODNZczh4V2EyeVN5ME8ydTBMMno4VW9uVk5GdUQtczBJUlVrcTRjMjd6M0xBc1ZMd1NDRFRKcnRiNU5QX1V2SEpkMGdweFpOYkZ5WHVaLVcwN05Ka290MlNNOW9iQ2hOOFRWNFQ3Zw?oc=5"
    },
    {
-    "title": "방향타 잃은 증시⋯‘산타 랠리’ 올까?",
-    "src": "일요시사",
-    "ts": "2026-12-24 17:12",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1haXZhRGNaZVRXT0t1ZGF4ZUhwTjdVZnB3dlUtTWdIOUxMdjl1YTc3dEdCSWNGNTFRM2NDNkNuVWt5S1RzWG8xWFpvazh3cVAwWmFNdlZqeVpwdHNBYWU1U2x4Yjk?oc=5"
-   },
-   {
     "title": "[1224마감체크] 코스피, 美-中 무역 휴전 연장에 소폭 상승... 5240선 마감",
     "src": "인포스탁데일리",
     "ts": "2026-12-24 17:10",
@@ -476,27 +494,9 @@ window.DASH.live = {
     "src": "한양경제",
     "ts": "2026-12-24 17:04",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5"
-   },
-   {
-    "title": "기관 1.5조원 순매수에 코스피 이틀 연속 상승…5246.43 마감",
-    "src": "www.theconnectmoney.com",
-    "ts": "2026-12-24 16:59",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80OExHUzN0ZFBSbDd6b295S0ZWamM2X0dMYURValhkWFFGTHhxaE4yczVyR1YtczA2b2dVWEtiX3FBSlNab0JaZmh3c2RUa2FHbW9DWjAwLUVkb29LR0ZMWg?oc=5"
-   },
-   {
-    "title": "코스피, 크리스마스 연휴 앞두고 소폭 상승 마감…코스닥은 하락",
-    "src": "더나은미래",
-    "ts": "2026-12-24 16:53",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYmd1bGdaZU5GSG1CS0NOZWswbmkwVl95UXlnRnliWVFzdTlkVkJRZC1qSHFaWlNvOWttbDZUZ2JVdVdnTG5VRWRSVW5hWjhJbXc?oc=5"
-   },
-   {
-    "title": "미·중 휴전 연장에 코스피 5240선 상승 마감",
-    "src": "뉴스토마토",
-    "ts": "2026-12-24 16:53",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MlBHVTMwMGo4N3VidFA5dG4zNjdFWlF2akMwTm5SNURMYTVYTzNXUnpfLUxMZ0NEQ3A4WmtORVdiRmsweE9zMXFGc2o4bDhlUXl4NkNxVUI0UEkzLVg1dQ?oc=5"
    }
   ],
-  "newsAsOf": "2026-12-24 20:59",
+  "newsAsOf": "2026-12-24 23:47",
   "gainers": [
    {
     "code": "123840",
