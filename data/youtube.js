@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-24 17:45",
+ "asOf": "2026-12-25 02:13",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황] 과거 20년 데이터를 돌려봤더니, 연말·연초 증시 이렇게 오릅니다! / 2027년 1월 시장을 이끌 새로운 주도주는 '이것' | 황유현 팀장",
+     "publishedAt": "2026-12-24 20:00",
+     "url": "https://www.youtube.com/watch?v=-7cVs7vI7qM"
+    },
+    {
+     "title": "[#긴급시황] 현대차·LG그룹주 재평가 어디까지 이어질까? / 삼성전자 최대 75조 원 주주환원 가능성, 주가 상승의 결정적 이유 될까?ㅣ이주연 대표",
+     "publishedAt": "2026-12-24 18:15",
+     "url": "https://www.youtube.com/watch?v=2VugAyjBVUI"
+    },
     {
      "title": "[#긴급인터뷰] 산타랠리 기대했는데 코스피는 제자리…외국인 매도에 꺾인 연말장 / 삼성전자·현대차만 버텼다, 지금 추격 매수하면 늦을까? ㅣ 유스탁 유창희 대표",
      "publishedAt": "2026-12-24 17:05",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황] 코스피 5,300선이 중요한 이유! 박스권 돌파 이후 펼쳐질 시장과 연말 장세를 가를 최대 변수는?ㅣIBK투자증권 영업부 박근형 부장",
      "publishedAt": "2026-12-24 14:30",
      "url": "https://www.youtube.com/watch?v=3wGhAktjS9E"
-    },
-    {
-     "title": "미중 무역전쟁 휴전이 가져올 변화! 외국인 수급도 달라질까? 한국 증시 연말 랠리 가능성 집중분석ㅣ위즈웨이브 이권희 대표",
-     "publishedAt": "2026-12-24 13:00",
-     "url": "https://www.youtube.com/watch?v=W3e_mlBgXYg"
-    },
-    {
-     "title": "[12월24일 #장시작전] 美 PCE 물가 3.8% 예상치 상회에도 앤트로픽 10% 폭등! 스페이스X 엔비디아 칩 2,500억 달러 구매설/ 삼성·SK메모리 LTA 7년 확대 보도",
-     "publishedAt": "2026-12-24 12:17",
-     "url": "https://www.youtube.com/watch?v=jj51r3cf9Gw"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "28년 공급과잉론, 메모리에 이어 CoWoS까지? AI 주가 흐름은?",
+     "publishedAt": "2026-12-24 19:00",
+     "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
+    },
+    {
      "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
      "publishedAt": "2026-12-23 17:00",
      "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "답답한 반도체 주식, 27년 반등 재료 한 방에 싹 정리!!",
      "publishedAt": "2026-12-18 19:00",
      "url": "https://www.youtube.com/watch?v=uZ9x665eUs8"
-    },
-    {
-     "title": "[월간 안테나] 삼성의 온 디바이스 AI 전략, 엄청 무서워 집니다!!",
-     "publishedAt": "2026-12-17 19:00",
-     "url": "https://www.youtube.com/watch?v=b_z-k3AmAWY"
     }
    ]
   },
@@ -104,6 +104,16 @@ window.DASH.youtube = {
    "channelId": "UC7usMJDHmtbs_oegmzQKKMA",
    "handle": "@경제사냥꾼",
    "videos": [
+    {
+     "title": "한국은행이 총파업하면, '국가 부도'까지 나올 수 있다는 이유",
+     "publishedAt": "2026-12-24 20:01",
+     "url": "https://www.youtube.com/watch?v=aGLQ8qbvfto"
+    },
+    {
+     "title": "월가 '골드만삭스'가 6000억 주고 'T맵'을 인수한 진짜 이유",
+     "publishedAt": "2026-12-24 19:59",
+     "url": "https://www.youtube.com/watch?v=lvtTiKN6RRU"
+    },
     {
      "title": "최태원·노소영 '9,440억 이혼'으로 배우는 '경제 지식' 3가지",
      "publishedAt": "2026-12-24 17:30",
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "60만 원짜리 크리스마스 케이크, 도대체 누가 살까?",
      "publishedAt": "2026-12-24 15:30",
      "url": "https://www.youtube.com/watch?v=EZV_ue86e-c"
-    },
-    {
-     "title": "연말 배당금, '이 날짜' 모르면 53만원 못 받습니다",
-     "publishedAt": "2026-12-24 14:36",
-     "url": "https://www.youtube.com/watch?v=JBA-vP04VcE"
-    },
-    {
-     "title": "자영업 줄폐업 속, 혼자 '50배' 폭증한 업종 정체",
-     "publishedAt": "2026-12-24 11:17",
-     "url": "https://www.youtube.com/watch?v=1zTIdPH1Vuk"
     }
    ]
   },
