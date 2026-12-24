@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-24 09:14",
+ "asOf": "2026-12-24 17:45",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
+     "title": "[#긴급인터뷰] 산타랠리 기대했는데 코스피는 제자리…외국인 매도에 꺾인 연말장 / 삼성전자·현대차만 버텼다, 지금 추격 매수하면 늦을까? ㅣ 유스탁 유창희 대표",
+     "publishedAt": "2026-12-24 17:05",
+     "url": "https://www.youtube.com/watch?v=bssnTZP8EtI"
+    },
+    {
+     "title": "국경지대에 로봇 개 배치한 중국! SF 영화가 현실로… 로봇 전쟁의 시대가 왔다 (미래전쟁) 상지대 국가안보융합학과 소현철 교수",
+     "publishedAt": "2026-12-24 16:00",
+     "url": "https://www.youtube.com/watch?v=2GHkg5_zu-4"
+    },
+    {
+     "title": "[#긴급시황] 코스피 5,300선이 중요한 이유! 박스권 돌파 이후 펼쳐질 시장과 연말 장세를 가를 최대 변수는?ㅣIBK투자증권 영업부 박근형 부장",
+     "publishedAt": "2026-12-24 14:30",
+     "url": "https://www.youtube.com/watch?v=3wGhAktjS9E"
+    },
+    {
+     "title": "미중 무역전쟁 휴전이 가져올 변화! 외국인 수급도 달라질까? 한국 증시 연말 랠리 가능성 집중분석ㅣ위즈웨이브 이권희 대표",
+     "publishedAt": "2026-12-24 13:00",
+     "url": "https://www.youtube.com/watch?v=W3e_mlBgXYg"
+    },
+    {
      "title": "[12월24일 #장시작전] 美 PCE 물가 3.8% 예상치 상회에도 앤트로픽 10% 폭등! 스페이스X 엔비디아 칩 2,500억 달러 구매설/ 삼성·SK메모리 LTA 7년 확대 보도",
-     "publishedAt": "2026-12-24 06:25",
+     "publishedAt": "2026-12-24 12:17",
      "url": "https://www.youtube.com/watch?v=jj51r3cf9Gw"
-    },
-    {
-     "title": "삼성전자·SK하이닉스가 주춤하는 사이 판이 바뀐다! 미중 충돌 속에서도 살아남을 섹터 '4가지'ㅣ이주호 대표",
-     "publishedAt": "2026-12-24 06:50",
-     "url": "https://www.youtube.com/watch?v=SnLp33x9Ebo"
-    },
-    {
-     "title": "[#찐시황] 삼성전자 배당을 노린 외국인의 베팅이 시작됐다? 비정상적인 한국 증시, 1월에는 정상화될까?ㅣ이지환 대표",
-     "publishedAt": "2026-12-23 20:00",
-     "url": "https://www.youtube.com/watch?v=mHZHwtHjJ14"
-    },
-    {
-     "title": "미국의 중국 반도체 규제, 악재인 줄 알았는데 오히려 호재?!  결국 삼성전자·SK하이닉스에 더 큰 기회가 되는 이유 | 상지대 국가안보융합학과 소현철 교수",
-     "publishedAt": "2026-12-23 18:30",
-     "url": "https://www.youtube.com/watch?v=bcm1YyhyiZg"
-    },
-    {
-     "title": "“미국은 반도체, 중국은 희토류로 맞불!” 미중 기술 전쟁 다시 격화. 다음 상승 주인공은 '이것'ㅣ이주연 대표",
-     "publishedAt": "2026-12-23 17:30",
-     "url": "https://www.youtube.com/watch?v=MehH29PJwdQ"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(테슬라,로켓랩) 장기투자 하는 이유는?",
+     "publishedAt": "2026-12-24 15:02",
+     "url": "https://www.youtube.com/watch?v=JScY-Wi4EDE"
+    },
     {
      "title": "(시황분석) 아직 상승추세가 꺽이지 않았다!!!",
      "publishedAt": "2026-12-24 06:24",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(관심종목) 27년에도 들고가야 할 종목과 네오클라우드 종목분석",
      "publishedAt": "2026-12-22 16:14",
      "url": "https://www.youtube.com/watch?v=SfbihIKeBmU"
-    },
-    {
-     "title": "(시황분석) 산타랠리 변곡되는 날은 수요일이다!!!",
-     "publishedAt": "2026-12-22 06:30",
-     "url": "https://www.youtube.com/watch?v=Lz0zaGKDlj4"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "12월 24일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-24 06:39",
-     "url": "https://www.youtube.com/watch?v=XJEG6G5Mzoo"
+     "title": "최태원·노소영 '9,440억 이혼'으로 배우는 '경제 지식' 3가지",
+     "publishedAt": "2026-12-24 17:30",
+     "url": "https://www.youtube.com/watch?v=YYPdbwBU3Xc"
     },
     {
-     "title": "4050이 지금 가장 위험한 세대가 된 이유",
-     "publishedAt": "2026-12-23 22:30",
-     "url": "https://www.youtube.com/watch?v=nt6xJtjZBFc"
+     "title": "미중 휴전 연장에도 코스피 상승폭이 줄어든 진짜 이유",
+     "publishedAt": "2026-12-24 16:15",
+     "url": "https://www.youtube.com/watch?v=uvqV7xCtqIA"
     },
     {
-     "title": "공공기관 174곳 지방 이전, 2027년 정부가 진짜 바꾸려는 건 따로 있습니다",
-     "publishedAt": "2026-12-23 20:45",
-     "url": "https://www.youtube.com/watch?v=xsKxxscgUGI"
+     "title": "60만 원짜리 크리스마스 케이크, 도대체 누가 살까?",
+     "publishedAt": "2026-12-24 15:30",
+     "url": "https://www.youtube.com/watch?v=EZV_ue86e-c"
     },
     {
-     "title": "미국이 작정하고 만든 '반도체 규제법' 정체(+삼전·닉스)",
-     "publishedAt": "2026-12-23 18:30",
-     "url": "https://www.youtube.com/watch?v=qNGT1EaA7ok"
+     "title": "연말 배당금, '이 날짜' 모르면 53만원 못 받습니다",
+     "publishedAt": "2026-12-24 14:36",
+     "url": "https://www.youtube.com/watch?v=JBA-vP04VcE"
     },
     {
-     "title": "삼전 주가는 '반토막'인데, 노조 성과급은 ‘100%’인 진짜 이유",
-     "publishedAt": "2026-12-23 17:30",
-     "url": "https://www.youtube.com/watch?v=4-1cCT3EsWo"
+     "title": "자영업 줄폐업 속, 혼자 '50배' 폭증한 업종 정체",
+     "publishedAt": "2026-12-24 11:17",
+     "url": "https://www.youtube.com/watch?v=1zTIdPH1Vuk"
     }
    ]
   },
