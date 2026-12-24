@@ -2,6 +2,22 @@
  "trend": [
   {
    "itemCode": "005930",
+   "bizdate": "20261216",
+   "foreignerPureBuyQuant": "-1,239,455",
+   "foreignerHoldRatio": "45.64%",
+   "organPureBuyQuant": "+726,749",
+   "individualPureBuyQuant": "+548,740",
+   "closePrice": "174,800",
+   "compareToPreviousClosePrice": "3,100",
+   "compareToPreviousPrice": {
+    "code": "2",
+    "text": "상승",
+    "name": "RISING"
+   },
+   "accumulatedTradingVolume": "16,392,468"
+  },
+  {
+   "itemCode": "005930",
    "bizdate": "20261215",
    "foreignerPureBuyQuant": "-4,501,618",
    "foreignerHoldRatio": "45.66%",
@@ -47,56 +63,40 @@
     "name": "FALLING"
    },
    "accumulatedTradingVolume": "15,840,719"
-  },
-  {
-   "itemCode": "005930",
-   "bizdate": "20261210",
-   "foreignerPureBuyQuant": "+256,881",
-   "foreignerHoldRatio": "45.98%",
-   "organPureBuyQuant": "+31,607",
-   "individualPureBuyQuant": "-281,279",
-   "closePrice": "186,700",
-   "compareToPreviousClosePrice": "4,300",
-   "compareToPreviousPrice": {
-    "code": "2",
-    "text": "상승",
-    "name": "RISING"
-   },
-   "accumulatedTradingVolume": "25,155,133"
   }
  ],
  "minute": [
   {
-   "localDateTime": "20261223155400",
-   "currentPrice": 180800.0,
-   "openPrice": 180800.0,
-   "highPrice": 180800.0,
-   "lowPrice": 180800.0,
-   "accumulatedTradingVolume": 4
+   "localDateTime": "20261224155100",
+   "currentPrice": 183700.0,
+   "openPrice": 183700.0,
+   "highPrice": 183700.0,
+   "lowPrice": 183700.0,
+   "accumulatedTradingVolume": 14
   },
   {
-   "localDateTime": "20261223155700",
-   "currentPrice": 180800.0,
-   "openPrice": 180800.0,
-   "highPrice": 180800.0,
-   "lowPrice": 180800.0,
-   "accumulatedTradingVolume": 2
+   "localDateTime": "20261224155500",
+   "currentPrice": 183700.0,
+   "openPrice": 183700.0,
+   "highPrice": 183700.0,
+   "lowPrice": 183700.0,
+   "accumulatedTradingVolume": 21
   },
   {
-   "localDateTime": "20261223155800",
-   "currentPrice": 180800.0,
-   "openPrice": 180800.0,
-   "highPrice": 180800.0,
-   "lowPrice": 180800.0,
-   "accumulatedTradingVolume": 8
+   "localDateTime": "20261224155800",
+   "currentPrice": 183700.0,
+   "openPrice": 183700.0,
+   "highPrice": 183700.0,
+   "lowPrice": 183700.0,
+   "accumulatedTradingVolume": 48
   },
   {
-   "localDateTime": "20261223160000",
-   "currentPrice": 180600.0,
-   "openPrice": 180600.0,
-   "highPrice": 180700.0,
-   "lowPrice": 180200.0,
-   "accumulatedTradingVolume": 1327
+   "localDateTime": "20261224160000",
+   "currentPrice": 183700.0,
+   "openPrice": 183800.0,
+   "highPrice": 184100.0,
+   "lowPrice": 183700.0,
+   "accumulatedTradingVolume": 596
   }
  ],
  "integration": {
@@ -108,12 +108,12 @@
    {
     "code": "lastClosePrice",
     "key": "전일",
-    "value": "178,900"
+    "value": "180,800"
    },
    {
     "code": "openPrice",
     "key": "시가",
-    "value": "179,000",
+    "value": "184,100",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
@@ -123,7 +123,7 @@
    {
     "code": "highPrice",
     "key": "고가",
-    "value": "185,700",
+    "value": "185,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
@@ -137,9 +137,25 @@
   "dealTrendInfos": [
    {
     "itemCode": "005930",
+    "bizdate": "20261224",
+    "foreignerPureBuyQuant": "-520,470",
+    "foreignerHoldRatio": "45.55%",
+    "organPureBuyQuant": "+3,004,961",
+    "individualPureBuyQuant": "-2,521,430",
+    "closePrice": "183,900",
+    "compareToPreviousClosePrice": "3,100",
+    "compareToPreviousPrice": {
+     "code": "2",
+     "text": "상승",
+     "name": "RISING"
+    },
+    "accumulatedTradingVolume": "11,735,250"
+   },
+   {
+    "itemCode": "005930",
     "bizdate": "20261223",
     "foreignerPureBuyQuant": "+918,557",
-    "foreignerHoldRatio": "45.55%",
+    "foreignerHoldRatio": "45.56%",
     "organPureBuyQuant": "+1,333,235",
     "individualPureBuyQuant": "-2,284,593",
     "closePrice": "182,300",
@@ -149,7 +165,7 @@
      "text": "상승",
      "name": "RISING"
     },
-    "accumulatedTradingVolume": "15,976,180"
+    "accumulatedTradingVolume": "16,117,509"
    },
    {
     "itemCode": "005930",
@@ -166,22 +182,6 @@
      "name": "FALLING"
     },
     "accumulatedTradingVolume": "14,124,846"
-   },
-   {
-    "itemCode": "005930",
-    "bizdate": "20261221",
-    "foreignerPureBuyQuant": "-1,806,888",
-    "foreignerHoldRatio": "45.59%",
-    "organPureBuyQuant": "+3,037,842",
-    "individualPureBuyQuant": "-1,112,344",
-    "closePrice": "186,200",
-    "compareToPreviousClosePrice": "8,100",
-    "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
-    },
-    "accumulatedTradingVolume": "19,890,148"
    }
   ],
   "researches": [
@@ -191,7 +191,7 @@
     "nm": "삼성전자",
     "bnm": "IBK투자증권",
     "tit": "목표주가를 건드릴 변수는 없다",
-    "rcnt": "12660",
+    "rcnt": "22820",
     "wdt": "20261223"
    },
    {
@@ -200,7 +200,7 @@
     "nm": "삼성전자",
     "bnm": "DS투자증권",
     "tit": "4Q26 Pre: 스팟 가격 너머의 투자포인트",
-    "rcnt": "35993",
+    "rcnt": "38626",
     "wdt": "20261217"
    },
    {
@@ -209,7 +209,7 @@
     "nm": "삼성전자",
     "bnm": "하나증권",
     "tit": "B2C 수요 둔화는 선반영. 주주환원 정책 기대",
-    "rcnt": "26267",
+    "rcnt": "28522",
     "wdt": "20261217"
    }
   ],
@@ -222,17 +222,17 @@
     "reutersCode": "000660",
     "stockName": "SK하이닉스",
     "sosok": "0",
-    "closePrice": "1,187,000",
-    "compareToPreviousClosePrice": "5,000",
+    "closePrice": "1,175,000",
+    "compareToPreviousClosePrice": "-2,000",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "5",
+     "text": "하락",
+     "name": "FALLING"
     },
-    "fluctuationsRatio": "0.42",
+    "fluctuationsRatio": "-0.17",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "838,970,523",
+    "marketValue": "830,488,934",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -260,17 +260,17 @@
     "reutersCode": "402340",
     "stockName": "SK스퀘어",
     "sosok": "0",
-    "closePrice": "698,000",
-    "compareToPreviousClosePrice": "7,000",
+    "closePrice": "712,000",
+    "compareToPreviousClosePrice": "18,000",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.01",
+    "fluctuationsRatio": "2.59",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "92,082,950",
+    "marketValue": "93,929,886",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -298,17 +298,17 @@
     "reutersCode": "042700",
     "stockName": "한미반도체",
     "sosok": "0",
-    "closePrice": "168,700",
-    "compareToPreviousClosePrice": "600",
+    "closePrice": "164,600",
+    "compareToPreviousClosePrice": "-3,600",
     "compareToPreviousPrice": {
-     "code": "2",
-     "text": "상승",
-     "name": "RISING"
+     "code": "5",
+     "text": "하락",
+     "name": "FALLING"
     },
-    "fluctuationsRatio": "0.36",
+    "fluctuationsRatio": "-2.14",
     "accumulatedTradingVolume": "-",
     "accumulatedTradingValue": "-",
-    "marketValue": "16,079,168",
+    "marketValue": "15,688,388",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "stockExchangeType": {
@@ -332,7 +332,7 @@
   ],
   "consensusInfo": {
    "itemCode": "005930",
-   "createDate": "2026-12-22",
+   "createDate": "2026-12-23",
    "recommMean": "4.00",
    "priceTargetMean": "460,000"
   },
