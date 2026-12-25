@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-26 04:47",
+ "asOf": "2026-12-26 08:55",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "마이크론 상승률이 삼성전자의 10배! 도대체 왜 이런 격차가 벌어졌을까? 1월에는 달라질까?  | 오로라투자자문 이지환 대표",
+     "publishedAt": "2026-12-26 08:30",
+     "url": "https://www.youtube.com/watch?v=lbVfdPC-EmA"
+    },
     {
      "title": "[#글로벌인사이트] 중국 HBM 추격, 미국이 핵심 장비부터 막았다! 삼성전자·SK하이닉스와의 초격차, 더 벌어질까?ㅣ노근창 대표",
      "publishedAt": "2026-12-25 18:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "한국 증시 답답해서 미치겠어요! 딱 '이것'만 도입하면 코스피 10,000도 가능합니다. ㅣ '존리의 부자학교' 존리 대표",
      "publishedAt": "2026-12-25 09:32",
      "url": "https://www.youtube.com/watch?v=TA7jgsE_TP0"
-    },
-    {
-     "title": "[#찐시황] 과거 20년 데이터를 돌려봤더니, 연말·연초 증시 이렇게 오릅니다! / 2027년 1월 시장을 이끌 새로운 주도주는 '이것' | 황유현 팀장",
-     "publishedAt": "2026-12-24 20:00",
-     "url": "https://www.youtube.com/watch?v=-7cVs7vI7qM"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.28~1.1)",
+     "publishedAt": "2026-12-26 08:00",
+     "url": "https://www.youtube.com/watch?v=r0TarFJykPA"
+    },
+    {
      "title": "월급 300만원 받는 직장인이 '돈 모으는' 현실적인 방법",
      "publishedAt": "2026-12-25 17:00",
      "url": "https://www.youtube.com/watch?v=cRPmC6uN4_4"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "하락장에서도 홀로 상승하는 주식들을 찾는 방법",
      "publishedAt": "2026-12-25 11:19",
      "url": "https://www.youtube.com/watch?v=NvsfmTDXj4M"
-    },
-    {
-     "title": "'세계 2위'였던 일본 경제 충격적인 근황",
-     "publishedAt": "2026-12-25 09:00",
-     "url": "https://www.youtube.com/watch?v=zcKxXUop5uQ"
     }
    ]
   },
