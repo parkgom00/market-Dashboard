@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-25 07:50",
+ "asOf": "2026-12-25 14:51",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "기관의 순매수, 2027년 증시 상승의 새로운 동력 될까? / 두산에너빌리티 10거래일 연속 순매수한 기관의 속내는? | 이주연 대표",
+     "publishedAt": "2026-12-25 14:00",
+     "url": "https://www.youtube.com/watch?v=v6t8pkwfTJA"
+    },
+    {
+     "title": "한국 증시 답답해서 미치겠어요! 딱 '이것'만 도입하면 코스피 10,000도 가능합니다. ㅣ '존리의 부자학교' 존리 대표",
+     "publishedAt": "2026-12-25 09:51",
+     "url": "https://www.youtube.com/watch?v=TA7jgsE_TP0"
+    },
     {
      "title": "[#찐시황] 과거 20년 데이터를 돌려봤더니, 연말·연초 증시 이렇게 오릅니다! / 2027년 1월 시장을 이끌 새로운 주도주는 '이것' | 황유현 팀장",
      "publishedAt": "2026-12-24 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급인터뷰] 산타랠리 기대했는데 코스피는 제자리…외국인 매도에 꺾인 연말장 / 삼성전자·현대차만 버텼다, 지금 추격 매수하면 늦을까? ㅣ 유스탁 유창희 대표",
      "publishedAt": "2026-12-24 17:05",
      "url": "https://www.youtube.com/watch?v=bssnTZP8EtI"
-    },
-    {
-     "title": "국경지대에 로봇 개 배치한 중국! SF 영화가 현실로… 로봇 전쟁의 시대가 왔다 (미래전쟁) 상지대 국가안보융합학과 소현철 교수",
-     "publishedAt": "2026-12-24 16:00",
-     "url": "https://www.youtube.com/watch?v=2GHkg5_zu-4"
-    },
-    {
-     "title": "[#긴급시황] 코스피 5,300선이 중요한 이유! 박스권 돌파 이후 펼쳐질 시장과 연말 장세를 가를 최대 변수는?ㅣIBK투자증권 영업부 박근형 부장",
-     "publishedAt": "2026-12-24 14:30",
-     "url": "https://www.youtube.com/watch?v=3wGhAktjS9E"
     }
    ]
   },
@@ -78,11 +78,6 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
     },
     {
-     "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
-     "publishedAt": "2026-12-23 17:00",
-     "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
-    },
-    {
      "title": "앤트로픽 주도로 AI 판이 재편, 메모리 시장도 직격탄?",
      "publishedAt": "2026-12-22 20:26",
      "url": "https://www.youtube.com/watch?v=EbfWBTbzGZA"
@@ -96,6 +91,11 @@ window.DASH.youtube = {
      "title": "답답한 반도체 주식, 27년 반등 재료 한 방에 싹 정리!!",
      "publishedAt": "2026-12-18 19:00",
      "url": "https://www.youtube.com/watch?v=uZ9x665eUs8"
+    },
+    {
+     "title": "[월간 안테나] 삼성의 온 디바이스 AI 전략, 엄청 무서워 집니다!!",
+     "publishedAt": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=b_z-k3AmAWY"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "하락장에서도 홀로 상승하는 주식들을 찾는 방법",
+     "publishedAt": "2026-12-25 11:51",
+     "url": "https://www.youtube.com/watch?v=NvsfmTDXj4M"
+    },
+    {
      "title": "한국은행이 총파업하면, '국가 부도'까지 나올 수 있다는 이유",
      "publishedAt": "2026-12-24 20:01",
      "url": "https://www.youtube.com/watch?v=aGLQ8qbvfto"
     },
     {
-     "title": "월가 '골드만삭스'가 6000억 주고 'T맵'을 인수한 진짜 이유",
-     "publishedAt": "2026-12-24 19:59",
-     "url": "https://www.youtube.com/watch?v=lvtTiKN6RRU"
-    },
-    {
-     "title": "최태원·노소영 '9,440억 이혼'으로 배우는 '경제 지식' 3가지",
-     "publishedAt": "2026-12-24 17:30",
-     "url": "https://www.youtube.com/watch?v=YYPdbwBU3Xc"
-    },
-    {
-     "title": "미중 휴전 연장에도 코스피 상승폭이 줄어든 진짜 이유",
-     "publishedAt": "2026-12-24 16:15",
-     "url": "https://www.youtube.com/watch?v=uvqV7xCtqIA"
-    },
-    {
      "title": "60만 원짜리 크리스마스 케이크, 도대체 누가 살까?",
      "publishedAt": "2026-12-24 15:30",
      "url": "https://www.youtube.com/watch?v=EZV_ue86e-c"
+    },
+    {
+     "title": "4050이 지금 가장 위험한 세대가 된 이유",
+     "publishedAt": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=nt6xJtjZBFc"
+    },
+    {
+     "title": "공공기관 174곳 지방 이전, 2027년 정부가 진짜 바꾸려는 건 따로 있습니다",
+     "publishedAt": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=xsKxxscgUGI"
     }
    ]
   },
@@ -152,14 +152,14 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=3yGgf4cMaJM"
     },
     {
-     "title": "코스피 상승 3가지 이유 #코스피 #앤트로픽 #현대자동차",
-     "publishedAt": "2026-12-21 17:39",
-     "url": "https://www.youtube.com/watch?v=yjpWHW4HVNg"
-    },
-    {
      "title": "“감당이 안 된다” 앤트로픽 생물학팀에서 지금 벌어지는 일 #앤트로픽 #생물학 #나스닥",
      "publishedAt": "2026-12-19 02:50",
      "url": "https://www.youtube.com/watch?v=FXXl3o1s_H0"
+    },
+    {
+     "title": "나스닥 떡상의 5가지 이유 #나스닥 #젠슨황 #구글",
+     "publishedAt": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=CahdDumv2qc"
     }
    ]
   },
@@ -179,6 +179,11 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=Fmzo43ttsqE"
     },
     {
+     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/AI 못 믿는 시대, 아날로그가 다시 뜬다?/2027 월가 전망 총정리, 주목할 주식은",
+     "publishedAt": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=UfVkC8ad44M"
+    },
+    {
      "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
      "publishedAt": "2026-12-16 21:46",
      "url": "https://www.youtube.com/watch?v=UeNAZmuubQ8"
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
      "publishedAt": "2026-12-15 20:53",
      "url": "https://www.youtube.com/watch?v=qrFvVRiT7BY"
-    },
-    {
-     "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
-     "publishedAt": "2026-12-14 22:18",
-     "url": "https://www.youtube.com/watch?v=j20BI5jMd7I"
     }
    ]
   }
