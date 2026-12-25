@@ -72,11 +72,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
+   "marketValueRaw": "1075130636011200",
    "closePriceRaw": "183900",
    "compareToPreviousClosePriceRaw": "3100",
    "accumulatedTradingVolumeRaw": "11735250",
-   "accumulatedTradingValueRaw": "2153681000000",
-   "marketValueRaw": "1075130636011200"
+   "accumulatedTradingValueRaw": "2153681000000"
   },
   {
    "stockType": "domestic",
@@ -150,11 +150,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock000660.png",
+   "marketValueRaw": "830488934275000",
    "closePriceRaw": "1175000",
    "compareToPreviousClosePriceRaw": "-2000",
    "accumulatedTradingVolumeRaw": "1819439",
-   "accumulatedTradingValueRaw": "2152324000000",
-   "marketValueRaw": "830488934275000"
+   "accumulatedTradingValueRaw": "2152324000000"
   },
   {
    "stockType": "domestic",
@@ -208,11 +208,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005935_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005935.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005935.png",
+   "marketValueRaw": "126212990231900",
    "closePriceRaw": "157300",
    "compareToPreviousClosePriceRaw": "2500",
    "accumulatedTradingVolumeRaw": "3422303",
-   "accumulatedTradingValueRaw": "535281000000",
-   "marketValueRaw": "126212990231900"
+   "accumulatedTradingValueRaw": "535281000000"
   }
  ],
  "KOSDAQ": [
@@ -289,10 +289,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
    "compareToPreviousClosePriceRaw": "-3700",
-   "accumulatedTradingVolumeRaw": "263635",
    "accumulatedTradingValueRaw": "47029000000",
    "marketValueRaw": "12303736657800",
-   "closePriceRaw": "176600"
+   "closePriceRaw": "176600",
+   "accumulatedTradingVolumeRaw": "263635"
   },
   {
    "stockType": "domestic",
@@ -367,10 +367,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
    "compareToPreviousClosePriceRaw": "12000",
-   "accumulatedTradingVolumeRaw": "93046",
    "accumulatedTradingValueRaw": "49665000000",
    "marketValueRaw": "10417723746000",
-   "closePriceRaw": "537000"
+   "closePriceRaw": "537000",
+   "accumulatedTradingVolumeRaw": "93046"
   },
   {
    "stockType": "domestic",
@@ -445,10 +445,30 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
    "compareToPreviousClosePriceRaw": "-1200",
-   "accumulatedTradingVolumeRaw": "205139",
    "accumulatedTradingValueRaw": "19584000000",
    "marketValueRaw": "10159073283200",
-   "closePriceRaw": "94300"
+   "closePriceRaw": "94300",
+   "accumulatedTradingVolumeRaw": "205139"
+  }
+ ],
+ "industryGroups": [
+  {
+   "no": 277,
+   "name": "창업투자",
+   "totalCount": 86,
+   "changeRate": "6.69",
+   "riseCount": 40,
+   "fallCount": 31,
+   "steadyCount": 15
+  },
+  {
+   "no": 267,
+   "name": "IT서비스",
+   "totalCount": 121,
+   "changeRate": "5.60",
+   "riseCount": 58,
+   "fallCount": 55,
+   "steadyCount": 8
   }
  ]
 }
