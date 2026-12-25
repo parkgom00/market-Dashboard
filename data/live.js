@@ -1,15 +1,15 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2026-12-25 20:43",
+ "asOf": "2026-12-25 23:41",
  "kr": {
   "news": [],
   "stockNews": {
    "027360": {
-    "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+    "title": "[마감시황]코스닥, 상승 출발 뒤 약세 마감…제논 상장 첫날 185.63% 급...",
     "src": "서울신문",
     "time": "16:01",
-    "url": "https://n.news.naver.com/mnews/article/081/0003712071"
+    "url": "https://n.news.naver.com/mnews/article/081/0003712073"
    },
    "090460": {
     "title": "애플·삼성과 손잡았다...비에이치 주가 ‘불기둥’ [오늘, 이 종목]",
@@ -54,22 +54,22 @@ window.DASH.live = {
     "url": "https://n.news.naver.com/mnews/article/081/0003712072"
    },
    "005930": {
-    "title": "\"삼성전자, 새해 HBM 매출 1위\"",
-    "src": "지디넷코리아",
-    "time": "18:16",
-    "url": "https://n.news.naver.com/mnews/article/092/0002450953"
+    "title": "현대차 GV90 타는 '깐부' 이재용...동맹 시너지도?",
+    "src": "YTN",
+    "time": "23:34",
+    "url": "https://n.news.naver.com/mnews/article/052/0002451963"
    },
    "000660": {
-    "title": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중...",
-    "src": "헤럴드경제",
-    "time": "19:40",
-    "url": "https://n.news.naver.com/mnews/article/016/0002741722"
+    "title": "\"내년 코스피 5000~7000선 전망\"…연초 증시 주요 변수는",
+    "src": "뉴시스",
+    "time": "21:23",
+    "url": "https://n.news.naver.com/mnews/article/003/0014407021"
    },
    "069500": {
-    "title": "84조 산 개미들의 다음 선택…‘매달 따박따박’ 월배당·연 5.9% 특판...",
-    "src": "한경비즈니스",
-    "time": "09:57",
-    "url": "https://n.news.naver.com/mnews/article/050/0000114923"
+    "title": "이제 ETF도 안 사는 개미들…순매수액 연초 10분의 1로 떨어졌다",
+    "src": "매일경제",
+    "time": "22:07",
+    "url": "https://n.news.naver.com/mnews/article/009/0005782852"
    },
    "122630": {
     "title": "산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피",
@@ -84,10 +84,10 @@ window.DASH.live = {
     "url": "https://n.news.naver.com/mnews/article/015/0005369834"
    },
    "360750": {
-    "title": "84조 산 개미들의 다음 선택…‘매달 따박따박’ 월배당·연 5.9% 특판...",
-    "src": "한경비즈니스",
-    "time": "09:57",
-    "url": "https://n.news.naver.com/mnews/article/050/0000114923"
+    "title": "이제 ETF도 안 사는 개미들…순매수액 연초 10분의 1로 떨어졌다",
+    "src": "매일경제",
+    "time": "22:07",
+    "url": "https://n.news.naver.com/mnews/article/009/0005782852"
    },
    "064400": {
     "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증...",
@@ -156,12 +156,6 @@ window.DASH.live = {
     "src": "미디어펜",
     "ts": "2026-12-25 04:53",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95X0NHcUlNSUJoOVIwdW5XNW1PeGRhUW83c1lHNWxzeW1XOGpXMUpsTXZUZ1FEbWdNajVrdzQ1Zl9sZHlmbmtGNjVMcGpEeUpfaUg4ddIBWEFVX3lxTE8xckxjckVoaVNId2ZYSkRMU3FQWHRXU0tDbm13X2lwYkh3UzFxSmVOY09fQ3RVS2ZFLVpYcXdaeVl3TG5pRmoyVUxyMndUQ3laTHpVeU9uVzg?oc=5"
-   },
-   {
-    "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락",
-    "src": "뉴스핌",
-    "ts": "2026-12-24 23:12",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnktYU9rOUZBa0dZUUlYdjFPZno4Si1uenZ2OXF2S3ZYNnVpZml5Y0hpVWNod2FyUzQ3N3poa1c5ck9pTUhKRVJodktMYUlLc1pINURxT2dBekFi?oc=5"
    }
   ],
   "market": [
@@ -244,19 +238,19 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lSEQwTTNYdGFXVExSR1J4azNOQUFSM29LVkhTdFdwamZEak5ScUNxNTRPNkZfVWtqa055QW05RC1YUl9qSnZvV19EYw?oc=5"
    },
    {
+    "title": "코스피 급락하자…'빚투' 34조원 돌파, 3개월 만에 최대",
+    "src": "TradingView",
+    "ts": "2026-12-25 10:30",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nM2JNenJhZHR4SEg4ZWlRZkNqclRzVTktbjBkbzRnOGtWV1gyZUQzdHRaajBuUm1LRERIamVyQURXNDU2SjBISnNIelQ4SUZhcjBrR2d5SmtkMXVKUUNQMVNiR1VueUFs?oc=5"
+   },
+   {
     "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감",
     "src": "한양경제",
     "ts": "2026-12-25 09:37",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5"
-   },
-   {
-    "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
-    "src": "연합뉴스TV",
-    "ts": "2026-12-25 09:21",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5"
    }
   ],
-  "newsAsOf": "2026-12-25 20:43",
+  "newsAsOf": "2026-12-25 23:41",
   "gainers": [
    {
     "code": "123840",
