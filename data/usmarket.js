@@ -97,9 +97,9 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 161.88,
+   "close": 161.87,
    "changePct": 0.04,
-   "changeText": "161.88 (+0.04%)"
+   "changeText": "161.87 (+0.04%)"
   },
   {
    "group": "원자재·기타",
@@ -137,9 +137,9 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 49479.4,
-   "changePct": 5.28,
-   "changeText": "49,479.40 (+5.28%)"
+   "close": 49415.91,
+   "changePct": 5.14,
+   "changeText": "49,415.91 (+5.14%)"
   },
   {
    "group": "원자재·기타",
