@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-25 22:36",
+ "asOf": "2026-12-26 04:47",
  "channels": [
   {
    "name": "815머니톡",
@@ -41,6 +41,11 @@ window.DASH.youtube = {
    "handle": "@orlandocampus",
    "videos": [
     {
+     "title": "(샌디스크,조비) 적정주가와 현재 회사상태를 알아보자",
+     "publishedAt": "2026-12-26 00:35",
+     "url": "https://www.youtube.com/watch?v=SrwKvVXPIuc"
+    },
+    {
      "title": "(시황분석) 트럼프 싸인 결정으로 인해 반도체만 하락",
      "publishedAt": "2026-12-25 06:56",
      "url": "https://www.youtube.com/watch?v=wkGv9Zf3IYA"
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(엔비디아) 언제까지 하락후 반등하나?",
      "publishedAt": "2026-12-23 15:03",
      "url": "https://www.youtube.com/watch?v=luN7QSwrZis"
-    },
-    {
-     "title": "(시황분석) 유가상승이 시장의 복병이다!!!",
-     "publishedAt": "2026-12-23 06:25",
-     "url": "https://www.youtube.com/watch?v=JldKrbi5dXE"
     }
    ]
   },
