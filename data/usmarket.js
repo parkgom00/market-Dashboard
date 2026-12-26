@@ -137,9 +137,9 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 50000.0,
-   "changePct": 1.65,
-   "changeText": "50,000.00 (+1.65%)"
+   "close": 49933.73,
+   "changePct": 1.52,
+   "changeText": "49,933.73 (+1.52%)"
   },
   {
    "group": "원자재·기타",
