@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-27 03:49",
+ "asOf": "2026-12-27 08:37",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "삼성전자·SK하이닉스 주가가 반토막 난 진짜 이유! 지금은 공포에 떨 때가 아니라 투자할 때! / 한국증시가 제 평가받는 방법 ㅣ '존리의 부자학교' 존리 대표",
+     "publishedAt": "2026-12-27 08:30",
+     "url": "https://www.youtube.com/watch?v=QKmIrWk5lZQ"
+    },
     {
      "title": "[#찐시황]  트럼프 결국 서명하나? 다음 주 한국 증시에 미칠 영향은? / 삼성전자 배당락, 주가 급락 가능성은? | 이주연 대표",
      "publishedAt": "2026-12-26 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "한국의 최종병기 현무-5, 북한의 핵 위협을 억제할 수 있을까? / 한국이 핵추진잠수함을 보유할수 밖에 없는 이유 ㅣ상지대 국가안보융합학과 소현철 교수",
      "publishedAt": "2026-12-26 10:30",
      "url": "https://www.youtube.com/watch?v=Z_v3XIGYz_8"
-    },
-    {
-     "title": "마이크론 상승률이 삼성전자의 10배! 도대체 왜 이런 격차가 벌어졌을까? 1월에는 달라질까?  | 오로라투자자문 이지환 대표",
-     "publishedAt": "2026-12-26 08:30",
-     "url": "https://www.youtube.com/watch?v=lbVfdPC-EmA"
     }
    ]
   },
