@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-27 14:35",
+ "asOf": "2026-12-27 22:04",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[#찐시황] 삼성전자 선물 9만 3천 계약 순매수! 삼전·하닉 14조 원 배당금까지 풀린다…외국인은 이미 1월 반등장을 준비하고 있나? | 미래에셋자산운용 최창규 이사",
+     "publishedAt": "2026-12-27 20:00",
+     "url": "https://www.youtube.com/watch?v=F_DLBgtkD5Q"
+    },
+    {
+     "title": "현대모비스 60% 급등! 현대차 상승은 이제 시작일까? 반도체에 몰렸던 돈이 자동차·조선·방산으로 움직이는 진짜 이유ㅣ이영훈 이사",
+     "publishedAt": "2026-12-27 18:06",
+     "url": "https://www.youtube.com/watch?v=ZfZ3wtHLKA0"
+    },
+    {
+     "title": "삼성전자, 배당받고 팔까? 배당락 전에 팔까? / 2027년 새로운 주도주와 한국 증시를 바꿀 미국식 집단소송제  | 이지환 대표",
+     "publishedAt": "2026-12-27 16:30",
+     "url": "https://www.youtube.com/watch?v=XaF8pCp_gp4"
+    },
     {
      "title": "경제 붕괴 직전이라던 이란, 왜 아직도 버티나? 전쟁 재 격화 가능성과 2027년 세계 경제의 최대 복병은 유가 급등｜박현도 교수",
      "publishedAt": "2026-12-27 14:00",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "삼성전자·SK하이닉스 주가가 반토막 난 진짜 이유! 지금은 공포에 떨 때가 아니라 투자할 때! / 한국증시가 제 평가받는 방법 ㅣ '존리의 부자학교' 존리 대표",
      "publishedAt": "2026-12-27 08:30",
      "url": "https://www.youtube.com/watch?v=QKmIrWk5lZQ"
-    },
-    {
-     "title": "[#찐시황]  트럼프 결국 서명하나? 다음 주 한국 증시에 미칠 영향은? / 삼성전자 배당락, 주가 급락 가능성은? | 이주연 대표",
-     "publishedAt": "2026-12-26 20:00",
-     "url": "https://www.youtube.com/watch?v=HUnJNo86IFo"
-    },
-    {
-     "title": "[#글로벌인사이트]  삼성전자 CES 2027에서 로봇 호재 터뜨릴까? / AI가 앞당기는 휴머노이드 상용화, 2027년이 투자 기회다?ㅣ세미콘리서치랩 노근창 대표",
-     "publishedAt": "2026-12-26 18:00",
-     "url": "https://www.youtube.com/watch?v=QSQMfznXzn8"
-    },
-    {
-     "title": "SK하이닉스 13조 승부수 던졌다! 무엇을 노리나? / 삼성전자 배당락 당일보다 전날이 더 위험할까?ㅣ이영훈 이사",
-     "publishedAt": "2026-12-26 16:30",
-     "url": "https://www.youtube.com/watch?v=wdxxi0Ml1ic"
     }
    ]
   },
@@ -78,6 +78,11 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
     },
     {
+     "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
+     "publishedAt": "2026-12-23 17:00",
+     "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
+    },
+    {
      "title": "앤트로픽 주도로 AI 판이 재편, 메모리 시장도 직격탄?",
      "publishedAt": "2026-12-22 20:26",
      "url": "https://www.youtube.com/watch?v=EbfWBTbzGZA"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "답답한 반도체 주식, 27년 반등 재료 한 방에 싹 정리!!",
      "publishedAt": "2026-12-18 19:00",
      "url": "https://www.youtube.com/watch?v=uZ9x665eUs8"
-    },
-    {
-     "title": "[월간 안테나] 삼성의 온 디바이스 AI 전략, 엄청 무서워 집니다!!",
-     "publishedAt": "2026-12-18",
-     "url": "https://www.youtube.com/watch?v=b_z-k3AmAWY"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "AI 해킹이 늘어날수록 삼성전자가 웃는 이유",
+     "publishedAt": "2026-12-27 17:00",
+     "url": "https://www.youtube.com/watch?v=P_zyKFe4THU"
+    },
+    {
+     "title": "투자자들 2026년 마지막 주 꼭 봐야 할 다음 주 종목들",
+     "publishedAt": "2026-12-27 15:47",
+     "url": "https://www.youtube.com/watch?v=7JP6b04a7Z8"
+    },
+    {
+     "title": "신청만 해도 '1,000만원' 받는 노후 지원금 정체",
+     "publishedAt": "2026-12-27 15:00",
+     "url": "https://www.youtube.com/watch?v=oyzxqkB6tVU"
+    },
+    {
+     "title": "모르면 생돈 날리는 2027년 '도로교통법' 3가지",
+     "publishedAt": "2026-12-27 12:00",
+     "url": "https://www.youtube.com/watch?v=tyC6WUq3jZA"
+    },
+    {
      "title": "월가가 이제 AI 버블만큼 걱정하는 경제적 위험의 정체",
-     "publishedAt": "2026-12-27 12:35",
+     "publishedAt": "2026-12-27 12:00",
      "url": "https://www.youtube.com/watch?v=GCatwZd4Kcs"
-    },
-    {
-     "title": "2026년 주식 시장이 유독 '비상식적 롤러코스터장'이었던 이유",
-     "publishedAt": "2026-12-26 15:00",
-     "url": "https://www.youtube.com/watch?v=AW5CIO6dXM8"
-    },
-    {
-     "title": "부의 상징 '은마 아파트', 재건축 저주 걸렸다는 이유",
-     "publishedAt": "2026-12-26 12:00",
-     "url": "https://www.youtube.com/watch?v=pqlUxbm2f0s"
-    },
-    {
-     "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.28~1.1)",
-     "publishedAt": "2026-12-26",
-     "url": "https://www.youtube.com/watch?v=r0TarFJykPA"
-    },
-    {
-     "title": "하락장에서도 홀로 상승하는 주식들을 찾는 방법",
-     "publishedAt": "2026-12-25",
-     "url": "https://www.youtube.com/watch?v=NvsfmTDXj4M"
     }
    ]
   },
