@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-28 03:50",
+ "asOf": "2026-12-28 08:46",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[12월28일 #장시작전] 미국은 산타 랠리 시작! 미중 반도체 갈등에 불안한 코스피, 연말 랠리 가능할까?",
+     "publishedAt": "2026-12-28 06:32",
+     "url": "https://www.youtube.com/watch?v=VGMssn_NUvU"
+    },
     {
      "title": "[#찐시황] 삼성전자 선물 9만 3천 계약 순매수! 삼전·하닉 14조 원 배당금까지 풀린다…외국인은 이미 1월 반등장을 준비하고 있나? | 미래에셋자산운용 최창규 이사",
      "publishedAt": "2026-12-27 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "경제 붕괴 직전이라던 이란, 왜 아직도 버티나? 전쟁 재 격화 가능성과 2027년 세계 경제의 최대 복병은 유가 급등｜박현도 교수",
      "publishedAt": "2026-12-27 14:00",
      "url": "https://www.youtube.com/watch?v=Xzo2RO1bT4g"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 주가가 반토막 난 진짜 이유! 지금은 공포에 떨 때가 아니라 투자할 때! / 한국증시가 제 평가받는 방법 ㅣ '존리의 부자학교' 존리 대표",
-     "publishedAt": "2026-12-27 08:30",
-     "url": "https://www.youtube.com/watch?v=QKmIrWk5lZQ"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 28일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-28 06:40",
+     "url": "https://www.youtube.com/watch?v=qwQFoUMzgGY"
+    },
+    {
      "title": "AI 해킹이 늘어날수록 삼성전자가 웃는 이유",
      "publishedAt": "2026-12-27 17:00",
      "url": "https://www.youtube.com/watch?v=P_zyKFe4THU"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "모르면 생돈 날리는 2027년 '도로교통법' 3가지",
      "publishedAt": "2026-12-27 12:00",
      "url": "https://www.youtube.com/watch?v=tyC6WUq3jZA"
-    },
-    {
-     "title": "월가가 이제 AI 버블만큼 걱정하는 경제적 위험의 정체",
-     "publishedAt": "2026-12-27 12:00",
-     "url": "https://www.youtube.com/watch?v=GCatwZd4Kcs"
     }
    ]
   },
