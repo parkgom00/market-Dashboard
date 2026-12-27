@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-27 08:37",
+ "asOf": "2026-12-27 14:35",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "경제 붕괴 직전이라던 이란, 왜 아직도 버티나? 전쟁 재 격화 가능성과 2027년 세계 경제의 최대 복병은 유가 급등｜박현도 교수",
+     "publishedAt": "2026-12-27 14:00",
+     "url": "https://www.youtube.com/watch?v=Xzo2RO1bT4g"
+    },
     {
      "title": "삼성전자·SK하이닉스 주가가 반토막 난 진짜 이유! 지금은 공포에 떨 때가 아니라 투자할 때! / 한국증시가 제 평가받는 방법 ㅣ '존리의 부자학교' 존리 대표",
      "publishedAt": "2026-12-27 08:30",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "SK하이닉스 13조 승부수 던졌다! 무엇을 노리나? / 삼성전자 배당락 당일보다 전날이 더 위험할까?ㅣ이영훈 이사",
      "publishedAt": "2026-12-26 16:30",
      "url": "https://www.youtube.com/watch?v=wdxxi0Ml1ic"
-    },
-    {
-     "title": "한국의 최종병기 현무-5, 북한의 핵 위협을 억제할 수 있을까? / 한국이 핵추진잠수함을 보유할수 밖에 없는 이유 ㅣ상지대 국가안보융합학과 소현철 교수",
-     "publishedAt": "2026-12-26 10:30",
-     "url": "https://www.youtube.com/watch?v=Z_v3XIGYz_8"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(주간시황) S&P 기준으로 7400과 7500사이의 변곡점에 와 있다!!!",
+     "publishedAt": "2026-12-27 11:15",
+     "url": "https://www.youtube.com/watch?v=bRlqgs0jLDw"
+    },
     {
      "title": "(관심종목) 영업활동을 통해서 돈을 버는 회사와 재무활동을 통해서 돈을 버는 회사는 구분해서 투자하자",
      "publishedAt": "2026-12-26 19:58",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 트럼프 싸인 결정으로 인해 반도체만 하락",
      "publishedAt": "2026-12-25 06:56",
      "url": "https://www.youtube.com/watch?v=wkGv9Zf3IYA"
-    },
-    {
-     "title": "(테슬라,로켓랩) 장기투자 하는 이유는?",
-     "publishedAt": "2026-12-24 15:02",
-     "url": "https://www.youtube.com/watch?v=JScY-Wi4EDE"
     }
    ]
   },
@@ -76,11 +76,6 @@ window.DASH.youtube = {
      "title": "28년 공급과잉론, 메모리에 이어 CoWoS까지? AI 주가 흐름은?",
      "publishedAt": "2026-12-24 19:00",
      "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
-    },
-    {
-     "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
-     "publishedAt": "2026-12-23 17:00",
-     "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
     },
     {
      "title": "앤트로픽 주도로 AI 판이 재편, 메모리 시장도 직격탄?",
@@ -96,6 +91,11 @@ window.DASH.youtube = {
      "title": "답답한 반도체 주식, 27년 반등 재료 한 방에 싹 정리!!",
      "publishedAt": "2026-12-18 19:00",
      "url": "https://www.youtube.com/watch?v=uZ9x665eUs8"
+    },
+    {
+     "title": "[월간 안테나] 삼성의 온 디바이스 AI 전략, 엄청 무서워 집니다!!",
+     "publishedAt": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=b_z-k3AmAWY"
     }
    ]
   },
@@ -105,14 +105,9 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "코로나 때보다 심각해진 2026 한국경제 근황",
-     "publishedAt": "2026-12-26 17:30",
-     "url": "https://www.youtube.com/watch?v=_fKAT1G7WMs"
-    },
-    {
-     "title": "면접만 봐도 50만원 준다는, AI시대 필수 직업",
-     "publishedAt": "2026-12-26 15:00",
-     "url": "https://www.youtube.com/watch?v=0aKfLLm6220"
+     "title": "월가가 이제 AI 버블만큼 걱정하는 경제적 위험의 정체",
+     "publishedAt": "2026-12-27 12:35",
+     "url": "https://www.youtube.com/watch?v=GCatwZd4Kcs"
     },
     {
      "title": "2026년 주식 시장이 유독 '비상식적 롤러코스터장'이었던 이유",
@@ -120,14 +115,19 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=AW5CIO6dXM8"
     },
     {
-     "title": "투자자가 꼭 알아야 할 '2026년 마지막' 투자 포인트(12.28~1.1)",
-     "publishedAt": "2026-12-26 12:00",
-     "url": "https://www.youtube.com/watch?v=s3RSz5JgeIU"
-    },
-    {
      "title": "부의 상징 '은마 아파트', 재건축 저주 걸렸다는 이유",
      "publishedAt": "2026-12-26 12:00",
      "url": "https://www.youtube.com/watch?v=pqlUxbm2f0s"
+    },
+    {
+     "title": "다음 주 투자자들이 꼭 알아야 하는 투자 포인트(12.28~1.1)",
+     "publishedAt": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=r0TarFJykPA"
+    },
+    {
+     "title": "하락장에서도 홀로 상승하는 주식들을 찾는 방법",
+     "publishedAt": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=NvsfmTDXj4M"
     }
    ]
   },
