@@ -42,10 +42,10 @@
     "closePriceSendTime": "1630",
     "nameKor": "코스피",
     "nameEng": "KOSPI",
+    "name": "KOSPI",
     "stockType": "domestic",
     "nationCode": "KOR",
-    "nationName": "대한민국",
-    "name": "KOSPI"
+    "nationName": "대한민국"
    },
    "endUrl": "https://m.stock.naver.com/domestic/stock/005930",
    "newPcUrl": "https://stock.naver.com/domestic/stock/005930",
@@ -72,11 +72,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
-   "marketValueRaw": "1047068498692800",
-   "accumulatedTradingVolumeRaw": "18652759",
+   "compareToPreviousClosePriceRaw": "-4600",
    "accumulatedTradingValueRaw": "3357410000000",
-   "closePriceRaw": "179100",
-   "compareToPreviousClosePriceRaw": "-4600"
+   "accumulatedTradingVolumeRaw": "18652759",
+   "marketValueRaw": "1047068498692800",
+   "closePriceRaw": "179100"
   },
   {
    "stockType": "domestic",
@@ -120,10 +120,10 @@
     "closePriceSendTime": "1630",
     "nameKor": "코스피",
     "nameEng": "KOSPI",
+    "name": "KOSPI",
     "stockType": "domestic",
     "nationCode": "KOR",
-    "nationName": "대한민국",
-    "name": "KOSPI"
+    "nationName": "대한민국"
    },
    "endUrl": "https://m.stock.naver.com/domestic/stock/000660",
    "newPcUrl": "https://stock.naver.com/domestic/stock/000660",
@@ -150,11 +150,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock000660.png",
-   "marketValueRaw": "790908185067000",
-   "accumulatedTradingVolumeRaw": "2756098",
+   "compareToPreviousClosePriceRaw": "-59000",
    "accumulatedTradingValueRaw": "3141209000000",
-   "closePriceRaw": "1119000",
-   "compareToPreviousClosePriceRaw": "-59000"
+   "accumulatedTradingVolumeRaw": "2756098",
+   "marketValueRaw": "790908185067000",
+   "closePriceRaw": "1119000"
   },
   {
    "stockType": "domestic",
@@ -198,21 +198,21 @@
     "closePriceSendTime": "1630",
     "nameKor": "코스피",
     "nameEng": "KOSPI",
+    "name": "KOSPI",
     "stockType": "domestic",
     "nationCode": "KOR",
-    "nationName": "대한민국",
-    "name": "KOSPI"
+    "nationName": "대한민국"
    },
    "endUrl": "https://m.stock.naver.com/domestic/stock/005935",
    "newPcUrl": "https://stock.naver.com/domestic/stock/005935",
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005935_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005935.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005935.png",
-   "marketValueRaw": "122762794059000",
-   "accumulatedTradingVolumeRaw": "5525259",
+   "compareToPreviousClosePriceRaw": "-4000",
    "accumulatedTradingValueRaw": "851678000000",
-   "closePriceRaw": "153000",
-   "compareToPreviousClosePriceRaw": "-4000"
+   "accumulatedTradingVolumeRaw": "5525259",
+   "marketValueRaw": "122762794059000",
+   "closePriceRaw": "153000"
   }
  ],
  "KOSDAQ": [
@@ -288,11 +288,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/196170_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
+   "closePriceRaw": "173200",
    "compareToPreviousClosePriceRaw": "-3100",
-   "accumulatedTradingVolumeRaw": "382284",
    "accumulatedTradingValueRaw": "66806000000",
    "marketValueRaw": "12066858375600",
-   "closePriceRaw": "173200"
+   "accumulatedTradingVolumeRaw": "382284"
   },
   {
    "stockType": "domestic",
@@ -366,11 +366,11 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/277810_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
+   "closePriceRaw": "536000",
    "compareToPreviousClosePriceRaw": "0",
-   "accumulatedTradingVolumeRaw": "129940",
    "accumulatedTradingValueRaw": "70614000000",
    "marketValueRaw": "10398323888000",
-   "closePriceRaw": "536000"
+   "accumulatedTradingVolumeRaw": "129940"
   },
   {
    "stockType": "domestic",
@@ -444,11 +444,31 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/247540_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
+   "closePriceRaw": "95500",
    "compareToPreviousClosePriceRaw": "1200",
-   "accumulatedTradingVolumeRaw": "323657",
    "accumulatedTradingValueRaw": "31267000000",
    "marketValueRaw": "10288350992000",
-   "closePriceRaw": "95500"
+   "accumulatedTradingVolumeRaw": "323657"
+  }
+ ],
+ "industryGroups": [
+  {
+   "no": 288,
+   "name": "건강관리기술",
+   "totalCount": 13,
+   "changeRate": "6.12",
+   "riseCount": 10,
+   "fallCount": 2,
+   "steadyCount": 1
+  },
+  {
+   "no": 262,
+   "name": "생명과학도구및서비스",
+   "totalCount": 45,
+   "changeRate": "5.93",
+   "riseCount": 25,
+   "fallCount": 15,
+   "steadyCount": 5
   }
  ]
 }
