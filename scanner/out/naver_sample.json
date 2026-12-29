@@ -72,10 +72,10 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
-   "closePriceRaw": "180400",
    "compareToPreviousClosePriceRaw": "1700",
    "accumulatedTradingVolumeRaw": "14275270",
    "accumulatedTradingValueRaw": "2573935000000",
+   "closePriceRaw": "180400",
    "marketValueRaw": "1054668660883200"
   },
   {
@@ -150,10 +150,10 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/000660_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock000660.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock000660.png",
-   "closePriceRaw": "1156000",
    "compareToPreviousClosePriceRaw": "22000",
    "accumulatedTradingVolumeRaw": "2160788",
    "accumulatedTradingValueRaw": "2515453000000",
+   "closePriceRaw": "1156000",
    "marketValueRaw": "817059751508000"
   },
   {
@@ -208,10 +208,10 @@
    "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005935_interest.png",
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005935.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005935.png",
-   "closePriceRaw": "150500",
    "compareToPreviousClosePriceRaw": "-2600",
    "accumulatedTradingVolumeRaw": "4959592",
    "accumulatedTradingValueRaw": "749307000000",
+   "closePriceRaw": "150500",
    "marketValueRaw": "120756866051500"
   }
  ],
@@ -289,8 +289,8 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
    "compareToPreviousClosePriceRaw": "15200",
-   "accumulatedTradingValueRaw": "107686000000",
    "accumulatedTradingVolumeRaw": "585308",
+   "accumulatedTradingValueRaw": "107686000000",
    "marketValueRaw": "13174612695300",
    "closePriceRaw": "189100"
   },
@@ -367,8 +367,8 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
    "compareToPreviousClosePriceRaw": "8000",
-   "accumulatedTradingValueRaw": "45665000000",
    "accumulatedTradingVolumeRaw": "448446",
+   "accumulatedTradingValueRaw": "45665000000",
    "marketValueRaw": "11290253235200",
    "closePriceRaw": "104800"
   },
@@ -445,10 +445,30 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
    "compareToPreviousClosePriceRaw": "3000",
-   "accumulatedTradingValueRaw": "54862000000",
    "accumulatedTradingVolumeRaw": "101918",
+   "accumulatedTradingValueRaw": "54862000000",
    "marketValueRaw": "10514723036000",
    "closePriceRaw": "542000"
+  }
+ ],
+ "industryGroups": [
+  {
+   "no": 295,
+   "name": "에너지장비및서비스",
+   "totalCount": 39,
+   "changeRate": "12.96",
+   "riseCount": 31,
+   "fallCount": 4,
+   "steadyCount": 4
+  },
+  {
+   "no": 284,
+   "name": "우주항공과국방",
+   "totalCount": 38,
+   "changeRate": "7.22",
+   "riseCount": 36,
+   "fallCount": 1,
+   "steadyCount": 1
   }
  ]
 }
