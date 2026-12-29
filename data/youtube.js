@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-29 11:56",
+ "asOf": "2026-12-30 06:10",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "미국 쿠바 공습에도 증시는 왜 안 무너졌나? 반도체 반등 성공! 2027년 증시를 뒤집을 결정적 변수는 '이것'ㅣ이슬이 대표",
-     "publishedAt": "2026-12-29 10:47",
-     "url": "https://www.youtube.com/watch?v=FRhGX7ett1k"
+     "title": "[#찐시황]  외국인·기관 매도에도 증시가 급등한 진짜 이유! 2027년 증시 대반전 신호일까? / 삼성전자, 진짜 상승은 주주환원 발표 후?ㅣ박현상 이사",
+     "publishedAt": "2026-12-29 20:00",
+     "url": "https://www.youtube.com/watch?v=Lx8zVAH9Wcc"
     },
     {
-     "title": "[12월29일 #장시작전]  美 쿠바 공습·대중국 반도체 규제에 하락한 뉴욕증시! 필라델피아 반도체지수는 반등 성공… 한국 증시는?",
-     "publishedAt": "2026-12-29 06:11",
-     "url": "https://www.youtube.com/watch?v=CkV9Y2Haahc"
+     "title": "[#긴급시황] 삼성전자·SK하이닉스만 바라보다 기회 놓친다...  2027년 코스닥 추세 전환…CES 이후 진짜 주도주는?ㅣ레몬리서치 김민수 대표",
+     "publishedAt": "2026-12-29 19:00",
+     "url": "https://www.youtube.com/watch?v=nTZ3xlYuOLs"
     },
     {
-     "title": "[#찐시황] 트럼프 쿠바 공습, 연말 하락장을 만드는 악재될까? / 외인이 순매수 했는데도 삼성전자·SK하이닉스가 주가 급락한 진짜 이유 ㅣ 에이알인베스트먼트 하창봉 대표",
-     "publishedAt": "2026-12-28 20:00",
-     "url": "https://www.youtube.com/watch?v=vJUmqdJf08I"
+     "title": "2027년 코스피 7,000 전망! 진짜 승부는 1분기에 갈린다? 삼성전자·SK하이닉스 지금 팔면 후회할까? ㅣLS증권 염승환 이사",
+     "publishedAt": "2026-12-29 18:00",
+     "url": "https://www.youtube.com/watch?v=siF_cJNfeIo"
     },
     {
-     "title": "[#긴급인터뷰] 내일 삼성전자 배당락이 생각보다 작을 수 있다?!  기관은 7천억 원 순매수…2027년 주목할 두 섹터는?ㅣ 유스탁 유창희 대표",
-     "publishedAt": "2026-12-28 19:00",
-     "url": "https://www.youtube.com/watch?v=ja4I8VaKDro"
+     "title": "[#긴급인터뷰]  지금은 하락장의 끝자락입니다! 2027년 코스피 7,100까지 간다고 보는 결정적 근거  | 한지영 연구위원",
+     "publishedAt": "2026-12-29 16:30",
+     "url": "https://www.youtube.com/watch?v=OmJA0jMyRRo"
     },
     {
-     "title": "[#긴급인터뷰]  2027년 상반기 증시는 이렇게 흘러간다! 삼성전자·SK하이닉스 주가 전망과 하반기에 반드시 조심해야 할 최대 변수  ㅣ 유진투자증권 허재환 상무",
-     "publishedAt": "2026-12-28 17:30",
-     "url": "https://www.youtube.com/watch?v=FqY0UiTRxIw"
+     "title": "[#긴급시황]  중국 CXMT 규제 풀렸다는데 삼성전자·SK하이닉스는 왜 올랐나? 미국의 진짜 속내는? / 2027년 반도체·기판주까지 대반전?ㅣ박근형 부장",
+     "publishedAt": "2026-12-29 15:15",
+     "url": "https://www.youtube.com/watch?v=8ZblvA_H8xY"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시장전망) 2027년 미국증시는 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-29 19:30",
+     "url": "https://www.youtube.com/watch?v=JQ3BnrvuF6A"
+    },
     {
      "title": "(시황분석) 쿠바 공습에도 저가 매수는 들어 왔다!!!",
      "publishedAt": "2026-12-29 06:30",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(관심종목) 영업활동을 통해서 돈을 버는 회사와 재무활동을 통해서 돈을 버는 회사는 구분해서 투자하자",
      "publishedAt": "2026-12-26 19:58",
      "url": "https://www.youtube.com/watch?v=Z5Yl8UaPbps"
-    },
-    {
-     "title": "(관심종목) 2027에 관심가져야 할 종목들은?",
-     "publishedAt": "2026-12-26 10:01",
-     "url": "https://www.youtube.com/watch?v=CmOoglBEU_8"
     }
    ]
   },
@@ -72,6 +72,16 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "블랙리스트에서 CXMT 뺀 트럼프, 그의 주판알은 어딜 가리킬까?",
+     "publishedAt": "2026-12-29 20:30",
+     "url": "https://www.youtube.com/watch?v=DrwwJHtVNwI"
+    },
+    {
+     "title": "[실전 투자 스터디] 1월의 주도주가 27년을 이끈다!",
+     "publishedAt": "2026-12-29 18:00",
+     "url": "https://www.youtube.com/watch?v=3JRQ_Y4QKm0"
+    },
     {
      "title": "[아테네] 반도체로 중국 때리는 미국,나름의 계산이 깔려 있어요!!",
      "publishedAt": "2026-12-28 19:00",
@@ -86,16 +96,6 @@ window.DASH.youtube = {
      "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
      "publishedAt": "2026-12-23 17:00",
      "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
-    },
-    {
-     "title": "앤트로픽 주도로 AI 판이 재편, 메모리 시장도 직격탄?",
-     "publishedAt": "2026-12-22 20:26",
-     "url": "https://www.youtube.com/watch?v=EbfWBTbzGZA"
-    },
-    {
-     "title": "[몰아보기] 반도체 반등의 재료가 쌓이고 있어요. 여기를 주목!!",
-     "publishedAt": "2026-12-19 14:00",
-     "url": "https://www.youtube.com/watch?v=GiRCMKyNLow"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "쿠바 타격 70분 전, 미리 사서 800% 수익 쓸어담은 인물 정체",
-     "publishedAt": "2026-12-29 10:29",
-     "url": "https://www.youtube.com/watch?v=PR8KB9yaUlw"
+     "title": "지금 모건스탠리가 하이닉스를 사야 한다는 이유",
+     "publishedAt": "2026-12-29 20:00",
+     "url": "https://www.youtube.com/watch?v=BZ3kvkhqPng"
     },
     {
-     "title": "12월 29일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-29 07:50",
-     "url": "https://www.youtube.com/watch?v=l-j-tzy2iA8"
+     "title": "월가가 콕 찝은 2027년 새로운 주도주들(+한국미국)",
+     "publishedAt": "2026-12-29 19:28",
+     "url": "https://www.youtube.com/watch?v=7aD6k4Y7miQ"
     },
     {
-     "title": "머스크가 12년 전부터 경고한, ‘2027년’ 주식시장 전망",
-     "publishedAt": "2026-12-28 21:30",
-     "url": "https://www.youtube.com/watch?v=5Jl8eAYMpXo"
+     "title": "월가에서 곧 주가 '4배 상승장' 온다는 '종목' 정체",
+     "publishedAt": "2026-12-29 18:00",
+     "url": "https://www.youtube.com/watch?v=IMCcpX5inAQ"
     },
     {
-     "title": "트럼프의 '쿠바 공습', 지금 꼭 봐야 할 '진짜 수혜주' 정체",
-     "publishedAt": "2026-12-28 20:30",
-     "url": "https://www.youtube.com/watch?v=wVbTgBTsxcw"
+     "title": "배당락일인데도 코스피가 오른 진짜 이유",
+     "publishedAt": "2026-12-29 16:07",
+     "url": "https://www.youtube.com/watch?v=eJrYCZU7RQw"
     },
     {
-     "title": "1월 1일 시작되는 미중 반도체 전쟁, 삼전·닉스 기회는 '이날' 옵니다",
-     "publishedAt": "2026-12-28 19:57",
-     "url": "https://www.youtube.com/watch?v=oJhLphGccjw"
+     "title": "'존리'가 코스피 5만피를 바라보는 진짜 이유",
+     "publishedAt": "2026-12-29 13:15",
+     "url": "https://www.youtube.com/watch?v=i1cN_IMbG2s"
     }
    ]
   },
@@ -169,9 +169,14 @@ window.DASH.youtube = {
    "handle": "@sosumonkey",
    "videos": [
     {
-     "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들",
-     "publishedAt": "2026-12-28 22:12",
-     "url": "https://www.youtube.com/watch?v=IeMPzoozkAw"
+     "title": "CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까",
+     "publishedAt": "2026-12-29 22:23",
+     "url": "https://www.youtube.com/watch?v=p_g2IAvye2A"
+    },
+    {
+     "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들[재업로드]",
+     "publishedAt": "2026-12-29 21:20",
+     "url": "https://www.youtube.com/watch?v=H3Zj1NG8mho"
     },
     {
      "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
      "publishedAt": "2026-12-16 21:46",
      "url": "https://www.youtube.com/watch?v=UeNAZmuubQ8"
-    },
-    {
-     "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
-     "publishedAt": "2026-12-15 20:53",
-     "url": "https://www.youtube.com/watch?v=qrFvVRiT7BY"
     }
    ]
   }
