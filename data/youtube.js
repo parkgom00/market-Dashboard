@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-29 03:56",
+ "asOf": "2026-12-29 11:56",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "미국 쿠바 공습에도 증시는 왜 안 무너졌나? 반도체 반등 성공! 2027년 증시를 뒤집을 결정적 변수는 '이것'ㅣ이슬이 대표",
+     "publishedAt": "2026-12-29 10:47",
+     "url": "https://www.youtube.com/watch?v=FRhGX7ett1k"
+    },
+    {
+     "title": "[12월29일 #장시작전]  美 쿠바 공습·대중국 반도체 규제에 하락한 뉴욕증시! 필라델피아 반도체지수는 반등 성공… 한국 증시는?",
+     "publishedAt": "2026-12-29 06:11",
+     "url": "https://www.youtube.com/watch?v=CkV9Y2Haahc"
+    },
     {
      "title": "[#찐시황] 트럼프 쿠바 공습, 연말 하락장을 만드는 악재될까? / 외인이 순매수 했는데도 삼성전자·SK하이닉스가 주가 급락한 진짜 이유 ㅣ 에이알인베스트먼트 하창봉 대표",
      "publishedAt": "2026-12-28 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급인터뷰]  2027년 상반기 증시는 이렇게 흘러간다! 삼성전자·SK하이닉스 주가 전망과 하반기에 반드시 조심해야 할 최대 변수  ㅣ 유진투자증권 허재환 상무",
      "publishedAt": "2026-12-28 17:30",
      "url": "https://www.youtube.com/watch?v=FqY0UiTRxIw"
-    },
-    {
-     "title": "[#긴급시황] DDR5 현물가격 하락에도 계약 가격은 계속 오른다! 빅테크 신용위험 완화 조짐… 삼성전자·SK하이닉스 대반전 올까?ㅣIBK투자증권 박근형 부장",
-     "publishedAt": "2026-12-28 16:00",
-     "url": "https://www.youtube.com/watch?v=jUzNhNmDSwg"
-    },
-    {
-     "title": "[#긴급시황] 삼성전자 특별배당 기대감에도 주가는 왜 이래?! / 로봇주에서 빠져나온 돈이 향하는 '두 섹터'는? | 김태성 본부장",
-     "publishedAt": "2026-12-28 14:30",
-     "url": "https://www.youtube.com/watch?v=ZRpTV9r5JPI"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 쿠바 공습에도 저가 매수는 들어 왔다!!!",
+     "publishedAt": "2026-12-29 06:30",
+     "url": "https://www.youtube.com/watch?v=cl4deUPpi9c"
+    },
     {
      "title": "(반도체,금) 중국수출 규제가 반도체에 미치는 영향은?",
      "publishedAt": "2026-12-28 09:14",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(관심종목) 2027에 관심가져야 할 종목들은?",
      "publishedAt": "2026-12-26 10:01",
      "url": "https://www.youtube.com/watch?v=CmOoglBEU_8"
-    },
-    {
-     "title": "(샌디스크,조비) 적정주가와 현재 회사상태를 알아보자",
-     "publishedAt": "2026-12-26 00:35",
-     "url": "https://www.youtube.com/watch?v=SrwKvVXPIuc"
     }
    ]
   },
@@ -105,6 +105,16 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "쿠바 타격 70분 전, 미리 사서 800% 수익 쓸어담은 인물 정체",
+     "publishedAt": "2026-12-29 10:29",
+     "url": "https://www.youtube.com/watch?v=PR8KB9yaUlw"
+    },
+    {
+     "title": "12월 29일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-29 07:50",
+     "url": "https://www.youtube.com/watch?v=l-j-tzy2iA8"
+    },
+    {
      "title": "머스크가 12년 전부터 경고한, ‘2027년’ 주식시장 전망",
      "publishedAt": "2026-12-28 21:30",
      "url": "https://www.youtube.com/watch?v=5Jl8eAYMpXo"
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "1월 1일 시작되는 미중 반도체 전쟁, 삼전·닉스 기회는 '이날' 옵니다",
      "publishedAt": "2026-12-28 19:57",
      "url": "https://www.youtube.com/watch?v=oJhLphGccjw"
-    },
-    {
-     "title": "트럼프가 갑자기 쿠바를 폭격한 진짜 이유",
-     "publishedAt": "2026-12-28 19:04",
-     "url": "https://www.youtube.com/watch?v=7vyhtCS2YAQ"
-    },
-    {
-     "title": "트럼프가 서명을 거부했는데도 코스피가 급락한 진짜 이유",
-     "publishedAt": "2026-12-28 16:44",
-     "url": "https://www.youtube.com/watch?v=9HA6qI7d2Cw"
     }
    ]
   },
