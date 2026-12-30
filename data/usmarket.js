@@ -89,84 +89,84 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1335.73,
-   "changePct": -0.11,
-   "changeText": "1,335.73 (-0.11%)"
+   "close": 1336.75,
+   "changePct": -0.03,
+   "changeText": "1,336.75 (-0.03%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.76,
-   "changePct": 0.11,
-   "changeText": "162.76 (+0.11%)"
+   "close": 162.75,
+   "changePct": 0.1,
+   "changeText": "162.75 (+0.10%)"
   },
   {
    "group": "원자재·기타",
    "name": "WTI 유가",
    "kind": "usd",
-   "close": 78.28,
-   "changePct": -2.02,
-   "changeText": "78.28 (-2.02%)"
+   "close": 78.62,
+   "changePct": -1.59,
+   "changeText": "78.62 (-1.59%)"
   },
   {
    "group": "원자재·기타",
    "name": "브렌트유",
    "kind": "usd",
-   "close": 86.38,
-   "changePct": -4.18,
-   "changeText": "86.38 (-4.18%)"
+   "close": 86.73,
+   "changePct": -3.79,
+   "changeText": "86.73 (-3.79%)"
   },
   {
    "group": "원자재·기타",
    "name": "금",
    "kind": "usd",
-   "close": 3559.8,
+   "close": 3559.9,
    "changePct": -1.2,
-   "changeText": "3,559.80 (-1.20%)"
+   "changeText": "3,559.90 (-1.20%)"
   },
   {
    "group": "원자재·기타",
    "name": "구리",
    "kind": "usd",
    "close": 5.46,
-   "changePct": 1.14,
-   "changeText": "5.46 (+1.14%)"
+   "changePct": 1.24,
+   "changeText": "5.46 (+1.24%)"
   },
   {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 48090.08,
-   "changePct": -1.79,
-   "changeText": "48,090.08 (-1.79%)"
+   "close": 48158.47,
+   "changePct": -1.65,
+   "changeText": "48,158.47 (-1.65%)"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR5 16Gb",
    "kind": "usd",
    "close": 49.141,
-   "changePct": -0.05,
-   "changeText": "$49.141 (-0.05%)",
-   "note": "현물 평균가 · Dec.29 2026 18:10 대만시간"
+   "changePct": 0.0,
+   "changeText": "$49.141 (+0.00%)",
+   "note": "현물 평균가 · Dec.30 2026 11:00 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 16Gb",
    "kind": "usd",
-   "close": 63.625,
-   "changePct": -1.36,
-   "changeText": "$63.625 (-1.36%)",
-   "note": "현물 평균가 · Dec.29 2026 18:10 대만시간"
+   "close": 62.5,
+   "changePct": -1.77,
+   "changeText": "$62.500 (-1.77%)",
+   "note": "현물 평균가 · Dec.30 2026 11:00 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 8Gb",
    "kind": "usd",
-   "close": 37.9,
-   "changePct": -0.53,
-   "changeText": "$37.900 (-0.53%)",
-   "note": "현물 평균가 · Dec.29 2026 18:10 대만시간"
+   "close": 37.6,
+   "changePct": -0.79,
+   "changeText": "$37.600 (-0.79%)",
+   "note": "현물 평균가 · Dec.30 2026 11:00 대만시간"
   }
  ],
  "sectors": [
@@ -1441,7 +1441,7 @@ window.DASH.usmarket = {
     "name": "707 Cayman Holdings Limited",
     "usd": 5765059,
     "etf": false,
-    "changePct": null
+    "changePct": 18.55
    },
    {
     "rank": 40,
