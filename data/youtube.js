@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-30 20:48",
+ "asOf": "2026-12-31 04:26",
  "channels": [
   {
    "name": "815머니톡",
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "다사다난했던 2026년.. 2027년은 상승할까?",
+     "publishedAt": "2026-12-30 23:18",
+     "url": "https://www.youtube.com/watch?v=JY2ehd-QYfY"
+    },
+    {
      "title": "AI 해킹 소식 나올 때마다 주가 급상승 할 수 있다는 '한국 수혜주 4개",
      "publishedAt": "2026-12-30 19:30",
      "url": "https://www.youtube.com/watch?v=8JOjrpwrpng"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "올해 마지막 거래일에 코스피만 떨어진 진짜 이유",
      "publishedAt": "2026-12-30 16:10",
      "url": "https://www.youtube.com/watch?v=J8IQ-kGvaC4"
-    },
-    {
-     "title": "2027년, 삼성전자와 하이닉스 중 누가 더 잘 벌까?",
-     "publishedAt": "2026-12-30 13:18",
-     "url": "https://www.youtube.com/watch?v=84MYAvd-Og4"
     }
    ]
   },
@@ -136,6 +136,16 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "억만장자 빌애크먼 \"데프콘 1\" 외친 이유 #빌애크먼 #사이버보안 #데프콘",
+     "publishedAt": "2026-12-31 03:01",
+     "url": "https://www.youtube.com/watch?v=-JPKyltsq3k"
+    },
+    {
+     "title": "빌애크먼 지금 당장 '데프콘 1'의 대위기!?",
+     "publishedAt": "2026-12-31 02:50",
+     "url": "https://www.youtube.com/watch?v=v2aphWBP7WU"
+    },
     {
      "title": "AI 가 뒤지자 들어난 이상한 논문들 ㄷㄷㄷ #인공지능 #MIT #논문",
      "publishedAt": "2026-12-30 15:30",
@@ -150,16 +160,6 @@ window.DASH.youtube = {
      "title": "트럼프 '1단계는 끝 아니다'…나스닥 흔든 두 가지 악재 #트럼프 #공습 #쿠바",
      "publishedAt": "2026-12-29 03:27",
      "url": "https://www.youtube.com/watch?v=gibvEArXmK8"
-    },
-    {
-     "title": "트럼프 쿠바 전격 공습! 전쟁으로 확대되나? #트럼프 #쿠바 #공습",
-     "publishedAt": "2026-12-28 17:21",
-     "url": "https://www.youtube.com/watch?v=0miVPr9cwQs"
-    },
-    {
-     "title": "트럼프 손에 달린 나스닥 ㄷㄷㄷ #트럼프 #나스닥 #반도체",
-     "publishedAt": "2026-12-23 03:21",
-     "url": "https://www.youtube.com/watch?v=8_zQ5wL14o8"
     }
    ]
   },
@@ -168,6 +168,11 @@ window.DASH.youtube = {
    "channelId": "UCC3yfxS5qC6PCwDzetUuEWg",
    "handle": "@sosumonkey",
    "videos": [
+    {
+     "title": "앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들",
+     "publishedAt": "2026-12-30 21:35",
+     "url": "https://www.youtube.com/watch?v=idp89EgIpJA"
+    },
     {
      "title": "CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까",
      "publishedAt": "2026-12-29 22:23",
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "증시 최대 비관론자조차 강세론 전환, 쏟아지는 역발상 신호들이 연말 랠리 만들까",
      "publishedAt": "2026-12-21 20:45",
      "url": "https://www.youtube.com/watch?v=Fmzo43ttsqE"
-    },
-    {
-     "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
-     "publishedAt": "2026-12-16 21:46",
-     "url": "https://www.youtube.com/watch?v=UeNAZmuubQ8"
     }
    ]
   }
