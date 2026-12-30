@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-30 06:10",
+ "asOf": "2026-12-30 11:39",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "D램값 오른다는데 마이크론 4%대 급락! 시장이 우려하는 것은? / 삼성전자·SK하이닉스, 실적에 미칠 영향은 제한적일까? | 이슬이 대표",
+     "publishedAt": "2026-12-30 10:47",
+     "url": "https://www.youtube.com/watch?v=3HEPD7kllOM"
+    },
+    {
+     "title": "[12월30일 #장시작전] 美 국채금리 상승에 반도체주 약세, 뉴욕증시 하락! 올해 마지막 거래일 한국 증시, 어떻게 흐를까?",
+     "publishedAt": "2026-12-30 06:14",
+     "url": "https://www.youtube.com/watch?v=dek6j4Odgzk"
+    },
     {
      "title": "[#찐시황]  외국인·기관 매도에도 증시가 급등한 진짜 이유! 2027년 증시 대반전 신호일까? / 삼성전자, 진짜 상승은 주주환원 발표 후?ㅣ박현상 이사",
      "publishedAt": "2026-12-29 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "2027년 코스피 7,000 전망! 진짜 승부는 1분기에 갈린다? 삼성전자·SK하이닉스 지금 팔면 후회할까? ㅣLS증권 염승환 이사",
      "publishedAt": "2026-12-29 18:00",
      "url": "https://www.youtube.com/watch?v=siF_cJNfeIo"
-    },
-    {
-     "title": "[#긴급인터뷰]  지금은 하락장의 끝자락입니다! 2027년 코스피 7,100까지 간다고 보는 결정적 근거  | 한지영 연구위원",
-     "publishedAt": "2026-12-29 16:30",
-     "url": "https://www.youtube.com/watch?v=OmJA0jMyRRo"
-    },
-    {
-     "title": "[#긴급시황]  중국 CXMT 규제 풀렸다는데 삼성전자·SK하이닉스는 왜 올랐나? 미국의 진짜 속내는? / 2027년 반도체·기판주까지 대반전?ㅣ박근형 부장",
-     "publishedAt": "2026-12-29 15:15",
-     "url": "https://www.youtube.com/watch?v=8ZblvA_H8xY"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 계속된 금리인상이 주가를 끌어내린다!!!",
+     "publishedAt": "2026-12-30 06:18",
+     "url": "https://www.youtube.com/watch?v=6xfUY2HgQnM"
+    },
     {
      "title": "(시장전망) 2027년 미국증시는 어떻게 흘러갈까?",
      "publishedAt": "2026-12-29 19:30",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(주간시황) S&P 기준으로 7400과 7500사이의 변곡점에 와 있다!!!",
      "publishedAt": "2026-12-27 11:15",
      "url": "https://www.youtube.com/watch?v=bRlqgs0jLDw"
-    },
-    {
-     "title": "(관심종목) 영업활동을 통해서 돈을 버는 회사와 재무활동을 통해서 돈을 버는 회사는 구분해서 투자하자",
-     "publishedAt": "2026-12-26 19:58",
-     "url": "https://www.youtube.com/watch?v=Z5Yl8UaPbps"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "12월 30일 오늘 코스피 어떻게 흘러갈까?",
+     "publishedAt": "2026-12-30 07:46",
+     "url": "https://www.youtube.com/watch?v=jlX33kopyGw"
+    },
+    {
      "title": "지금 모건스탠리가 하이닉스를 사야 한다는 이유",
      "publishedAt": "2026-12-29 20:00",
      "url": "https://www.youtube.com/watch?v=BZ3kvkhqPng"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "배당락일인데도 코스피가 오른 진짜 이유",
      "publishedAt": "2026-12-29 16:07",
      "url": "https://www.youtube.com/watch?v=eJrYCZU7RQw"
-    },
-    {
-     "title": "'존리'가 코스피 5만피를 바라보는 진짜 이유",
-     "publishedAt": "2026-12-29 13:15",
-     "url": "https://www.youtube.com/watch?v=i1cN_IMbG2s"
     }
    ]
   },
