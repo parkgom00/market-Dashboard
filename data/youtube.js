@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-30 11:39",
+ "asOf": "2026-12-30 20:48",
  "channels": [
   {
    "name": "815머니톡",
@@ -9,29 +9,29 @@ window.DASH.youtube = {
    "handle": "@815moneytalk",
    "videos": [
     {
-     "title": "D램값 오른다는데 마이크론 4%대 급락! 시장이 우려하는 것은? / 삼성전자·SK하이닉스, 실적에 미칠 영향은 제한적일까? | 이슬이 대표",
-     "publishedAt": "2026-12-30 10:47",
-     "url": "https://www.youtube.com/watch?v=3HEPD7kllOM"
+     "title": "[#찐시황] 사이드카 107번·서킷브레이커 16번! 상상을 초월한 변동성 장세가 끝났다… 2027년 한국 증시는 어디로 갈까? | 이지환 대표",
+     "publishedAt": "2026-12-30 20:00",
+     "url": "https://www.youtube.com/watch?v=mDCQe3gz4KY"
     },
     {
-     "title": "[12월30일 #장시작전] 美 국채금리 상승에 반도체주 약세, 뉴욕증시 하락! 올해 마지막 거래일 한국 증시, 어떻게 흐를까?",
-     "publishedAt": "2026-12-30 06:14",
-     "url": "https://www.youtube.com/watch?v=dek6j4Odgzk"
+     "title": "[#긴급시황] 외국인, 코스닥 4거래일 연속 순매수! 2027년 증시 주도권 바뀔까? / 로봇부터 반도체까지, 주도주를 가를 3가지 핵심 키워드  | 이주연 대표",
+     "publishedAt": "2026-12-30 17:45",
+     "url": "https://www.youtube.com/watch?v=dris_qJGBrI"
     },
     {
-     "title": "[#찐시황]  외국인·기관 매도에도 증시가 급등한 진짜 이유! 2027년 증시 대반전 신호일까? / 삼성전자, 진짜 상승은 주주환원 발표 후?ㅣ박현상 이사",
-     "publishedAt": "2026-12-29 20:00",
-     "url": "https://www.youtube.com/watch?v=Lx8zVAH9Wcc"
+     "title": "외국인이 돌아와야 코스피가 산다! 삼성전자·SK하이닉스 반등 신호는? / 정책·선거 기대 속 2027년 코스닥 대반격 올까?ㅣ레몬리서치 김민수 대표",
+     "publishedAt": "2026-12-30 16:30",
+     "url": "https://www.youtube.com/watch?v=k3VgPcN_cw4"
     },
     {
-     "title": "[#긴급시황] 삼성전자·SK하이닉스만 바라보다 기회 놓친다...  2027년 코스닥 추세 전환…CES 이후 진짜 주도주는?ㅣ레몬리서치 김민수 대표",
-     "publishedAt": "2026-12-29 19:00",
-     "url": "https://www.youtube.com/watch?v=nTZ3xlYuOLs"
+     "title": "[#긴급시황] 코스피 10000P, 정말 가능할까? 외인은 팔아치우는데 증권사들은 초강세 전망… 2027년 증시 대반전의 조건ㅣ이주현 대표",
+     "publishedAt": "2026-12-30 15:15",
+     "url": "https://www.youtube.com/watch?v=nUHYN_k1zFc"
     },
     {
-     "title": "2027년 코스피 7,000 전망! 진짜 승부는 1분기에 갈린다? 삼성전자·SK하이닉스 지금 팔면 후회할까? ㅣLS증권 염승환 이사",
-     "publishedAt": "2026-12-29 18:00",
-     "url": "https://www.youtube.com/watch?v=siF_cJNfeIo"
+     "title": "엔비디아가 드디어 구글에 반격을 시작했다! 2조 개 파라미터 초대형 AI 모델 개발… 삼성전자·SK하이닉스에 뜻밖의 호재?ㅣ이주연 대표",
+     "publishedAt": "2026-12-30 13:00",
+     "url": "https://www.youtube.com/watch?v=dMkFWZeqhnY"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(아이온큐) S&P 400 지수편입의 의미와 향후 주가의 방향은?",
+     "publishedAt": "2026-12-30 15:21",
+     "url": "https://www.youtube.com/watch?v=vkLARgOrbCM"
+    },
     {
      "title": "(시황분석) 계속된 금리인상이 주가를 끌어내린다!!!",
      "publishedAt": "2026-12-30 06:18",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(반도체,금) 중국수출 규제가 반도체에 미치는 영향은?",
      "publishedAt": "2026-12-28 09:14",
      "url": "https://www.youtube.com/watch?v=TdHTenQooWE"
-    },
-    {
-     "title": "(주간시황) S&P 기준으로 7400과 7500사이의 변곡점에 와 있다!!!",
-     "publishedAt": "2026-12-27 11:15",
-     "url": "https://www.youtube.com/watch?v=bRlqgs0jLDw"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[아테네] 코스피에서 역대급 반도체 매도한 외국인, 이 때 돌아온다?",
+     "publishedAt": "2026-12-30 19:00",
+     "url": "https://www.youtube.com/watch?v=3hzHLl6Eh6g"
+    },
     {
      "title": "블랙리스트에서 CXMT 뺀 트럼프, 그의 주판알은 어딜 가리킬까?",
      "publishedAt": "2026-12-29 20:30",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "28년 공급과잉론, 메모리에 이어 CoWoS까지? AI 주가 흐름은?",
      "publishedAt": "2026-12-24 19:00",
      "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
-    },
-    {
-     "title": "[실전 투자 스터디] 2027년 1월 중요! 주도주는?",
-     "publishedAt": "2026-12-23 17:00",
-     "url": "https://www.youtube.com/watch?v=AQqWBOTLxXo"
     }
    ]
   },
@@ -105,29 +105,29 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "12월 30일 오늘 코스피 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-30 07:46",
-     "url": "https://www.youtube.com/watch?v=jlX33kopyGw"
+     "title": "AI 해킹 소식 나올 때마다 주가 급상승 할 수 있다는 '한국 수혜주 4개",
+     "publishedAt": "2026-12-30 19:30",
+     "url": "https://www.youtube.com/watch?v=8JOjrpwrpng"
     },
     {
-     "title": "지금 모건스탠리가 하이닉스를 사야 한다는 이유",
-     "publishedAt": "2026-12-29 20:00",
-     "url": "https://www.youtube.com/watch?v=BZ3kvkhqPng"
+     "title": "1월 4일 이후, 벌어질 '주가 흐름' 전부 분석해왔습니다",
+     "publishedAt": "2026-12-30 19:03",
+     "url": "https://www.youtube.com/watch?v=3nUPcXzF1Zc"
     },
     {
-     "title": "월가가 콕 찝은 2027년 새로운 주도주들(+한국미국)",
-     "publishedAt": "2026-12-29 19:28",
-     "url": "https://www.youtube.com/watch?v=7aD6k4Y7miQ"
+     "title": "월가에서 AI종목, 2027년 역대급 상승장 올 수 있다는 이유",
+     "publishedAt": "2026-12-30 18:00",
+     "url": "https://www.youtube.com/watch?v=be_9mFFOy_k"
     },
     {
-     "title": "월가에서 곧 주가 '4배 상승장' 온다는 '종목' 정체",
-     "publishedAt": "2026-12-29 18:00",
-     "url": "https://www.youtube.com/watch?v=IMCcpX5inAQ"
+     "title": "올해 마지막 거래일에 코스피만 떨어진 진짜 이유",
+     "publishedAt": "2026-12-30 16:10",
+     "url": "https://www.youtube.com/watch?v=J8IQ-kGvaC4"
     },
     {
-     "title": "배당락일인데도 코스피가 오른 진짜 이유",
-     "publishedAt": "2026-12-29 16:07",
-     "url": "https://www.youtube.com/watch?v=eJrYCZU7RQw"
+     "title": "2027년, 삼성전자와 하이닉스 중 누가 더 잘 벌까?",
+     "publishedAt": "2026-12-30 13:18",
+     "url": "https://www.youtube.com/watch?v=84MYAvd-Og4"
     }
    ]
   },
@@ -136,6 +136,16 @@ window.DASH.youtube = {
    "channelId": "UCKTMvIu9a4VGSrpWy-8bUrQ",
    "handle": "@김단테",
    "videos": [
+    {
+     "title": "AI 가 뒤지자 들어난 이상한 논문들 ㄷㄷㄷ #인공지능 #MIT #논문",
+     "publishedAt": "2026-12-30 15:30",
+     "url": "https://www.youtube.com/watch?v=VFrE90uRXxo"
+    },
+    {
+     "title": "하버드·MIT·노벨상까지 AI에 털렸다? #하버드 #MIT #노벨상",
+     "publishedAt": "2026-12-30 15:11",
+     "url": "https://www.youtube.com/watch?v=3DIVe6lwyxo"
+    },
     {
      "title": "트럼프 '1단계는 끝 아니다'…나스닥 흔든 두 가지 악재 #트럼프 #공습 #쿠바",
      "publishedAt": "2026-12-29 03:27",
@@ -150,16 +160,6 @@ window.DASH.youtube = {
      "title": "트럼프 손에 달린 나스닥 ㄷㄷㄷ #트럼프 #나스닥 #반도체",
      "publishedAt": "2026-12-23 03:21",
      "url": "https://www.youtube.com/watch?v=8_zQ5wL14o8"
-    },
-    {
-     "title": "AI 시대의 생존법 (성신여대 취업특강)",
-     "publishedAt": "2026-12-22 18:22",
-     "url": "https://www.youtube.com/watch?v=ZLVa4q1PEMg"
-    },
-    {
-     "title": "사이버 보안의 코로나 시작 #사이버보안 #사이버공격 #해킹",
-     "publishedAt": "2026-12-22 02:27",
-     "url": "https://www.youtube.com/watch?v=3yGgf4cMaJM"
     }
    ]
   },
