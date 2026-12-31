@@ -81,25 +81,25 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 107.02,
-   "changePct": 0.2,
-   "changeText": "107.02 (+0.20%)"
+   "close": 106.97,
+   "changePct": 0.15,
+   "changeText": "106.97 (+0.15%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1330.62,
-   "changePct": 0.01,
-   "changeText": "1,330.62 (+0.01%)"
+   "close": 1328.8,
+   "changePct": -0.13,
+   "changeText": "1,328.80 (-0.13%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.39,
-   "changePct": -0.21,
-   "changeText": "162.39 (-0.21%)"
+   "close": 162.36,
+   "changePct": -0.23,
+   "changeText": "162.36 (-0.23%)"
   },
   {
    "group": "원자재·기타",
@@ -137,36 +137,36 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 51013.37,
-   "changePct": 6.2,
-   "changeText": "51,013.37 (+6.20%)"
+   "close": 50777.64,
+   "changePct": 5.71,
+   "changeText": "50,777.64 (+5.71%)"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR5 16Gb",
    "kind": "usd",
-   "close": 48.398,
-   "changePct": -1.51,
-   "changeText": "$48.398 (-1.51%)",
-   "note": "현물 평균가 · Dec.30 2026 18:10 대만시간"
+   "close": 47.729,
+   "changePct": -1.38,
+   "changeText": "$47.729 (-1.38%)",
+   "note": "현물 평균가 · Dec.31 2026 11:00 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 16Gb",
    "kind": "usd",
-   "close": 61.75,
-   "changePct": -2.95,
-   "changeText": "$61.750 (-2.95%)",
-   "note": "현물 평균가 · Dec.30 2026 18:10 대만시간"
+   "close": 60.75,
+   "changePct": -1.62,
+   "changeText": "$60.750 (-1.62%)",
+   "note": "현물 평균가 · Dec.31 2026 11:00 대만시간"
   },
   {
    "group": "원자재·기타",
    "name": "D램 DDR4 8Gb",
    "kind": "usd",
-   "close": 37.6,
-   "changePct": -0.79,
-   "changeText": "$37.600 (-0.79%)",
-   "note": "현물 평균가 · Dec.30 2026 18:10 대만시간"
+   "close": 37.4,
+   "changePct": -0.53,
+   "changeText": "$37.400 (-0.53%)",
+   "note": "현물 평균가 · Dec.31 2026 11:00 대만시간"
   }
  ],
  "sectors": [
