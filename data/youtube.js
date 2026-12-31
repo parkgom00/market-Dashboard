@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-31 04:26",
+ "asOf": "2026-12-31 09:59",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "2027년 증시 대전망! 코스피냐 코스닥이냐? AI 시대 반도체 이후 시장을 이끌 새로운 주도주는? ㅣ염승환 이사",
+     "publishedAt": "2026-12-31 08:45",
+     "url": "https://www.youtube.com/watch?v=QP0VAc3RqJ4"
+    },
     {
      "title": "[#찐시황] 사이드카 107번·서킷브레이커 16번! 상상을 초월한 변동성 장세가 끝났다… 2027년 한국 증시는 어디로 갈까? | 이지환 대표",
      "publishedAt": "2026-12-30 20:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "[#긴급시황] 코스피 10000P, 정말 가능할까? 외인은 팔아치우는데 증권사들은 초강세 전망… 2027년 증시 대반전의 조건ㅣ이주현 대표",
      "publishedAt": "2026-12-30 15:15",
      "url": "https://www.youtube.com/watch?v=nUHYN_k1zFc"
-    },
-    {
-     "title": "엔비디아가 드디어 구글에 반격을 시작했다! 2조 개 파라미터 초대형 AI 모델 개발… 삼성전자·SK하이닉스에 뜻밖의 호재?ㅣ이주연 대표",
-     "publishedAt": "2026-12-30 13:00",
-     "url": "https://www.youtube.com/watch?v=dMkFWZeqhnY"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(시황분석) 해킹으로 인해 보안업체만 상승",
+     "publishedAt": "2026-12-31 06:21",
+     "url": "https://www.youtube.com/watch?v=g8R_7xRFeAc"
+    },
     {
      "title": "(아이온큐) S&P 400 지수편입의 의미와 향후 주가의 방향은?",
      "publishedAt": "2026-12-30 15:21",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 쿠바 공습에도 저가 매수는 들어 왔다!!!",
      "publishedAt": "2026-12-29 06:30",
      "url": "https://www.youtube.com/watch?v=cl4deUPpi9c"
-    },
-    {
-     "title": "(반도체,금) 중국수출 규제가 반도체에 미치는 영향은?",
-     "publishedAt": "2026-12-28 09:14",
-     "url": "https://www.youtube.com/watch?v=TdHTenQooWE"
     }
    ]
   },
@@ -105,6 +105,11 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "2026년 마지막 날, 나스닥이 하락한 진짜 이유",
+     "publishedAt": "2026-12-31 08:57",
+     "url": "https://www.youtube.com/watch?v=ccFEytpJ56I"
+    },
+    {
      "title": "다사다난했던 2026년.. 2027년은 상승할까?",
      "publishedAt": "2026-12-30 23:18",
      "url": "https://www.youtube.com/watch?v=JY2ehd-QYfY"
@@ -123,11 +128,6 @@ window.DASH.youtube = {
      "title": "월가에서 AI종목, 2027년 역대급 상승장 올 수 있다는 이유",
      "publishedAt": "2026-12-30 18:00",
      "url": "https://www.youtube.com/watch?v=be_9mFFOy_k"
-    },
-    {
-     "title": "올해 마지막 거래일에 코스피만 떨어진 진짜 이유",
-     "publishedAt": "2026-12-30 16:10",
-     "url": "https://www.youtube.com/watch?v=J8IQ-kGvaC4"
     }
    ]
   },
