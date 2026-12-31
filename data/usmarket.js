@@ -81,25 +81,25 @@ window.DASH.usmarket = {
    "group": "금리·환율",
    "name": "달러 인덱스",
    "kind": "plain",
-   "close": 106.95,
-   "changePct": 0.13,
-   "changeText": "106.95 (+0.13%)"
+   "close": 106.99,
+   "changePct": 0.17,
+   "changeText": "106.99 (+0.17%)"
   },
   {
    "group": "금리·환율",
    "name": "원/달러",
    "kind": "plain",
-   "close": 1328.78,
-   "changePct": -0.13,
-   "changeText": "1,328.78 (-0.13%)"
+   "close": 1329.36,
+   "changePct": -0.09,
+   "changeText": "1,329.36 (-0.09%)"
   },
   {
    "group": "금리·환율",
    "name": "엔/달러",
    "kind": "plain",
-   "close": 162.33,
+   "close": 162.34,
    "changePct": -0.25,
-   "changeText": "162.33 (-0.25%)"
+   "changeText": "162.34 (-0.25%)"
   },
   {
    "group": "원자재·기타",
@@ -137,9 +137,9 @@ window.DASH.usmarket = {
    "group": "원자재·기타",
    "name": "비트코인",
    "kind": "usd",
-   "close": 50999.69,
-   "changePct": 6.18,
-   "changeText": "50,999.69 (+6.18%)"
+   "close": 51030.5,
+   "changePct": 6.24,
+   "changeText": "51,030.50 (+6.24%)"
   },
   {
    "group": "원자재·기타",
