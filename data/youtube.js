@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2027-01-01 02:51",
+ "asOf": "2027-01-01 08:29",
  "channels": [
   {
    "name": "815머니톡",
@@ -41,6 +41,11 @@ window.DASH.youtube = {
    "handle": "@orlandocampus",
    "videos": [
     {
+     "title": "(시황분석) 유가급등으로 10년물 급등이 주가폭락으로....",
+     "publishedAt": "2027-01-01 06:34",
+     "url": "https://www.youtube.com/watch?v=wbHPAujChLM"
+    },
+    {
      "title": "(마이크론,삼전닉스) 반도체 더이상 가망 없나? 아니면 27년 장의 성격이 바뀌나?",
      "publishedAt": "2026-12-31 15:17",
      "url": "https://www.youtube.com/watch?v=iszyp6h49gk"
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시황분석) 계속된 금리인상이 주가를 끌어내린다!!!",
      "publishedAt": "2026-12-30 06:18",
      "url": "https://www.youtube.com/watch?v=6xfUY2HgQnM"
-    },
-    {
-     "title": "(시장전망) 2027년 미국증시는 어떻게 흘러갈까?",
-     "publishedAt": "2026-12-29 19:30",
-     "url": "https://www.youtube.com/watch?v=JQ3BnrvuF6A"
     }
    ]
   },
@@ -137,6 +137,16 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
+     "title": "새해부터 트럼프에 발칵 뒤집힌 증시",
+     "publishedAt": "2027-01-01 03:44",
+     "url": "https://www.youtube.com/watch?v=M8t_0QRqcUI"
+    },
+    {
+     "title": "2027년 새해부터 트럼프에 발칵 뒤집힌 증시",
+     "publishedAt": "2027-01-01 03:16",
+     "url": "https://www.youtube.com/watch?v=gK-MC4sc5M4"
+    },
+    {
      "title": "억만장자 빌애크먼 \"데프콘 1\" 외친 이유 #빌애크먼 #사이버보안 #데프콘",
      "publishedAt": "2026-12-31 03:01",
      "url": "https://www.youtube.com/watch?v=-JPKyltsq3k"
@@ -150,16 +160,6 @@ window.DASH.youtube = {
      "title": "AI 가 뒤지자 들어난 이상한 논문들 ㄷㄷㄷ #인공지능 #MIT #논문",
      "publishedAt": "2026-12-30 15:30",
      "url": "https://www.youtube.com/watch?v=VFrE90uRXxo"
-    },
-    {
-     "title": "하버드·MIT·노벨상까지 AI에 털렸다? #하버드 #MIT #노벨상",
-     "publishedAt": "2026-12-30 15:11",
-     "url": "https://www.youtube.com/watch?v=3DIVe6lwyxo"
-    },
-    {
-     "title": "트럼프 '1단계는 끝 아니다'…나스닥 흔든 두 가지 악재 #트럼프 #공습 #쿠바",
-     "publishedAt": "2026-12-29 03:27",
-     "url": "https://www.youtube.com/watch?v=gibvEArXmK8"
     }
    ]
   },
