@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2027-01-01 00:14",
+ "asOf": "2027-01-01 00:49",
  "kr": {
   "news": [],
   "stockNews": {
@@ -421,6 +421,12 @@ window.DASH.live = {
     "changePct": 29.91
    },
    {
+    "code": "950200",
+    "name": "소마젠",
+    "price": 8740,
+    "changePct": 29.87
+   },
+   {
     "code": "086040",
     "name": "바이오톡스텍",
     "price": 6000,
@@ -430,12 +436,6 @@ window.DASH.live = {
     "code": "123840",
     "name": "뉴온",
     "price": 3565,
-    "changePct": 29.87
-   },
-   {
-    "code": "950200",
-    "name": "소마젠",
-    "price": 8740,
     "changePct": 29.87
    },
    {
