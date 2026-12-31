@@ -1,13 +1,18 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-31 18:19",
+ "asOf": "2027-01-01 02:51",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "[2027 증시전망] 코스피 박스권 전망에도 코스닥을 긍정적으로 보는 이유는? / 삼성전자·SK하이닉스 반등 위해 확인해야 할 신호는? | 오현진 팀장",
+     "publishedAt": "2026-12-31 20:00",
+     "url": "https://www.youtube.com/watch?v=PL2t_vwK0Zg"
+    },
     {
      "title": "낮은 PER만 믿으면 안 됩니다! 삼성전자·SK하이닉스 반등은 언제 나올까?  2027년 매도 타이밍을 판단하는 기준 | 유진투자증권 허재환 상무",
      "publishedAt": "2026-12-31 18:00",
@@ -27,11 +32,6 @@ window.DASH.youtube = {
      "title": "2027년 증시 대전망! 코스피냐 코스닥이냐? AI 시대 반도체 이후 시장을 이끌 새로운 주도주는? ㅣ염승환 이사",
      "publishedAt": "2026-12-31 08:45",
      "url": "https://www.youtube.com/watch?v=QP0VAc3RqJ4"
-    },
-    {
-     "title": "[#찐시황] 사이드카 107번·서킷브레이커 16번! 상상을 초월한 변동성 장세가 끝났다… 2027년 한국 증시는 어디로 갈까? | 이지환 대표",
-     "publishedAt": "2026-12-30 20:00",
-     "url": "https://www.youtube.com/watch?v=mDCQe3gz4KY"
     }
    ]
   },
@@ -73,6 +73,11 @@ window.DASH.youtube = {
    "handle": "@GODofIT_official",
    "videos": [
     {
+     "title": "삼성 파운드리 이제 무서워진다, 반격의 무기 마련됐다!!",
+     "publishedAt": "2026-12-31 19:00",
+     "url": "https://www.youtube.com/watch?v=kfvlZFylIn0"
+    },
+    {
      "title": "[실전 투자 스터디] 역금융장세 기회는 지금??",
      "publishedAt": "2026-12-31 16:20",
      "url": "https://www.youtube.com/watch?v=J19rl6bJtIE"
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[실전 투자 스터디] 1월의 주도주가 27년을 이끈다!",
      "publishedAt": "2026-12-29 18:00",
      "url": "https://www.youtube.com/watch?v=3JRQ_Y4QKm0"
-    },
-    {
-     "title": "[아테네] 반도체로 중국 때리는 미국,나름의 계산이 깔려 있어요!!",
-     "publishedAt": "2026-12-28 19:00",
-     "url": "https://www.youtube.com/watch?v=csqa2A-Svck"
     }
    ]
   },
@@ -105,6 +105,21 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
+     "title": "삼성전자 주가 ‘69만원’ 갈 수 있다는 이유",
+     "publishedAt": "2026-12-31 21:01",
+     "url": "https://www.youtube.com/watch?v=LLb75C0VQis"
+    },
+    {
+     "title": "2027년 정부가 밀어주기 시작한 'AI 수혜주' 3개",
+     "publishedAt": "2026-12-31 18:53",
+     "url": "https://www.youtube.com/watch?v=8hIl2uvFmmc"
+    },
+    {
+     "title": "투자자들 2026년 주식 시장을 절대 잊으면 안되는 이유",
+     "publishedAt": "2026-12-31 18:12",
+     "url": "https://www.youtube.com/watch?v=wa8YJNI_Efo"
+    },
+    {
      "title": "3분 만에 보는 2026 주식시장 총정리",
      "publishedAt": "2026-12-31 15:13",
      "url": "https://www.youtube.com/watch?v=KSBR_3AZ-VA"
@@ -113,21 +128,6 @@ window.DASH.youtube = {
      "title": "월가에서 몰래 담고 있다는 저평가 종목 3개",
      "publishedAt": "2026-12-31 11:52",
      "url": "https://www.youtube.com/watch?v=pygOSMWMnv0"
-    },
-    {
-     "title": "2026년 마지막 날, 나스닥이 하락한 진짜 이유",
-     "publishedAt": "2026-12-31 08:57",
-     "url": "https://www.youtube.com/watch?v=ccFEytpJ56I"
-    },
-    {
-     "title": "다사다난했던 2026년.. 2027년은 상승할까?",
-     "publishedAt": "2026-12-30 23:18",
-     "url": "https://www.youtube.com/watch?v=JY2ehd-QYfY"
-    },
-    {
-     "title": "AI 해킹 소식 나올 때마다 주가 급상승 할 수 있다는 '한국 수혜주 4개",
-     "publishedAt": "2026-12-30 19:30",
-     "url": "https://www.youtube.com/watch?v=8JOjrpwrpng"
     }
    ]
   },
@@ -169,6 +169,11 @@ window.DASH.youtube = {
    "handle": "@sosumonkey",
    "videos": [
     {
+     "title": "1년에 딱 한번 투자하고 놔두면 시장 이긴다? 역발상 고배당 투자법 또 먹힐까",
+     "publishedAt": "2026-12-31 22:29",
+     "url": "https://www.youtube.com/watch?v=g5cqGRALSe4"
+    },
+    {
      "title": "앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들",
      "publishedAt": "2026-12-30 21:35",
      "url": "https://www.youtube.com/watch?v=idp89EgIpJA"
@@ -187,11 +192,6 @@ window.DASH.youtube = {
      "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
      "publishedAt": "2026-12-22 20:46",
      "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M"
-    },
-    {
-     "title": "증시 최대 비관론자조차 강세론 전환, 쏟아지는 역발상 신호들이 연말 랠리 만들까",
-     "publishedAt": "2026-12-21 20:45",
-     "url": "https://www.youtube.com/watch?v=Fmzo43ttsqE"
     }
    ]
   }
