@@ -1,13 +1,28 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2026-12-31 09:59",
+ "asOf": "2026-12-31 18:19",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "낮은 PER만 믿으면 안 됩니다! 삼성전자·SK하이닉스 반등은 언제 나올까?  2027년 매도 타이밍을 판단하는 기준 | 유진투자증권 허재환 상무",
+     "publishedAt": "2026-12-31 18:00",
+     "url": "https://www.youtube.com/watch?v=F7eTz40Itj4"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 진짜 승부는 1월 후반부터? 주가 대 반전을 기대하는 결정적 이유 | 유니스토리자산운용 김장열 센터장",
+     "publishedAt": "2026-12-31 16:30",
+     "url": "https://www.youtube.com/watch?v=UCVZGSEGmtA"
+    },
+    {
+     "title": "조선주 고점 대비 60% 폭락, 너무 과하게 빠졌어요. / 태양광주, 2027년 기회 오나?ㅣ김태성 본부장",
+     "publishedAt": "2026-12-31 13:15",
+     "url": "https://www.youtube.com/watch?v=Iyi1JMvH4pw"
+    },
     {
      "title": "2027년 증시 대전망! 코스피냐 코스닥이냐? AI 시대 반도체 이후 시장을 이끌 새로운 주도주는? ㅣ염승환 이사",
      "publishedAt": "2026-12-31 08:45",
@@ -17,21 +32,6 @@ window.DASH.youtube = {
      "title": "[#찐시황] 사이드카 107번·서킷브레이커 16번! 상상을 초월한 변동성 장세가 끝났다… 2027년 한국 증시는 어디로 갈까? | 이지환 대표",
      "publishedAt": "2026-12-30 20:00",
      "url": "https://www.youtube.com/watch?v=mDCQe3gz4KY"
-    },
-    {
-     "title": "[#긴급시황] 외국인, 코스닥 4거래일 연속 순매수! 2027년 증시 주도권 바뀔까? / 로봇부터 반도체까지, 주도주를 가를 3가지 핵심 키워드  | 이주연 대표",
-     "publishedAt": "2026-12-30 17:45",
-     "url": "https://www.youtube.com/watch?v=dris_qJGBrI"
-    },
-    {
-     "title": "외국인이 돌아와야 코스피가 산다! 삼성전자·SK하이닉스 반등 신호는? / 정책·선거 기대 속 2027년 코스닥 대반격 올까?ㅣ레몬리서치 김민수 대표",
-     "publishedAt": "2026-12-30 16:30",
-     "url": "https://www.youtube.com/watch?v=k3VgPcN_cw4"
-    },
-    {
-     "title": "[#긴급시황] 코스피 10000P, 정말 가능할까? 외인은 팔아치우는데 증권사들은 초강세 전망… 2027년 증시 대반전의 조건ㅣ이주현 대표",
-     "publishedAt": "2026-12-30 15:15",
-     "url": "https://www.youtube.com/watch?v=nUHYN_k1zFc"
     }
    ]
   },
@@ -40,6 +40,11 @@ window.DASH.youtube = {
    "channelId": "UCwSSqi-s0wcH6pJbH3YPZqQ",
    "handle": "@orlandocampus",
    "videos": [
+    {
+     "title": "(마이크론,삼전닉스) 반도체 더이상 가망 없나? 아니면 27년 장의 성격이 바뀌나?",
+     "publishedAt": "2026-12-31 15:17",
+     "url": "https://www.youtube.com/watch?v=iszyp6h49gk"
+    },
     {
      "title": "(시황분석) 해킹으로 인해 보안업체만 상승",
      "publishedAt": "2026-12-31 06:21",
@@ -59,11 +64,6 @@ window.DASH.youtube = {
      "title": "(시장전망) 2027년 미국증시는 어떻게 흘러갈까?",
      "publishedAt": "2026-12-29 19:30",
      "url": "https://www.youtube.com/watch?v=JQ3BnrvuF6A"
-    },
-    {
-     "title": "(시황분석) 쿠바 공습에도 저가 매수는 들어 왔다!!!",
-     "publishedAt": "2026-12-29 06:30",
-     "url": "https://www.youtube.com/watch?v=cl4deUPpi9c"
     }
    ]
   },
@@ -72,6 +72,11 @@ window.DASH.youtube = {
    "channelId": "UCQW05vzztAlwV54WL3pjGBQ",
    "handle": "@GODofIT_official",
    "videos": [
+    {
+     "title": "[실전 투자 스터디] 역금융장세 기회는 지금??",
+     "publishedAt": "2026-12-31 16:20",
+     "url": "https://www.youtube.com/watch?v=J19rl6bJtIE"
+    },
     {
      "title": "[아테네] 코스피에서 역대급 반도체 매도한 외국인, 이 때 돌아온다?",
      "publishedAt": "2026-12-30 19:00",
@@ -91,11 +96,6 @@ window.DASH.youtube = {
      "title": "[아테네] 반도체로 중국 때리는 미국,나름의 계산이 깔려 있어요!!",
      "publishedAt": "2026-12-28 19:00",
      "url": "https://www.youtube.com/watch?v=csqa2A-Svck"
-    },
-    {
-     "title": "28년 공급과잉론, 메모리에 이어 CoWoS까지? AI 주가 흐름은?",
-     "publishedAt": "2026-12-24 19:00",
-     "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
     }
    ]
   },
@@ -104,6 +104,16 @@ window.DASH.youtube = {
    "channelId": "UC7usMJDHmtbs_oegmzQKKMA",
    "handle": "@경제사냥꾼",
    "videos": [
+    {
+     "title": "3분 만에 보는 2026 주식시장 총정리",
+     "publishedAt": "2026-12-31 15:13",
+     "url": "https://www.youtube.com/watch?v=KSBR_3AZ-VA"
+    },
+    {
+     "title": "월가에서 몰래 담고 있다는 저평가 종목 3개",
+     "publishedAt": "2026-12-31 11:52",
+     "url": "https://www.youtube.com/watch?v=pygOSMWMnv0"
+    },
     {
      "title": "2026년 마지막 날, 나스닥이 하락한 진짜 이유",
      "publishedAt": "2026-12-31 08:57",
@@ -118,16 +128,6 @@ window.DASH.youtube = {
      "title": "AI 해킹 소식 나올 때마다 주가 급상승 할 수 있다는 '한국 수혜주 4개",
      "publishedAt": "2026-12-30 19:30",
      "url": "https://www.youtube.com/watch?v=8JOjrpwrpng"
-    },
-    {
-     "title": "1월 4일 이후, 벌어질 '주가 흐름' 전부 분석해왔습니다",
-     "publishedAt": "2026-12-30 19:03",
-     "url": "https://www.youtube.com/watch?v=3nUPcXzF1Zc"
-    },
-    {
-     "title": "월가에서 AI종목, 2027년 역대급 상승장 올 수 있다는 이유",
-     "publishedAt": "2026-12-30 18:00",
-     "url": "https://www.youtube.com/watch?v=be_9mFFOy_k"
     }
    ]
   },
