@@ -1,13 +1,23 @@
 // 자동 생성 파일 (scanner/collect_youtube.py). 직접 고치지 마세요. 채널은 scanner/youtube_channels.json 에서 바꿉니다.
 window.DASH = window.DASH || {};
 window.DASH.youtube = {
- "asOf": "2027-01-01 08:29",
+ "asOf": "2027-01-01 15:42",
  "channels": [
   {
    "name": "815머니톡",
    "channelId": "UCCG6BEYjfQMGzypJw2EJCDQ",
    "handle": "@815moneytalk",
    "videos": [
+    {
+     "title": "2027년에도 반도체 하락장 이어질까? 삼성전자·SK하이닉스 반등 전망과 외국인 수급으로 본 1월 유망 섹터  | 키움증권 한지영 연구위원",
+     "publishedAt": "2027-01-01 14:42",
+     "url": "https://www.youtube.com/watch?v=u1CBkdB-BTs"
+    },
+    {
+     "title": "서버용 D램 현물 최저가, 8주 만에 하락 멈췄다! 삼성전자·SK하이닉스 바닥 신호일까? / JP모건 헬스케어, AI 신약의 진짜 수혜주는? | 이주연 대표",
+     "publishedAt": "2027-01-01 09:42",
+     "url": "https://www.youtube.com/watch?v=mHhT8EB8RFM"
+    },
     {
      "title": "[2027 증시전망] 코스피 박스권 전망에도 코스닥을 긍정적으로 보는 이유는? / 삼성전자·SK하이닉스 반등 위해 확인해야 할 신호는? | 오현진 팀장",
      "publishedAt": "2026-12-31 20:00",
@@ -22,16 +32,6 @@ window.DASH.youtube = {
      "title": "삼성전자·SK하이닉스, 진짜 승부는 1월 후반부터? 주가 대 반전을 기대하는 결정적 이유 | 유니스토리자산운용 김장열 센터장",
      "publishedAt": "2026-12-31 16:30",
      "url": "https://www.youtube.com/watch?v=UCVZGSEGmtA"
-    },
-    {
-     "title": "조선주 고점 대비 60% 폭락, 너무 과하게 빠졌어요. / 태양광주, 2027년 기회 오나?ㅣ김태성 본부장",
-     "publishedAt": "2026-12-31 13:15",
-     "url": "https://www.youtube.com/watch?v=Iyi1JMvH4pw"
-    },
-    {
-     "title": "2027년 증시 대전망! 코스피냐 코스닥이냐? AI 시대 반도체 이후 시장을 이끌 새로운 주도주는? ㅣ염승환 이사",
-     "publishedAt": "2026-12-31 08:45",
-     "url": "https://www.youtube.com/watch?v=QP0VAc3RqJ4"
     }
    ]
   },
@@ -78,11 +78,6 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=kfvlZFylIn0"
     },
     {
-     "title": "[실전 투자 스터디] 역금융장세 기회는 지금??",
-     "publishedAt": "2026-12-31 16:20",
-     "url": "https://www.youtube.com/watch?v=J19rl6bJtIE"
-    },
-    {
      "title": "[아테네] 코스피에서 역대급 반도체 매도한 외국인, 이 때 돌아온다?",
      "publishedAt": "2026-12-30 19:00",
      "url": "https://www.youtube.com/watch?v=3hzHLl6Eh6g"
@@ -93,9 +88,14 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=DrwwJHtVNwI"
     },
     {
-     "title": "[실전 투자 스터디] 1월의 주도주가 27년을 이끈다!",
-     "publishedAt": "2026-12-29 18:00",
-     "url": "https://www.youtube.com/watch?v=3JRQ_Y4QKm0"
+     "title": "[아테네] 반도체로 중국 때리는 미국,나름의 계산이 깔려 있어요!!",
+     "publishedAt": "2026-12-29",
+     "url": "https://www.youtube.com/watch?v=csqa2A-Svck"
+    },
+    {
+     "title": "28년 공급과잉론, 메모리에 이어 CoWoS까지? AI 주가 흐름은?",
+     "publishedAt": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=0grys3jpPDA"
     }
    ]
   },
@@ -105,14 +105,9 @@ window.DASH.youtube = {
    "handle": "@경제사냥꾼",
    "videos": [
     {
-     "title": "삼성전자 주가 ‘69만원’ 갈 수 있다는 이유",
-     "publishedAt": "2026-12-31 21:01",
-     "url": "https://www.youtube.com/watch?v=LLb75C0VQis"
-    },
-    {
-     "title": "2027년 정부가 밀어주기 시작한 'AI 수혜주' 3개",
-     "publishedAt": "2026-12-31 18:53",
-     "url": "https://www.youtube.com/watch?v=8hIl2uvFmmc"
+     "title": "투자자들이 꼭 알아야 하는 다음주 투자 포인트(2027년 1월 4일~8일)",
+     "publishedAt": "2027-01-01 12:42",
+     "url": "https://www.youtube.com/watch?v=zmjugWtT_RM"
     },
     {
      "title": "투자자들 2026년 주식 시장을 절대 잊으면 안되는 이유",
@@ -120,14 +115,19 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=wa8YJNI_Efo"
     },
     {
-     "title": "3분 만에 보는 2026 주식시장 총정리",
-     "publishedAt": "2026-12-31 15:13",
-     "url": "https://www.youtube.com/watch?v=KSBR_3AZ-VA"
+     "title": "1월 4일 이후, 벌어질 '주가 흐름' 전부 분석해왔습니다",
+     "publishedAt": "2026-12-31",
+     "url": "https://www.youtube.com/watch?v=3nUPcXzF1Zc"
     },
     {
-     "title": "월가에서 몰래 담고 있다는 저평가 종목 3개",
-     "publishedAt": "2026-12-31 11:52",
-     "url": "https://www.youtube.com/watch?v=pygOSMWMnv0"
+     "title": "월가가 콕 찝은 2027년 새로운 주도주들(+한국미국)",
+     "publishedAt": "2026-12-30",
+     "url": "https://www.youtube.com/watch?v=7aD6k4Y7miQ"
+    },
+    {
+     "title": "1월 1일 시작되는 미중 반도체 전쟁, 삼전·닉스 기회는 '이날' 옵니다",
+     "publishedAt": "2026-12-29",
+     "url": "https://www.youtube.com/watch?v=oJhLphGccjw"
     }
    ]
   },
@@ -137,19 +137,9 @@ window.DASH.youtube = {
    "handle": "@김단테",
    "videos": [
     {
-     "title": "새해부터 트럼프에 발칵 뒤집힌 증시",
-     "publishedAt": "2027-01-01 03:44",
-     "url": "https://www.youtube.com/watch?v=M8t_0QRqcUI"
-    },
-    {
      "title": "2027년 새해부터 트럼프에 발칵 뒤집힌 증시",
      "publishedAt": "2027-01-01 03:16",
      "url": "https://www.youtube.com/watch?v=gK-MC4sc5M4"
-    },
-    {
-     "title": "억만장자 빌애크먼 \"데프콘 1\" 외친 이유 #빌애크먼 #사이버보안 #데프콘",
-     "publishedAt": "2026-12-31 03:01",
-     "url": "https://www.youtube.com/watch?v=-JPKyltsq3k"
     },
     {
      "title": "빌애크먼 지금 당장 '데프콘 1'의 대위기!?",
@@ -157,9 +147,19 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=v2aphWBP7WU"
     },
     {
-     "title": "AI 가 뒤지자 들어난 이상한 논문들 ㄷㄷㄷ #인공지능 #MIT #논문",
-     "publishedAt": "2026-12-30 15:30",
-     "url": "https://www.youtube.com/watch?v=VFrE90uRXxo"
+     "title": "하버드·MIT·노벨상까지 AI에 털렸다? #하버드 #MIT #노벨상",
+     "publishedAt": "2026-12-30",
+     "url": "https://www.youtube.com/watch?v=3DIVe6lwyxo"
+    },
+    {
+     "title": "트럼프 '1단계는 끝 아니다'…나스닥 흔든 두 가지 악재 #트럼프 #공습 #쿠바",
+     "publishedAt": "2026-12-29",
+     "url": "https://www.youtube.com/watch?v=gibvEArXmK8"
+    },
+    {
+     "title": "트럼프 쿠바 전격 공습! 전쟁으로 확대되나? #트럼프 #쿠바 #공습",
+     "publishedAt": "2026-12-29",
+     "url": "https://www.youtube.com/watch?v=0miVPr9cwQs"
     }
    ]
   },
@@ -189,9 +189,9 @@ window.DASH.youtube = {
      "url": "https://www.youtube.com/watch?v=H3Zj1NG8mho"
     },
     {
-     "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
-     "publishedAt": "2026-12-22 20:46",
-     "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M"
+     "title": "27년 주목할 주식들의 공통점(보고서)/CES 중요한 변화, 주목할 주식들/AI바이오 때문에 원숭이 주식이 뜬다?/올해 시장을 크게 이긴 다우의 개 주식들",
+     "publishedAt": "2026-12-28",
+     "url": "https://www.youtube.com/watch?v=7JdJ-NyUZ2Q"
     }
    ]
   }
