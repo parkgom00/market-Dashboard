@@ -1,7 +1,7 @@
 // 자동 생성 파일 (scanner/build_live.py). 직접 고치지 마세요.
 window.DASH = window.DASH || {};
 window.DASH.live = {
- "asOf": "2027-01-01 14:25",
+ "asOf": "2027-01-01 22:36",
  "kr": {
   "news": [],
   "stockNews": {
@@ -12,16 +12,16 @@ window.DASH.live = {
     "url": "https://n.news.naver.com/mnews/article/092/0002451565"
    },
    "005930": {
-    "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
-    "src": "동아일보",
-    "time": "14:17",
-    "url": "https://n.news.naver.com/mnews/article/020/0003773990"
+    "title": "“연봉도 워라밸도 아니었다”…직장인들이 3년째 꼽은 최고의 복지는...",
+    "src": "서울경제",
+    "time": "21:46",
+    "url": "https://n.news.naver.com/mnews/article/011/0004698745"
    },
    "000660": {
-    "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
-    "src": "동아일보",
-    "time": "14:17",
-    "url": "https://n.news.naver.com/mnews/article/020/0003773990"
+    "title": "“연봉도 워라밸도 아니었다”…직장인들이 3년째 꼽은 최고의 복지는...",
+    "src": "서울경제",
+    "time": "21:46",
+    "url": "https://n.news.naver.com/mnews/article/011/0004698745"
    },
    "069500": {
     "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
@@ -29,17 +29,29 @@ window.DASH.live = {
     "time": "06:52",
     "url": "https://n.news.naver.com/mnews/article/009/0005785644"
    },
+   "229200": {
+    "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의...",
+    "src": "한국경제",
+    "time": "17:01",
+    "url": "https://n.news.naver.com/mnews/article/015/0005372210"
+   },
+   "233740": {
+    "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의...",
+    "src": "한국경제",
+    "time": "17:01",
+    "url": "https://n.news.naver.com/mnews/article/015/0005372210"
+   },
    "053800": {
-    "title": "해킹에 탈탈 털린 韓, 1200억 정부 실탄에 'K-보안' 살아날까",
-    "src": "블로터",
-    "time": "10:05",
-    "url": "https://n.news.naver.com/mnews/article/293/0000095710"
+    "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의...",
+    "src": "한국경제",
+    "time": "17:01",
+    "url": "https://n.news.naver.com/mnews/article/015/0005372210"
    },
    "009150": {
-    "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었...",
-    "src": "조선일보",
-    "time": "13:29",
-    "url": "https://n.news.naver.com/mnews/article/023/0004018750"
+    "title": "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니...",
+    "src": "헤럴드경제",
+    "time": "19:40",
+    "url": "https://n.news.naver.com/mnews/article/016/0002744271"
    },
    "360750": {
     "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
@@ -65,6 +77,12 @@ window.DASH.live = {
     "time": "09:45",
     "url": "https://n.news.naver.com/mnews/article/293/0000095709"
    },
+   "178320": {
+    "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의...",
+    "src": "한국경제",
+    "time": "17:01",
+    "url": "https://n.news.naver.com/mnews/article/015/0005372210"
+   },
    "379810": {
     "title": "AI에 500조 찍고 출렁인 ETF 시장… 본부장 6인이 바라본 새해는",
     "src": "머니투데이",
@@ -73,6 +91,30 @@ window.DASH.live = {
    }
   },
   "feature": [
+   {
+    "title": "[특징주] 에이피알, 장중 3.95% 상승하며 30만원선 상회",
+    "src": "재경일보",
+    "ts": "2027-01-01 14:32",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fcmVmUzFWWGF6T0dOUjhFVDNmdG9Ma1JkTzhYTmZnUG95MUxXVHUzM2hacTlhNnQ2eFRIRTZOX3RhSzR6UkFPUGxEaw?oc=5"
+   },
+   {
+    "title": "[특징주] 대한항공 장중 약보합세 2만9700원 기록",
+    "src": "재경일보",
+    "ts": "2027-01-01 14:26",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xdWFDMURwd1pSSHVJeHJoV3pqM2xiYl9MMkdlSmhiMWtWRGcyOTJtdnJLVmRTckRSRFBWY3NOcXpRMXE4RTBkLWh6UQ?oc=5"
+   },
+   {
+    "title": "[특징주] 한화에어로스페이스, 장중 3%대 하락세… 75만원선",
+    "src": "재경일보",
+    "ts": "2027-01-01 14:20",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFd3U1TUJ5NUdtSGJFZFZoczROVjVnaTBJVHduSEF1NXMxTzdCU0lZV19mb1p3NkFqRF94NGRIeEZycE94VEl4TF9KYw?oc=5"
+   },
+   {
+    "title": "[특징주] 두산, 장중 68만 원대 하락세 기록",
+    "src": "재경일보",
+    "ts": "2027-01-01 14:14",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44S0laY0ctUmV5VExRUmx5WWVCckNNSmxQUTZYVDBiM3Y4eU8xYzMzMmFka1ZWNEtXSXNzZDFaYzFiVS1rV3VLVU0wYw?oc=5"
+   },
    {
     "title": "[특징주] POSCO홀딩스, 29만 원대 회복하며 3.19% 상승",
     "src": "재경일보",
@@ -102,6 +144,12 @@ window.DASH.live = {
     "src": "재경일보",
     "ts": "2027-01-01 11:49",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xenYwRWlYUmptejBpWGdENkY2Y3ZQYnpXdnNCUWItMGlTWFBKRXhzQ1RvcU1sZEtRZllMVjFDMXRwbjRFQVNWcUdhRQ?oc=5"
+   },
+   {
+    "title": "[특징주] LG전자 장중 약세 16만9000원선 거래",
+    "src": "재경일보",
+    "ts": "2027-01-01 11:19",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tQ2FjYmZQYkhNNno4S2FYRU1pZlJlNVFhRDFyRVlfVC1OMkZHMTB0eWFDanVPQVVxYlNOZjNpRkdfUW1qVXVaUWU1NA?oc=5"
    },
    {
     "title": "[특징주] 현대모비스 장중 소폭 상승하며 46만4000원대 거래",
@@ -188,6 +236,12 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pMWZKQ1dscHFtSU81MmczWkQzRWx6UHZQTlJ6cDRQSzBUNlRCNXNlX3RsSkg3X0RVMTFrSkp3akE3X1RPSmJzeFhpbw?oc=5"
    },
    {
+    "title": "[특징주] 금호건설, 코스피서 6%대 상승세",
+    "src": "재경일보",
+    "ts": "2027-01-01 10:28",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00blc1eUFycldoYzJfckoxUWhDNjNxbmVSWkswR09NWVQxWDBPRFpwazdiblFrcFF6dHY3MG1BSVhEU3RTLTFRWHNYRQ?oc=5"
+   },
+   {
     "title": "[특징주] 삼성E&A, 장중 4%대 약세 나타내며 6만8200원 기록",
     "src": "재경일보",
     "ts": "2027-01-01 10:28",
@@ -210,6 +264,12 @@ window.DASH.live = {
     "src": "재경일보",
     "ts": "2027-01-01 10:28",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55RmtmM0hVcS1NZDhXUW1lRmF3UHVNbWZ5aWgyS2wtYzFramo3R0ZfN3cwbThmSmZUTmNJWmZodUNkc2NtT0lkYV9tWQ?oc=5"
+   },
+   {
+    "title": "[특징주] 키움증권, 장중 6%대 약세 흐름 나타내",
+    "src": "재경일보",
+    "ts": "2027-01-01 10:28",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92Rm1zWHMxSy1jOWJNWHV5aFNrN0JBdW1uZUQ0ZWNSeE5tZFZ2UXRxZ2V0THgwQ25fRFVVVkJpNWExeDJ3V191ZXd3UQ?oc=5"
    },
    {
     "title": "[특징주] 지씨지놈, 뚜렷한 공시 없이 장중 10%대 급등세",
@@ -270,53 +330,59 @@ window.DASH.live = {
     "src": "재경일보",
     "ts": "2027-01-01 10:20",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50LUQxcVVCdjdUcTNoSDdOend5S2NtWE1PaktOUUZZWXJYdVQ1blIyODdMdzVDRjY2bTVONjZRS214TGFkUk80QjYwdw?oc=5"
-   },
-   {
-    "title": "[오늘장특징주]M7, 데이터도그, 앤스로픽 外",
-    "src": "이데일리",
-    "ts": "2027-01-01 07:47",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMXBpeTA3NUZPbmMtdkdtTWIzQWg1YWVBT2hqcXNZTWtwa1RhaG9kR296cWMxYUxNekRjSmlVUU5FemVXdnZmeVdoRURDdnhnX1RpbTl4UXRZNV9NcWo2LV9xZkxSNVJ3N0toSU9hUk00MHFCTFlHMUxBVWZva1VOcA?oc=5"
-   },
-   {
-    "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13% 급락",
-    "src": "미디어펜",
-    "ts": "2027-01-01 07:28",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfSzJNdGNTWmYwS2N6WC1xOHJSdHhOQnJfSHM4TFZBa19pSGEyQVVNRGVjQlhqNkZBNVQzaW1UOVV4RWlRYnJ5Uk1IMWw3eVRjTnZUM9IBWEFVX3lxTE1MYnd0eXdISEFzdm8wZVFTbDVNQWxtWXdtdll6MkJXVnc4MmhXbk5OVnB5Y2FxRHRLVG83TDZGZTJ0TlQ0cTI3RllpV1NsMUVVa3VWaFFRdzI?oc=5"
-   },
-   {
-    "title": "[美증시 특징주] 나스닥 대형주중 스페이스X·테슬라만 강세…앤트로픽 갈등 완화",
-    "src": "미디어펜",
-    "ts": "2027-01-01 06:22",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OQndJVlZMRWRGVUxuQlV0VERBYmtSNV9sTnd2b0R3ZkNGQ1pPUTh1RmRFMjUzc0haNW1DaXpnX2VTV09DbVhfdFVxYWM3cEd0WTJKVtIBWEFVX3lxTE8yNFQ2Z004MUJ2alRsYVlSb0lXNm80QU5ncEVVeXBsa0o0YkhRN05jSmp3eURFYUN3aThtaTdORXFqdnFkNTU1ajROekdxZ1lfRThwOXpCTEc?oc=5"
-   },
-   {
-    "title": "[美증시 특징주] 앤트로픽 급락…해킹·AI개발 속도 둔화론·경쟁 격화 우려",
-    "src": "미디어펜",
-    "ts": "2027-01-01 06:16",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16Yld2ZFVuNWlNb1R4aThRbW1IeDFDUHRuMXE4MVpxaXAtWjV0RGZpZXZIZV9pb2t1MkxkeUZxLWt5d0dNanVvZktkMHZFWHl1bFRBbNIBWEFVX3lxTE5Mc09WNmd6RTFublhEZDdab2FZUklvZXNiWnBuakFNX1d4OHJ6dGtXY19BcEZ3cHFrdzlobDJOQTdKUFl5bldWWE96NW1CajBjSEFUVFAycFA?oc=5"
-   },
-   {
-    "title": "[美증시 특징주] 광산주 프리포트 맥모란 13% 폭등…트럼프, 구리에 고율 관세",
-    "src": "미디어펜",
-    "ts": "2027-01-01 05:31",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fbU9tUVhWX29ydy1hT3c3TC1ZSXZkTnk3SjM5WE9WNkdlSG9TWVVWa0FqTkpQdWJfc2NoWjNWYjdaVm9kdWFRWDZrUzhpOG5RN21nWtIBWEFVX3lxTE9HNHlGVlRpV04yX25QdVRPTFh2VkZ6d0hrNWlhVF9ZZ3ZOUlpXalhQaGxaajhCaFI1aVl1SG40ODFOb1Qxa3RodXVlM2dEOEllM0NtZ1J6RGo?oc=5"
-   },
-   {
-    "title": "[美증시 특징주] 데이터센터 테마, 쌓인 악재에 또 '휘청'…코어위브 급락",
-    "src": "미디어펜",
-    "ts": "2027-01-01 05:12",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsVlNXSVNleHprSm9semVEVHZkampPbWNCYno2NUpvNTkxLWl1OWthWVRxUmZxMjlkSGxyQnBQaGhWYTJMeG42X2hhUzI0MHBrSkdfStIBWEFVX3lxTE94LVdUc2VGZ01hX0UyajN1UnNDLThxUHdadi1XRGJHRE4xS1ZiWURsdmFnY3J1NzZMY0VjdGtENGQyRlFGcUE4c1RKMUlyb0pqSXk3VTk4QTM?oc=5"
-   },
-   {
-    "title": "[오후장특징주]프리포트맥모란, 앤스로픽, 카니발",
-    "src": "이데일리",
-    "ts": "2027-01-01 05:11",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWoxVlY0RXB3c1JMY1UzNmMwdXdDZ200UFpqTVBWbndtUGsydkhQSTNVQkdhcllmZ2N5VHY3OGJmeS10YmVPMGpCaEdaVVVjV0huOEJhY3h5YnZjQ2JRSkZMTnMyMlBLdURGRmtLTkFQTzBQb2FfbnJuemlfdEZFSw?oc=5"
    }
   ],
   "market": [
    {
-    "title": "절망이 된 코스피, 조선일보 “정부여당 믿었다가 직격탄” 한겨레 “금융당국 돌아봐야”",
+    "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까",
+    "src": "강릉뉴스",
+    "ts": "2027-01-01 21:58",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieUpZNVlWZW5CT0dhVmFqUkpSS25tUnVrNUF5Q1MwNV8wcmNGbTBnTV9USDh6N2FhOFE5eFVvWnF4WERpUG1QckFmcW9DNG5MZVpiNm05TjQ1ZGw3c1ZJVmFGcnBMel9SZDRUSDZCYw?oc=5"
+   },
+   {
+    "title": "코스피 봄날 오나.. 부활 가를 3대 변수 > 뉴스",
+    "src": "지데일리",
+    "ts": "2027-01-01 21:04",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUFF1RlJBMDluSVFRNTdqX09kS2VwNjJoMjZJWk9vOEFZR05ITGZEZ0NvcS1hY0tNUDZ1QXZGU2pxVmZHNlZtTXFDbW1YNDVwYUVPdUp6V2FMdURLY1ZSaGdOdjRhV2lENTA3Zw?oc=5"
+   },
+   {
+    "title": "'검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합)",
+    "src": "매일경제 마켓",
+    "ts": "2027-01-01 19:41",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKd2tTWGdIcmFDckowZk96ZXFTVVJyUzh5UFEzMDRMUG9NUGFoNXRQVU5vTkRnU2ViNWdkZUVmWFNWVXQ3QlJyZ2dzR2ZCNG9MMHc?oc=5"
+   },
+   {
+    "title": "美 국채금리 급등, 27년만 최고치… 새해 코스피 ‘긴장’",
+    "src": "세계일보",
+    "ts": "2027-01-01 19:30",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wVEdEVXlhcVY5YmpudXcwQzdNSjNaMk5NYktXN3g5UEpIblphMzFxVVhFWTh2TUI2TnlYNHFZVm9sa3pTYUFkM0M0WDJIazZGeWo4WkpDNGvSAVdBVV95cUxPT3VMMXhPLTRqNks4R0VCS2ZsbHhkRkZSY3Y5NFg0eFF4WkFybjQ4SlRsdlJEb0E5ejJ1TEtIZnFxcE83OFphR3d0Qk9ZRXpCUmNwY0U2TEk?oc=5"
+   },
+   {
+    "title": "뉴욕증시, 나흘 연속 하락 마감",
+    "src": "세계일보",
+    "ts": "2027-01-01 16:44",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLeUVha3cxRU9ZYTBTUml4ZVJYWENQMjJCczRZNzVjdTJXSXhxS2t2ck9KLWt5Y0dJeDFrd0xhbi1la2JuRlpncUV1cUx2djVHTGVEZkRKNGfSAVdBVV95cUxPZ3NDWU1OYjd2NkdXQm5IZENSV2RCOHltajJRMUJQVFBBeEwwSEhWWmxwMlZLM0lOSnU0NzJhNjhEQUNneGhaejh2QTNzTzJWaHFPQ2J2RVE?oc=5"
+   },
+   {
+    "title": "이란 공격 검토 보도에 유가 7% 급등…뉴욕증시 나흘째 하락 마감",
+    "src": "콕스뉴스",
+    "ts": "2027-01-01 16:21",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfY2dZS0tFQi1sUUc0Sm1RcFZBRVFrM3Q1alNPbFlfZm9FdmNoQ0lZdFBqRHBCT2FmRzBxYzhSalZ4Qmp3bzFJVFVaQmNWUXJmQWxoVG8yd0xzcl9UR3hPZVNjR2Y0S3djdUE?oc=5"
+   },
+   {
+    "title": "중화권 증시 연간 10% 하락, 한해 마무리…日 휴장[Aisa마감]",
+    "src": "머니투데이",
+    "ts": "2027-01-01 15:04",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LRUczR0MxUndWaHdqNmRxQ1FiX0E3TUVuTXdHUzVNbDBFcFNLdTNaNE1LalNVb2ZQckM2alJwdU56Q1NLSGNiUDdGSER1bnBkNG5BZU1NZjdFQVZjR2RDSHpHSGdKOUlp0gFuQVVfeXFMUENPeDR3dXhQQXFNTTBHdlBERlktMEpBSzZ2RnkyajI0ZTktWkpLOXl5RGhPbmhHaDQ3S0VDYW1aaFRrUHQ1WUxZUWhoS0pVSDdRTHlUTUNndFFlWTNPZ0pLZFk2elBTOVl0Q05NbUE?oc=5"
+   },
+   {
+    "title": "그루포멕시코 현지 증시서 3%대 오름세 마감",
+    "src": "재경일보",
+    "ts": "2027-01-01 13:25",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QaG1YT1prTll2Tm5UOVZsRUQ1MU9ZWUR2TXQ3Nk5xWU1tVXdJZE9hR0lXa3hnamRVaG84M2x0VzlSSDR6TmdpX2d2SQ?oc=5"
+   },
+   {
+    "title": "4000피까지 떨어졌던 코스피… 조선일보·한겨레, 정부 비판",
     "src": "미디어오늘",
     "ts": "2027-01-01 13:10",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HLU1fcWktaUFjUV9CSnI4ZXZQNGhCZy1iOHRVakRfcllWRV9yeDloMkkxUjBTeVh1djNUR3BGNHZ1VkhWUEU1VkNNYXJoVHg4LVp3OGUtMm9lNlhaczB2UUdXR1dScTZ5OEdCX2c5M1U?oc=5"
@@ -328,10 +394,10 @@ window.DASH.live = {
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xWTRVWHN0MlplbUgtZVF1M0FnNFphQllFV0JxYmhtRlkzdTIzakJiREVYeWJNNGtXMld0YThFZEpQcEdyUUdyZnJDeUx0UnJIMS1fY0RveW94QlZyMzBqMGVHNjAyNk1wRnpV0gFvQVVfeXFMTXZ6TjhoaXNfUnhLV1RJa3B6eC1XWlFRNjF1RWNqRl8yWkZFNUdTVExtVzlqdzFUVExkVVFqcnVhMW9yZHdqUVQ3d2J2MnU5T3JGWXNyOVhyeGd1aFlOamRyQ21Ed3ZGSlppSjJ1SGpF?oc=5"
    },
    {
-    "title": "코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위",
-    "src": "이뉴스코리아",
-    "ts": "2027-01-01 12:51",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13QjRKS2Z0UUpiZGExbGJhZ0pUQ1NzVy0xaEpfRGRmR3JvSHpvNlVwR2wxdEtUdGRkOHFsbjJHYWJVRzRSZ0hsTjBoOUMxbjg?oc=5"
+    "title": "대만 증시 2026년 마감, 여섯 가지 기록 경신…외국인 매도 역대 최대, 시가총액 127조 대만달러 돌파",
+    "src": "VOCO News",
+    "ts": "2027-01-01 12:46",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VWkRsb2xkNDBDaXVkRTQwSkVjblZaWHpEVy1nSmZrUHVZLVBFNjN0MlE0aU5tT3k1ZGVRUmNOLVluSUh0Q1NTMHpKSFM5S3cxaGRqLTliZDNreUFueEtTNXN3eDhZT21kUktodVRtWXpOMHRidExLcWFyQQ?oc=5"
    },
    {
     "title": "뉴욕증시 나흘째 하락…브렌트유 7% 뛰고 금리도 급등",
@@ -356,57 +422,9 @@ window.DASH.live = {
     "src": "Vietnam.vn",
     "ts": "2027-01-01 10:39",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYanJSUUwySjBEUzI2aUhMek9WS2Fpc2IxNTM5UjRMVDcxbmlEUVlPMkY1MFNhcHVvX0d6alVsaHZkbmE3Y0MwXzBDY19XVHhzSTlJeVRtQ2ljbU1oVW55ZjZ6XzZIZEo1bzY3bkxFbmRjei1DeGsxbjJn?oc=5"
-   },
-   {
-    "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감",
-    "src": "전자신문",
-    "ts": "2027-01-01 10:29",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rSEU4YjlhZkNmQkNCQUZldUs5UDVEYWhnUlFiMlpXX202T1VMQjhYTXZuYVBkVGRvWUpROWxkbnNCbVJtaklEVV96Nms2QQ?oc=5"
-   },
-   {
-    "title": "뉴욕｜뉴욕증시 4일째 하락 마감…S&P 연간 6.1% 그쳐",
-    "src": "OBC 뉴스",
-    "ts": "2027-01-01 09:53",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RZmRHMzZIdnJyNU1zbmkzb3o3OVBLMUdIQjNMTGlEWUw1X3ltb2gtNUlnQ0VwZ0lDUzNvYWNSSWt3NGp3NDhnZUkzNl9LWWJBVlVwNXNxeE5NMS1yVFlLem1la2tVNVVKa2c?oc=5"
-   },
-   {
-    "title": "1월 1일 모닝브리프｜뉴욕증시 하락·유가 급등과 새해 전망",
-    "src": "미디어원",
-    "ts": "2027-01-01 09:51",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QRWhFbThoWEl5VnNjbnFzNE9oaXR1MGpNSmozYmF5YVVTVXl4T0tNLV9SLXFPRm5MUWZjbmhCdWlQTERqRTVKUnoxVGdNNXVZaEhKbmZHLV9ENEZRODZBNDBIbkNxdFN1Q19KdGxrci0?oc=5"
-   },
-   {
-    "title": "[캐나다 증시] 콘스텔레이션 소프트웨어, 1.28% 하락 마감",
-    "src": "재경일보",
-    "ts": "2027-01-01 09:46",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVb3J3Znk3UU5zdEZPRnlUbWZJaGhuYlNmeGNYYXBULUxDZ1M2ajMtLWNXa3BfS3ZaMlA4VUVzRUNWQ04tRk5pa2hKQQ?oc=5"
-   },
-   {
-    "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
-    "src": "부산일보",
-    "ts": "2027-01-01 09:36",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5"
-   },
-   {
-    "title": "[뉴욕증시] 다우지수 4거래일째 약세…유가·금리 급등 탓",
-    "src": "자본시장뉴스",
-    "ts": "2027-01-01 09:22",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDV3RES0hRakc1YW9hWkxwY2FUNlpXMm41UGNreHNlVUpBODBSSHVLeHVneUFrZS1abzVSU3JQUTZPUUZ1MlFmdzA2aXhJWTZLZkFlSHJVMDdlUlEwLUhIS1Y0MmFNNno1?oc=5"
-   },
-   {
-    "title": "뉴욕증시 3대 지수 주가 4일 연속 하락 마감",
-    "src": "재경일보",
-    "ts": "2027-01-01 09:00",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtbkVPOW1ZRXdfZEV4cWIwQzNET0p1NnA2bEE5WS1hckgzZFZCSEVCRWtJb2VRZlUyY0tEWmQ1c3dhRTF0dDQzbkJ5SQ?oc=5"
-   },
-   {
-    "title": "뉴욕증시,이란 공습 우려에 유가 급등…나흘째 하락",
-    "src": "스페셜경제",
-    "ts": "2027-01-01 08:54",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DTDZWbW5xYVNWTWtnU2JEbkJOMG5TZ3JYMFpLSzlMNC1EaFBIWnhVMUdzY044YndkV3FYcUFsb3RPVXBYMW5OQVdTRGp2Y2xuRUNjUkhtXzVsallUQUlPUVZpMUZOZ3l1dWJNSA?oc=5"
    }
   ],
-  "newsAsOf": "2027-01-01 14:25",
+  "newsAsOf": "2027-01-01 22:36",
   "gainers": [
    {
     "code": "114190",
@@ -439,6 +457,12 @@ window.DASH.live = {
     "changePct": 29.91
    },
    {
+    "code": "950200",
+    "name": "소마젠",
+    "price": 8740,
+    "changePct": 29.87
+   },
+   {
     "code": "086040",
     "name": "바이오톡스텍",
     "price": 6000,
@@ -448,12 +472,6 @@ window.DASH.live = {
     "code": "123840",
     "name": "뉴온",
     "price": 3565,
-    "changePct": 29.87
-   },
-   {
-    "code": "950200",
-    "name": "소마젠",
-    "price": 8740,
     "changePct": 29.87
    },
    {

@@ -289,10 +289,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock196170.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock196170.png",
    "compareToPreviousClosePriceRaw": "2600",
-   "closePriceRaw": "191200",
-   "marketValueRaw": "13320919869600",
+   "accumulatedTradingValueRaw": "82844000000",
    "accumulatedTradingVolumeRaw": "436402",
-   "accumulatedTradingValueRaw": "82844000000"
+   "marketValueRaw": "13320919869600",
+   "closePriceRaw": "191200"
   },
   {
    "stockType": "domestic",
@@ -367,10 +367,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock247540.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock247540.png",
    "compareToPreviousClosePriceRaw": "9800",
-   "closePriceRaw": "114200",
-   "marketValueRaw": "12302928620800",
+   "accumulatedTradingValueRaw": "106233000000",
    "accumulatedTradingVolumeRaw": "945107",
-   "accumulatedTradingValueRaw": "106233000000"
+   "marketValueRaw": "12302928620800",
+   "closePriceRaw": "114200"
   },
   {
    "stockType": "domestic",
@@ -445,10 +445,10 @@
    "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock277810.svg",
    "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock277810.png",
    "compareToPreviousClosePriceRaw": "20000",
-   "closePriceRaw": "559000",
-   "marketValueRaw": "10844520622000",
+   "accumulatedTradingValueRaw": "80854000000",
    "accumulatedTradingVolumeRaw": "146964",
-   "accumulatedTradingValueRaw": "80854000000"
+   "marketValueRaw": "10844520622000",
+   "closePriceRaw": "559000"
   }
  ]
 }
